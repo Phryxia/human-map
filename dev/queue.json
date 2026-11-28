@@ -1,16 +1,72 @@
 {
   "version": 1,
-  "savedAt": "2026-11-28T18:35:13.821Z",
-  "nextSeq": 6909,
-  "stops": 379,
+  "savedAt": "2026-11-28T21:38:33.526Z",
+  "nextSeq": 6925,
+  "stops": 380,
   "items": [
     {
-      "id": "5d772d24",
-      "title": "jealousy-of-a-newborn-sibling 보강: 1930년대 한국 소설, (미확인) 해소",
+      "id": "8accbb1a",
+      "title": "jealousy-of-a-newborn-sibling: [^3] (미확인) 해소",
       "priority": 50,
-      "note": "2026-11-28 회차 378: [^3] Rainbow pglaf 타임아웃(gutenberg.org 503 점검). 후보 이광수 「그 여자의 일생」 방랑편 ko.wikisource '정선이가 동생헌테 빼앗겼던 어머니를 독차지하게 된 것이 기뻐서,' 발행연도 확인 필요. brunch @urisai/14 '나는 동생이 없었으면 좋겠어'",
-      "createdAt": "2026-11-28T18:35:05.686Z",
-      "seq": 6908
+      "note": "2026-11-28 회차 379: Rainbow 28948 은 gutenberg.org 503, pglaf·aleph 타임아웃. gutenberg 복구 뒤 source-check 다시. 1934년 이광수 파편은 더함",
+      "createdAt": "2026-11-28T21:09:19.915Z",
+      "seq": 6917
+    },
+    {
+      "id": "1851f565",
+      "title": "inducing-partner-jealousy 관계: romantic-jealousy, attachment-anxiety 와 원인·결과 근거",
+      "priority": 50,
+      "note": "2026-11-28 회차 379: 새 문서. Brainerd 외 1996 crossref 10.2466/pr0.1996.79.3f.1319 '통제 욕구·심리적 공격과 함께' 후보, Earth.com 2024 'backfire' 대목, Live Science 2017 58627 자기애 성향과 동기, 코메디닷컴 1222888",
+      "createdAt": "2026-11-28T21:16:53.182Z",
+      "seq": 6918
+    },
+    {
+      "id": "2bcb7159",
+      "title": "asking-if-still-loved 관계: 결과(상대가 지침), 원인, health-reassurance-seeking 과 공통 상위",
+      "priority": 50,
+      "note": "2026-11-28 회차 379: 새 문서. Psychology Today 2023 between-us/202303 의 'Partners ... get frustrated and even choose to leave' 는 같은 출처라 못 씀. Abe 2020 crossref 10.1111/jpr.12285 'leads to interpersonal rejection', Charlton 2023 crossref 10.24839/2325-7342.jn28.2.157 정의. Straight Dope 369665 page=2 39번 'I get tired of being a source of constant reassurance'",
+      "createdAt": "2026-11-28T21:21:58.765Z",
+      "seq": 6919
+    },
+    {
+      "id": "309e6c0b",
+      "title": "child-separation-anxiety 관계: 원인(대상 영속성)·parental-separation-anxiety-at-childcare",
+      "priority": 50,
+      "note": "2026-11-28 회차 379: 새 문서. Jellinek 1995 같은 초록 '18 months ... object permanence' 는 이미 쓴 출처. MSD 같은 페이지 '보이지 않아도 존재한다는 것을 배웠기 때문에 해결' 도 같은 출처. 레이디경향 2014 201406301910231 등원 매달림(필자가 실존 인물, 아이 실명이 앞뒤에 있어 안 씀), 머니투데이 2025 2025030711385133395",
+      "createdAt": "2026-11-28T21:28:15.951Z",
+      "seq": 6920
+    },
+    {
+      "id": "f56c6912",
+      "title": "relationship-boredom 관계: 결과(만족도 저하, 이별), 영어 게시판·문학 파편",
+      "priority": 50,
+      "note": "2026-11-28 회차 379: 새 문서. Tsapelas 외 2009 10.1111/j.1467-9280.2009.02332.x crossref 초록 없음. breaking-up 과 결과 간선 후보",
+      "createdAt": "2026-11-28T21:30:56.009Z",
+      "seq": 6921
+    },
+    {
+      "id": "03194a5c",
+      "title": "loneliness-after-losing-a-spouse 보강: 한국어 파편, 원인 간선",
+      "priority": 50,
+      "note": "2026-11-28 회차 379: 새 문서. 경향신문 201707251917001 은 실명 한 사람 이야기라 뺌. Ensign 1993 같은 글 'After my husband died, life seemed empty.' 는 이미 쓴 출처",
+      "createdAt": "2026-11-28T21:33:54.054Z",
+      "seq": 6922
+    },
+    {
+      "id": "bf25603b",
+      "title": "delaying-defining-the-relationship 보강: SNS 파편, 원인 간선",
+      "priority": 50,
+      "note": "2026-11-28 회차 379: 새 문서. 학술 예비 Langlais 외 2026 crossref 10.1177/21676968261498957, Daily Bruin 2004-05-06 imore-talk-less-assumptionsi (정의 안 된 상태로 데이트)",
+      "createdAt": "2026-11-28T21:36:05.362Z",
+      "seq": 6923
+    },
+    {
+      "id": "fd2e85f9",
+      "title": "infatuated-excitement 보강: 다른 시기 비학술 파편, love-at-first-sight·unrequited-love 관계",
+      "priority": 50,
+      "note": "2026-11-28 회차 379: 새 문서. 비학술은 2014 판뿐. 후보 pann 321999999(2014-04-03 '아까전까지 너랑 톡한게 여운이 남아서 너무 설렌다')",
+      "createdAt": "2026-11-28T21:38:06.422Z",
+      "seq": 6924
     },
     {
       "id": "fc595e93",
@@ -75,14 +131,6 @@
       "note": "2026-11-14 eating-alone-feelings 결과 간선 넣음. company-dinner-pressure 와 점심 혼밥을 인과로 묶는 문장 미발견. 후보 권혜진·주영아 2018 koreascience JAKO201819360817369 PDF '불편한 사람과의 식사를 피하기 위해서 혼자 밥을 먹기 시작하였다'. stomp.sg 2025-09-13, upworthy eating-lunch-in-car-real-reason 2024-11-01. 2026-11-21 회차 321: 원인 쪽이 될 '불편한 사람과 식사 피하기' 문서가 없음",
       "createdAt": "2026-11-21T15:23:37.611Z",
       "seq": 6067
-    },
-    {
-      "id": "ff19c782",
-      "title": "pain-catastrophizing 보강: SNS 파편",
-      "priority": 30,
-      "note": "2026-11-18 별칭(Pain catastrophizing)은 arthritis.org 2021-10-31 로 붙임. Straight Dope search.json 'catastrophizing pain' 결과 없음. 2026-11-21 회차 321: search.json 'pain worse think about it', 'focus on the pain' 도 맞는 글 없음. doctornow.co.kr qna 는 건강 불안 쪽",
-      "createdAt": "2026-11-21T15:24:33.668Z",
-      "seq": 6068
     },
     {
       "id": "558aa1d0",
@@ -155,14 +203,6 @@
       "note": "2026-11-23 다시 봄. 파편 6개 가운데 원인·결과를 말하는 것 없음. credit-stolen-resentment·self-serving-justification 모두 근거 없음. TODAY 2015, NPR 2005 transcripts/4662116 후보",
       "createdAt": "2026-11-23T09:22:12.511Z",
       "seq": 6363
-    },
-    {
-      "id": "1d338296",
-      "title": "elevator-silence 보강: 학술 파편",
-      "priority": 30,
-      "note": "2026-11-23 averting-gaze-from-strangers 상위 검토했으나 말 멈추기를 포함해 하위가 아님. PMC10508291 Zuckerman 1983 엘리베이터 시선 0.35초 후보",
-      "createdAt": "2026-11-23T09:28:24.157Z",
-      "seq": 6372
     },
     {
       "id": "372dda00",
@@ -2093,30 +2133,6 @@
       "seq": 2652
     },
     {
-      "id": "88746a63",
-      "title": "썸 관계에서 관계 정의 미루기",
-      "priority": 10,
-      "note": "#12 사랑·애착·성 요청",
-      "createdAt": "2026-10-29T09:07:14.817Z",
-      "seq": 2656
-    },
-    {
-      "id": "9606694b",
-      "title": "연인을 일부러 질투하게 만들기",
-      "priority": 10,
-      "note": "#12 사랑·애착·성 요청",
-      "createdAt": "2026-10-29T09:07:14.996Z",
-      "seq": 2657
-    },
-    {
-      "id": "c758581b",
-      "title": "양육자와 떨어질 때 아이의 분리 불안",
-      "priority": 10,
-      "note": "#12 사랑·애착·성 요청",
-      "createdAt": "2026-10-29T09:07:15.161Z",
-      "seq": 2658
-    },
-    {
       "id": "10395267",
       "title": "성적 끌림을 느끼지 않음(무성애)",
       "priority": 10,
@@ -2131,38 +2147,6 @@
       "note": "#12 사랑·애착·성 요청",
       "createdAt": "2026-10-29T09:07:15.787Z",
       "seq": 2662
-    },
-    {
-      "id": "7c1bd356",
-      "title": "사랑을 확인하는 질문 되풀이하기",
-      "priority": 10,
-      "note": "#12 사랑·애착·성 요청",
-      "createdAt": "2026-10-29T09:07:16.330Z",
-      "seq": 2665
-    },
-    {
-      "id": "5f601c5d",
-      "title": "배우자 사별 뒤의 외로움",
-      "priority": 10,
-      "note": "#12 사랑·애착·성 요청",
-      "createdAt": "2026-10-29T09:07:16.505Z",
-      "seq": 2666
-    },
-    {
-      "id": "d9bee583",
-      "title": "사랑에 빠졌을 때의 설렘",
-      "priority": 10,
-      "note": "#12 사랑·애착·성 요청",
-      "createdAt": "2026-10-29T09:07:16.708Z",
-      "seq": 2667
-    },
-    {
-      "id": "f3da3959",
-      "title": "오래된 연인 관계의 권태",
-      "priority": 10,
-      "note": "#12 사랑·애착·성 요청",
-      "createdAt": "2026-10-29T09:07:16.886Z",
-      "seq": 2668
     },
     {
       "id": "5c979083",
