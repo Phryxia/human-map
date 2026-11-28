@@ -1120,15 +1120,15 @@
   },
   "https://www.npr.org/2012/12/24/167977420/why-we-behave-so-oddly-in-elevators": {
     "first": "2026-10-18",
-    "last": "2026-11-27",
+    "last": "2026-11-28",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-27"
+    "lastVerified": "2026-11-28"
   },
   "https://news.ycombinator.com/item?id=47216745": {
     "first": "2026-10-18",
-    "last": "2026-11-27",
+    "last": "2026-11-28",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-27"
+    "lastVerified": "2026-11-28"
   },
   "https://news.ycombinator.com/item?id=2406082": {
     "first": "2026-10-18",
@@ -10172,15 +10172,15 @@
   },
   "https://api.crossref.org/works/10.1177/0146167283094007": {
     "first": "2026-10-25",
-    "last": "2026-11-27",
+    "last": "2026-11-28",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-27"
+    "lastVerified": "2026-11-28"
   },
   "https://www.imaeil.com/page/view/2000072414084938146": {
     "first": "2026-10-25",
-    "last": "2026-11-27",
+    "last": "2026-11-28",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-27"
+    "lastVerified": "2026-11-28"
   },
   "https://api.crossref.org/works/10.2466/pms.1970.30.1.187": {
     "first": "2026-10-25",
@@ -37334,9 +37334,9 @@
   },
   "https://gulfnews.com/friday/wellbeing/button-pushing-to-forced-chatter-the-dos-and-donts-of-mastering-elevator-etiquette-1.500047759": {
     "first": "2026-11-27",
-    "last": "2026-11-27",
+    "last": "2026-11-28",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-27"
+    "lastVerified": "2026-11-28"
   },
   "https://gutenberg.pglaf.org/5/2/521/521-0.txt": {
     "first": "2026-11-27",
@@ -37958,6 +37958,12 @@
     "lastVerified": "2026-11-28"
   },
   "https://news.ycombinator.com/item?id=24948556": {
+    "first": "2026-11-28",
+    "last": "2026-11-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-28"
+  },
+  "https://api.crossref.org/works/10.1111/j.0021-8308.2005.00263.x": {
     "first": "2026-11-28",
     "last": "2026-11-28",
     "result": "VERIFIED",
