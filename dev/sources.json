@@ -38022,5 +38022,11 @@
     "last": "2026-11-28",
     "result": "VERIFIED",
     "lastVerified": "2026-11-28"
+  },
+  "https://api.crossref.org/works/10.1177/0146167204271709": {
+    "first": "2026-11-28",
+    "last": "2026-11-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-28"
   }
 }
