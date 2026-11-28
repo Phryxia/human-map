@@ -498,6 +498,7 @@
 - [사기 피해를 부끄러워 숨기기](docs/scam-victim-silence.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [사람 구경하기](docs/people-watching.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [사랑 고백 망설이기](docs/hesitating-to-confess-love.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [사랑에 빠졌을 때의 설렘](docs/infatuated-excitement.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [사랑을 확인하는 질문 되풀이하기](docs/asking-if-still-loved.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [사무실 온도 다툼](docs/office-thermostat-conflict.md) ([일터와 일자리](groups/work.md))
 - [사별 뒤 후회](docs/bereavement-regret.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))

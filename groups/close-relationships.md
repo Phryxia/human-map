@@ -76,6 +76,7 @@
 - [사과 거부 뒤의 자존감 상승](../docs/self-esteem-after-refusing-apology.md) 사과하기를 거부한 사람이 그 뒤 자기 가치감과 힘, 통제감을 더 느낀다.
 - [사과하지 못하기](../docs/apology-reluctance.md) 자기 잘못을 아는 사람이 상대에게 사과의 말을 하지 않거나 늦게 한다.
   - [상대가 먼저 사과하기를 기다리기](../docs/waiting-for-the-other-to-apologize-first.md)
+- [사랑에 빠졌을 때의 설렘](../docs/infatuated-excitement.md) 누군가를 막 좋아하게 된 사람이 그 사람의 작은 행동에도 들뜨고 그 사람 생각을 되풀이한다.
 - [상상 속 연애](../docs/imagined-romance.md) 사람이 실제로 사귀지 않는 상대와 연애하는 장면을 혼자 머릿속으로 그리거나 소리 내어 해 본다.
 - [새 머리를 알아봐 주지 않아 서운해하기](../docs/hurt-when-new-look-goes-unnoticed.md) 머리를 자르거나 모습을 바꾼 사람이 함께 지내는 연인이나 가족이 그 변화를 알아채지 못하면 서운해한다.
 - [생일을 잊혀 서운해도 내색하지 않기](../docs/hiding-hurt-over-forgotten-birthday.md) 가족이나 친구가 자기 생일을 잊었을 때 서운함을 느끼면서 그 마음을 스스로 누르거나 낮춰 말한다.

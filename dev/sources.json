@@ -38136,5 +38136,23 @@
     "last": "2026-11-28",
     "result": "VERIFIED",
     "lastVerified": "2026-11-28"
+  },
+  "https://api.crossref.org/works/10.1152/jn.00838.2004": {
+    "first": "2026-11-28",
+    "last": "2026-11-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-28"
+  },
+  "https://pann.nate.com/talk/325251219": {
+    "first": "2026-11-28",
+    "last": "2026-11-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-28"
+  },
+  "https://api.crossref.org/works/10.46743/2160-3715/2015.1420": {
+    "first": "2026-11-28",
+    "last": "2026-11-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-28"
   }
 }
