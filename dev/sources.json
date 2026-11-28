@@ -28844,9 +28844,9 @@
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3206776/": {
     "first": "2026-11-15",
-    "last": "2026-11-18",
+    "last": "2026-11-28",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-18"
+    "lastVerified": "2026-11-28"
   },
   "https://ko.wikisource.org/wiki/구마검": {
     "first": "2026-11-15",
@@ -30654,15 +30654,15 @@
   },
   "https://www.nationalgeographic.com/magazine/article/how-you-think-about-physical-pain-can-make-it-worse": {
     "first": "2026-11-18",
-    "last": "2026-11-18",
+    "last": "2026-11-28",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-18"
+    "lastVerified": "2026-11-28"
   },
   "https://www.arthritis.org/health-wellness/healthy-living/emotional-well-being/stress-management/stopping-worst-case-thinking": {
     "first": "2026-11-18",
-    "last": "2026-11-18",
+    "last": "2026-11-28",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-18"
+    "lastVerified": "2026-11-28"
   },
   "https://saemobilus.sae.org/content/2018-01-0609": {
     "first": "2026-11-18",
@@ -37952,6 +37952,12 @@
     "result": "UNREACHABLE"
   },
   "https://ko.wikisource.org/wiki/%EA%B7%B8_%EC%97%AC%EC%9E%90%EC%9D%98_%EC%9D%BC%EC%83%9D/%EB%B0%A9%EB%9E%91%ED%8E%B8": {
+    "first": "2026-11-28",
+    "last": "2026-11-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-28"
+  },
+  "https://news.ycombinator.com/item?id=24948556": {
     "first": "2026-11-28",
     "last": "2026-11-28",
     "result": "VERIFIED",
