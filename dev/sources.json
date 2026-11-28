@@ -38028,5 +38028,35 @@
     "last": "2026-11-28",
     "result": "VERIFIED",
     "lastVerified": "2026-11-28"
+  },
+  "https://api.crossref.org/works/10.1542/peds.55.2.171": {
+    "first": "2026-11-28",
+    "last": "2026-11-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-28"
+  },
+  "https://api.crossref.org/works/10.1542/pir.16.2.57": {
+    "first": "2026-11-28",
+    "last": "2026-11-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-28"
+  },
+  "https://boards.straightdope.com/t/parents-tell-me-about-separation-anxiety/497482": {
+    "first": "2026-11-28",
+    "last": "2026-11-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-28"
+  },
+  "https://www.msdmanuals.com/ko/home/%EC%95%84%EB%8F%99%EC%9D%98-%EA%B1%B4%EA%B0%95-%EB%AC%B8%EC%A0%9C/%EC%98%81%EC%95%84-%EB%B0%8F-%EC%86%8C%EC%95%84%EC%9D%98-%EC%A6%9D%EC%83%81/%EB%B6%84%EB%A6%AC-%EB%B6%88%EC%95%88-%EB%B0%8F-%EB%82%AF%EA%B0%80%EB%A6%BC": {
+    "first": "2026-11-28",
+    "last": "2026-11-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-28"
+  },
+  "https://medlineplus.gov/ency/article/001542.htm": {
+    "first": "2026-11-28",
+    "last": "2026-11-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-28"
   }
 }
