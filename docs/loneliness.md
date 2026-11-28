@@ -28,7 +28,7 @@
 
 ## 하위
 
-없음.
+- [배우자 사별 뒤의 외로움](loneliness-after-losing-a-spouse.md)
 
 ## 원인
 
