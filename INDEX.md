@@ -726,6 +726,7 @@
 - [옛 친구를 다시 만나 처지 견주기](docs/comparing-lives-with-old-friends.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [옛 친구에게 연락하기 망설이기](docs/hesitating-to-contact-old-friends.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [옛 편지 다시 읽기](docs/rereading-old-letters.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
+- [오래된 연인 관계의 권태](docs/relationship-boredom.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [오만](docs/arrogance.md) ([성향과 기질](groups/traits.md))
 - [온라인 자기 노출](docs/online-self-disclosure.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [온라인 정치 논쟁의 피로](docs/online-political-argument-fatigue.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
