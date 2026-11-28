@@ -37950,5 +37950,11 @@
     "first": "2026-11-28",
     "last": "2026-11-28",
     "result": "UNREACHABLE"
+  },
+  "https://ko.wikisource.org/wiki/%EA%B7%B8_%EC%97%AC%EC%9E%90%EC%9D%98_%EC%9D%BC%EC%83%9D/%EB%B0%A9%EB%9E%91%ED%8E%B8": {
+    "first": "2026-11-28",
+    "last": "2026-11-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-28"
   }
 }
