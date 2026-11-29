@@ -25725,21 +25725,21 @@
   },
   "https://boards.straightdope.com/t/self-check-out-yea-or-nay/514105?page=2": {
     "first": "2026-11-12",
-    "last": "2026-11-12",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-12"
+    "lastVerified": "2026-11-29"
   },
   "https://civicscience.com/americans-arent-ready-for-cashiers-to-check-out-just-yet/": {
     "first": "2026-11-12",
-    "last": "2026-11-12",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-12"
+    "lastVerified": "2026-11-29"
   },
   "https://amp.cbc.ca/lite/story/1.4926545": {
     "first": "2026-11-12",
-    "last": "2026-11-12",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-12"
+    "lastVerified": "2026-11-29"
   },
   "https://boards.straightdope.com/t/i-had-an-abnormal-screening-mammogram/797018/238": {
     "first": "2026-11-12",
@@ -38366,6 +38366,12 @@
     "lastVerified": "2026-11-29"
   },
   "https://boards.straightdope.com/t/im-up-so-heres-the-new-mmp/921729/180": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://api.crossref.org/works/10.35409/ijbmer.2025.3645": {
     "first": "2026-11-29",
     "last": "2026-11-29",
     "result": "VERIFIED",
