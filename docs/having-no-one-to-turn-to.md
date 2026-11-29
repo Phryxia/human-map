@@ -10,11 +10,13 @@
 
 2006년 6월 McPherson 외의 연구[^1]에서 중요한 일을 의논할 사람이 아무도 없다고 답한 사람의 수는 2004년에 1985년의 3배 가까이 되었다. 같은 달 Duke Today 기사[^2]가 전한 미국 조사에서 중요한 일을 의논할 사람이 아무도 없다고 답한 사람은 1985년의 두 배를 넘어 2004년에 25% 가까이 되었다.
 
-2022년 해커 뉴스 댓글[^3]의 글쓴이는 자신이 독신이라 당연히 이야기할 사람이 없다고 썼다.
+2016년 일본 내각부 고령사회백서[^3]가 전한 국제 비교 조사에서 가족 밖에 서로 상의하거나 돌봐 줄 친한 친구가 아무도 없다고 답한 노인은 일본이 25.9%로 조사 대상국 가운데 가장 많았다.
 
-2022년 7월 기사[^4]가 전한 전국 만 19\~59세 대상 조사에서 외로움을 느끼는 이유로 주변에 마음을 털어놓을 사람이 없어서를 꼽은 응답은 33.3%였다.
+2022년 해커 뉴스 댓글[^4]의 글쓴이는 자신이 독신이라 당연히 이야기할 사람이 없다고 썼다.
 
-2026년 1월 e-나라지표의 사회적 고립도 해설[^5]에서 2025년 응답자의 24.9%는 아플 때 집안일을 부탁할 곳이 없다고 답했고 21.3%는 힘들 때 이야기할 상대가 없다고 답했다.
+2022년 7월 기사[^5]가 전한 전국 만 19\~59세 대상 조사에서 외로움을 느끼는 이유로 주변에 마음을 털어놓을 사람이 없어서를 꼽은 응답은 33.3%였다.
+
+2026년 1월 e-나라지표의 사회적 고립도 해설[^6]에서 2025년 응답자의 24.9%는 아플 때 집안일을 부탁할 곳이 없다고 답했고 21.3%는 힘들 때 이야기할 상대가 없다고 답했다.
 
 # 관계
 
@@ -32,7 +34,7 @@
 
 ## 결과
 
-- [외로움](loneliness.md)[^4]
+- [외로움](loneliness.md)[^5]
 
 ## 대립
 
@@ -42,6 +44,7 @@
 
 [^1]: [학술] "The number of people saying there is no one with whom they discuss important matters nearly tripled." (중요한 일을 의논할 사람이 아무도 없다고 말하는 사람의 수가 3배 가까이 늘었다.) — Miller McPherson, Lynn Smith-Lovin, Matthew E. Brashears, "Social isolation in America: Changes in core discussion networks over two decades", American Sociological Review 71(3), 2006-06, https://scholars.duke.edu/publication/914567, 2026-11-22 접속
 [^2]: [매체] "Researchers also found that the number of people who said they had no one with whom to discuss such matters more than doubled, to nearly 25 percent." (연구진은 그런 일을 의논할 사람이 아무도 없다고 답한 사람의 수가 두 배 넘게 늘어 25% 가까이 되었다는 것도 발견했다.) — Duke Today Staff, "Americans Have Fewer Friends Outside the Family, Duke Study Shows", Duke Today, 2006-06-23, https://today.duke.edu/2006/06/socialisolation.html, 2026-11-22 접속
-[^3]: [SNS] "I am single btw, so of course I have no one to talk to." (그런데 나는 독신이라 당연히 이야기할 사람이 없다.) — Hacker News 댓글, 2022-05-23, https://news.ycombinator.com/item?id=31480685, 2026-11-22 접속
-[^4]: [매체] "외로움을 느끼는 이유로 ‘경제적 여유 부족(37.7%)’을 답한 경우가 가장 많았다. 이어 ‘만날 사람이 없어서’(34.4%), ‘주변에 마음을 털어놓을 사람이 없어서’(33.3%)" — 김용, 「지독한 외로움, 풀 때도 ‘혼자’.. 건강의 ‘독’인 경우」, 코메디닷컴, 2022-07-04, https://kormedi.com/1406939/, 2026-11-23 접속
-[^5]: [공공] "‘아플 때 집안일을 부탁할 경우’는 24.9%, ‘힘들 때 이야기할 상대’는 21.3%가 없다고 응답하였다." — 국가데이터처, "사회적 고립도", e-나라지표, 2026-01-05, https://www.index.go.kr/unify/idx-info.do?idxCd=8080, 2026-11-22 접속
+[^3]: [공공] "家族以外の人で相談し合ったり、世話をし合ったりする親しい友人がいるか尋ねたところ、「いずれもいない」と回答した高齢者の割合は、調査対象国のなかで日本が25.9％と最も多く" (가족 밖의 사람 가운데 서로 상의하거나 돌봐 주는 친한 친구가 있는지 물었더니 '어느 쪽도 없다'고 답한 고령자의 비율은 조사 대상국 가운데 일본이 25.9%로 가장 많았고) — 内閣府, 「3 友人・知人との交流について」, 平成28年版高齢社会白書(全体版), 2016, https://www8.cao.go.jp/kourei/whitepaper/w-2016/html/zenbun/s1_3_3.html, 2026-11-29 접속
+[^4]: [SNS] "I am single btw, so of course I have no one to talk to." (그런데 나는 독신이라 당연히 이야기할 사람이 없다.) — Hacker News 댓글, 2022-05-23, https://news.ycombinator.com/item?id=31480685, 2026-11-22 접속
+[^5]: [매체] "외로움을 느끼는 이유로 ‘경제적 여유 부족(37.7%)’을 답한 경우가 가장 많았다. 이어 ‘만날 사람이 없어서’(34.4%), ‘주변에 마음을 털어놓을 사람이 없어서’(33.3%)" — 김용, 「지독한 외로움, 풀 때도 ‘혼자’.. 건강의 ‘독’인 경우」, 코메디닷컴, 2022-07-04, https://kormedi.com/1406939/, 2026-11-23 접속
+[^6]: [공공] "‘아플 때 집안일을 부탁할 경우’는 24.9%, ‘힘들 때 이야기할 상대’는 21.3%가 없다고 응답하였다." — 국가데이터처, "사회적 고립도", e-나라지표, 2026-01-05, https://www.index.go.kr/unify/idx-info.do?idxCd=8080, 2026-11-22 접속
