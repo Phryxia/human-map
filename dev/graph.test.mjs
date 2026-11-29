@@ -235,6 +235,9 @@ test('Gutenberg 미러(gutenberg.pglaf.org) URL 은 글 번호로 www.gutenberg.
   // 2026-11-19 www.gutenberg.org 가 503 이라 snooping-in-hosts-home 이 pglaf 미러의 730-h.htm 을 썼다
   assert.equal(sourceKey('https://gutenberg.pglaf.org/7/3/730/730-h/730-h.htm'), 'gutenberg:730')
   assert.equal(sourceKey('https://gutenberg.pglaf.org/4/46/46-h/46-h.htm'), 'gutenberg:46')
+  // 2026-11-29 mocking-by-mimicry [^1] 의 미러 cache/epub 판이 타임아웃일 때 www.gutenberg.org/ebooks/2701 의 503 을 보지 못해 소멸이라 했다
+  assert.equal(sourceKey('https://gutenberg.pglaf.org/cache/epub/2701/pg2701-images.html'), 'gutenberg:2701')
+  assert.equal(sourceKey('https://aleph.gutenberg.org/cache/epub/1709/pg1709.txt'), 'gutenberg:1709')
   assert.equal(sourceKey('https://aleph.gutenberg.org/5/1/514/514-h/514-h.htm'), 'gutenberg:514')
   assert.equal(sourceKey('https://www.gutenberg.org/cache/epub/730/pg730-images.html'), 'gutenberg:730')
 })
