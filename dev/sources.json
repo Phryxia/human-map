@@ -2961,39 +2961,39 @@
   },
   "https://ideas.repec.org/p/iza/izadps/dp1103.html": {
     "first": "2026-10-18",
-    "last": "2026-10-22",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-22"
+    "lastVerified": "2026-11-29"
   },
   "https://www.gov.uk/government/publications/pension-credit-eligible-non-recipients-barriers-to-claiming-rr819": {
     "first": "2026-10-18",
-    "last": "2026-10-22",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-22"
+    "lastVerified": "2026-11-29"
   },
   "https://www.poverty.ac.uk/node/606": {
     "first": "2026-10-18",
-    "last": "2026-10-22",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-22"
+    "lastVerified": "2026-11-29"
   },
   "https://m.seoul.co.kr/news/2025/08/21/20250821018001": {
     "first": "2026-10-18",
-    "last": "2026-10-22",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-22"
+    "lastVerified": "2026-11-29"
   },
   "https://www.gov.uk/government/publications/pension-credit-journeys/pension-credit-journeys-a-report-by-verian": {
     "first": "2026-10-18",
-    "last": "2026-10-22",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-22"
+    "lastVerified": "2026-11-29"
   },
   "https://www.kihasa.re.kr/news/press/view?seq=75277": {
     "first": "2026-10-18",
-    "last": "2026-10-22",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-22"
+    "lastVerified": "2026-11-29"
   },
   "https://www.clien.net/service/board/park/1177183": {
     "first": "2026-10-18",
@@ -3123,15 +3123,15 @@
   },
   "https://www.gutenberg.org/cache/epub/883/pg883-images.html": {
     "first": "2026-10-18",
-    "last": "2026-11-12",
-    "result": "VERIFIED",
+    "last": "2026-11-29",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-12"
   },
   "https://kin.naver.com/qna/detail.naver?dirId=6100101&docId=325197401": {
     "first": "2026-10-18",
-    "last": "2026-10-22",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-22"
+    "lastVerified": "2026-11-29"
   },
   "https://www.cbsnews.com/minnesota/news/good-question-is-hitting-snooze-bad-for-your-sleep/": {
     "first": "2026-10-18",
@@ -6536,15 +6536,15 @@
   },
   "https://www.diw.de/de/diw_01.c.632866.de/publikationen/weekly_reports/2019_26_1/fear_of_stigmatization_prevents_individuals_from_claiming_benefits.html": {
     "first": "2026-10-22",
-    "last": "2026-10-22",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-22"
+    "lastVerified": "2026-11-29"
   },
   "https://www.gov.scot/publications/seldom-heard-groups-action-plan/pages/4/": {
     "first": "2026-10-22",
-    "last": "2026-10-22",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-22"
+    "lastVerified": "2026-11-29"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2904535/": {
     "first": "2026-10-22",
@@ -38545,6 +38545,12 @@
     "lastVerified": "2026-11-29"
   },
   "https://www8.cao.go.jp/kourei/whitepaper/w-2016/html/zenbun/s1_3_3.html": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://www.gov.scot/publications/social-security-experience-panels-benefit-take-up-report/pages/9/": {
     "first": "2026-11-29",
     "last": "2026-11-29",
     "result": "VERIFIED",
