@@ -1,113 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-11-29T06:29:36.135Z",
-  "nextSeq": 6972,
-  "stops": 383,
+  "savedAt": "2026-11-29T09:27:33.682Z",
+  "nextSeq": 7001,
+  "stops": 384,
   "items": [
-    {
-      "id": "6387e853",
-      "title": "asking-if-still-loved 관계: 결과(상대가 지침), 원인, health-reassurance-seeking 과 공통 상위",
-      "priority": 50,
-      "note": "2026-11-28 회차 379: 새 문서. Psychology Today 2023 between-us/202303 의 'Partners ... get frustrated and even choose to leave' 는 같은 출처라 못 씀. Abe 2020 crossref 10.1111/jpr.12285 'leads to interpersonal rejection', Charlton 2023 crossref 10.24839/2325-7342.jn28.2.157 정의. Straight Dope 369665 page=2 39번 'I get tired of being a source of constant reassurance'. 2026-11-29 회차 381: 결과 대상 문서가 없다(거절당함, 돌보는 쪽의 지침). Psychology Today 2024 dbt-for-daily-life/202408/why-do-you-love-me 'it eventually creates distance', 2026-05 liking-the-child-you-love/202605 'Reassurance seeking exhausts the people you love'. 공통 상위 '과도한 안심 구하기' 새 문서가 먼저",
-      "createdAt": "2026-11-29T03:09:38.000Z",
-      "seq": 6950
-    },
-    {
-      "id": "7b7f5c34",
-      "title": "child-separation-anxiety 관계: 원인(대상 영속성)·parental-separation-anxiety-at-childcare",
-      "priority": 50,
-      "note": "2026-11-28 회차 379: Jellinek 1995 '18 months ... object permanence' 와 MSD '보이지 않아도 존재한다는 것을 배웠기 때문에 해결' 은 이미 쓴 출처. 레이디경향 2014 201406301910231 은 실명이 앞뒤에 있어 안 씀. 2026-11-29 회차 381: 머니투데이 2025030711385133395 를 [^5] 로 더함. 같은 글 '부모가 불안해하는 성격인 경우 아이도 부모와의 분리를 어려워하는 경우가 많다' 는 학교 시기라 보육시설 부모 불안 간선 근거로 약함. 대상 영속성 문서 없음",
-      "createdAt": "2026-11-29T03:10:28.011Z",
-      "seq": 6951
-    },
-    {
-      "id": "b04c769c",
-      "title": "relationship-boredom 보강: 문학 파편, 만족도 저하 결과",
-      "priority": 50,
-      "note": "2026-11-29 회차 381: breaking-up 결과 간선은 블라인드 2025 BEDgGQcd 와 2022 CzwSF0Fb 로 그음. Tsapelas 외 2009 10.1111/j.1467-9280.2009.02332.x 는 crossref 초록 없음",
-      "createdAt": "2026-11-29T03:13:18.115Z",
-      "seq": 6952
-    },
-    {
-      "id": "97640089",
-      "title": "loneliness-after-losing-a-spouse 관계: 원인 간선",
-      "priority": 50,
-      "note": "2026-11-29 회차 381: 한국어 파편은 주간경향 2017 201701161813161 로 더함. 같은 글에 '자손들이 내가 적적해 한다고 자주 날 찾아와요. 고마운 일인데 아무 소용이 없어요' 대목도 있음. 경향신문 201707251917001 은 실명이라 뺌",
-      "createdAt": "2026-11-29T03:15:04.191Z",
-      "seq": 6953
-    },
-    {
-      "id": "e6815dc2",
-      "title": "delaying-defining-the-relationship 관계: 원인 간선(관계가 끝날 두려움)",
-      "priority": 50,
-      "note": "2026-11-29 회차 381: SNS 파편은 링커리어 6004669 로 더함. 같은 글 댓글 '관계에 책임지기는 싫고 설렘은 느끼고 싶은 거 아냐?'. 학술 예비 Langlais 외 2026 crossref 10.1177/21676968261498957. 헌신 회피 문서 없음",
-      "createdAt": "2026-11-29T03:16:00.633Z",
-      "seq": 6954
-    },
-    {
-      "id": "09edbcaa",
-      "title": "infatuated-excitement 관계: love-at-first-sight·unrequited-love",
-      "priority": 50,
-      "note": "2026-11-29 회차 381: 1920년 방정환 그날 밤 상편을 [^1] 로 더함. 같은 글 '영식이의 가슴은 도수(度數)도 없이 뛴다'. 후보 pann 321999999(2014-04-03)",
-      "createdAt": "2026-11-29T03:17:09.410Z",
-      "seq": 6955
-    },
-    {
-      "id": "770451aa",
-      "title": "pressing-drinks-on-others 관계: pressing-food-on-others·company-dinner-pressure 공통 상위, heavy-drinking 결과",
-      "priority": 50,
-      "note": "2026-11-29 회차 380: Drinkaware Monitor 2019 '35% drinking more ... encouraged by others' 는 이미 쓴 출처. Chok 외 2024 PMC11576792, 船橋市 p042094(そのため). 회차 381: Cullum 외 2012 PMC3361969 'drinking norms catalyze active social influence attempts, and further promote compliance drinking', Capone 외 2007 PMC2726649 alcohol offers 매개. 과음으로 이어진다는 직접 문장은 못 찾음",
-      "createdAt": "2026-11-29T03:18:16.634Z",
-      "seq": 6956
-    },
-    {
-      "id": "c27ba386",
-      "title": "prying-into-personal-matters 관계: unsolicited-advice·nagging",
-      "priority": 50,
-      "note": "2026-11-29 회차 381: 상위 curiosity 는 Iezzoni 외 2015 '(2) intrusively and persistently curious' 로 그음. 후보 Straight Dope 437657 (2008-02-14), 서울신문 2024 20240915500021 개인적 질문 26.2%",
-      "createdAt": "2026-11-29T03:18:59.166Z",
-      "seq": 6957
-    },
-    {
-      "id": "8db352f5",
-      "title": "jealousy-of-a-newborn-sibling: [^3] (미확인) 해소",
-      "priority": 50,
-      "note": "2026-11-28 회차 379: Rainbow 28948 은 gutenberg.org 503, pglaf·aleph 타임아웃. 1934년 이광수 파편은 더함. 2026-11-29 회차 381: 여전히 타임아웃, gutenberg.org 홈도 503",
-      "createdAt": "2026-11-29T03:19:18.390Z",
-      "seq": 6958
-    },
-    {
-      "id": "f5f5f1df",
-      "title": "inducing-partner-jealousy 관계: romantic-jealousy 결과 근거",
-      "priority": 50,
-      "note": "2026-11-29 회차 381: attachment-anxiety 원인은 Deng 외 2023 PMC10484705, 1980년 White 10.1177/014616728062006 더함. 연인이 실제로 질투하게 된다는 'A 때문에 B' 파편 필요. Mattingly 외 2012 Romantic Jealousy-Induction Scale 초록 후보, Kaufman-Parks 외 2019 ojp.gov 파트너 폭력과 연관",
-      "createdAt": "2026-11-29T03:21:41.559Z",
-      "seq": 6960
-    },
-    {
-      "id": "f83905a9",
-      "title": "worrying-about-damage-before-the-injured 보강: SNS 또는 학술 파편",
-      "priority": 50,
-      "note": "2026-11-29 회차 381: 확인됨 2개뿐. 블라인드 2lyr667y(엄마가 넘어졌는데 아들은 순대부터 찾음)는 410. Newsweek 1733232 Mumsnet 인용은 대목이 맞지 않음",
-      "createdAt": "2026-11-29T03:23:09.257Z",
-      "seq": 6961
-    },
-    {
-      "id": "cfa853b0",
-      "title": "mocking-by-mimicry 보강: 학술 또는 한국어 파편",
-      "priority": 50,
-      "note": "2026-11-29 회차 381: 확인됨 2개뿐. 한국어 게시글 후보는 instiz(호스트 차단)뿐, crossref 'mocking imitation' 검색에 맞는 초록 없음. 학교폭력 언어폭력 자료에 흉내 대목 없음",
-      "createdAt": "2026-11-29T03:24:55.293Z",
-      "seq": 6963
-    },
-    {
-      "id": "e5f1c63d",
-      "title": "saving-the-best-bite-for-later 보강: 한국어 매체·SNS 파편, saving-things-for-best 와 관계",
-      "priority": 50,
-      "note": "2026-11-29 회차 382: 생글생글 2018-03-12 「식사·YOLO·쌍곡형 할인의 공통점은?」 '나중을 위해 좋아하는 음식을 아껴 먹는다' 는 기사 URL 403·Just a moment, sgsg.hankyung.com/tag/YOLO 태그 페이지에만 발췌. APS 2012 보도자료 O'Brien·Ellsworth 'Saving the Last for Best' 는 끝맛 선호(save the best for last 별칭 후보). Villette 14장 'keeping the petit pâté till the last, as a bonne bouche' 는 Villette 가 이미 4개 문서에 쓰여 안 씀",
-      "createdAt": "2026-11-29T06:23:24.229Z",
-      "seq": 6969
-    },
     {
       "id": "6b6ebcf1",
       "title": "stopping-medication-when-feeling-better [^9] 질병관리청 보도자료 재확인",
@@ -115,6 +11,86 @@
       "note": "2026-11-29 회차 382: kdca.go.kr/bbs/kdca/42/313484/artclView.do 가 ECONNRESET·타임아웃이라 (미확인). 서브 에이전트는 열었음. 같은 페이지 조사 문항 '항생제 복용 중 증상이 나아지면, 처방된 항생제 복용을 중단한 적이 있으십니까?'",
       "createdAt": "2026-11-29T06:29:15.443Z",
       "seq": 6971
+    },
+    {
+      "id": "7e1e7da8",
+      "title": "relationship-boredom 관계: 만족도 저하 결과",
+      "priority": 50,
+      "note": "2026-11-29 회차 383: 문학 파편은 Tolstoy 1859 Family Happiness 6장 marxists.org 로 더함. 같은 장 'our love itself would enter into bondage and become subject to the monotonous and dispassionate law of time'. 관계 만족 문서가 있는지 먼저 find",
+      "createdAt": "2026-11-29T09:12:07.071Z",
+      "seq": 6989
+    },
+    {
+      "id": "9fa6c4f8",
+      "title": "loneliness-after-losing-a-spouse 관계: 원인 간선",
+      "priority": 50,
+      "note": "2026-11-29 회차 381: 한국어 파편은 주간경향 2017 201701161813161 로 더함. 같은 글 '자손들이 내가 적적해 한다고 자주 날 찾아와요. 고마운 일인데 아무 소용이 없어요'. 회차 383: 원인·결과가 될 기존 문서를 못 찾음. 후보는 drinking-alone(사별 노인 음주, koreascience JAKO201530261998680 노인 음주 응급 연구가 외로움 시기 음주 문제를 말한다는 검색 요약, 원문 미확인), eating-alone-feelings([^5] 2024 게시글)",
+      "createdAt": "2026-11-29T09:12:44.824Z",
+      "seq": 6990
+    },
+    {
+      "id": "59294c32",
+      "title": "delaying-defining-the-relationship 관계: 원인 간선(관계가 끝날 두려움)",
+      "priority": 50,
+      "note": "2026-11-29 회차 381: SNS 파편은 링커리어 6004669 로 더함. 학술 예비 Langlais 외 2026 crossref 10.1177/21676968261498957. 헌신 회피 문서 없음. 회차 383: GQ Korea 2023-10-16 ?p=254878 '남자들이 사귀자고 고백 안 하는 이유 5' 의 ❶ 소심하다(shyness 후보, 인과 문장이 200자 안에 안 들어감), ❺ '썸을 탈 때만 가질 수 있는 적당한 거리감이 좋다. 연애는 피곤하다.'(대상 문서 없음)",
+      "createdAt": "2026-11-29T09:13:31.175Z",
+      "seq": 6991
+    },
+    {
+      "id": "31dd8e65",
+      "title": "infatuated-excitement 관계: love-at-first-sight·unrequited-love",
+      "priority": 50,
+      "note": "2026-11-29 회차 381: 1920년 방정환 그날 밤 상편을 [^1] 로 더함. 후보 pann 321999999(2014-04-03). 회차 383: 블라인드 2025-03-26 찰나의-순간이었다-A1skKNfY '첫눈에 반한 사람이 있었다 ... 그 사람의 얼굴을 보기만해도 기분이 좋아 웃음이 나왔고' 는 인과 낱말이 없어 결과 간선 근거로 약함",
+      "createdAt": "2026-11-29T09:13:59.915Z",
+      "seq": 6992
+    },
+    {
+      "id": "af0e8d1f",
+      "title": "mocking-by-mimicry 보강: 학술 또는 한국어 파편",
+      "priority": 50,
+      "note": "2026-11-29 회차 381: 한국어 게시글 후보는 instiz(호스트 차단)뿐. 회차 383: Keltner 외 1998 JPSP teasing 'purely physical behavior; such as physical imitation, taunting, and making funny faces (Pawluk, 1989)' 는 greatergood.berkeley.edu PDF 뿐이라 source-check 불가, HTML 판을 찾을 것. 서울신문 2022-07-19 우영우 말투 패러디는 특정 개인 사례라 안 씀",
+      "createdAt": "2026-11-29T09:19:10.732Z",
+      "seq": 6993
+    },
+    {
+      "id": "ed76b886",
+      "title": "pressing-drinks-on-others 관계: pressing-food-on-others·company-dinner-pressure 공통 상위, heavy-drinking 결과",
+      "priority": 50,
+      "note": "2026-11-29 회차 380: Drinkaware Monitor 2019 은 이미 쓴 출처. Chok 외 2024 PMC11576792, 船橋市 p042094. 회차 381: Cullum 외 2012 PMC3361969, Capone 외 2007 PMC2726649. 회차 383: 음식과 술을 함께 권하는 대목을 찾지 못함. Emily Post Etiquette 는 Standard Ebooks 에 없음, Gutenberg 503",
+      "createdAt": "2026-11-29T09:19:43.704Z",
+      "seq": 6994
+    },
+    {
+      "id": "f7fc8498",
+      "title": "saving-the-best-bite-for-later 관계: saving-things-for-best",
+      "priority": 50,
+      "note": "2026-11-29 회차 383: 한국어 파편 아하 2024-06-22, 다음 뉴스1 2025-08-18 로 더함. 같은 아하 질문 46afe551 의 다른 답 '옛날엔 맛있는 것은 아꼈다가 나중에 먹었지요. 그러나 그건 없이 살았었을 때 이야기이고'(가난과 이어 말함). 인사이트 2022-04-04 389472 '장남, 장녀는 맛있는 것을 가장 마지막까지 남겨두고' 는 제목에 실명",
+      "createdAt": "2026-11-29T09:21:10.951Z",
+      "seq": 6995
+    },
+    {
+      "id": "44ab80e5",
+      "title": "prying-into-personal-matters 관계: unsolicited-advice·nagging",
+      "priority": 50,
+      "note": "2026-11-29 회차 381: 상위 curiosity 는 Iezzoni 외 2015 로 그음. 후보 Straight Dope 437657 (2008-02-14). 회차 383: 서울신문 2024-09-15 20240915500021 은 간섭과 개인적 질문을 한데 묶은 설문(24.6%)과 잔소리 메뉴판뿐이라 인과 근거 없음",
+      "createdAt": "2026-11-29T09:21:38.709Z",
+      "seq": 6996
+    },
+    {
+      "id": "49a00297",
+      "title": "inducing-partner-jealousy 관계: romantic-jealousy 결과 근거",
+      "priority": 50,
+      "note": "2026-11-29 회차 381: attachment-anxiety 원인은 Deng 외 2023, White 1980 더함. Mattingly 외 2012, Kaufman-Parks 외 2019 후보. 회차 383: crossref 'jealousy induction romantic partner' 초록에 결과 문장 없음. 인사이트 244415 썸 질투 유도 실패담은 호감 하락(질투 아님)",
+      "createdAt": "2026-11-29T09:23:34.643Z",
+      "seq": 6998
+    },
+    {
+      "id": "5b97cea5",
+      "title": "wiping-glasses-to-buy-time 보강: 한국어 또는 SNS 파편",
+      "priority": 50,
+      "note": "2026-11-29 회차 383: 확인됨 2개뿐. 위키문헌 공진회·석류·성화·슬픈 이야기(이상)에 맞는 대목 없음('안경알을 닦기도 하고' 는 시간 끌기 아님). 영문 포럼 검색과 협상 칼럼에도 없음. 실명 인물 기사는 쓰지 않음",
+      "createdAt": "2026-11-29T09:27:24.101Z",
+      "seq": 7000
     },
     {
       "id": "9ddd7f33",
@@ -1051,6 +1027,22 @@
       "note": "2026-11-29 회차 381: Europe PMC 'report card' 초록 검색과 한국어 게시글 검색에서 맞는 대목 없음",
       "createdAt": "2026-11-29T03:36:19.128Z",
       "seq": 6965
+    },
+    {
+      "id": "55014ba8",
+      "title": "asking-if-still-loved 관계: 원인 간선",
+      "priority": 30,
+      "note": "2026-11-29 회차 383: 결과 wearing-out-from-giving-reassurance 는 Psychology Today 2024 dbt-for-daily-life 'creates distance' 로 그음. 원인 후보는 attachment-anxiety(이미 상위), 연인의 표현 부족",
+      "createdAt": "2026-11-29T09:23:08.487Z",
+      "seq": 6997
+    },
+    {
+      "id": "c37d6b32",
+      "title": "not-inviting-guests-during-bedbugs 보강: SNS 또는 한국어 파편, hiding-bedbug-infestation 관계",
+      "priority": 30,
+      "note": "2026-11-29 회차 383: Zikoko 2023-10-09 를 [^3] 으로 더함. 같은 글 'Imagine a babe coming to spend the night, and she sees bedbug on your bed'. Brick Underground 2011-06-30 'Nor did I explain why her mail was hot' 은 숨기기와 겹침",
+      "createdAt": "2026-11-29T09:26:21.551Z",
+      "seq": 6999
     },
     {
       "id": "9634edf0",
@@ -2171,14 +2163,6 @@
       "note": "2026-10-28 Pride and Prejudice 12장 pg1342 'Miss Bingley was then sorry that she had proposed the delay'. ritual-refusal, lingering-goodbye 와 관계 후보",
       "createdAt": "2026-10-28T12:17:09.731Z",
       "seq": 2543
-    },
-    {
-      "id": "a2f8daa3",
-      "title": "빈대 옮길까 봐 손님 들이지 않기",
-      "priority": 10,
-      "note": "2026-10-28 PMC10205907 'I knew that I shouldn't invite friends or family to visit', brickunderground 2011/06 bedbugged 'I did not invite people over', zikoko 7-nigerians 'I hardly entertain visitors'. avoiding-inviting-people-home 은 집이 부끄러워서라 원인이 다름",
-      "createdAt": "2026-10-28T21:26:35.428Z",
-      "seq": 2593
     },
     {
       "id": "e2936c0b",
@@ -3635,6 +3619,14 @@
       "note": "2026-11-29 회차 382: The Takeout 2019-09-10 eat-best-part-food-first-or-delay-gratification-1838014684 의 다른 필자들이 좋아하는 것을 먼저 먹는다고 씀(원문 미확인). saving-the-best-bite-for-later 와 대립 후보",
       "createdAt": "2026-11-29T06:23:24.333Z",
       "seq": 6970
+    },
+    {
+      "id": "0cf62b2c",
+      "title": "object-permanence 대상 영속성",
+      "priority": 10,
+      "note": "2026-11-29 회차 383: child-separation-anxiety 원인 후보. Jellinek 1995 '18 months ... object permanence', MSD '보이지 않아도 존재한다는 것을 배웠기 때문에 해결' 은 이미 쓴 출처",
+      "createdAt": "2026-11-29T09:10:45.146Z",
+      "seq": 6988
     },
     {
       "id": "02b2f242",
