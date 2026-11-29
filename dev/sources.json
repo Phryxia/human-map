@@ -4269,15 +4269,15 @@
   },
   "https://gonggam.korea.kr/newsContentView.es?mid=a10224000000&section_id=NCCD_SPECIAL&content=NC002&news_id=EBC6D40145A84203E0540021F662AC5F": {
     "first": "2026-10-19",
-    "last": "2026-11-17",
-    "result": "VERIFIED",
+    "last": "2026-11-29",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-17"
   },
   "https://www.gqkorea.co.kr/?p=272660": {
     "first": "2026-10-19",
-    "last": "2026-11-07",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-07"
+    "lastVerified": "2026-11-29"
   },
   "https://www.ajunews.com/view/20190912124859031": {
     "first": "2026-10-19",
@@ -21302,9 +21302,9 @@
   },
   "https://www.khan.co.kr/article/201109111058571": {
     "first": "2026-11-07",
-    "last": "2026-11-07",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-07"
+    "lastVerified": "2026-11-29"
   },
   "https://phrases.org.uk/bulletin_board/3/messages/583.html": {
     "first": "2026-11-07",
@@ -38282,6 +38282,18 @@
     "lastVerified": "2026-11-29"
   },
   "https://weekly.khan.co.kr/article/202609230600151": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://boards.straightdope.com/t/e-r-9-25-spoilers/203891/45": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://pann.nate.com/talk/375616545": {
     "first": "2026-11-29",
     "last": "2026-11-29",
     "result": "VERIFIED",
