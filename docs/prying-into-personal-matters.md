@@ -4,7 +4,7 @@
 
 다른 사람에게 나이, 결혼, 수입, 몸 같은 사적인 사정을 꼬치꼬치 묻는다.
 
-묶음: [가까운 사이의 감정과 말](../groups/close-relationships.md)
+묶음: [기억과 떠오르는 생각](../groups/memory-and-thoughts.md)
 
 # 서술
 
@@ -26,7 +26,7 @@
 
 ## 상위
 
-없음.
+- [호기심](curiosity.md)
 
 ## 하위
 

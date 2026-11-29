@@ -29,6 +29,7 @@
 ## 하위
 
 - [금지된 것에 대한 호기심](forbidden-curiosity.md)
+- [남의 사정 캐묻기](prying-into-personal-matters.md)
 - [병적 호기심](morbid-curiosity.md)
 
 ## 원인

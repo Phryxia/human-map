@@ -56,5 +56,6 @@
 - [헌책 속 앞 주인의 흔적 반기기](../docs/traces-of-previous-owners-in-used-books.md) 헌책을 손에 넣은 사람이 책에 남은 앞 주인의 메모나 헌사, 끼워 둔 물건을 보며 그 사람을 떠올린다.
 - [호기심](../docs/curiosity.md) 사람이 처음 보는 것이나 모르는 것 앞에서 그것을 알고 싶어 하고 알아보려고 다가간다.
   - [금지된 것에 대한 호기심](../docs/forbidden-curiosity.md)
+  - [남의 사정 캐묻기](../docs/prying-into-personal-matters.md)
   - [병적 호기심](../docs/morbid-curiosity.md)
     - [사고 현장 구경하기](../docs/rubbernecking.md)
