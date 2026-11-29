@@ -14,7 +14,9 @@
 
 2014년 2월 게시글[^3]의 글쓴이는 남자친구의 질투를 받고 싶어 남자인 친구와 카톡하는 것을 알게 하고 예전에 자기를 좋아했던 남자들 이야기를 꺼낸다고 썼다. 2014년 9월 칼럼[^4]은 연인 앞에서 다른 사람에게 추파를 던지거나 옛 연인 이야기를 하거나 없는 연인을 지어내는 것을 질투 유발 행동으로 들었다.
 
-2024년 기사[^5]는 일부 사람이 자신이 더 매력 있다고 느끼거나 안심하려고 다른 사람의 관심을 끌어 연인을 질투하게 하려 한다고 썼다.
+2023년 연구[^5]는 2018년 연구를 들어 불안 애착이 회피 애착보다 질투 유발과 더 이어지며 그 까닭은 불안이 높은 사람이 상황을 관계에 대한 위협으로 해석하기 쉽기 때문이라고 썼다.
+
+2024년 기사[^6]는 일부 사람이 자신이 더 매력 있다고 느끼거나 안심하려고 다른 사람의 관심을 끌어 연인을 질투하게 하려 한다고 썼다.
 
 # 관계
 
@@ -28,7 +30,7 @@
 
 ## 원인
 
-없음.
+- [애착 불안](attachment-anxiety.md)[^5]
 
 ## 결과
 
@@ -44,4 +46,5 @@
 [^2]: [학술] "Exploratory factor analysis revealed two types of jealousy-induction goals(i.e., relational rewards, relational revenge)" (탐색적 요인분석에서 질투 유발 목표는 관계의 보상과 관계의 앙갚음 두 유형으로 나타났다) — Amy A. Fleischmann, Brian H. Spitzberg, Peter A. Andersen, Scott C. Roesch, "Tickling the monster: Jealousy induction in relationships", Journal of Social and Personal Relationships, 2005-02, https://api.crossref.org/works/10.1177/0265407505049321, 2026-11-28 접속
 [^3]: [SNS] "사랑표현이 없는 것도 아닌데 남자친구의 질투가 받고 싶어요. 그래서 은근슬쩍 남자인 친구랑 카톡하는 것도 알게하고 아는 남자인 친구 얘기 자꾸 하고 필요없는 과거에 날 좋아했던 남자들 얘기를 지금 남친에게 해요." — 네이트판 게시글, 2014-02-11, https://pann.nate.com/talk/321199515, 2026-11-28 접속
 [^4]: [매체] "If you’ve ever flirted with someone else around them, talked about an old flame, or even invented a romantic partner, you've demonstrated jealousy-inducing behavior." (연인 곁에서 다른 사람에게 추파를 던지거나 옛 연인 이야기를 하거나 심지어 연인을 지어낸 적이 있다면 질투 유발 행동을 한 것이다.) — Susan Krauss Whitbourne, "18 Ways You Might Be Making Your Partner Jealous", Psychology Today, 2014-09-09, https://www.psychologytoday.com/us/blog/fulfillment-any-age/201409/18-ways-you-might-be-making-your-partner-jealous, 2026-11-28 접속
-[^5]: [매체] "While some people might attempt to make their partner jealous by attracting attention from others, hoping to feel more desirable or secure, research indicates that this tactic can backfire." (일부 사람은 더 매력 있게 느끼거나 안심하려는 바람으로 다른 사람의 관심을 끌어 연인을 질투하게 하려 하지만 연구는 이 방법이 역효과를 낼 수 있다고 본다.) — Sanjana Gajbhiye, "Making a partner jealous hurts relationships much more often than it helps", Earth.com, 2024-10-16, https://earth.com/news/making-a-partner-jealous-hurts-relationships-much-more-often-than-it-helps, 2026-11-28 접속
+[^5]: [학술] "anxious attachment styles with jealousy induction, compared to avoidant attachment, because people with anxiety may be more prone to interpret situations as threatening to their relationships" (회피 애착보다 불안 애착이 질투 유발과 이어졌는데 불안이 높은 사람은 상황을 관계에 대한 위협으로 해석하기 쉽기 때문이다) — Min Deng, Endale Tadesse, Sabika Khalid, Weida Zhang 외, "The influence of insecure attachment on undergraduates' jealousy: the mediating effect of self-differentiation", Frontiers in Psychology, 2023-08-24, https://pmc.ncbi.nlm.nih.gov/articles/PMC10484705/, 2026-11-29 접속
+[^6]: [매체] "While some people might attempt to make their partner jealous by attracting attention from others, hoping to feel more desirable or secure, research indicates that this tactic can backfire." (일부 사람은 더 매력 있게 느끼거나 안심하려는 바람으로 다른 사람의 관심을 끌어 연인을 질투하게 하려 하지만 연구는 이 방법이 역효과를 낼 수 있다고 본다.) — Sanjana Gajbhiye, "Making a partner jealous hurts relationships much more often than it helps", Earth.com, 2024-10-16, https://earth.com/news/making-a-partner-jealous-hurts-relationships-much-more-often-than-it-helps, 2026-11-28 접속

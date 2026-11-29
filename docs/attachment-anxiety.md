@@ -35,6 +35,7 @@
 ## 결과
 
 - [연애 질투](romantic-jealousy.md)[^5]
+- [연인을 일부러 질투하게 만들기](inducing-partner-jealousy.md)[^5]
 - [연인의 휴대폰 몰래 보기](snooping-on-partners-phone.md)
 - [헤어진 연인의 SNS 들여다보기](checking-an-exs-social-media.md)
 
