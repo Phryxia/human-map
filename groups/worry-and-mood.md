@@ -16,6 +16,9 @@
 - [계절 타기](../docs/seasonal-mood-change.md) 계절이 바뀌거나 어떤 계절이 오면 사람의 기분과 행동이 그 계절에 따라 달라진다.
   - [가을 타기](../docs/autumn-melancholy.md)
   - [봄 타기](../docs/spring-fever.md)
+- [과도한 안심 구하기](../docs/excessive-reassurance-seeking.md) 불안한 사람이 걱정하는 일에 대해 가까운 사람에게 괜찮다는 확인을 거듭 구하고 확인을 받아도 다음에 불안해지면 또 구한다.
+  - [건강 안심 구하기](../docs/health-reassurance-seeking.md)
+  - [사랑을 확인하는 질문 되풀이하기](../docs/asking-if-still-loved.md)
 - [기분 회복 행동](../docs/mood-repair.md) 기분이 나쁜 사람이 그 기분을 낫게 하려고 먹기, 마시기, 사기, 자기 같은 행동을 한다.
   - [기분을 달래려고 먹기](../docs/emotional-eating.md)
     - [스트레스 받을 때 매운 음식 찾기](../docs/craving-spicy-food-under-stress.md)

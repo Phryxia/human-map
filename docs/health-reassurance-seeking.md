@@ -19,6 +19,7 @@
 ## 상위
 
 - [건강 불안](health-anxiety.md)
+- [과도한 안심 구하기](excessive-reassurance-seeking.md)
 
 ## 하위
 

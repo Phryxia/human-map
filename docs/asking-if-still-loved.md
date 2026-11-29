@@ -4,7 +4,7 @@
 
 연인이나 배우자를 둔 사람이 상대에게 자기를 사랑하는지 거듭 묻고 답을 들어도 곧 다시 묻는다.
 
-묶음: [가까운 사이의 감정과 말](../groups/close-relationships.md)
+묶음: [가까운 사이의 감정과 말](../groups/close-relationships.md), [걱정과 기분](../groups/worry-and-mood.md)
 
 # 서술
 
@@ -21,6 +21,7 @@
 ## 상위
 
 - [애착 불안](attachment-anxiety.md)
+- [과도한 안심 구하기](excessive-reassurance-seeking.md)
 
 ## 하위
 
