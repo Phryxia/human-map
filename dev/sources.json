@@ -365,15 +365,15 @@
   },
   "https://ko.wikisource.org/wiki/술_권하는_사회": {
     "first": "2026-10-17",
-    "last": "2026-11-27",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-27"
+    "lastVerified": "2026-11-29"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8480418/": {
     "first": "2026-10-17",
-    "last": "2026-11-27",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-27"
+    "lastVerified": "2026-11-29"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC1731716/": {
     "first": "2026-10-17",
@@ -731,9 +731,9 @@
   },
   "https://talkingsober.com/t/anxiety-after-drinking/176843": {
     "first": "2026-10-17",
-    "last": "2026-11-27",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-27"
+    "lastVerified": "2026-11-29"
   },
   "https://www.asianefficiency.com/mindsets/conquering-inbox-fear-anxiety/": {
     "first": "2026-10-17",
@@ -983,7 +983,7 @@
   },
   "https://www.nhsborders.scot.nhs.uk/creating-hope/ways-to-be-well/limit-alcohol/": {
     "first": "2026-10-18",
-    "last": "2026-11-27",
+    "last": "2026-11-29",
     "result": "UNREACHABLE",
     "lastVerified": "2026-11-11"
   },
@@ -24833,9 +24833,9 @@
   },
   "https://brunch.co.kr/@vulvit11/188": {
     "first": "2026-11-11",
-    "last": "2026-11-27",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-27"
+    "lastVerified": "2026-11-29"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9678288/": {
     "first": "2026-11-11",
@@ -37316,9 +37316,9 @@
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2761221/": {
     "first": "2026-11-27",
-    "last": "2026-11-27",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-27"
+    "lastVerified": "2026-11-29"
   },
   "https://boards.straightdope.com/t/last-bite-syndrome/384673": {
     "first": "2026-11-27",
@@ -38670,6 +38670,12 @@
     "lastVerified": "2026-11-29"
   },
   "https://www.twig24.com/news/world/2024/04/03/20240403500142": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://community.sueryder.org/t/alcohol-and-grief/32108": {
     "first": "2026-11-29",
     "last": "2026-11-29",
     "result": "VERIFIED",
