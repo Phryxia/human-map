@@ -754,6 +754,7 @@
 - [외출 전 옷 여러 번 갈아입기](docs/trying-on-outfits-before-going-out.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [요리 기름 싱크대에 붓기](docs/pouring-cooking-oil-down-the-sink.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [용서하기](docs/forgiveness.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [우산 없는 사람에게 우산 씌워 주기](docs/sharing-an-umbrella.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [우편물 뜯지 않기](docs/leaving-mail-unopened.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [운동에 관심이 없어 운동하지 않기](docs/not-interested-in-exercise.md) ([시간과 하루 습관](groups/daily-time.md))
 - [운명이나 신을 탓하기](docs/blaming-fate-or-god.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
