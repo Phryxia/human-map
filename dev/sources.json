@@ -38507,5 +38507,23 @@
     "last": "2026-11-29",
     "result": "VERIFIED",
     "lastVerified": "2026-11-29"
+  },
+  "https://api.crossref.org/works/10.1111/jpr.12285": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://www.psychologytoday.com/us/blog/dbt-for-daily-life/202408/why-do-you-love-me-the-quest-for-certainty-in-relationships": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://www.psychologytoday.com/us/blog/liking-the-child-you-love/202605/the-5-word-question-that-can-destroy-loving-relationships": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
   }
 }

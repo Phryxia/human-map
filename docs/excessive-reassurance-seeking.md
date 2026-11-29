@@ -10,9 +10,9 @@
 
 2019년 칼럼[^1]의 저자들은 안심 구하기가 끝없는 인터넷 검색과 되풀이되는 확인 행동으로 나타나고 끈질기게 안심을 구하는 대화 끝에 친구와 가족이 멀어지기도 한다고 적었다.
 
-2021년 칼럼[^2]의 저자는 안심시키는 말이 그 순간 상대의 불안을 가라앉혀도 그 사람이 다음에 불안해지면 다시 안심을 구하러 온다고 썼다.
+2021년 칼럼[^3]의 저자는 안심시키는 말이 그 순간 상대의 불안을 가라앉혀도 그 사람이 다음에 불안해지면 다시 안심을 구하러 온다고 썼다.
 
-2022년 연구[^3]는 과도한 안심 구하기를 이미 확인을 받았는지와 상관없이 자기가 사랑받을 만하고 가치 있는 사람이라는 확인을 다른 사람에게 지나치게 거듭 구하는 경향으로 정의했다.
+2022년 연구[^4]는 과도한 안심 구하기를 이미 확인을 받았는지와 상관없이 자기가 사랑받을 만하고 가치 있는 사람이라는 확인을 다른 사람에게 지나치게 거듭 구하는 경향으로 정의했다.
 
 # 관계
 
@@ -31,7 +31,7 @@
 
 ## 결과
 
-없음.
+- [거듭 안심을 구하는 사람 곁에서 지치기](wearing-out-from-giving-reassurance.md)[^2]
 
 ## 대립
 
@@ -40,5 +40,6 @@
 #관계 #마음
 
 [^1]: [매체] "This can take the form of endless internet “research,” repetitive checking behaviors, and, eventually, alienating friends and family with relentless reassurance-seeking conversations." (이는 끝없는 인터넷 "조사", 되풀이되는 확인 행동, 그리고 끝내는 끈질긴 안심 구하기 대화로 친구와 가족을 멀어지게 하는 모습을 띨 수 있다.) — Martin Seif, Sally Winston, "When Reassurance Seeking Becomes Compulsive", Psychology Today, 2019-12-23, https://www.psychologytoday.com/us/blog/living-with-a-sticky-mind/201912/when-reassurance-seeking-becomes-compulsive, 2026-11-29 접속
-[^2]: [매체] "Your words of reassurance might help calm your loved one’s anxiety in the moment; however, they might keep returning to you for more reassurance the next time they feel anxious." (안심시키는 말은 그 순간 사랑하는 사람의 불안을 가라앉히는 데 도움이 될 수 있다. 하지만 그 사람은 다음에 불안해질 때 더 많은 안심을 얻으려고 계속 당신에게 돌아올 수 있다.) — Bonnie Zucker, "Help an Anxious Loved One Break the Reassurance Cycle", Psychology Today, 2021-05-12, https://www.psychologytoday.com/us/blog/liberate-yourself/202105/help-anxious-loved-one-break-the-reassurance-cycle, 2026-11-29 접속
-[^3]: [학술] "the relatively stable tendency to excessively and persistently seek assurances from others that one is lovable and worthy, regardless of whether such assurance has already been provided" (그런 확인을 이미 받았는지와 상관없이 자기가 사랑받을 만하고 가치 있는 사람이라는 확인을 다른 사람에게 지나치게, 끈질기게 구하는 비교적 안정된 경향) — Lyndsay Elizabeth Evraire, David John Andrew Dozois, Jesse Lee Wilde, "The Contribution of Attachment Styles and Reassurance Seeking to Trust in Romantic Couples", Europe's Journal of Psychology, 2022-02-25, https://pmc.ncbi.nlm.nih.gov/articles/PMC8895702/, 2026-11-29 접속
+[^2]: [학술] "Previous studies have emphasized that excessive reassurance‐seeking leads to interpersonal rejection by significant others." (앞선 연구들은 과도한 안심 구하기가 중요한 타인에게서 대인 거절을 부른다고 강조해 왔다.) — Kazuaki Abe, "Searching for Positive Aspects of Excessive Reassurance‐Seeking", Japanese Psychological Research, 2020-04-06, https://api.crossref.org/works/10.1111/jpr.12285, 2026-11-29 접속
+[^3]: [매체] "Your words of reassurance might help calm your loved one’s anxiety in the moment; however, they might keep returning to you for more reassurance the next time they feel anxious." (안심시키는 말은 그 순간 사랑하는 사람의 불안을 가라앉히는 데 도움이 될 수 있다. 하지만 그 사람은 다음에 불안해질 때 더 많은 안심을 얻으려고 계속 당신에게 돌아올 수 있다.) — Bonnie Zucker, "Help an Anxious Loved One Break the Reassurance Cycle", Psychology Today, 2021-05-12, https://www.psychologytoday.com/us/blog/liberate-yourself/202105/help-anxious-loved-one-break-the-reassurance-cycle, 2026-11-29 접속
+[^4]: [학술] "the relatively stable tendency to excessively and persistently seek assurances from others that one is lovable and worthy, regardless of whether such assurance has already been provided" (그런 확인을 이미 받았는지와 상관없이 자기가 사랑받을 만하고 가치 있는 사람이라는 확인을 다른 사람에게 지나치게, 끈질기게 구하는 비교적 안정된 경향) — Lyndsay Elizabeth Evraire, David John Andrew Dozois, Jesse Lee Wilde, "The Contribution of Attachment Styles and Reassurance Seeking to Trust in Romantic Couples", Europe's Journal of Psychology, 2022-02-25, https://pmc.ncbi.nlm.nih.gov/articles/PMC8895702/, 2026-11-29 접속
