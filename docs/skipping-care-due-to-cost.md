@@ -20,6 +20,8 @@
 
 2022년 한국 연구[^6]에서 코로나19 유행 기간에 고혈압과 당뇨병 환자의 5.0%가 경제적 부담으로 필요한 병의원 이용을 하지 못했다. 2023년 미국 국립보건통계센터 자료[^7]에서 2019년 18\~64세 성인의 12.1%가 지난 12개월 사이 비용 때문에 필요한 진료를 미루거나 받지 않았다.
 
+2025년 11월 호주 통계청 자료[^8]에서 필요할 때 야간·휴일 일반의 진료를 받지 않은 주된 이유로 비용을 든 비율은 여성이 7.4%, 남성이 2.9%였다.
+
 # 관계
 
 ## 상위
@@ -51,3 +53,4 @@
 [^5]: [SNS] "As a result of this, I try to avoid going to the doctor as much as I can, and it makes me think about all the people who really cannot afford healthcare" (그래서 나는 되도록 병원에 가지 않으려 하고, 의료비를 정말 감당할 수 없는 모든 사람들을 떠올리게 된다.) — Hacker News 댓글, 2022-05-09, https://news.ycombinator.com/item?id=31319884, 2026-11-08 접속
 [^6]: [학술] "고혈압ㆍ당뇨병 환자의 5.0%는 경제적 부담으로 필요한 병의원 이용을 하지 못한 것으로 나타났다." — 송은솔, 박은자, 최슬기, 「코로나바이러스감염증-19 유행기간 중 소득에 따른 고혈압ㆍ당뇨병 환자의 미충족 의료」, 보건사회연구 42(3), 2022-09-30, https://www.kihasa.re.kr/hswr/v.42/3/246/%EC%BD%94%EB%A1%9C%EB%82%98%EB%B0%94%EC%9D%B4%EB%9F%AC%EC%8A%A4%EA%B0%90%EC%97%BC%EC%A6%9D+19+%EC%9C%A0%ED%96%89%EA%B8%B0%EA%B0%84+%EC%A4%91+%EC%86%8C%EB%93%9D%EC%97%90+%EB%94%B0%EB%A5%B8+%EA%B3%A0%ED%98%88%EC%95%95%E3%86%8D%EB%8B%B9%EB%87%A8%EB%B3%91+%ED%99%98%EC%9E%90%EC%9D%98+%EB%AF%B8%EC%B6%A9%EC%A1%B1+%EC%9D%98%EB%A3%8C, 2026-11-08 접속
 [^7]: [공공] "In 2019, 12.1% of adults aged 18–64 delayed or did not receive needed medical care due to cost in the past 12 months." (2019년 18\~64세 성인의 12.1%가 지난 12개월 동안 비용 때문에 필요한 진료를 미루거나 받지 못했다.) — National Center for Health Statistics, Health, United States, "Unmet Need for Health Care", 2023-06, https://www.cdc.gov/nchs/hus/topics/unmet-need.htm, 2026-11-08 접속
+[^8]: [공공] "Females were more likely to report that cost was the main reason for not seeing an after hours GP when needed than males (7.4% compared to 2.9%)." (여성은 남성보다 필요할 때 야간·휴일 일반의 진료를 받지 않은 주된 이유로 비용을 들 가능성이 높았다(7.4% 대 2.9%).) — Australian Bureau of Statistics, 「Patient Experiences, 2024-25 financial year」, 2025-11-18, https://www.abs.gov.au/statistics/health/health-services/patient-experiences/2024-25, 2026-11-29 접속
