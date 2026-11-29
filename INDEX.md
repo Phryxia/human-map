@@ -659,6 +659,7 @@
 - [앓는 가족의 끝을 속으로 바라기](docs/wishing-a-dying-relatives-end.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [암 재발 두려움](docs/fear-of-cancer-recurrence.md) ([건강과 위험](groups/health-and-safety.md))
 - [압박에 못 이겨 팁 주기](docs/guilt-tipping.md) ([돈과 소비](groups/money.md))
+- [앞장서기 꺼리기](docs/reluctance-to-go-first.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [애정을 거친 말이나 행동으로 드러내기](docs/rough-affection.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [애착 물건](docs/comfort-object.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [애착 불안](docs/attachment-anxiety.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
