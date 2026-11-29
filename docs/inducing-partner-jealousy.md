@@ -36,7 +36,7 @@
 
 ## 결과
 
-없음.
+- [연애 질투](romantic-jealousy.md)
 
 ## 대립
 
