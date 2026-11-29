@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-11-29T09:27:33.682Z",
-  "nextSeq": 7001,
-  "stops": 384,
+  "savedAt": "2026-11-29T12:33:33.880Z",
+  "nextSeq": 7005,
+  "stops": 385,
   "items": [
     {
       "id": "6b6ebcf1",
@@ -91,6 +91,14 @@
       "note": "2026-11-29 회차 383: 확인됨 2개뿐. 위키문헌 공진회·석류·성화·슬픈 이야기(이상)에 맞는 대목 없음('안경알을 닦기도 하고' 는 시간 끌기 아님). 영문 포럼 검색과 협상 칼럼에도 없음. 실명 인물 기사는 쓰지 않음",
       "createdAt": "2026-11-29T09:27:24.101Z",
       "seq": 7000
+    },
+    {
+      "id": "aacdd506",
+      "title": "collecting-scrap-paper-in-old-age 관계: wanting-to-keep-working-in-old-age",
+      "priority": 50,
+      "note": "2026-11-29 회차 384: 같은 브리핑 korea.kr 156608320 '88.8%가 계속 할 의향이 있다'. 오마이스타 2025 '난 싫어 나 일할래'. 인과·상위 문장이 있는 파편을 찾을 것",
+      "createdAt": "2026-11-29T12:23:18.012Z",
+      "seq": 7003
     },
     {
       "id": "9ddd7f33",
@@ -3627,6 +3635,14 @@
       "note": "2026-11-29 회차 383: child-separation-anxiety 원인 후보. Jellinek 1995 '18 months ... object permanence', MSD '보이지 않아도 존재한다는 것을 배웠기 때문에 해결' 은 이미 쓴 출처",
       "createdAt": "2026-11-29T09:10:45.146Z",
       "seq": 6988
+    },
+    {
+      "id": "40656dc7",
+      "title": "장시간 노동",
+      "priority": 10,
+      "note": "2026-11-29 회차 384: 문화체육관광부 2018-01-31 pSeq=16540 '운동시간 부족의 원인으로는 과도한 노동시간을 꼽았다.' no-time-to-exercise 원인 간선 후보. 같은 보도자료는 no-time-to-exercise 에 아직 안 씀",
+      "createdAt": "2026-11-29T12:28:53.279Z",
+      "seq": 7004
     },
     {
       "id": "02b2f242",
