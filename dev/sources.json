@@ -31636,15 +31636,15 @@
   },
   "https://standardebooks.org/ebooks/william-shakespeare/king-lear/text/single-page": {
     "first": "2026-11-19",
-    "last": "2026-11-21",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-21"
+    "lastVerified": "2026-11-29"
   },
   "https://www.choosingtherapy.com/dementophobia/": {
     "first": "2026-11-19",
-    "last": "2026-11-21",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-21"
+    "lastVerified": "2026-11-29"
   },
   "https://api.parliament.uk/historic-hansard/commons/1926/feb/26/births-and-deaths-registration-bill": {
     "first": "2026-11-19",
@@ -32894,9 +32894,9 @@
   },
   "https://news.ycombinator.com/item?id=9412973": {
     "first": "2026-11-21",
-    "last": "2026-11-21",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-21"
+    "lastVerified": "2026-11-29"
   },
   "https://news.ycombinator.com/item?id=6220451": {
     "first": "2026-11-21",
@@ -38408,6 +38408,12 @@
     "lastVerified": "2026-11-29"
   },
   "https://koreascience.kr/article/JAKO201532434263755.page": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://api.crossref.org/works/10.1111/jsr.13509": {
     "first": "2026-11-29",
     "last": "2026-11-29",
     "result": "VERIFIED",
