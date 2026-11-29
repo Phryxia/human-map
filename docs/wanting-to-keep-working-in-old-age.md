@@ -34,6 +34,7 @@
 
 ## 결과
 
+- [노인의 폐지 줍기](collecting-scrap-paper-in-old-age.md)
 - [은퇴 번복](unretirement.md)
 
 ## 대립
