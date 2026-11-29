@@ -14,6 +14,8 @@
 
 2017년 영국 조사[^3]에서 결혼이나 동거를 끝낸 남녀의 약 3분의 2가 멀어짐, 다툼, 외도 가운데 하나 이상을 그 이유로 꼽았다. 2018년 게시글[^4]의 글쓴이는 같은 이유로 자주 싸우며 헤어졌다 다시 만나기를 되풀이하다가 차여서 헤어졌다고 썼다. 2019년 기사[^5]에서 연인의 휴대전화 엿보기를 조사한 연구의 저자는 엿보기 뒤 관계가 끝난 경우 휴대전화 주인이 신뢰를 배신당했다고 느꼈거나 관계가 이미 어려움을 겪고 있었다고 말했다.
 
+2022년 9월 게시글[^7]의 글쓴이는 잘 다투지 않던 전 연인과 권태기를 느껴 헤어진 경우를 두고 투표를 올렸다.
+
 # 관계
 
 ## 상위
@@ -29,6 +31,7 @@
 - [연인 사이의 다툼](partner-conflict.md)[^3][^4]
 - [애착 회피](attachment-avoidance.md)[^6]
 - [연인의 휴대폰 몰래 보기](snooping-on-partners-phone.md)[^5]
+- [오래된 연인 관계의 권태](relationship-boredom.md)[^7]
 
 ## 결과
 
@@ -46,3 +49,4 @@
 [^4]: [SNS] "잦은싸움에 같은이유로 항상 부딪히고 헤어지고 만나고를 반복하는게 너무 지치고 힘들고 더이상 감당할수 없어서 서로 밑바닥까지 보여가며 막장으로 싸우고 차여서 헤어졌지만" — 네이트판 게시글, 2018-02-12, https://pann.nate.com/talk/340824530, 2026-10-25 접속
 [^5]: [매체] "‘In cases where the relationship ended, it was either because the phone owner felt their trust was betrayed, or the relationship was also experiencing difficulties,’" (관계가 끝난 경우는 휴대전화 주인이 신뢰를 배신당했다고 느꼈거나 관계가 이미 어려움을 겪고 있었기 때문이었다.) — Rosie Mullender, "Is snooping on your partner's phone ever okay?", Marie Claire UK, 2019-11-02, https://www.marieclaire.co.uk/life/snooping-670110, 2026-10-26 접속
 [^6]: [매체] "avoidant attachers are more likely to instigate a breakup or engage in monkey branching, as they typically prefer to keep relationships on a surface level and avoid confrontations with their partners." (회피 애착인 사람은 대개 관계를 얕게 유지하고 상대와 맞부딪치기를 피하려 하므로 이별을 먼저 꺼내거나 다음 상대로 갈아탈 가능성이 더 높다.) — The Attachment Project, 「Attachment Style and Breakup - The Complete Guide」, 2022-07-05, https://www.attachmentproject.com/attachment-style-and-breakup, 2026-11-13 접속
+[^7]: [SNS] "현애인과는 자주 다투고 전애인과는 잘 안 싸워서 권태기 느껴서 헤어졌을때" — 블라인드 게시글, 2022-09-15, https://www.teamblind.com/kr/post/현-애인이랑-자주-싸우면-전-애인-생각이-난다-CzwSF0Fb, 2026-11-29 접속
