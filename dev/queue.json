@@ -1,81 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-11-29T18:30:43.739Z",
-  "nextSeq": 7016,
-  "stops": 387,
+  "savedAt": "2026-11-29T21:37:38.110Z",
+  "nextSeq": 7028,
+  "stops": 388,
   "items": [
-    {
-      "id": "9fa6c4f8",
-      "title": "loneliness-after-losing-a-spouse 관계: 원인 간선",
-      "priority": 50,
-      "note": "2026-11-29 회차 381: 한국어 파편은 주간경향 2017 201701161813161 로 더함. 같은 글 '자손들이 내가 적적해 한다고 자주 날 찾아와요. 고마운 일인데 아무 소용이 없어요'. 회차 383: 원인·결과가 될 기존 문서를 못 찾음. 후보는 drinking-alone(사별 노인 음주, koreascience JAKO201530261998680 노인 음주 응급 연구가 외로움 시기 음주 문제를 말한다는 검색 요약, 원문 미확인), eating-alone-feelings([^5] 2024 게시글)",
-      "createdAt": "2026-11-29T09:12:44.824Z",
-      "seq": 6990
-    },
-    {
-      "id": "59294c32",
-      "title": "delaying-defining-the-relationship 관계: 원인 간선(관계가 끝날 두려움)",
-      "priority": 50,
-      "note": "2026-11-29 회차 381: SNS 파편은 링커리어 6004669 로 더함. 학술 예비 Langlais 외 2026 crossref 10.1177/21676968261498957. 헌신 회피 문서 없음. 회차 383: GQ Korea 2023-10-16 ?p=254878 '남자들이 사귀자고 고백 안 하는 이유 5' 의 ❶ 소심하다(shyness 후보, 인과 문장이 200자 안에 안 들어감), ❺ '썸을 탈 때만 가질 수 있는 적당한 거리감이 좋다. 연애는 피곤하다.'(대상 문서 없음)",
-      "createdAt": "2026-11-29T09:13:31.175Z",
-      "seq": 6991
-    },
-    {
-      "id": "af0e8d1f",
-      "title": "mocking-by-mimicry 보강: 학술 또는 한국어 파편",
-      "priority": 50,
-      "note": "2026-11-29 회차 381: 한국어 게시글 후보는 instiz(호스트 차단)뿐. 회차 383: Keltner 외 1998 JPSP teasing 'purely physical behavior; such as physical imitation, taunting, and making funny faces (Pawluk, 1989)' 는 greatergood.berkeley.edu PDF 뿐이라 source-check 불가, HTML 판을 찾을 것. 서울신문 2022-07-19 우영우 말투 패러디는 특정 개인 사례라 안 씀",
-      "createdAt": "2026-11-29T09:19:10.732Z",
-      "seq": 6993
-    },
-    {
-      "id": "ed76b886",
-      "title": "pressing-drinks-on-others 관계: pressing-food-on-others·company-dinner-pressure 공통 상위, heavy-drinking 결과",
-      "priority": 50,
-      "note": "2026-11-29 회차 380: Drinkaware Monitor 2019 은 이미 쓴 출처. Chok 외 2024 PMC11576792, 船橋市 p042094. 회차 381: Cullum 외 2012 PMC3361969, Capone 외 2007 PMC2726649. 회차 383: 음식과 술을 함께 권하는 대목을 찾지 못함. Emily Post Etiquette 는 Standard Ebooks 에 없음, Gutenberg 503",
-      "createdAt": "2026-11-29T09:19:43.704Z",
-      "seq": 6994
-    },
-    {
-      "id": "f7fc8498",
-      "title": "saving-the-best-bite-for-later 관계: saving-things-for-best",
-      "priority": 50,
-      "note": "2026-11-29 회차 383: 한국어 파편 아하 2024-06-22, 다음 뉴스1 2025-08-18 로 더함. 같은 아하 질문 46afe551 의 다른 답 '옛날엔 맛있는 것은 아꼈다가 나중에 먹었지요. 그러나 그건 없이 살았었을 때 이야기이고'(가난과 이어 말함). 인사이트 2022-04-04 389472 '장남, 장녀는 맛있는 것을 가장 마지막까지 남겨두고' 는 제목에 실명",
-      "createdAt": "2026-11-29T09:21:10.951Z",
-      "seq": 6995
-    },
-    {
-      "id": "44ab80e5",
-      "title": "prying-into-personal-matters 관계: unsolicited-advice·nagging",
-      "priority": 50,
-      "note": "2026-11-29 회차 381: 상위 curiosity 는 Iezzoni 외 2015 로 그음. 후보 Straight Dope 437657 (2008-02-14). 회차 383: 서울신문 2024-09-15 20240915500021 은 간섭과 개인적 질문을 한데 묶은 설문(24.6%)과 잔소리 메뉴판뿐이라 인과 근거 없음",
-      "createdAt": "2026-11-29T09:21:38.709Z",
-      "seq": 6996
-    },
-    {
-      "id": "49a00297",
-      "title": "inducing-partner-jealousy 관계: romantic-jealousy 결과 근거",
-      "priority": 50,
-      "note": "2026-11-29 회차 381: attachment-anxiety 원인은 Deng 외 2023, White 1980 더함. Mattingly 외 2012, Kaufman-Parks 외 2019 후보. 회차 383: crossref 'jealousy induction romantic partner' 초록에 결과 문장 없음. 인사이트 244415 썸 질투 유도 실패담은 호감 하락(질투 아님)",
-      "createdAt": "2026-11-29T09:23:34.643Z",
-      "seq": 6998
-    },
-    {
-      "id": "aacdd506",
-      "title": "collecting-scrap-paper-in-old-age 관계: wanting-to-keep-working-in-old-age",
-      "priority": 50,
-      "note": "2026-11-29 회차 384: 같은 브리핑 korea.kr 156608320 '88.8%가 계속 할 의향이 있다'. 오마이스타 2025 '난 싫어 나 일할래'. 인과·상위 문장이 있는 파편을 찾을 것",
-      "createdAt": "2026-11-29T12:23:18.012Z",
-      "seq": 7003
-    },
-    {
-      "id": "325c621e",
-      "title": "new-clothes-excitement 보강: [^1] 재확인, 학술 파편",
-      "priority": 50,
-      "note": "2026-11-29 회차 386: gutenberg.pglaf.org 233 이 타임아웃이라 미확인. 후보 Great Expectations 19장 'I went out in my new array, fearfully ashamed of having to pass the shopman'(1400 은 이미 4개 문서), Anne of Green Gables 'I knew that I must live up to those sleeves'(45 도 4개 문서), 학술 후보 Moody 외 2009 koreascience JAKO200934552418712",
-      "createdAt": "2026-11-29T18:17:35.374Z",
-      "seq": 7014
-    },
     {
       "id": "b8db2b78",
       "title": "sharing-an-umbrella 보강: 학술 또는 SNS 파편",
@@ -83,6 +11,54 @@
       "note": "2026-11-29 회차 386: 후보 Little Women 46장 'he held the umbrella all over Jo'(gutenberg 514 는 이미 4개 문서), 머니투데이 2023-12-08 2023120710353479713 '빌려주는 게 너무 오지랖인가 싶어서요'(기사에 실명), 보배드림 accident/858688 우산을 건넨 일",
       "createdAt": "2026-11-29T18:30:40.711Z",
       "seq": 7015
+    },
+    {
+      "id": "da3fc3ef",
+      "title": "loneliness 관계: heavy-drinking 결과",
+      "priority": 50,
+      "note": "2026-11-29 회차 387: Campaign to End Loneliness 블로그 2014-05-29 ?p=3299 Simon Antrobus 'Loneliness is an important factor in alcohol misuse among older people, both as a cause and a consequence.' 코메디닷컴 2026-07-09 kormedi.com/2832657 '외로움을 술로 달래고 요리에 익숙하지 못해 끼니를 거를 수도 있다.'(사별 남성)",
+      "createdAt": "2026-11-29T21:13:32.950Z",
+      "seq": 7022
+    },
+    {
+      "id": "b60ba8ae",
+      "title": "delaying-defining-the-relationship 관계: 원인 간선(관계가 끝날 두려움)",
+      "priority": 50,
+      "note": "2026-11-29 회차 387: 1985 Baxter·Wilmot 학술 파편 더함. 후보 Refinery29 2022-10-26 define-the-relationship-advice 'Some couples procrastinate making it official because they're scared that the outcome of the talk won't be what they wanted'(전문가 이름 듬), 더블유 코리아 2026-06-19 ?p=439360 '표현하지 않으면 적어도 거절당할 일이 없고, 상처받을 일도 없기 때문이죠.'(hesitating-to-confess-love 원인 후보). 거절 두려움 문서가 없어 대상 문서부터 필요",
+      "createdAt": "2026-11-29T21:17:39.581Z",
+      "seq": 7023
+    },
+    {
+      "id": "ab0be514",
+      "title": "pressing-drinks-on-others 관계: pressing-food-on-others·company-dinner-pressure 공통 상위",
+      "priority": 50,
+      "note": "2026-11-29 회차 387: heavy-drinking 결과는 BMC Series blog 2020-07-07 로 그음. 같은 글 'Ironically, to get rid of peer pressure many people gave in and drank more alcohol.' BPS Research Digest 2021-03-25 students-who-want-cut-down 후보. 음식과 술을 함께 권하는 대목은 아직 없음",
+      "createdAt": "2026-11-29T21:29:13.339Z",
+      "seq": 7024
+    },
+    {
+      "id": "296c70a0",
+      "title": "saving-the-best-bite-for-later 관계: saving-things-for-best",
+      "priority": 50,
+      "note": "2026-11-29 회차 383: 한국어 파편 아하 2024-06-22, 다음 뉴스1 2025-08-18 로 더함. 같은 아하 질문 46afe551 의 다른 답 '옛날엔 맛있는 것은 아꼈다가 나중에 먹었지요. 그러나 그건 없이 살았었을 때 이야기이고'(가난과 이어 말함). 인사이트 2022-04-04 389472 는 제목에 실명. 회차 387: 두 문서의 공통 상위(좋은 것 아껴 두기) 문서가 없음. 먼저 그 문서를 써야 함",
+      "createdAt": "2026-11-29T21:29:35.271Z",
+      "seq": 7025
+    },
+    {
+      "id": "9e89597e",
+      "title": "prying-into-personal-matters 관계: unsolicited-advice·nagging",
+      "priority": 50,
+      "note": "2026-11-29 회차 381: 상위 curiosity 는 Iezzoni 외 2015 로 그음. 후보 Straight Dope 437657 (2008-02-14). 회차 383: 서울신문 2024-09-15 20240915500021 은 인과 근거 없음. 회차 387: laughing-off-holiday-nagging 원인 후보로 찾았으나 한 문장 인과 없음. Above the Law 2016-11-23 thanksgiving-family-talk 'I usually tell these people that I am just getting by'(수입 질문에 둘러대기, 질문은 앞 문장)",
+      "createdAt": "2026-11-29T21:31:37.131Z",
+      "seq": 7026
+    },
+    {
+      "id": "4e871390",
+      "title": "new-clothes-excitement 보강: [^1] 재확인, 학술 파편",
+      "priority": 50,
+      "note": "2026-11-29 회차 386: gutenberg.pglaf.org 233 이 타임아웃이라 미확인. 회차 387: 다시 타임아웃(호스트 전체). 후보 Great Expectations 19장 'I went out in my new array, fearfully ashamed of having to pass the shopman'(1400 은 이미 4개 문서), Anne of Green Gables 'I knew that I must live up to those sleeves'(45 도 4개 문서), 학술 후보 Moody 외 2009 koreascience JAKO200934552418712",
+      "createdAt": "2026-11-29T21:37:27.924Z",
+      "seq": 7027
     },
     {
       "id": "9ddd7f33",
