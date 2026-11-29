@@ -38614,5 +38614,23 @@
     "last": "2026-11-29",
     "result": "VERIFIED",
     "lastVerified": "2026-11-29"
+  },
+  "https://www.marxists.org/reference/archive/smith-adam/works/moral/part03/part3b.htm": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://api.crossref.org/works/10.1177/0146167212436400": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://www.gqkorea.co.kr/?p=365619": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
   }
 }
