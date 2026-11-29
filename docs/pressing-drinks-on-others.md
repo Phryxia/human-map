@@ -20,6 +20,8 @@
 
 2023년 기사[^7]가 전한 직장인 지표에서 직장생활을 원만하게 하려면 술이 싫어도 한두 잔은 마셔 줘야 한다는 문항의 점수는 80.6점에서 73.3점으로 내렸다.
 
+2024년 연구[^8]에서 스위스 청소년 참가자는 술에 관심 없다고 하면 억지로 마시게 하려 들거나 한마디씩 하거나 다음 파티에 부르지 않는다고 말했다.
+
 # 관계
 
 ## 상위
@@ -51,3 +53,4 @@
 [^5]: [매체] "One in five UK adults who drink report ever having encouraged someone to drink more alcohol after they said they didn’t want to (21%)" (술을 마시는 영국 성인 다섯 명 가운데 한 명은 상대가 원하지 않는다고 말한 뒤에도 술을 더 마시라고 권한 적이 있다고 답했다(21%)) — Drinkaware, "Drinkaware Monitor 2019: Drinking behaviours and peer pressure", 2019-08-21, https://www.drinkaware.co.uk/research/our-research-and-evaluation-reports/drinkaware-monitor-2019/, 2026-11-29 접속
 [^6]: [학술] "Those consuming little or no alcohol are more likely to feel overt forms of peer pressure. Some developed strategies to cope with pressure from drinkers." (술을 적게 마시거나 마시지 않는 사람은 노골적인 형태의 또래 압박을 더 느끼기 쉽다. 일부는 술 마시는 사람들의 압박에 대처하는 방법을 만들었다.) — Morris H 외, "Peer pressure and alcohol consumption in adults living in the UK: a systematic qualitative review", BMC Public Health 20, 2020-07-07, https://pmc.ncbi.nlm.nih.gov/articles/PMC7339443/, 2026-11-29 접속
 [^7]: [매체] "‘직장생활을 원만하게 하려면 술이 싫어도 한두 잔 정도는 마셔줘야 한다’는 질문에 대한 지표점수도 같은 기간 80.6점에서 73.3점으로 하락했다." — 신진호, 「"부장이 둘이서만 회식 가자고"…'회식갑질' 여전」, 서울신문, 2023-12-17, https://m.seoul.co.kr/news/2023/12/17/20231217500071, 2026-11-29 접속
+[^8]: [학술] "‘I am not interested in that’, they will either try to force you, or they will make remarks or they will simply not invite you to other parties" (‘난 그거 관심 없어’라고 하면 그들은 억지로 마시게 하려 들거나 한마디씩 하거나 아예 다른 파티에 부르지 않는다) — Chok L 외, "Non-drinking and social life in adolescence: a qualitative study in Switzerland", Discover Social Science and Health 4, 2024-11-19, https://pmc.ncbi.nlm.nih.gov/articles/PMC11576792/, 2026-11-29 접속
