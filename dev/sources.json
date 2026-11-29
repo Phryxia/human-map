@@ -31894,14 +31894,14 @@
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC1697765/": {
     "first": "2026-11-19",
-    "last": "2026-11-21",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-21"
+    "lastVerified": "2026-11-29"
   },
   "https://tripadvisor.mediaroom.com/2009-03-12-SUPERSTITIOUS-BAGGAGE-WEIGHS-HEAVY-ON-TRAVELLERS-ON-FRIDAY-13": {
     "first": "2026-11-19",
-    "last": "2026-11-21",
-    "result": "VERIFIED",
+    "last": "2026-11-29",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-21"
   },
   "https://archives.lincolndailynews.com/2016/Jan/07/NEWS/business_L.shtml": {
@@ -32864,9 +32864,9 @@
   },
   "https://community.ricksteves.com/travel-forum/general-europe/would-you-board-flight-666-to-hel-on-friday-the-13th": {
     "first": "2026-11-21",
-    "last": "2026-11-21",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-21"
+    "lastVerified": "2026-11-29"
   },
   "https://www.mt.co.kr/society/2018/09/11/2018090516093218827": {
     "first": "2026-11-21",
@@ -38372,6 +38372,12 @@
     "lastVerified": "2026-11-29"
   },
   "https://api.crossref.org/works/10.35409/ijbmer.2025.3645": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11175938/": {
     "first": "2026-11-29",
     "last": "2026-11-29",
     "result": "VERIFIED",
