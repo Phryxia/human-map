@@ -42,6 +42,7 @@
 
 ## 하위
 
+- [오래된 연인 관계의 권태](relationship-boredom.md)
 - [퇴근 시간 기다리며 시계 보기](clock-watching-at-work.md)
 
 ## 원인
