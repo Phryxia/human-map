@@ -486,6 +486,7 @@
 - [비상 탈출 때 짐 챙기기](docs/taking-bags-during-evacuation.md) ([건강과 위험](groups/health-and-safety.md))
 - [빈 방에 불 켜 두기](docs/leaving-lights-on-in-empty-rooms.md) ([돈과 소비](groups/money.md))
 - [빈대 생긴 일 숨기기](docs/hiding-bedbug-infestation.md) ([남의 시선과 창피함](groups/others-gaze.md))
+- [빈대 옮길까 봐 손님 들이지 않기](docs/not-inviting-guests-during-bedbugs.md) ([건강과 위험](groups/health-and-safety.md))
 - [빈말 약속](docs/empty-invitations.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [빌려준 돈 돌려 달라고 못 하기](docs/not-asking-for-loan-back.md) ([돈과 소비](groups/money.md))
 - [빌린 책 돌려주지 않기](docs/not-returning-borrowed-books.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))

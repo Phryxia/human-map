@@ -1,0 +1,40 @@
+# 빈대 옮길까 봐 손님 들이지 않기
+
+별칭: 없음
+
+집에 빈대가 생긴 사람이 빈대가 옮을까 봐 친구나 가족을 집에 부르거나 들이지 않는다.
+
+묶음: [건강과 위험](../groups/health-and-safety.md)
+
+# 서술
+
+2011년 칼럼[^1]의 필자는 집에 빈대가 퍼진 동안 대체로 사람을 초대하지 않았고 우편물을 찾으러 온 전 세입자조차 집에 들이지 않았다고 썼다.
+
+2023년 학술지에 실린 환자 수기[^2]의 필자는 친구나 가족을 집에 부르면 안 된다는 것을 알았기에 고립감을 느꼈다고 적었다.
+
+# 관계
+
+## 상위
+
+없음.
+
+## 하위
+
+없음.
+
+## 원인
+
+없음.
+
+## 결과
+
+없음.
+
+## 대립
+
+없음.
+
+#건강 #관계
+
+[^1]: [매체] "For the most part, however, I did not invite people over and I did not let people in – not even the previous tenant who came to pick up her mail." (그래도 대체로 나는 사람들을 초대하지 않았고 들이지도 않았다. 우편물을 찾으러 온 전 세입자조차 들이지 않았다.) — Theresa Braine, "Bedbugged: Infestation and the people around you", Brick Underground, 2011-06-30, https://www.brickunderground.com/blog/2011/06/bedbugged_infestation_and_the_people_around_you, 2026-11-29 접속
+[^2]: [학술] "I also felt isolated because I knew that I shouldn’t invite friends or family to visit." (친구나 가족을 집에 부르면 안 된다는 것을 알았기에 나는 고립감도 느꼈다.) — Penny Lamy, "How health care teams can help people with bedbugs: a patient’s perspective", CMAJ, 2023-05-23, https://pmc.ncbi.nlm.nih.gov/articles/PMC10205907/, 2026-11-29 접속
