@@ -1,6 +1,7 @@
 // 출처 확인 공용 코드: 정규화, 텍스트 추출, 판정.
 import {parse} from 'node-html-parser'
 import https from 'node:https'
+import {sourceKey} from './validate.mjs'
 
 export function normalize(s) {
   return String(s).normalize('NFC')
@@ -178,6 +179,13 @@ export async function hostBlocked(url, reason, {fetchImpl = fetch, timeout = 200
   for (const u of hosts) {
     const home = await fetchOnce(new URL('/', u).href, USER_AGENTS.at(-1), {timeout, fetchImpl})
     if (kind === '4xx' ? !home.ok : !home.ok && failureKind(home.reason) === kind) return true
+  }
+  // Gutenberg 미러가 실패하고 같은 글의 www.gutenberg.org 판도 4xx 아닌 이유로 실패하면 Gutenberg 전체 장애다
+  // (gutenberg.pglaf.org 963-0.txt 가 타임아웃, 미러 / 는 열림, www.gutenberg.org/ebooks/963 은 503, 2026-11-29). 다른 판이 404 면 글이 사라졌을 수 있다.
+  const g = /^gutenberg:(\d+)$/.exec(sourceKey(url))
+  if (g && new URL(url).host !== 'www.gutenberg.org') {
+    const other = await fetchOnce(`https://www.gutenberg.org/ebooks/${g[1]}`, USER_AGENTS.at(-1), {timeout, fetchImpl})
+    if (!other.ok && failureKind(other.reason) && failureKind(other.reason) !== '4xx') return true
   }
   return false
 }

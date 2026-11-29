@@ -417,3 +417,22 @@ test('extractText: JSON 응답은 문자열 값을 풀어 줄바꿈 이스케이
   assert.ok(quoteIn(t, 'and again to take them off after church. We had to save shoe leather and bare feet'))
   assert.equal(extractText('{깨진 json', 'application/json'), '{깨진 json')
 })
+
+// 2026-11-29 apologizing-for-messy-home [^1] 의 gutenberg.pglaf.org/9/6/963/963-0.txt 는 본문을 받다가 타임아웃이었고 미러의 / 는 열렸다.
+// 같은 날 같은 글의 다른 판 www.gutenberg.org/ebooks/963 과 그 호스트의 / 는 503 이었다. 글이 아니라 Gutenberg 전체 장애다.
+test('hostBlocked: Gutenberg 미러가 실패하고 같은 글의 www.gutenberg.org 판도 4xx 아닌 이유로 실패하면 true', async () => {
+  const timeout = () => Object.assign(new Error('The operation was aborted due to timeout'), {name: 'TimeoutError'})
+  const mk = map => async url => {
+    const u = new URL(url), s = map[u.host + u.pathname] ?? 200
+    if (s === 'timeout') throw timeout()
+    return {ok: s < 300, status: s, headers: new Map([['content-type', 'text/html']]), text: async () => '<html>x</html>', arrayBuffer: async () => new TextEncoder().encode('<html>x</html>').buffer}
+  }
+  const url = 'https://gutenberg.pglaf.org/9/6/963/963-0.txt'
+  assert.equal(await hostBlocked(url, '타임아웃', {fetchImpl: mk({'www.gutenberg.org/ebooks/963': 503})}), true)
+  assert.equal(await hostBlocked('https://aleph.gutenberg.org/9/6/963/963-0.txt', '타임아웃', {fetchImpl: mk({'www.gutenberg.org/ebooks/963': 'timeout'})}), true)
+  // 다른 판이 열리거나 404 면 글이 사라졌을 수 있으므로 막힘으로 보지 않는다
+  assert.equal(await hostBlocked(url, '타임아웃', {fetchImpl: mk({})}), false)
+  assert.equal(await hostBlocked(url, '타임아웃', {fetchImpl: mk({'www.gutenberg.org/ebooks/963': 404})}), false)
+  // Gutenberg 가 아닌 호스트에는 쓰지 않는다
+  assert.equal(await hostBlocked('https://example.com/9/6/963/963-0.txt', '타임아웃', {fetchImpl: mk({'www.gutenberg.org/ebooks/963': 503})}), false)
+})
