@@ -10,7 +10,7 @@
 
 2011년 칼럼[^1]의 필자는 집에 빈대가 퍼진 동안 대체로 사람을 초대하지 않았고 우편물을 찾으러 온 전 세입자조차 집에 들이지 않았다고 썼다.
 
-2023년 학술지에 실린 환자 수기[^2]의 필자는 친구나 가족을 집에 부르면 안 된다는 것을 알았기에 고립감을 느꼈다고 적었다.
+2023년 학술지에 실린 환자 수기[^2]의 필자는 친구나 가족을 집에 부르면 안 된다는 것을 알았기에 고립감을 느꼈다고 적었다. 2023년 10월 기사[^3]에 실린 나이지리아의 한 사람은 손님을 거의 들이지 않고 누가 온다고 하면 의자에 살충 스프레이를 뿌려 둔다고 말했다.
 
 # 관계
 
@@ -38,3 +38,4 @@
 
 [^1]: [매체] "For the most part, however, I did not invite people over and I did not let people in – not even the previous tenant who came to pick up her mail." (그래도 대체로 나는 사람들을 초대하지 않았고 들이지도 않았다. 우편물을 찾으러 온 전 세입자조차 들이지 않았다.) — Theresa Braine, "Bedbugged: Infestation and the people around you", Brick Underground, 2011-06-30, https://www.brickunderground.com/blog/2011/06/bedbugged_infestation_and_the_people_around_you, 2026-11-29 접속
 [^2]: [학술] "I also felt isolated because I knew that I shouldn’t invite friends or family to visit." (친구나 가족을 집에 부르면 안 된다는 것을 알았기에 나는 고립감도 느꼈다.) — Penny Lamy, "How health care teams can help people with bedbugs: a patient’s perspective", CMAJ, 2023-05-23, https://pmc.ncbi.nlm.nih.gov/articles/PMC10205907/, 2026-11-29 접속
+[^3]: [매체] "I hardly entertain visitors, and if someone informs me they’re coming, I use one of the bug sprays on my chairs to temporarily keep them away." (나는 손님을 거의 들이지 않는다. 누가 온다고 알려 오면 빈대가 잠시 못 오게 의자에 살충 스프레이를 뿌린다.) — Adeyinka Odutuyo, "7 Nigerians Share Their Bedbug Infestation Horror Stories", Zikoko, 2023-10-09, https://www.zikoko.com/life/7-nigerians-share-their-bedbug-infestation-horror-stories/, 2026-11-29 접속
