@@ -190,6 +190,7 @@
 - [남의 불행에 대한 기쁨](docs/schadenfreude.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [남의 비위 맞추기](docs/people-pleasing.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [남의 사적인 기록 몰래 보기](docs/reading-others-private-writing.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [남의 사정 캐묻기](docs/prying-into-personal-matters.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [남의 시선 의식하기](docs/minding-what-others-think.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [남의 아기 안아 보기 꺼리기](docs/reluctance-to-hold-others-babies.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [남의 웃음을 비웃음으로 여기기](docs/assuming-laughter-is-at-oneself.md) ([남의 시선과 창피함](groups/others-gaze.md))

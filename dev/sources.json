@@ -1210,39 +1210,39 @@
   },
   "https://www.korea.kr/news/policyNewsView.do?newsId=148783524": {
     "first": "2026-10-18",
-    "last": "2026-11-19",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-19"
+    "lastVerified": "2026-11-29"
   },
   "https://www.segye.com/newsView/20150923004441": {
     "first": "2026-10-18",
-    "last": "2026-11-19",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-19"
+    "lastVerified": "2026-11-29"
   },
   "https://view.asiae.co.kr/article/2018092500170503009": {
     "first": "2026-10-18",
-    "last": "2026-11-19",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-19"
+    "lastVerified": "2026-11-29"
   },
   "https://gonggam.korea.kr/newsContentView.es?mid=a12505000000&section_id=NCCD_SPECIAL&content=NC002&news_id=EBC6D40145A84203E0540021F662AC5F": {
     "first": "2026-10-18",
-    "last": "2026-11-19",
-    "result": "VERIFIED",
+    "last": "2026-11-29",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-19"
   },
   "https://www.gangnam.go.kr/board/cardnews/460/view.do?mid=FM0306": {
     "first": "2026-10-18",
-    "last": "2026-11-19",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-19"
+    "lastVerified": "2026-11-29"
   },
   "https://www.nocutnews.co.kr/news/6409816": {
     "first": "2026-10-18",
-    "last": "2026-11-19",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-19"
+    "lastVerified": "2026-11-29"
   },
   "https://www.etoday.co.kr/news/view/1557179": {
     "first": "2026-10-18",
@@ -4281,9 +4281,9 @@
   },
   "https://www.ajunews.com/view/20190912124859031": {
     "first": "2026-10-19",
-    "last": "2026-11-19",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-19"
+    "lastVerified": "2026-11-29"
   },
   "https://thespinoff.co.nz/society/14-09-2023/help-me-hera-my-cousins-almost-forgot-my-birthday-and-im-stewing": {
     "first": "2026-10-19",
@@ -31570,9 +31570,9 @@
   },
   "https://www.lawtalk.co.kr/posts/125441": {
     "first": "2026-11-19",
-    "last": "2026-11-19",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-19"
+    "lastVerified": "2026-11-29"
   },
   "https://ohioline.osu.edu/factsheet/aede-0029": {
     "first": "2026-11-19",
@@ -38186,6 +38186,42 @@
     "lastVerified": "2026-11-29"
   },
   "https://m.seoul.co.kr/news/2023/12/17/20231217500071": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://ko.wikisource.org/wiki/%EC%82%B0%EA%B3%A8_%EB%82%98%EA%B7%B8%EB%84%A4": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://boards.straightdope.com/t/rude-questions/294430": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://www.journalist.or.kr/m/m_article.html?no=21471": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4795154/": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://www.sidae.com/article/2015092516578014047": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://econpapers.repec.org/RePEc:eee:jobhdp:v:162:y:2021:i:c:p:136-154": {
     "first": "2026-11-29",
     "last": "2026-11-29",
     "result": "VERIFIED",
