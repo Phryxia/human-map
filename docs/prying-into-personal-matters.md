@@ -18,6 +18,8 @@
 
 2021년 연구[^6]의 저자들은 사람들이 민감한 질문을 하면 상대가 불편해할 것이라고 믿어 그런 질문을 피한다고 보고했다.
 
+2026년 기사[^7]가 전한 설문에서 추석 연휴를 기대하지 않는 이유로 친척들의 결혼이나 취업 같은 개인적인 질문이 부담된다는 응답은 21.7%였다.
+
 # 관계
 
 ## 상위
@@ -48,3 +50,4 @@
 [^4]: [학술] "Strangers’ statements fell into six categories: (1) curious; (2) intrusively and persistently curious;" (낯선 사람들의 말은 여섯 갈래로 나뉘었다. (1) 호기심, (2) 침해적이고 집요한 호기심,) — Iezzoni LI 외, "“How did that happen?” Public responses to women with mobility disability during pregnancy", Disability and Health Journal 8(3), 2015-03-10, https://pmc.ncbi.nlm.nih.gov/articles/PMC4795154/, 2026-11-29 접속
 [^5]: [매체] "‘오는 추석, 결혼에 대한 질문에 스트레스를 받지 않기 위한 방법’으로 22.1%의 응답자가 ‘추석 연휴 기간 친척을 만나지 않겠다’고 답한 것으로 집계돼, 결혼에 대한 언급 자체를 피하고 싶은 것으로 나타났다." — 「추석 때 결혼이야기…미혼남녀에겐 스트레스, 결혼정보회사는 "오예\~"」, 시대, 2015-09-25, https://www.sidae.com/article/2015092516578014047, 2026-11-29 접속
 [^6]: [학술] "we show that individuals avoid asking sensitive questions because they believe that asking sensitive questions will make their conversational partners uncomfortable" (우리는 사람들이 민감한 질문을 하면 대화 상대가 불편해할 것이라고 믿기 때문에 민감한 질문을 피한다는 것을 보인다) — Hart E, VanEpps EM, Schweitzer ME, "The (better than expected) consequences of asking sensitive questions", Organizational Behavior and Human Decision Processes 162, 2021, https://econpapers.repec.org/RePEc:eee:jobhdp:v:162:y:2021:i:c:p:136-154, 2026-11-29 접속
+[^7]: [매체] "추석 연휴를 기대하지 않는 이유로는 명절 후유증이 걱정돼서(44.6%)나 음식이나 집안일 등 명절 준비가 힘들어서(36.3%), 친척들의 결혼·취업 등 개인적인 질문이 부담돼서(21.7%), 교통 혼잡이 걱정돼서(20.4%)로 꼽혔다." — 곽희양, 「연봉은? 결혼은? 지나친 간섭과 사적 질문에 추석이 불편한 사람들」, 주간경향, 2026-09-23, https://weekly.khan.co.kr/article/202609230600151, 2026-11-29 접속
