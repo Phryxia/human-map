@@ -14980,27 +14980,27 @@
   },
   "https://www.gutenberg.org/cache/epub/110/pg110-images.html": {
     "first": "2026-10-31",
-    "last": "2026-11-12",
-    "result": "VERIFIED",
+    "last": "2026-11-29",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-12"
   },
   "https://repub.eur.nl/pub/20778": {
     "first": "2026-10-31",
-    "last": "2026-11-01",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-01"
+    "lastVerified": "2026-11-29"
   },
   "https://research.tilburguniversity.edu/en/publications/the-social-side-of-shame-approach-versus-withdrawal/": {
     "first": "2026-10-31",
-    "last": "2026-11-01",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-01"
+    "lastVerified": "2026-11-29"
   },
   "https://www.boards.scarleteen.com/viewtopic.php?p=80183": {
     "first": "2026-10-31",
-    "last": "2026-11-01",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-01"
+    "lastVerified": "2026-11-29"
   },
   "https://www.vice.com/en/article/how-to-be-less-shy-in-groups/": {
     "first": "2026-10-31",
@@ -16742,9 +16742,9 @@
   },
   "https://www.seoul.co.kr/news/newsView.php?id=20080909023002": {
     "first": "2026-11-01",
-    "last": "2026-11-01",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-01"
+    "lastVerified": "2026-11-29"
   },
   "https://arxiv.org/html/1612.02314": {
     "first": "2026-11-01",
@@ -38222,6 +38222,12 @@
     "lastVerified": "2026-11-29"
   },
   "https://econpapers.repec.org/RePEc:eee:jobhdp:v:162:y:2021:i:c:p:136-154": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://ko.wikisource.org/wiki/%EC%86%8C%EB%82%99%EB%B9%84": {
     "first": "2026-11-29",
     "last": "2026-11-29",
     "result": "VERIFIED",
