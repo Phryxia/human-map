@@ -2482,9 +2482,9 @@
   },
   "https://kidd.co.kr/news/118579": {
     "first": "2026-10-18",
-    "last": "2026-11-17",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-17"
+    "lastVerified": "2026-11-29"
   },
   "https://www.clien.net/service/board/park/12390339": {
     "first": "2026-10-18",
@@ -2494,9 +2494,9 @@
   },
   "https://lady.khan.co.kr/culture/article/202109301729001": {
     "first": "2026-10-18",
-    "last": "2026-11-17",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-17"
+    "lastVerified": "2026-11-29"
   },
   "https://meeco.kr/anonymous/37251072": {
     "first": "2026-10-18",
@@ -29994,9 +29994,9 @@
   },
   "https://community.linkareer.com/jayuu/6223212": {
     "first": "2026-11-17",
-    "last": "2026-11-17",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-17"
+    "lastVerified": "2026-11-29"
   },
   "https://uk.news.yahoo.com/indecisive-brits-spend-37-hours-125045946.html": {
     "first": "2026-11-17",
@@ -38402,6 +38402,12 @@
     "lastVerified": "2026-11-29"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4089313/fullTextXML": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://koreascience.kr/article/JAKO201532434263755.page": {
     "first": "2026-11-29",
     "last": "2026-11-29",
     "result": "VERIFIED",
