@@ -1,104 +1,112 @@
 {
   "version": 1,
-  "savedAt": "2026-11-29T00:37:13.573Z",
-  "nextSeq": 6931,
-  "stops": 381,
+  "savedAt": "2026-11-29T03:36:19.934Z",
+  "nextSeq": 6966,
+  "stops": 382,
   "items": [
     {
-      "id": "8accbb1a",
-      "title": "jealousy-of-a-newborn-sibling: [^3] (미확인) 해소",
-      "priority": 50,
-      "note": "2026-11-28 회차 379: Rainbow 28948 은 gutenberg.org 503, pglaf·aleph 타임아웃. gutenberg 복구 뒤 source-check 다시. 1934년 이광수 파편은 더함",
-      "createdAt": "2026-11-28T21:09:19.915Z",
-      "seq": 6917
+      "id": "ed5d7122",
+      "title": "dev: source-check 가 Gutenberg 전체 장애 때 미러 타임아웃을 소멸로 판정한다",
+      "priority": 60,
+      "note": "2026-11-29 회차 381: apologizing-for-messy-home [^1] https://gutenberg.pglaf.org/9/6/963/963-0.txt 가 타임아웃, 같은 날 www.gutenberg.org 홈은 503, jealousy-of-a-newborn-sibling [^3] 도 pglaf·aleph 타임아웃. 같은 글의 다른 판(ebooks/<n>) 호스트도 실패하면 호스트 막힘으로 봐야 함. 소멸 표시는 달지 않음",
+      "createdAt": "2026-11-29T03:28:10.919Z",
+      "seq": 6964
     },
     {
-      "id": "1851f565",
-      "title": "inducing-partner-jealousy 관계: romantic-jealousy, attachment-anxiety 와 원인·결과 근거",
-      "priority": 50,
-      "note": "2026-11-28 회차 379: 새 문서. Brainerd 외 1996 crossref 10.2466/pr0.1996.79.3f.1319 '통제 욕구·심리적 공격과 함께' 후보, Earth.com 2024 'backfire' 대목, Live Science 2017 58627 자기애 성향과 동기, 코메디닷컴 1222888",
-      "createdAt": "2026-11-28T21:16:53.182Z",
-      "seq": 6918
-    },
-    {
-      "id": "2bcb7159",
+      "id": "6387e853",
       "title": "asking-if-still-loved 관계: 결과(상대가 지침), 원인, health-reassurance-seeking 과 공통 상위",
       "priority": 50,
-      "note": "2026-11-28 회차 379: 새 문서. Psychology Today 2023 between-us/202303 의 'Partners ... get frustrated and even choose to leave' 는 같은 출처라 못 씀. Abe 2020 crossref 10.1111/jpr.12285 'leads to interpersonal rejection', Charlton 2023 crossref 10.24839/2325-7342.jn28.2.157 정의. Straight Dope 369665 page=2 39번 'I get tired of being a source of constant reassurance'",
-      "createdAt": "2026-11-28T21:21:58.765Z",
-      "seq": 6919
+      "note": "2026-11-28 회차 379: 새 문서. Psychology Today 2023 between-us/202303 의 'Partners ... get frustrated and even choose to leave' 는 같은 출처라 못 씀. Abe 2020 crossref 10.1111/jpr.12285 'leads to interpersonal rejection', Charlton 2023 crossref 10.24839/2325-7342.jn28.2.157 정의. Straight Dope 369665 page=2 39번 'I get tired of being a source of constant reassurance'. 2026-11-29 회차 381: 결과 대상 문서가 없다(거절당함, 돌보는 쪽의 지침). Psychology Today 2024 dbt-for-daily-life/202408/why-do-you-love-me 'it eventually creates distance', 2026-05 liking-the-child-you-love/202605 'Reassurance seeking exhausts the people you love'. 공통 상위 '과도한 안심 구하기' 새 문서가 먼저",
+      "createdAt": "2026-11-29T03:09:38.000Z",
+      "seq": 6950
     },
     {
-      "id": "309e6c0b",
+      "id": "7b7f5c34",
       "title": "child-separation-anxiety 관계: 원인(대상 영속성)·parental-separation-anxiety-at-childcare",
       "priority": 50,
-      "note": "2026-11-28 회차 379: 새 문서. Jellinek 1995 같은 초록 '18 months ... object permanence' 는 이미 쓴 출처. MSD 같은 페이지 '보이지 않아도 존재한다는 것을 배웠기 때문에 해결' 도 같은 출처. 레이디경향 2014 201406301910231 등원 매달림(필자가 실존 인물, 아이 실명이 앞뒤에 있어 안 씀), 머니투데이 2025 2025030711385133395",
-      "createdAt": "2026-11-28T21:28:15.951Z",
-      "seq": 6920
+      "note": "2026-11-28 회차 379: Jellinek 1995 '18 months ... object permanence' 와 MSD '보이지 않아도 존재한다는 것을 배웠기 때문에 해결' 은 이미 쓴 출처. 레이디경향 2014 201406301910231 은 실명이 앞뒤에 있어 안 씀. 2026-11-29 회차 381: 머니투데이 2025030711385133395 를 [^5] 로 더함. 같은 글 '부모가 불안해하는 성격인 경우 아이도 부모와의 분리를 어려워하는 경우가 많다' 는 학교 시기라 보육시설 부모 불안 간선 근거로 약함. 대상 영속성 문서 없음",
+      "createdAt": "2026-11-29T03:10:28.011Z",
+      "seq": 6951
     },
     {
-      "id": "f56c6912",
-      "title": "relationship-boredom 관계: 결과(만족도 저하, 이별), 영어 게시판·문학 파편",
+      "id": "b04c769c",
+      "title": "relationship-boredom 보강: 문학 파편, 만족도 저하 결과",
       "priority": 50,
-      "note": "2026-11-28 회차 379: 새 문서. Tsapelas 외 2009 10.1111/j.1467-9280.2009.02332.x crossref 초록 없음. breaking-up 과 결과 간선 후보",
-      "createdAt": "2026-11-28T21:30:56.009Z",
-      "seq": 6921
+      "note": "2026-11-29 회차 381: breaking-up 결과 간선은 블라인드 2025 BEDgGQcd 와 2022 CzwSF0Fb 로 그음. Tsapelas 외 2009 10.1111/j.1467-9280.2009.02332.x 는 crossref 초록 없음",
+      "createdAt": "2026-11-29T03:13:18.115Z",
+      "seq": 6952
     },
     {
-      "id": "03194a5c",
-      "title": "loneliness-after-losing-a-spouse 보강: 한국어 파편, 원인 간선",
+      "id": "97640089",
+      "title": "loneliness-after-losing-a-spouse 관계: 원인 간선",
       "priority": 50,
-      "note": "2026-11-28 회차 379: 새 문서. 경향신문 201707251917001 은 실명 한 사람 이야기라 뺌. Ensign 1993 같은 글 'After my husband died, life seemed empty.' 는 이미 쓴 출처",
-      "createdAt": "2026-11-28T21:33:54.054Z",
-      "seq": 6922
+      "note": "2026-11-29 회차 381: 한국어 파편은 주간경향 2017 201701161813161 로 더함. 같은 글에 '자손들이 내가 적적해 한다고 자주 날 찾아와요. 고마운 일인데 아무 소용이 없어요' 대목도 있음. 경향신문 201707251917001 은 실명이라 뺌",
+      "createdAt": "2026-11-29T03:15:04.191Z",
+      "seq": 6953
     },
     {
-      "id": "bf25603b",
-      "title": "delaying-defining-the-relationship 보강: SNS 파편, 원인 간선",
+      "id": "e6815dc2",
+      "title": "delaying-defining-the-relationship 관계: 원인 간선(관계가 끝날 두려움)",
       "priority": 50,
-      "note": "2026-11-28 회차 379: 새 문서. 학술 예비 Langlais 외 2026 crossref 10.1177/21676968261498957, Daily Bruin 2004-05-06 imore-talk-less-assumptionsi (정의 안 된 상태로 데이트)",
-      "createdAt": "2026-11-28T21:36:05.362Z",
-      "seq": 6923
+      "note": "2026-11-29 회차 381: SNS 파편은 링커리어 6004669 로 더함. 같은 글 댓글 '관계에 책임지기는 싫고 설렘은 느끼고 싶은 거 아냐?'. 학술 예비 Langlais 외 2026 crossref 10.1177/21676968261498957. 헌신 회피 문서 없음",
+      "createdAt": "2026-11-29T03:16:00.633Z",
+      "seq": 6954
     },
     {
-      "id": "fd2e85f9",
-      "title": "infatuated-excitement 보강: 다른 시기 비학술 파편, love-at-first-sight·unrequited-love 관계",
+      "id": "09edbcaa",
+      "title": "infatuated-excitement 관계: love-at-first-sight·unrequited-love",
       "priority": 50,
-      "note": "2026-11-28 회차 379: 새 문서. 비학술은 2014 판뿐. 후보 pann 321999999(2014-04-03 '아까전까지 너랑 톡한게 여운이 남아서 너무 설렌다')",
-      "createdAt": "2026-11-28T21:38:06.422Z",
-      "seq": 6924
+      "note": "2026-11-29 회차 381: 1920년 방정환 그날 밤 상편을 [^1] 로 더함. 같은 글 '영식이의 가슴은 도수(度數)도 없이 뛴다'. 후보 pann 321999999(2014-04-03)",
+      "createdAt": "2026-11-29T03:17:09.410Z",
+      "seq": 6955
     },
     {
-      "id": "f4bb88d1",
+      "id": "770451aa",
       "title": "pressing-drinks-on-others 관계: pressing-food-on-others·company-dinner-pressure 공통 상위, heavy-drinking 결과",
       "priority": 50,
-      "note": "2026-11-29 회차 380: 새 문서. Drinkaware Monitor 2019 같은 페이지 '35% drinking more than initially expected because they were encouraged by others' 는 이미 쓴 출처. Chok 외 2024 PMC11576792 거절하면 강요·핀잔·초대 배제, 船橋市 p042094 신입 친목 위해 권함(そのため)",
-      "createdAt": "2026-11-29T00:12:54.129Z",
-      "seq": 6928
+      "note": "2026-11-29 회차 380: Drinkaware Monitor 2019 '35% drinking more ... encouraged by others' 는 이미 쓴 출처. Chok 외 2024 PMC11576792, 船橋市 p042094(そのため). 회차 381: Cullum 외 2012 PMC3361969 'drinking norms catalyze active social influence attempts, and further promote compliance drinking', Capone 외 2007 PMC2726649 alcohol offers 매개. 과음으로 이어진다는 직접 문장은 못 찾음",
+      "createdAt": "2026-11-29T03:18:16.634Z",
+      "seq": 6956
     },
     {
-      "id": "04f7d6e0",
-      "title": "prying-into-personal-matters 보강: 질문받는 쪽 SNS 파편, unsolicited-advice·nagging·curiosity 관계",
+      "id": "c27ba386",
+      "title": "prying-into-personal-matters 관계: unsolicited-advice·nagging",
       "priority": 50,
-      "note": "2026-11-29 회차 380: 새 문서. Straight Dope 437657 (2008-02-14) 돈·종교·성은 친하지 않으면 묻지 않는다, 서울신문 2024 20240915500021 개인적 질문 26.2%, 주간경향 202609230600151 개인적 질문이 부담돼서 21.7%(laughing-off-holiday-nagging 후보)",
-      "createdAt": "2026-11-29T00:21:15.036Z",
-      "seq": 6929
+      "note": "2026-11-29 회차 381: 상위 curiosity 는 Iezzoni 외 2015 '(2) intrusively and persistently curious' 로 그음. 후보 Straight Dope 437657 (2008-02-14), 서울신문 2024 20240915500021 개인적 질문 26.2%",
+      "createdAt": "2026-11-29T03:18:59.166Z",
+      "seq": 6957
     },
     {
-      "id": "7bca6042",
-      "title": "reluctance-to-go-first 관계: bystander-effect 와 상위 또는 원인, helping-after-first-helper 대립",
+      "id": "8db352f5",
+      "title": "jealousy-of-a-newborn-sibling: [^3] (미확인) 해소",
       "priority": 50,
-      "note": "2026-11-29 회차 380: 새 문서. Campos-Mercade 2020 제목 'The Volunteer's Dilemma explains the Bystander Effect' 는 이미 쓴 출처. 세계일보 2015-01-20 20150120003996 목격자 진술 안 나섬(앞 문장 실명), 같은 설문 위험 회피 43.0%",
-      "createdAt": "2026-11-29T00:26:20.403Z",
-      "seq": 6930
+      "note": "2026-11-28 회차 379: Rainbow 28948 은 gutenberg.org 503, pglaf·aleph 타임아웃. 1934년 이광수 파편은 더함. 2026-11-29 회차 381: 여전히 타임아웃, gutenberg.org 홈도 503",
+      "createdAt": "2026-11-29T03:19:18.390Z",
+      "seq": 6958
     },
     {
-      "id": "fc595e93",
-      "title": "nonurgent-police-calls 보강: 2010년 이전 시기, nonurgent-ambulance-calls 와의 관계",
-      "priority": 30,
-      "note": "2026-11-21 회차 321: police.gi 905 (발행일 미상) 더함. 서울신문 2000-01-17 20000117026005 는 장난·욕설 전화 중심이라 쓰지 않음(읍소형 대목만 근접). 두 문서 사이 상위 간선 근거가 될 '긴급번호 오용' 일반 문서 필요",
-      "createdAt": "2026-11-21T15:07:28.072Z",
-      "seq": 6059
+      "id": "f5f5f1df",
+      "title": "inducing-partner-jealousy 관계: romantic-jealousy 결과 근거",
+      "priority": 50,
+      "note": "2026-11-29 회차 381: attachment-anxiety 원인은 Deng 외 2023 PMC10484705, 1980년 White 10.1177/014616728062006 더함. 연인이 실제로 질투하게 된다는 'A 때문에 B' 파편 필요. Mattingly 외 2012 Romantic Jealousy-Induction Scale 초록 후보, Kaufman-Parks 외 2019 ojp.gov 파트너 폭력과 연관",
+      "createdAt": "2026-11-29T03:21:41.559Z",
+      "seq": 6960
+    },
+    {
+      "id": "f83905a9",
+      "title": "worrying-about-damage-before-the-injured 보강: SNS 또는 학술 파편",
+      "priority": 50,
+      "note": "2026-11-29 회차 381: 확인됨 2개뿐. 블라인드 2lyr667y(엄마가 넘어졌는데 아들은 순대부터 찾음)는 410. Newsweek 1733232 Mumsnet 인용은 대목이 맞지 않음",
+      "createdAt": "2026-11-29T03:23:09.257Z",
+      "seq": 6961
+    },
+    {
+      "id": "cfa853b0",
+      "title": "mocking-by-mimicry 보강: 학술 또는 한국어 파편",
+      "priority": 50,
+      "note": "2026-11-29 회차 381: 확인됨 2개뿐. 한국어 게시글 후보는 instiz(호스트 차단)뿐, crossref 'mocking imitation' 검색에 맞는 초록 없음. 학교폭력 언어폭력 자료에 흉내 대목 없음",
+      "createdAt": "2026-11-29T03:24:55.293Z",
+      "seq": 6963
     },
     {
       "id": "9ddd7f33",
@@ -1011,6 +1019,30 @@
       "note": "2026-11-28 '사고 났는데 차 걱정 먼저', '다쳤는지보다 깨진 그릇', 영문 'asked about the car before if I was okay' 검색 모두 맞는 원글 없음. 블라인드 사고 글은 다른 내용",
       "createdAt": "2026-11-28T15:32:24.514Z",
       "seq": 6904
+    },
+    {
+      "id": "42e5eaeb",
+      "title": "nonurgent-police-calls 보강: 2010년 이전 시기, nonurgent-ambulance-calls 와의 관계",
+      "priority": 30,
+      "note": "2026-11-21 회차 321: police.gi 905 (발행일 미상) 더함. 서울신문 2000-01-17 20000117026005 는 장난·욕설 전화 중심이라 쓰지 않음(읍소형 대목만 근접). 두 문서 사이 상위 간선 근거가 될 '긴급번호 오용' 일반 문서 필요. 2026-11-29 회차 381: Korean Security Journal 2014 초록을 [^2] 로 더함. 영국 지역지 기사는 2016년 이후뿐",
+      "createdAt": "2026-11-29T03:20:49.864Z",
+      "seq": 6959
+    },
+    {
+      "id": "fa8063d7",
+      "title": "stopping-clocks-after-death 보강: 발행일 있는 학술 또는 문학 파편, covering-mirrors 류 관계",
+      "priority": 30,
+      "note": "2026-11-29 회차 381: Hypnogoria 2015 블로그를 [^3] 로 더함. Papers Past MT19281011.2.12.11 'THE DEATH CLOCK'(1928) 은 Incapsula 로 막힘. 같은 블로그 'to prevent the Reaper making a second call to the household too soon'",
+      "createdAt": "2026-11-29T03:24:17.455Z",
+      "seq": 6962
+    },
+    {
+      "id": "fa65e946",
+      "title": "delaying-going-home-after-bad-grades 보강: 학술 또는 SNS 파편",
+      "priority": 30,
+      "note": "2026-11-29 회차 381: Europe PMC 'report card' 초록 검색과 한국어 게시글 검색에서 맞는 대목 없음",
+      "createdAt": "2026-11-29T03:36:19.128Z",
+      "seq": 6965
     },
     {
       "id": "9634edf0",
