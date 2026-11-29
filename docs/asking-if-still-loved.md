@@ -16,6 +16,8 @@
 
 2019년 게시글[^4]의 글쓴이는 연인이 매일 자기를 사랑하냐고 묻고 헤어질 거냐고도 묻는다고 썼다. 2023년 칼럼[^5]은 과도한 안심 구하기를 하는 사람이 사랑받는지 거듭 묻고 상대가 애써 마음을 보여 줘도 안심하지 못한다고 적었다.
 
+2024년 칼럼[^6]의 저자는 한쪽이 끊임없이 안심을 구하면 바라던 가까움 대신 결국 거리가 생긴다고 적었다.
+
 # 관계
 
 ## 상위
@@ -33,7 +35,7 @@
 
 ## 결과
 
-없음.
+- [거듭 안심을 구하는 사람 곁에서 지치기](wearing-out-from-giving-reassurance.md)[^6]
 
 ## 대립
 
@@ -46,3 +48,4 @@
 [^3]: [학술] "We suggest that ERS could be considered a form of relationship maintenance in its own right." (우리는 ERS 를 그 자체로 관계 유지의 한 형태로 볼 수 있다고 제안한다.) — Craig Fowler, Jessica Gasiorek, "Depressive symptoms, excessive reassurance seeking, and relationship maintenance", Journal of Social and Personal Relationships, 2016-07-09, https://api.crossref.org/works/10.1177/0265407515624265, 2026-11-28 접속
 [^4]: [SNS] "매일 자기 사랑하냐고 물어보고, 헤어질거냐고 물어보고, 어쩔때는 표현이 부족하다고 모라고 하고" — 블라인드 게시글, 2019-04-05, https://www.teamblind.com/kr/post/%EC%A7%84%EC%8B%AC%EA%B3%A0%EB%AF%BC-5XnvMR8Z, 2026-11-28 접속
 [^5]: [매체] "People who engage in excessive reassurance-seeking ask repeatedly if they are loved and cared for and have difficulty feeling reassured, despite their partners’ efforts to show care and commitment." (과도한 안심 구하기를 하는 사람은 자기가 사랑받고 보살핌받는지 거듭 묻고 상대가 보살핌과 헌신을 보여 주려 애써도 안심하기 어려워한다.) — Amanda Rose, "\"Do You Really Love Me?\"", Psychology Today, 2023-03-27, https://www.psychologytoday.com/us/blog/between-us/202303/do-you-really-love-me, 2026-11-28 접속
+[^6]: [매체] "When one partner constantly seeks reassurance, it eventually creates distance instead of the desired closeness." (한쪽이 끊임없이 안심을 구하면 결국 바라던 가까움 대신 거리가 생긴다.) — Diana Partington, "Why Do You Love Me? The Quest for Certainty in Relationships", Psychology Today, 2024-08-01, https://www.psychologytoday.com/us/blog/dbt-for-daily-life/202408/why-do-you-love-me-the-quest-for-certainty-in-relationships, 2026-11-29 접속

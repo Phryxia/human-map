@@ -25,6 +25,7 @@
 ## 원인
 
 - [과도한 안심 구하기](excessive-reassurance-seeking.md)[^1]
+- [사랑을 확인하는 질문 되풀이하기](asking-if-still-loved.md)[^2]
 
 ## 결과
 
