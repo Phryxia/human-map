@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-11-28T21:38:33.526Z",
-  "nextSeq": 6925,
-  "stops": 380,
+  "savedAt": "2026-11-29T00:37:13.573Z",
+  "nextSeq": 6931,
+  "stops": 381,
   "items": [
     {
       "id": "8accbb1a",
@@ -67,6 +67,30 @@
       "note": "2026-11-28 회차 379: 새 문서. 비학술은 2014 판뿐. 후보 pann 321999999(2014-04-03 '아까전까지 너랑 톡한게 여운이 남아서 너무 설렌다')",
       "createdAt": "2026-11-28T21:38:06.422Z",
       "seq": 6924
+    },
+    {
+      "id": "f4bb88d1",
+      "title": "pressing-drinks-on-others 관계: pressing-food-on-others·company-dinner-pressure 공통 상위, heavy-drinking 결과",
+      "priority": 50,
+      "note": "2026-11-29 회차 380: 새 문서. Drinkaware Monitor 2019 같은 페이지 '35% drinking more than initially expected because they were encouraged by others' 는 이미 쓴 출처. Chok 외 2024 PMC11576792 거절하면 강요·핀잔·초대 배제, 船橋市 p042094 신입 친목 위해 권함(そのため)",
+      "createdAt": "2026-11-29T00:12:54.129Z",
+      "seq": 6928
+    },
+    {
+      "id": "04f7d6e0",
+      "title": "prying-into-personal-matters 보강: 질문받는 쪽 SNS 파편, unsolicited-advice·nagging·curiosity 관계",
+      "priority": 50,
+      "note": "2026-11-29 회차 380: 새 문서. Straight Dope 437657 (2008-02-14) 돈·종교·성은 친하지 않으면 묻지 않는다, 서울신문 2024 20240915500021 개인적 질문 26.2%, 주간경향 202609230600151 개인적 질문이 부담돼서 21.7%(laughing-off-holiday-nagging 후보)",
+      "createdAt": "2026-11-29T00:21:15.036Z",
+      "seq": 6929
+    },
+    {
+      "id": "7bca6042",
+      "title": "reluctance-to-go-first 관계: bystander-effect 와 상위 또는 원인, helping-after-first-helper 대립",
+      "priority": 50,
+      "note": "2026-11-29 회차 380: 새 문서. Campos-Mercade 2020 제목 'The Volunteer's Dilemma explains the Bystander Effect' 는 이미 쓴 출처. 세계일보 2015-01-20 20150120003996 목격자 진술 안 나섬(앞 문장 실명), 같은 설문 위험 회피 43.0%",
+      "createdAt": "2026-11-29T00:26:20.403Z",
+      "seq": 6930
     },
     {
       "id": "fc595e93",
