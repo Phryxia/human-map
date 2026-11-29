@@ -1,17 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-11-29T03:36:19.934Z",
-  "nextSeq": 6966,
-  "stops": 382,
+  "savedAt": "2026-11-29T06:29:36.135Z",
+  "nextSeq": 6972,
+  "stops": 383,
   "items": [
-    {
-      "id": "ed5d7122",
-      "title": "dev: source-check 가 Gutenberg 전체 장애 때 미러 타임아웃을 소멸로 판정한다",
-      "priority": 60,
-      "note": "2026-11-29 회차 381: apologizing-for-messy-home [^1] https://gutenberg.pglaf.org/9/6/963/963-0.txt 가 타임아웃, 같은 날 www.gutenberg.org 홈은 503, jealousy-of-a-newborn-sibling [^3] 도 pglaf·aleph 타임아웃. 같은 글의 다른 판(ebooks/<n>) 호스트도 실패하면 호스트 막힘으로 봐야 함. 소멸 표시는 달지 않음",
-      "createdAt": "2026-11-29T03:28:10.919Z",
-      "seq": 6964
-    },
     {
       "id": "6387e853",
       "title": "asking-if-still-loved 관계: 결과(상대가 지침), 원인, health-reassurance-seeking 과 공통 상위",
@@ -107,6 +99,22 @@
       "note": "2026-11-29 회차 381: 확인됨 2개뿐. 한국어 게시글 후보는 instiz(호스트 차단)뿐, crossref 'mocking imitation' 검색에 맞는 초록 없음. 학교폭력 언어폭력 자료에 흉내 대목 없음",
       "createdAt": "2026-11-29T03:24:55.293Z",
       "seq": 6963
+    },
+    {
+      "id": "e5f1c63d",
+      "title": "saving-the-best-bite-for-later 보강: 한국어 매체·SNS 파편, saving-things-for-best 와 관계",
+      "priority": 50,
+      "note": "2026-11-29 회차 382: 생글생글 2018-03-12 「식사·YOLO·쌍곡형 할인의 공통점은?」 '나중을 위해 좋아하는 음식을 아껴 먹는다' 는 기사 URL 403·Just a moment, sgsg.hankyung.com/tag/YOLO 태그 페이지에만 발췌. APS 2012 보도자료 O'Brien·Ellsworth 'Saving the Last for Best' 는 끝맛 선호(save the best for last 별칭 후보). Villette 14장 'keeping the petit pâté till the last, as a bonne bouche' 는 Villette 가 이미 4개 문서에 쓰여 안 씀",
+      "createdAt": "2026-11-29T06:23:24.229Z",
+      "seq": 6969
+    },
+    {
+      "id": "6b6ebcf1",
+      "title": "stopping-medication-when-feeling-better [^9] 질병관리청 보도자료 재확인",
+      "priority": 50,
+      "note": "2026-11-29 회차 382: kdca.go.kr/bbs/kdca/42/313484/artclView.do 가 ECONNRESET·타임아웃이라 (미확인). 서브 에이전트는 열었음. 같은 페이지 조사 문항 '항생제 복용 중 증상이 나아지면, 처방된 항생제 복용을 중단한 적이 있으십니까?'",
+      "createdAt": "2026-11-29T06:29:15.443Z",
+      "seq": 6971
     },
     {
       "id": "9ddd7f33",
@@ -3619,6 +3627,14 @@
       "note": "2026-11-28 phdkim free/24721 은 숨긴 일기를 엄마가 찾아 읽었다는 시간 서술뿐. 들킬까 봐 숨긴다는 인과 문장 필요. uvic Girls' Diary Project PDF 는 미확인",
       "createdAt": "2026-11-28T12:25:23.898Z",
       "seq": 6871
+    },
+    {
+      "id": "5607eab4",
+      "title": "좋아하는 음식 먼저 먹기",
+      "priority": 10,
+      "note": "2026-11-29 회차 382: The Takeout 2019-09-10 eat-best-part-food-first-or-delay-gratification-1838014684 의 다른 필자들이 좋아하는 것을 먼저 먹는다고 씀(원문 미확인). saving-the-best-bite-for-later 와 대립 후보",
+      "createdAt": "2026-11-29T06:23:24.333Z",
+      "seq": 6970
     },
     {
       "id": "02b2f242",
