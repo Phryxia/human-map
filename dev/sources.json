@@ -6620,9 +6620,9 @@
   },
   "https://organdonation.nhs.uk/news/1-in-a-million-nhs-blood-and-transplant-sets-out-new-ambition-as-family-support-for-organ-donation-falls-by-almost-a-fifth-over-the-last-5-years/": {
     "first": "2026-10-22",
-    "last": "2026-11-04",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-04"
+    "lastVerified": "2026-11-29"
   },
   "https://forums.moneysavingexpert.com/discussion/96671/bargain-crazy-returns-cost": {
     "first": "2026-10-22",
@@ -19625,15 +19625,15 @@
   },
   "https://www.news-medical.net/news/20171019/Families-stop-donation-of-organs-from-deceased-relatives-who-are-registered-donors.aspx": {
     "first": "2026-11-04",
-    "last": "2026-11-04",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-04"
+    "lastVerified": "2026-11-29"
   },
   "https://mobile.newsis.com/view/NISX20250808_0003283754": {
     "first": "2026-11-04",
-    "last": "2026-11-04",
+    "last": "2026-11-29",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-04"
+    "lastVerified": "2026-11-29"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=32508967&rettype=abstract&retmode=text": {
     "first": "2026-11-04",
@@ -38396,6 +38396,12 @@
     "lastVerified": "2026-11-29"
   },
   "https://api.crossref.org/works/10.31234/osf.io/6w7my_v2": {
+    "first": "2026-11-29",
+    "last": "2026-11-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-29"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4089313/fullTextXML": {
     "first": "2026-11-29",
     "last": "2026-11-29",
     "result": "VERIFIED",
