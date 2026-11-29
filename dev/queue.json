@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-11-29T15:35:25.054Z",
-  "nextSeq": 7012,
-  "stops": 386,
+  "savedAt": "2026-11-29T18:30:43.739Z",
+  "nextSeq": 7016,
+  "stops": 387,
   "items": [
     {
       "id": "9fa6c4f8",
@@ -67,6 +67,22 @@
       "note": "2026-11-29 회차 384: 같은 브리핑 korea.kr 156608320 '88.8%가 계속 할 의향이 있다'. 오마이스타 2025 '난 싫어 나 일할래'. 인과·상위 문장이 있는 파편을 찾을 것",
       "createdAt": "2026-11-29T12:23:18.012Z",
       "seq": 7003
+    },
+    {
+      "id": "325c621e",
+      "title": "new-clothes-excitement 보강: [^1] 재확인, 학술 파편",
+      "priority": 50,
+      "note": "2026-11-29 회차 386: gutenberg.pglaf.org 233 이 타임아웃이라 미확인. 후보 Great Expectations 19장 'I went out in my new array, fearfully ashamed of having to pass the shopman'(1400 은 이미 4개 문서), Anne of Green Gables 'I knew that I must live up to those sleeves'(45 도 4개 문서), 학술 후보 Moody 외 2009 koreascience JAKO200934552418712",
+      "createdAt": "2026-11-29T18:17:35.374Z",
+      "seq": 7014
+    },
+    {
+      "id": "b8db2b78",
+      "title": "sharing-an-umbrella 보강: 학술 또는 SNS 파편",
+      "priority": 50,
+      "note": "2026-11-29 회차 386: 후보 Little Women 46장 'he held the umbrella all over Jo'(gutenberg 514 는 이미 4개 문서), 머니투데이 2023-12-08 2023120710353479713 '빌려주는 게 너무 오지랖인가 싶어서요'(기사에 실명), 보배드림 accident/858688 우산을 건넨 일",
+      "createdAt": "2026-11-29T18:30:40.711Z",
+      "seq": 7015
     },
     {
       "id": "9ddd7f33",
