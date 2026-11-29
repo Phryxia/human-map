@@ -1,25 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-11-29T12:33:33.880Z",
-  "nextSeq": 7005,
-  "stops": 385,
+  "savedAt": "2026-11-29T15:35:25.054Z",
+  "nextSeq": 7012,
+  "stops": 386,
   "items": [
-    {
-      "id": "6b6ebcf1",
-      "title": "stopping-medication-when-feeling-better [^9] 질병관리청 보도자료 재확인",
-      "priority": 50,
-      "note": "2026-11-29 회차 382: kdca.go.kr/bbs/kdca/42/313484/artclView.do 가 ECONNRESET·타임아웃이라 (미확인). 서브 에이전트는 열었음. 같은 페이지 조사 문항 '항생제 복용 중 증상이 나아지면, 처방된 항생제 복용을 중단한 적이 있으십니까?'",
-      "createdAt": "2026-11-29T06:29:15.443Z",
-      "seq": 6971
-    },
-    {
-      "id": "7e1e7da8",
-      "title": "relationship-boredom 관계: 만족도 저하 결과",
-      "priority": 50,
-      "note": "2026-11-29 회차 383: 문학 파편은 Tolstoy 1859 Family Happiness 6장 marxists.org 로 더함. 같은 장 'our love itself would enter into bondage and become subject to the monotonous and dispassionate law of time'. 관계 만족 문서가 있는지 먼저 find",
-      "createdAt": "2026-11-29T09:12:07.071Z",
-      "seq": 6989
-    },
     {
       "id": "9fa6c4f8",
       "title": "loneliness-after-losing-a-spouse 관계: 원인 간선",
@@ -35,14 +19,6 @@
       "note": "2026-11-29 회차 381: SNS 파편은 링커리어 6004669 로 더함. 학술 예비 Langlais 외 2026 crossref 10.1177/21676968261498957. 헌신 회피 문서 없음. 회차 383: GQ Korea 2023-10-16 ?p=254878 '남자들이 사귀자고 고백 안 하는 이유 5' 의 ❶ 소심하다(shyness 후보, 인과 문장이 200자 안에 안 들어감), ❺ '썸을 탈 때만 가질 수 있는 적당한 거리감이 좋다. 연애는 피곤하다.'(대상 문서 없음)",
       "createdAt": "2026-11-29T09:13:31.175Z",
       "seq": 6991
-    },
-    {
-      "id": "31dd8e65",
-      "title": "infatuated-excitement 관계: love-at-first-sight·unrequited-love",
-      "priority": 50,
-      "note": "2026-11-29 회차 381: 1920년 방정환 그날 밤 상편을 [^1] 로 더함. 후보 pann 321999999(2014-04-03). 회차 383: 블라인드 2025-03-26 찰나의-순간이었다-A1skKNfY '첫눈에 반한 사람이 있었다 ... 그 사람의 얼굴을 보기만해도 기분이 좋아 웃음이 나왔고' 는 인과 낱말이 없어 결과 간선 근거로 약함",
-      "createdAt": "2026-11-29T09:13:59.915Z",
-      "seq": 6992
     },
     {
       "id": "af0e8d1f",
@@ -83,14 +59,6 @@
       "note": "2026-11-29 회차 381: attachment-anxiety 원인은 Deng 외 2023, White 1980 더함. Mattingly 외 2012, Kaufman-Parks 외 2019 후보. 회차 383: crossref 'jealousy induction romantic partner' 초록에 결과 문장 없음. 인사이트 244415 썸 질투 유도 실패담은 호감 하락(질투 아님)",
       "createdAt": "2026-11-29T09:23:34.643Z",
       "seq": 6998
-    },
-    {
-      "id": "5b97cea5",
-      "title": "wiping-glasses-to-buy-time 보강: 한국어 또는 SNS 파편",
-      "priority": 50,
-      "note": "2026-11-29 회차 383: 확인됨 2개뿐. 위키문헌 공진회·석류·성화·슬픈 이야기(이상)에 맞는 대목 없음('안경알을 닦기도 하고' 는 시간 끌기 아님). 영문 포럼 검색과 협상 칼럼에도 없음. 실명 인물 기사는 쓰지 않음",
-      "createdAt": "2026-11-29T09:27:24.101Z",
-      "seq": 7000
     },
     {
       "id": "aacdd506",
@@ -163,14 +131,6 @@
       "note": "2026-11-21 회차 321: straightdope 973627 2022 SNS 더함. 2026-11-17 웹 검색에서 2000년대 한국어 기사 못 찾음. dailian 1311340 은 이미 씀. 하위 후보 buying-lottery-tickets, gamblers-fallacy",
       "createdAt": "2026-11-21T15:26:54.094Z",
       "seq": 6070
-    },
-    {
-      "id": "4d2b3f81",
-      "title": "keeping-camera-off-in-video-calls 관계: video-call-self-view-discomfort, spotlight-effect",
-      "priority": 30,
-      "note": "2026-11-21 회차 321: segye 20200831519854 한국 파편 더함. 2021 연구 [^2] 가 겉모습 걱정을 까닭으로 듦(원인 간선 후보, 상대 문서 쪽 근거 필요). 후보: hrmorning virtual-meetings-camera (2022-05-12)",
-      "createdAt": "2026-11-21T15:27:49.642Z",
-      "seq": 6071
     },
     {
       "id": "c845e4ba",
@@ -1051,6 +1011,30 @@
       "note": "2026-11-29 회차 383: Zikoko 2023-10-09 를 [^3] 으로 더함. 같은 글 'Imagine a babe coming to spend the night, and she sees bedbug on your bed'. Brick Underground 2011-06-30 'Nor did I explain why her mail was hot' 은 숨기기와 겹침",
       "createdAt": "2026-11-29T09:26:21.551Z",
       "seq": 6999
+    },
+    {
+      "id": "f0f7631d",
+      "title": "infatuated-excitement 관계: love-at-first-sight·unrequited-love",
+      "priority": 30,
+      "note": "회차 381·383 후보는 인과 약함(pann 321999999, 블라인드 찰나의-순간이었다). 회차 385: Steam 601900196106887972 심박 75→120 은 제목에 기댐, boston.com love-letters met-him-in-italy 는 두 문장이 떨어져 있음. 인과 문장 없으면 버릴 것",
+      "createdAt": "2026-11-29T15:20:12.027Z",
+      "seq": 7009
+    },
+    {
+      "id": "60f7e783",
+      "title": "hedonic-adaptation 관계: relationship-boredom 원인 근거",
+      "priority": 30,
+      "note": "2026-11-29 회차 385: 새 문서. 오래된 관계의 설렘이 익숙함 때문에 준다는 인과 파편을 찾을 것. 후보 Smith 1759 marxists part3b 는 prosperity·adversity 양쪽",
+      "createdAt": "2026-11-29T15:22:46.288Z",
+      "seq": 7010
+    },
+    {
+      "id": "4f67f49b",
+      "title": "keeping-camera-off-in-video-calls 관계: video-call-self-view-discomfort, spotlight-effect",
+      "priority": 30,
+      "note": "회차 321: 2021 연구 [^2] 가 겉모습 걱정을 까닭으로 듦. 회차 385: 셀프뷰가 싫어 카메라를 끈다는 인과 문장 못 찾음. cornellsun 2021-05-03 은 같은 연구, techcommunity 'Not wanting to see myself on Teams' 는 카메라 끄기 말 없음. 남은 후보 Ratan 외 2022 초록 HTML 판",
+      "createdAt": "2026-11-29T15:25:06.044Z",
+      "seq": 7011
     },
     {
       "id": "9634edf0",
