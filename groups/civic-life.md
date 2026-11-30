@@ -33,6 +33,7 @@
 - [새끼 야생동물 데려오기](../docs/taking-home-young-wildlife.md) 혼자 있는 새끼 야생동물을 본 사람이 어미에게 버려졌다고 여겨 그 새끼를 데려온다.
 - [세금 공제를 노린 기부](../docs/tax-motivated-giving.md) 사람이 세금 공제를 받으려고 기부하거나 공제에 맞춰 기부의 시점과 금액을 정한다.
 - [쇼핑카트 반납하지 않기](../docs/not-returning-shopping-carts.md) 마트에서 쇼핑카트를 다 쓴 사람이 카트를 반납 장소에 돌려놓지 않고 주차장에 두거나 집까지 끌고 가 둔다.
+- [쓰레기 무단투기](../docs/fly-tipping.md) 집에서 나온 쓰레기나 대형 폐기물을 버리는 사람이 수수료를 내지 않으려고 정해진 배출 방법을 거치지 않고 길가나 인적 드문 곳에 몰래 버린다.
 - [야생동물에게 먹이 주기](../docs/feeding-wildlife.md) 공원이나 관광지를 찾은 사람이 그곳에 사는 야생동물에게 먹이를 준다.
   - [비둘기에게 먹이 주기](../docs/feeding-pigeons.md)
 - [양치하며 물 틀어 두기](../docs/leaving-tap-running-while-brushing.md) 이를 닦거나 설거지를 하는 사람이 그동안 수도꼭지를 잠그지 않고 물을 계속 틀어 둔다.
