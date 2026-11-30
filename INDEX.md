@@ -416,6 +416,7 @@
 - [밥 먹으며 책 읽기](docs/reading-while-eating.md) ([시간과 하루 습관](groups/daily-time.md))
 - [밥값 아껴 책 사기](docs/skipping-meals-to-buy-books.md) ([돈과 소비](groups/money.md))
 - [방 안 서성이기](docs/pacing-the-room.md) ([걱정과 기분](groups/worry-and-mood.md))
+- [방과 후 혼자 지내는 아이](docs/latchkey-children.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [방관자 효과](docs/bystander-effect.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [방향지시등 켜지 않기](docs/not-using-turn-signals.md) ([길과 운전](groups/roads-and-driving.md))
 - [배달 음식 시켜 먹기](docs/ordering-food-delivery.md) ([시간과 하루 습관](groups/daily-time.md))
