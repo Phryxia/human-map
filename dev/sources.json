@@ -23298,15 +23298,15 @@
   },
   "https://creativenonfiction.org/writing/rock-hounds/": {
     "first": "2026-11-09",
-    "last": "2026-11-10",
-    "result": "VERIFIED",
+    "last": "2026-11-30",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-10"
   },
   "https://news.ycombinator.com/item?id=45705125": {
     "first": "2026-11-09",
-    "last": "2026-11-10",
+    "last": "2026-11-30",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-10"
+    "lastVerified": "2026-11-30"
   },
   "https://www.gutenberg.org/cache/epub/16317/pg16317.txt": {
     "first": "2026-11-09",
@@ -23448,15 +23448,15 @@
   },
   "https://www.bangordailynews.com/2009/07/10/news/rangers-at-acadia-park-fight-removal-of-stones-as-souvenirs/": {
     "first": "2026-11-10",
-    "last": "2026-11-10",
+    "last": "2026-11-30",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-10"
+    "lastVerified": "2026-11-30"
   },
   "https://www.nps.gov/articles/000/idkt_lnt4.htm": {
     "first": "2026-11-10",
-    "last": "2026-11-10",
+    "last": "2026-11-30",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-10"
+    "lastVerified": "2026-11-30"
   },
   "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.587379/full": {
     "first": "2026-11-10",
@@ -38704,5 +38704,22 @@
     "last": "2026-11-29",
     "result": "VERIFIED",
     "lastVerified": "2026-11-29"
+  },
+  "https://gutenberg.pglaf.org/3/4/3/9/34392/34392-0.txt": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "UNREACHABLE"
+  },
+  "https://gutenberg.net.au/ebooks12/1203821h.html": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-30"
+  },
+  "https://www.wikitree.co.kr/articles/316198": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-30"
   }
 }
