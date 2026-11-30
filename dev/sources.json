@@ -4209,15 +4209,15 @@
   },
   "https://www.gutenberg.org/cache/epub/15122/pg15122-images.html": {
     "first": "2026-10-19",
-    "last": "2026-10-21",
-    "result": "VERIFIED",
+    "last": "2026-11-30",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-10-21"
   },
   "https://captainawkward.com/2018/01/16/1069-my-friends-forgot-my-birthday": {
     "first": "2026-10-19",
-    "last": "2026-10-21",
+    "last": "2026-11-30",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-11-30"
   },
   "https://www.gutenberg.org/cache/epub/1400/pg1400-images.html": {
     "first": "2026-10-19",
@@ -4287,9 +4287,9 @@
   },
   "https://thespinoff.co.nz/society/14-09-2023/help-me-hera-my-cousins-almost-forgot-my-birthday-and-im-stewing": {
     "first": "2026-10-19",
-    "last": "2026-10-21",
+    "last": "2026-11-30",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-11-30"
   },
   "https://m.go.seoul.co.kr/news/2012/08/02/20120802014008": {
     "first": "2026-10-19",
@@ -39406,6 +39406,18 @@
     "lastVerified": "2026-11-30"
   },
   "https://firstamendment.mtsu.edu/article/headlight-flashing/": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-30"
+  },
+  "https://www.seoul.co.kr/news/2010/10/27/20101027021010": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-30"
+  },
+  "https://boards.straightdope.com/t/birthdays/631774": {
     "first": "2026-11-30",
     "last": "2026-11-30",
     "result": "VERIFIED",
