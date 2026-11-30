@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-11-30T03:39:16.001Z",
-  "nextSeq": 7048,
-  "stops": 390,
+  "savedAt": "2026-11-30T06:37:49.671Z",
+  "nextSeq": 7065,
+  "stops": 391,
   "items": [
     {
       "id": "0c7b6087",
@@ -45,20 +45,44 @@
       "seq": 7045
     },
     {
-      "id": "c6a8573c",
-      "title": "new-clothes-excitement 보강: 학술 파편",
-      "priority": 50,
-      "note": "2026-11-30 회차 389: [^1] 은 재확인해 미확인 표시를 뗌. 학술 후보 Moody 외 2009 koreascience JAKO200934552418712",
-      "createdAt": "2026-11-30T03:36:01.809Z",
-      "seq": 7046
-    },
-    {
       "id": "d4ab33b4",
       "title": "pocketing-pebbles 보강: 학술 파편",
       "priority": 50,
       "note": "2026-11-30 회차 389: [^1] 재확인해 미확인 표시를 뗌. 학술 후보 Widner 1998 vtechworks ec6672db 'most thieves did not view taking a little chip as stealing'(규화목), Kowalewski 외 2014 PLoS ONE 10.1371/journal.pone.0083615(조개 줍기). 공공 후보 cumberland.gov.uk 2024-04-30, dlnr.hawaii.gov/dar/?p=5884 2023-03-15",
       "createdAt": "2026-11-30T03:39:04.119Z",
       "seq": 7047
+    },
+    {
+      "id": "9d023d73",
+      "title": "birthday-blues 관계: hiding-hurt-over-forgotten-birthday, 보강 한국어 파편",
+      "priority": 50,
+      "note": "2026-11-30 회차 390: 인과 문장 필요. 한국어 후보 brunch.co.kr/@jscoco03/232 2026-06-23 '생일에 실망하기를 반복하며 우울해하는지', SNS 후보 community.linkareer.com/jayuu/6607031 2026-10-10 '아무도 모르니까 진짜 너무 비참했어'. 매체 후보 Dazed 2026-06-16 article/70462",
+      "createdAt": "2026-11-30T06:24:00.474Z",
+      "seq": 7061
+    },
+    {
+      "id": "50320a66",
+      "title": "dreams-fading-on-waking 보강: 관계, 학술 기제",
+      "priority": 50,
+      "note": "2026-11-30 회차 390: kormedi, Straight Dope 478514 댓글은 넣음. 문학 후보 Proust standardebooks chapter-1-1 'the memory of her would dissolve and vanish', 이광수 사랑의 동명왕 제3장 '꿈 꾼 것만 생각이 나고'. 학술 후보 PMC6803546 van Wyk 외 2019 arousal-retrieval",
+      "createdAt": "2026-11-30T06:35:40.856Z",
+      "seq": 7062
+    },
+    {
+      "id": "8f25a13f",
+      "title": "year-end-emptiness 관계: birthday-blues, 보강 학술 파편",
+      "priority": 50,
+      "note": "2026-11-30 회차 390: 학술 HTML 논문 못 찾음. AP-NORC 2020 은 넣음. 원인 후보 경기일보 2025-12-29 다음 문장 'SNS를 통한 타인과의 비교, 한 해를 잘 마무리해야 한다는 성과 압박'(같은 출처). 뉴닉 newneek.co/@mindfarm/article/37735 2025-12-24 '이맘때만 되면 나만 외롭고 초라하게'",
+      "createdAt": "2026-11-30T06:36:22.256Z",
+      "seq": 7063
+    },
+    {
+      "id": "39f29825",
+      "title": "hearing-ones-name-called 보강: 수면 박탈 조건, 관계",
+      "priority": 50,
+      "note": "2026-11-30 회차 390: 공공, 이광수 꿈 파편은 넣음. 학술 후보 PMC6048360 Waters 외 2018 수면 박탈 'a voice calling the participant's name'(curl 로 본문 못 받음). sensing-presence-of-the-dead 와 관계 후보(인과 파편 필요)",
+      "createdAt": "2026-11-30T06:37:05.224Z",
+      "seq": 7064
     },
     {
       "id": "9ddd7f33",
@@ -3635,6 +3659,14 @@
       "note": "2026-11-30 회차 389: Straight Dope 768526 (2016-10-14) 'offered to share it with a lady who had been caught out and was sheltering. And instead of accepting or politely declining she shrank back.' sharing-an-umbrella 와 대립 후보",
       "createdAt": "2026-11-30T03:11:28.127Z",
       "seq": 7042
+    },
+    {
+      "id": "fd8face5",
+      "title": "앞자리가 바뀌기 직전 나이의 의미 찾기",
+      "priority": 10,
+      "note": "2026-11-30 회차 390: birthday-blues 탐색 중. 학술 PMC4260584 Alter, Hershfield 2014 'adults undertake a search for existential meaning when they approach a new decade in age'. 반대 결과 PMC4371915 Kühne 외 2015 'no evidence'. birthday-blues 와 관계 후보",
+      "createdAt": "2026-11-30T06:24:00.376Z",
+      "seq": 7060
     },
     {
       "id": "02b2f242",
