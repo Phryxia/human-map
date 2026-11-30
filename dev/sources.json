@@ -38733,5 +38733,28 @@
     "last": "2026-11-30",
     "result": "VERIFIED",
     "lastVerified": "2026-11-30"
+  },
+  "https://gutenberg.pglaf.org/cache/epub/2397/pg2397.txt": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "UNREACHABLE"
+  },
+  "https://news.ycombinator.com/item?id=765856": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-30"
+  },
+  "https://www.ibuan.com/news/articleView.html?idxno=32949": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-30"
+  },
+  "https://news.ycombinator.com/item?id=39939972": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-30"
   }
 }
