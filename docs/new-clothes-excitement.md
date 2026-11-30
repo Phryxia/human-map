@@ -38,6 +38,6 @@
 
 #마음 #돈
 
-[^1]: [문학] "Carrie turned before the glass. She could not help feeling pleased as she looked at herself. A warm glow crept into her cheeks." (캐리는 거울 앞에서 몸을 돌렸다. 자기 모습을 보며 기뻐하지 않을 수 없었다. 따뜻한 기운이 뺨으로 번졌다.) — Theodore Dreiser, Sister Carrie, 1900, https://gutenberg.pglaf.org/cache/epub/233/pg233-images.html, 2026-11-29 접속 (미확인)
+[^1]: [문학] "Carrie turned before the glass. She could not help feeling pleased as she looked at herself. A warm glow crept into her cheeks." (캐리는 거울 앞에서 몸을 돌렸다. 자기 모습을 보며 기뻐하지 않을 수 없었다. 따뜻한 기운이 뺨으로 번졌다.) — Theodore Dreiser, Sister Carrie, 1900, https://gutenberg.pglaf.org/cache/epub/233/pg233-images.html, 2026-11-29 접속
 [^2]: [매체] "아직은 쌀쌀한 날씨, 동료 교사들은 내 옷을 보며 봄을 상상한 걸까? 예상외의 반응에 부끄러웠지만 속으로는 쾌재를 불렀다. 옷을 사놓고 빨리 입어보고 싶어 며칠을 안달했다." — 박애란, "내 패션 콘셉트는 '로맨틱 엘레강스'", 브라보마이라이프, 2019-02-26, https://bravo.etoday.co.kr/view/atc_view/9467, 2026-11-29 접속
 [^3]: [SNS] "빨간색 오피스룩 치마는 좀 에바야? 🤔 최근에 샀는데 입구싶다" — 블라인드 게시글, 2020-05-04, https://www.teamblind.com/kr/post/고객사-식사-자리에-cMjZQO0j, 2026-11-29 접속
