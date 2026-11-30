@@ -17,6 +17,9 @@
 - [마음에 들지 않는 선물에 기뻐하는 척하기](../docs/feigning-delight-at-gifts.md) 마음에 들지 않는 선물을 받은 사람이 준 사람 앞에서 실망을 감추고 기뻐하는 척한다.
 - [마지막 한 조각 남기기](../docs/leaving-the-last-piece.md) 여럿이 함께 먹는 접시에 음식이 하나 남으면 사람들이 그 마지막 하나를 집지 않고 남겨 둔다.
 - [말 꺼내기 전 헛기침](../docs/clearing-throat-before-speaking.md) 여럿 앞에서 말을 꺼내려는 사람이 먼저 헛기침으로 목청을 가다듬는다.
+- [먹고 마시라고 거듭 권하기](../docs/pressing-hospitality.md) 손님을 대접하거나 함께 먹고 마시는 사람이 상대에게 음식과 마실 것을 더 들라고 거듭 권한다.
+  - [술을 거듭 권하기](../docs/pressing-drinks-on-others.md)
+  - [음식을 거듭 권하기](../docs/pressing-food-on-others.md)
 - [받은 선물 다시 선물하기](../docs/regifting.md) 받은 선물을 쓰지 않은 사람이 그것을 다른 사람에게 다시 선물로 준다.
 - [부채감](../docs/indebtedness.md) 남에게 호의나 도움을 받은 사람이 그것을 갚아야 한다는 의무감과 불편함을 느낀다.
   - [가까운 사람이 받은 도움에 대신 빚진 느낌](../docs/vicarious-indebtedness.md)
@@ -28,13 +31,11 @@
 - [선물 포장지 모아 두기](../docs/saving-gift-wrap.md) 선물을 받은 사람이 포장지를 찢지 않고 벗겨 접어 두었다가 다음 선물에 다시 쓰려 한다.
 - [손님 오기 전에 집 치우기](../docs/tidying-before-guests.md) 손님이 집에 온다는 것을 안 사람이 손님이 오기 직전에 집을 서둘러 치운다.
 - [손님으로 너무 오래 머물까 걱정하기](../docs/fear-of-overstaying-welcome.md) 남의 집에 묵는 손님이 머문 날이 길어지면 집주인에게 폐가 되거나 불편을 준다고 여겨 떠날 때를 걱정한다.
-- [술을 거듭 권하기](../docs/pressing-drinks-on-others.md) 술자리에서 함께 마시는 사람에게 잔을 채우며 마시라고 거듭 권하고 상대가 사양해도 그치지 않는다.
 - [식대를 의식해 결혼식 참석 가리기](../docs/choosing-weddings-to-attend-over-meal-costs.md) 결혼식에 초대받은 사람이 오른 식대와 축의금 부담을 의식해 참석할지를 가리거나 축의금만 보내고 식사를 하지 않는다.
 - [약속 취소 충동](../docs/urge-to-cancel-plans.md) 약속 직전에 나가기 싫어진 사람이 약속을 취소할 방법을 찾고 취소하면 안도를 느낀다.
 - [얹혀사는 대가로 집안일 거들기](../docs/doing-chores-while-staying.md) 남의 집에 얹혀 지내는 사람이 집세나 신세를 갚는 몫으로 그 집의 집안일을 맡아 한다.
 - [얹혀사는 집에서 몸 낮추기](../docs/shrinking-in-hosts-home.md) 남의 집에 얹혀사는 사람이 집주인 앞에서 자리를 비키고 말과 몸짓을 줄인다.
 - [여행 기념품 사 오기](../docs/buying-souvenirs-for-others.md) 여행이나 출장에서 돌아오는 사람이 직장 동료나 가족에게 줄 기념품을 사 온다.
-- [음식을 거듭 권하기](../docs/pressing-food-on-others.md) 식탁에서 함께 먹는 사람이 사양하거나 그만 먹으려 해도 음식을 더 먹으라고 거듭 권한다.
 - [의례적 사양](../docs/ritual-refusal.md) 음식이나 선물, 초대를 권받은 사람이 받을 생각이 있으면서도 처음에는 예의로 사양한다.
 - [이별을 아쉬워하기](../docs/reluctant-parting.md) 헤어지는 사람이 헤어짐을 아쉬워해 작별을 늦추거나 떠나는 상대를 오래 지켜본다.
   - [보이지 않을 때까지 배웅하기](../docs/watching-until-out-of-sight.md)
