@@ -23,6 +23,7 @@
 ## 하위
 
 - [프라이버시 역설](privacy-paradox.md)
+- [여행 중 실시간으로 올리기](posting-travel-in-real-time.md)
 
 ## 원인
 
