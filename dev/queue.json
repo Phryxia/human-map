@@ -1,88 +1,64 @@
 {
   "version": 1,
-  "savedAt": "2026-11-30T06:37:49.671Z",
-  "nextSeq": 7065,
-  "stops": 391,
+  "savedAt": "2026-11-30T09:22:10.871Z",
+  "nextSeq": 7079,
+  "stops": 392,
   "items": [
     {
-      "id": "0c7b6087",
-      "title": "pocketing-pebbles 관계: returning-taken-stones-and-sand 원인·결과",
-      "priority": 50,
-      "note": "2026-11-30 회차 388: civilbeat 2016-10-20 'visitors mail them back after learning from a friend or the internet of a superstition' 는 미신 때문에 돌려보낸다는 문장(문장 안에 He believes, 앞뒤에 실명). Pele 저주 문서 후보. 가져간 일이 돌려보내기의 원인이라는 한 문장 파편을 찾아야 함",
-      "createdAt": "2026-11-30T00:16:24.283Z",
-      "seq": 7034
-    },
-    {
-      "id": "13075667",
+      "id": "7d17198d",
       "title": "sleeping-with-new-things-by-the-pillow 보강: [^1] 재확인, 문학 파편, 관계",
       "priority": 50,
-      "note": "2026-11-30 회차 388: gutenberg.pglaf.org 2397 타임아웃으로 미확인. 문학 후보 Les Misérables gutenberg 135 2부 3편 8장 코제트가 인형을 안고 잠(watching-a-loved-one-sleep 가 같은 글 씀). 매체 후보 우먼센스 2026-07-16 v.daum.net/v/7aDG3oiPTq '설날이나 추석이면 머리맡에 새 옷과 새 신발을 두고'. new-clothes-excitement 와 관계 후보",
-      "createdAt": "2026-11-30T00:41:37.326Z",
-      "seq": 7035
+      "note": "2026-11-30 회차 391: 우먼센스 2026-07-16 을 [^5] 로 더함. gutenberg.pglaf.org 타임아웃, www.gutenberg.org 503 으로 [^1] 재확인 못 함. 문학 후보 Les Misérables gutenberg 135 코제트가 인형을 안고 잠. new-clothes-excitement 와 관계 후보, 인과 문장 필요",
+      "createdAt": "2026-11-30T09:14:17.811Z",
+      "seq": 7072
     },
     {
-      "id": "49dc775f",
-      "title": "delaying-defining-the-relationship 관계: 원인 fear-of-rejection",
+      "id": "b4889d5e",
+      "title": "pressing-hospitality 보강: 세대별 차이, 학술 연구",
       "priority": 50,
-      "note": "2026-11-30 회차 389: fear-of-rejection 문서를 씀. Refinery29 2022-10-26 대목은 전문가 이름이 들어 다른 출처가 필요",
-      "createdAt": "2026-11-30T03:16:35.269Z",
-      "seq": 7043
+      "note": "2026-11-30 회차 391: Kolesnikova 교재를 [^1] 로 더함. Chen & Hu 2020 Contrastive Pragmatics 1 'End-of-dinner food offering' 는 brill.com 403, typeset.io 는 PDF. 2019년 남캘리포니아 주인은 식후 음식을 거의 더 권하지 않고 시안 주인은 권했다는 비교. 세대별 차이 출처 필요",
+      "createdAt": "2026-11-30T09:17:18.975Z",
+      "seq": 7073
     },
     {
-      "id": "6c39754a",
-      "title": "pressing-hospitality 보강: 학술 파편, 세대별 차이",
+      "id": "f0ad15fa",
+      "title": "dreams-fading-on-waking 보강: 관계, 문학 파편",
       "priority": 50,
-      "note": "2026-11-30 회차 389: The Star 2025-03-20 다음 문장 'This practice remains prevalent among older generations, though younger Chinese people tend to prefer a more straightforward approach.'(같은 출처라 못 씀). 학술 후보 uiowa pressbooks russiancareer hospitality 'expectation to never refuse food and drink during feasts'(발행일 미상)",
-      "createdAt": "2026-11-30T03:30:57.856Z",
-      "seq": 7044
+      "note": "2026-11-30 회차 391: van Wyk 외 2019 PMC6803546 을 [^5] 로 더함. 문학 후보 Proust standardebooks chapter-1-1 'the memory of her would dissolve and vanish', 이광수 사랑의 동명왕 제3장 '꿈 꾼 것만 생각이 나고'. 관계 상대 후보 필요",
+      "createdAt": "2026-11-30T09:20:31.274Z",
+      "seq": 7076
     },
     {
-      "id": "b7a0d870",
-      "title": "prying-into-personal-matters 관계: unsolicited-advice·nagging",
-      "priority": 50,
-      "note": "2026-11-29 회차 381: 상위 curiosity 는 Iezzoni 외 2015 로 그음. 후보 Straight Dope 437657 (2008-02-14). 회차 383: 서울신문 2024-09-15 20240915500021 은 인과 근거 없음. 회차 387: laughing-off-holiday-nagging 원인 후보로 찾았으나 한 문장 인과 없음. Above the Law 2016-11-23 thanksgiving-family-talk 'I usually tell these people that I am just getting by'(수입 질문에 둘러대기, 질문은 앞 문장). 회차 389: 남은 시간이 모자라 되돌림",
-      "createdAt": "2026-11-30T03:33:55.500Z",
-      "seq": 7045
-    },
-    {
-      "id": "d4ab33b4",
-      "title": "pocketing-pebbles 보강: 학술 파편",
-      "priority": 50,
-      "note": "2026-11-30 회차 389: [^1] 재확인해 미확인 표시를 뗌. 학술 후보 Widner 1998 vtechworks ec6672db 'most thieves did not view taking a little chip as stealing'(규화목), Kowalewski 외 2014 PLoS ONE 10.1371/journal.pone.0083615(조개 줍기). 공공 후보 cumberland.gov.uk 2024-04-30, dlnr.hawaii.gov/dar/?p=5884 2023-03-15",
-      "createdAt": "2026-11-30T03:39:04.119Z",
-      "seq": 7047
-    },
-    {
-      "id": "9d023d73",
-      "title": "birthday-blues 관계: hiding-hurt-over-forgotten-birthday, 보강 한국어 파편",
-      "priority": 50,
-      "note": "2026-11-30 회차 390: 인과 문장 필요. 한국어 후보 brunch.co.kr/@jscoco03/232 2026-06-23 '생일에 실망하기를 반복하며 우울해하는지', SNS 후보 community.linkareer.com/jayuu/6607031 2026-10-10 '아무도 모르니까 진짜 너무 비참했어'. 매체 후보 Dazed 2026-06-16 article/70462",
-      "createdAt": "2026-11-30T06:24:00.474Z",
-      "seq": 7061
-    },
-    {
-      "id": "50320a66",
-      "title": "dreams-fading-on-waking 보강: 관계, 학술 기제",
-      "priority": 50,
-      "note": "2026-11-30 회차 390: kormedi, Straight Dope 478514 댓글은 넣음. 문학 후보 Proust standardebooks chapter-1-1 'the memory of her would dissolve and vanish', 이광수 사랑의 동명왕 제3장 '꿈 꾼 것만 생각이 나고'. 학술 후보 PMC6803546 van Wyk 외 2019 arousal-retrieval",
-      "createdAt": "2026-11-30T06:35:40.856Z",
-      "seq": 7062
-    },
-    {
-      "id": "8f25a13f",
+      "id": "fb70d44f",
       "title": "year-end-emptiness 관계: birthday-blues, 보강 학술 파편",
       "priority": 50,
-      "note": "2026-11-30 회차 390: 학술 HTML 논문 못 찾음. AP-NORC 2020 은 넣음. 원인 후보 경기일보 2025-12-29 다음 문장 'SNS를 통한 타인과의 비교, 한 해를 잘 마무리해야 한다는 성과 압박'(같은 출처). 뉴닉 newneek.co/@mindfarm/article/37735 2025-12-24 '이맘때만 되면 나만 외롭고 초라하게'",
-      "createdAt": "2026-11-30T06:36:22.256Z",
-      "seq": 7063
+      "note": "2026-11-30 회차 390: 학술 HTML 논문 못 찾음. AP-NORC 2020 은 넣음. 원인 후보 경기일보 2025-12-29 'SNS를 통한 타인과의 비교, 한 해를 잘 마무리해야 한다는 성과 압박'(같은 출처). 뉴닉 newneek.co/@mindfarm/article/37735 2025-12-24 '이맘때만 되면 나만 외롭고 초라하게'. 회차 391: Cogent Psychology 2022 10.1080/23311908.2022.2151727(크리스마스 카드와 우울, Holiday Blues 언급)은 tandfonline 이 막음. 다른 판(PMC, europepmc) 확인 필요",
+      "createdAt": "2026-11-30T09:20:52.511Z",
+      "seq": 7077
     },
     {
-      "id": "39f29825",
+      "id": "6622c673",
       "title": "hearing-ones-name-called 보강: 수면 박탈 조건, 관계",
       "priority": 50,
-      "note": "2026-11-30 회차 390: 공공, 이광수 꿈 파편은 넣음. 학술 후보 PMC6048360 Waters 외 2018 수면 박탈 'a voice calling the participant's name'(curl 로 본문 못 받음). sensing-presence-of-the-dead 와 관계 후보(인과 파편 필요)",
-      "createdAt": "2026-11-30T06:37:05.224Z",
-      "seq": 7064
+      "note": "2026-11-30 회차 390: 공공, 이광수 꿈 파편은 넣음. 학술 후보 PMC6048360 Waters 외 2018 수면 박탈 'a voice calling the participant's name'(회차 390 curl, 391 fetchText 모두 본문 0자). 다른 판(europepmc, frontiersin) 확인 필요. sensing-presence-of-the-dead 와 관계 후보(인과 파편 필요)",
+      "createdAt": "2026-11-30T09:21:00.925Z",
+      "seq": 7078
+    },
+    {
+      "id": "b9fea4aa",
+      "title": "prying-into-personal-matters 관계: unsolicited-advice·nagging",
+      "priority": 40,
+      "note": "2026-11-29 회차 381: 상위 curiosity 는 Iezzoni 외 2015 로 그음. 후보 Straight Dope 437657 (2008-02-14). 회차 383: 서울신문 2024-09-15 20240915500021 은 인과 근거 없음. 회차 387: laughing-off-holiday-nagging 원인 후보 인과 없음. Above the Law 2016-11-23 thanksgiving-family-talk. 회차 391: 영어 명절 질문 기사 검색(수입 질문 뒤 훈수)에서도 한 문장 인과 없음. 다섯 회차째 못 찾아 priority 를 40 으로 내림",
+      "createdAt": "2026-11-30T09:17:35.683Z",
+      "seq": 7074
+    },
+    {
+      "id": "59ecdfca",
+      "title": "birthday-blues 관계: hiding-hurt-over-forgotten-birthday",
+      "priority": 40,
+      "note": "2026-11-30 회차 390: 인과 문장 필요. 한국어 파편 brunch jscoco03/232 는 이미 [^8]. 회차 391: linkareer jayuu/6607031 은 아무도 생일을 몰라 비참했다는 글이나 서운함을 숨기는 대목이 없고 죽고 싶다는 말이 섞여 쓰지 않음. 매체 후보 Dazed 2026-06-16 article/70462",
+      "createdAt": "2026-11-30T09:19:17.689Z",
+      "seq": 7075
     },
     {
       "id": "9ddd7f33",
