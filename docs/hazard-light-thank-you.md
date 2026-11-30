@@ -1,6 +1,6 @@
 # 비상등으로 고마움 전하기
 
-별칭: 없음
+별칭: Thank you hazard[^3]
 
 끼어들기나 차선 변경을 양보받은 운전자가 비상등을 잠깐 깜빡여 뒤차에 고마움이나 미안함을 전한다.
 
@@ -12,9 +12,11 @@
 
 2017년 호주 OzBargain 댓글[^2]의 글쓴이는 비상등을 깜빡이는 모습을 가끔 보며 그 경향이 천천히 늘고 있다고 적었다.
 
-2019년 NZ Herald 기사[^3]가 전한 BP 설문에서 오클랜드 응답자의 절반 가까이는 비상등으로 고마움을 표하기를 좋아한다고 답했고 웰링턴 응답자는 4분의 1만 이를 쓸모 있는 인사로 여겼다.
+2018년 Kotaku 기사[^3]에 따르면 일본 운전자들이 도로에서 서로 뜻을 전하는 가장 흔한 방법은 “땡큐 해저드”라 부르는 비상등 깜빡임이었다.
 
-2026년 The Korea Herald 기사[^4]에 따르면 한국 운전자들은 끼워 준 운전자에게 고마움을 전하거나 급한 차선 변경 뒤 사과하려고 비상등을 한두 번 흔히 깜빡인다.
+2019년 NZ Herald 기사[^4]가 전한 BP 설문에서 오클랜드 응답자의 절반 가까이는 비상등으로 고마움을 표하기를 좋아한다고 답했고 웰링턴 응답자는 4분의 1만 이를 쓸모 있는 인사로 여겼다.
+
+2026년 The Korea Herald 기사[^5]에 따르면 한국 운전자들은 끼워 준 운전자에게 고마움을 전하거나 급한 차선 변경 뒤 사과하려고 비상등을 한두 번 흔히 깜빡인다.
 
 # 관계
 
@@ -42,5 +44,6 @@
 
 [^1]: [매체] "이런 경우 한 번씩 양보해 드릴 때가 있습니다. 그러면 어떤 분은 그냥 가버리기도 하지만 고맙다는 의미로 비상등을 깜빡이는 분들도 있지요. 이런 분들을 뵈면 기분이 좋아집니다." — "운전 중 흐뭇한 마음이 들게 하는 분들", 오마이뉴스, 2008-12-09, https://m.ohmynews.com/NWS_Web/Mobile/at_pg.aspx?CNTN_CD=A0001028102, 2026-11-30 접속
 [^2]: [SNS] "I see the flashing of hazard lights occasionally. I think the trend is on the rise slowly." (비상등을 깜빡이는 걸 가끔 봐요. 그 경향이 천천히 늘고 있는 것 같아요.) — OzBargain 댓글, 2017-10-10, https://www.ozbargain.com.au/node/334691, 2026-11-30 접속
-[^3]: [매체] "Nearly half of all Aucklanders surveyed say they like to use their hazard lights to show appreciation, but only a quarter of Wellingtonians found this a useful way to say thanks." (설문에 응한 오클랜드 주민의 절반 가까이는 비상등으로 고마움을 표하기를 좋아한다고 했지만, 웰링턴 주민은 4분의 1만 이것을 고마움을 전하는 쓸모 있는 방법으로 여겼다.) — Melissa Nightingale, "How different regions show thanks on the road - survey", NZ Herald, 2019-06-18, https://www.nzherald.co.nz/northern-advocate/news/how-different-regions-show-thanks-on-the-road-survey/RRV6BN4NHZETI427OVBJNRVTNU, 2026-11-30 접속
-[^4]: [매체] "Korean drivers commonly flash them once or twice to thank another motorist for letting them merge or to apologize after an abrupt lane change." (한국 운전자들은 끼어들게 해 준 다른 운전자에게 고마움을 전하거나 급하게 차선을 바꾼 뒤 사과하려고 흔히 비상등을 한두 번 깜빡인다.) — Yoon Min-sik, The Korea Herald, 2026-09-03, https://www.koreaherald.com/article/10861479, 2026-11-30 접속
+[^3]: [매체] "But the most common way drivers in Japan communicate is through what’s called the “thank you hazard” (サンキューハザード or sankyuu hazaado)." (그러나 일본 운전자들이 소통하는 가장 흔한 방법은 이른바 “땡큐 해저드”다.) — Brian Ashcraft, "One Way Japanese Drivers Are Polite", Kotaku, 2018-02-16, https://kotaku.com/one-way-japanese-drivers-are-polite-1823063203, 2026-11-30 접속
+[^4]: [매체] "Nearly half of all Aucklanders surveyed say they like to use their hazard lights to show appreciation, but only a quarter of Wellingtonians found this a useful way to say thanks." (설문에 응한 오클랜드 주민의 절반 가까이는 비상등으로 고마움을 표하기를 좋아한다고 했지만, 웰링턴 주민은 4분의 1만 이것을 고마움을 전하는 쓸모 있는 방법으로 여겼다.) — Melissa Nightingale, "How different regions show thanks on the road - survey", NZ Herald, 2019-06-18, https://www.nzherald.co.nz/northern-advocate/news/how-different-regions-show-thanks-on-the-road-survey/RRV6BN4NHZETI427OVBJNRVTNU, 2026-11-30 접속
+[^5]: [매체] "Korean drivers commonly flash them once or twice to thank another motorist for letting them merge or to apologize after an abrupt lane change." (한국 운전자들은 끼어들게 해 준 다른 운전자에게 고마움을 전하거나 급하게 차선을 바꾼 뒤 사과하려고 흔히 비상등을 한두 번 깜빡인다.) — Yoon Min-sik, The Korea Herald, 2026-09-03, https://www.koreaherald.com/article/10861479, 2026-11-30 접속
