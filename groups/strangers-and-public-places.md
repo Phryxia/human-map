@@ -26,6 +26,7 @@
   - [말을 피하려고 자는 척하기](../docs/pretending-to-sleep-to-avoid-talk.md)
   - [못 들은 척하기](../docs/pretending-not-to-hear.md)
   - [아는 사람을 마주치고 못 본 척하기](../docs/pretending-not-to-see-acquaintance.md)
+- [멈춰 준 운전자에게 인사하기](../docs/thanking-drivers-at-crosswalks.md) 횡단보도에서 차가 멈춰 길을 건너게 된 보행자가 운전자에게 손짓이나 목례로 고마움을 전한다.
 - [불 켜진 남의 창 들여다보기](../docs/looking-into-lit-windows.md) 밤에 바깥을 지나는 사람이 불 켜진 남의 집 창 안을 들여다보며 그 안의 삶을 지어내 본다.
 - [사람 구경하기](../docs/people-watching.md) 카페 창가 같은 자리에 앉은 사람이 지나가는 낯선 사람들의 차림, 걸음, 표정을 눈여겨본다.
   - [낯선 사람의 사연 지어내기](../docs/imagining-strangers-backstories.md)
