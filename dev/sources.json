@@ -33350,9 +33350,9 @@
   },
   "https://ko.wikisource.org/wiki/치숙": {
     "first": "2026-11-21",
-    "last": "2026-11-22",
+    "last": "2026-11-30",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-22"
+    "lastVerified": "2026-11-30"
   },
   "https://boards.straightdope.com/t/relative-asks-for-money-all-the-time-but-she-tithes-every-month/673007": {
     "first": "2026-11-21",
@@ -33446,15 +33446,15 @@
   },
   "https://www.psychologytoday.com/us/blog/talking-apes/201705/why-so-many-miserable-couples-stay-together": {
     "first": "2026-11-21",
-    "last": "2026-11-22",
+    "last": "2026-11-30",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-22"
+    "lastVerified": "2026-11-30"
   },
   "https://boards.straightdope.com/t/stay-together-for-the-kids/274255": {
     "first": "2026-11-21",
-    "last": "2026-11-22",
+    "last": "2026-11-30",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-22"
+    "lastVerified": "2026-11-30"
   },
   "https://www.baltimoremagazine.com/2016/5/25/from-positioning-to-pricing-to-typography-restaurants-employ-powerful-tricks-on-menus": {
     "first": "2026-11-21",
@@ -33613,9 +33613,9 @@
   },
   "https://digitalcommons.unomaha.edu/socanthfacpub/14": {
     "first": "2026-11-22",
-    "last": "2026-11-22",
+    "last": "2026-11-30",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-22"
+    "lastVerified": "2026-11-30"
   },
   "https://boards.straightdope.com/t/protecting-ourselves-from-germs-on-public-restroom-door-handles/412592": {
     "first": "2026-11-22",
@@ -33763,9 +33763,9 @@
   },
   "https://www.workingus.com/?p=84645": {
     "first": "2026-11-22",
-    "last": "2026-11-22",
+    "last": "2026-11-30",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-22"
+    "lastVerified": "2026-11-30"
   },
   "https://web.shgm.gov.tr/tr/genel-duyurular/7436-uod-2025-01-no-lu-yolcu-anonslari-genelges": {
     "first": "2026-11-22",
@@ -39095,6 +39095,12 @@
     "lastVerified": "2026-11-30"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6048360/fullTextXML": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-30"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4803845/fullTextXML": {
     "first": "2026-11-30",
     "last": "2026-11-30",
     "result": "VERIFIED",
