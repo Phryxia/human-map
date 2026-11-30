@@ -39345,5 +39345,22 @@
     "last": "2026-11-30",
     "result": "VERIFIED",
     "lastVerified": "2026-11-30"
+  },
+  "https://eric.ed.gov/?id=ED211229": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-30"
+  },
+  "https://boards.straightdope.com/t/latchkey-kids-were-you-one-do-you-have-one/551197": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "NOT_FOUND"
+  },
+  "https://boards.straightdope.com/t/latchkey-kids-were-you-one-do-you-have-one/551197?page=2": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-30"
   }
 }
