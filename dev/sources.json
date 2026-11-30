@@ -39015,5 +39015,11 @@
     "last": "2026-11-30",
     "result": "VERIFIED",
     "lastVerified": "2026-11-30"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6803546/": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-30"
   }
 }
