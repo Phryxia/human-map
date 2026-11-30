@@ -133,6 +133,7 @@
 - [햇빛 보면 나는 재채기](../docs/photic-sneezing.md) 밝은 햇빛이나 불빛을 갑자기 본 사람이 코가 간지러워지거나 재채기를 한다.
 - [헌혈 꺼림](../docs/avoiding-blood-donation.md) 헌혈할 수 있는 나이의 사람이 헌혈을 무서워하거나 꺼려 헌혈하지 않는다.
   - [헌혈 뒤 다시 오지 않기](../docs/not-returning-to-donate-blood.md)
+- [현관 밖에 예비 열쇠 숨겨 두기](../docs/hiding-spare-key-outside.md) 집에 사는 사람이 현관 열쇠 없이 들어올 가족이나 작업자를 위해 예비 현관 열쇠를 도어매트 밑, 화분, 우편함처럼 현관 가까운 곳에 숨겨 둔다.
 - [화상에 집안 물건 바르기](../docs/applying-household-remedies-to-burns.md) 화상을 입은 사람이나 그 가족이 상처에 치약, 버터, 된장, 소주 같은 집안 물건을 바른다.
 - [화장실 갈까 봐 물 덜 마시기](../docs/drinking-less-to-avoid-toilet.md) 화장실에 가기 어렵거나 자주 갈까 걱정하는 사람이 일부러 물이나 음료를 덜 마신다.
 - [화장실 뒤 손 안 씻기](../docs/skipping-handwashing.md) 공중화장실을 쓴 사람이 손을 씻지 않거나 비누 없이 물만 묻히고 나간다.
