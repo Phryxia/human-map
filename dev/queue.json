@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-11-29T21:37:38.110Z",
-  "nextSeq": 7028,
-  "stops": 388,
+  "savedAt": "2026-11-30T00:41:49.715Z",
+  "nextSeq": 7036,
+  "stops": 389,
   "items": [
     {
       "id": "b8db2b78",
@@ -59,6 +59,30 @@
       "note": "2026-11-29 회차 386: gutenberg.pglaf.org 233 이 타임아웃이라 미확인. 회차 387: 다시 타임아웃(호스트 전체). 후보 Great Expectations 19장 'I went out in my new array, fearfully ashamed of having to pass the shopman'(1400 은 이미 4개 문서), Anne of Green Gables 'I knew that I must live up to those sleeves'(45 도 4개 문서), 학술 후보 Moody 외 2009 koreascience JAKO200934552418712",
       "createdAt": "2026-11-29T21:37:27.924Z",
       "seq": 7027
+    },
+    {
+      "id": "539cd80d",
+      "title": "pocketing-pebbles 보강: [^1] 재확인, 학술 파편",
+      "priority": 50,
+      "note": "2026-11-30 회차 388: gutenberg.pglaf.org 34392 Cape Cod 타임아웃으로 미확인. 학술 후보 Widner 1998 vtechworks ec6672db 'most thieves did not view taking a little chip as stealing'(규화목), Kowalewski 외 2014 PLoS ONE 10.1371/journal.pone.0083615(조개 줍기). 공공 후보 cumberland.gov.uk 2024-04-30 be-sure-leave-pebbles-beach, dlnr.hawaii.gov/dar/?p=5884 2023-03-15 돌려보내는 우편",
+      "createdAt": "2026-11-30T00:14:52.024Z",
+      "seq": 7032
+    },
+    {
+      "id": "0c7b6087",
+      "title": "pocketing-pebbles 관계: returning-taken-stones-and-sand 원인·결과",
+      "priority": 50,
+      "note": "2026-11-30 회차 388: civilbeat 2016-10-20 'visitors mail them back after learning from a friend or the internet of a superstition' 는 미신 때문에 돌려보낸다는 문장(문장 안에 He believes, 앞뒤에 실명). Pele 저주 문서 후보. 가져간 일이 돌려보내기의 원인이라는 한 문장 파편을 찾아야 함",
+      "createdAt": "2026-11-30T00:16:24.283Z",
+      "seq": 7034
+    },
+    {
+      "id": "13075667",
+      "title": "sleeping-with-new-things-by-the-pillow 보강: [^1] 재확인, 문학 파편, 관계",
+      "priority": 50,
+      "note": "2026-11-30 회차 388: gutenberg.pglaf.org 2397 타임아웃으로 미확인. 문학 후보 Les Misérables gutenberg 135 2부 3편 8장 코제트가 인형을 안고 잠(watching-a-loved-one-sleep 가 같은 글 씀). 매체 후보 우먼센스 2026-07-16 v.daum.net/v/7aDG3oiPTq '설날이나 추석이면 머리맡에 새 옷과 새 신발을 두고'. new-clothes-excitement 와 관계 후보",
+      "createdAt": "2026-11-30T00:41:37.326Z",
+      "seq": 7035
     },
     {
       "id": "9ddd7f33",
@@ -3619,6 +3643,14 @@
       "note": "2026-11-29 회차 384: 문화체육관광부 2018-01-31 pSeq=16540 '운동시간 부족의 원인으로는 과도한 노동시간을 꼽았다.' no-time-to-exercise 원인 간선 후보. 같은 보도자료는 no-time-to-exercise 에 아직 안 씀",
       "createdAt": "2026-11-29T12:28:53.279Z",
       "seq": 7004
+    },
+    {
+      "id": "630af9bc",
+      "title": "기념품으로 가져간 돌과 모래 돌려보내기",
+      "priority": 10,
+      "note": "2026-11-30 회차 388: dlnr.hawaii.gov/dar/?p=5884 2023-03-15 'DAR receives anonymous mail from visitors to Hawai‘i who return something they regret having taken.' uk.news.yahoo.com tourists-mamma-mia-island-asked-130522492 2018-09-21 스키아토스 공항 반환함. pocketing-pebbles 의 결과 후보",
+      "createdAt": "2026-11-30T00:14:52.121Z",
+      "seq": 7033
     },
     {
       "id": "02b2f242",
