@@ -152,6 +152,7 @@
 - [꽃잎 뜯으며 사랑 점치기](docs/petal-plucking-love-divination.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [꾀병 결근](docs/calling-in-sick-when-not-sick.md) ([일터와 일자리](groups/work.md))
 - [꾀병 부리기](docs/feigning-illness.md) ([일터와 일자리](groups/work.md))
+- [꿈 일기 쓰기](docs/dream-journaling.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [꿈에 나타나는 고인](docs/dreams-of-the-deceased.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [꿈을 징조로 여기기](docs/dreams-as-omens.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [꿈인지 확인하려고 자기 몸 꼬집기](docs/pinching-oneself-to-check-dreaming.md) ([걱정과 기분](groups/worry-and-mood.md))
