@@ -14,6 +14,8 @@
 
 2021년 회고 기사[^3]의 필자는 어린 시절 새로 산 고무신이 발에 헐렁해도 머리맡에 두고 잤고 다음 날부터 헐렁한 고무신을 끌고 다녔다고 적었다. 2024년 Hacker News 댓글[^4]의 글쓴이는 어릴 때 새 신발을 사면 베개 위 자기 옆에 두고 잤다고 썼다.
 
+2026년 여행 에세이[^5]의 필자는 어린 시절 설날이나 추석이면 머리맡에 새 옷과 새 신발을 두고 다음 날 아침을 기다리며 억지로 잠을 청했다고 적었다.
+
 # 관계
 
 ## 상위
@@ -42,3 +44,4 @@
 [^2]: [SNS] "As a child, when I got a new baseball glove, I slept with it the first few nights." (어릴 때 새 야구 글러브가 생기면 처음 며칠 밤은 그것을 끼고 잤다.) — Hacker News 댓글, 2009-08-16, https://news.ycombinator.com/item?id=765856, 2026-11-30 접속
 [^3]: [매체] "“아부지\~ 기워 떨어진 양말 신고 신으면 대충 맞어요” 하면서 머리맡에 두고 잠을 잔다. 생고무 냄새마저 상큼했지만, 다음날부터는 헐컹대는 고무신을 질질 끌고 다녀야만 했다." — 최경열, 「[최경열의 그때 그시절 1] 검정 고무신」, 부안독립신문, 2021-01-11, https://www.ibuan.com/news/articleView.html?idxno=32949, 2026-11-30 접속
 [^4]: [SNS] "I remember as a kid when getting new shoes, I'd sleep with them next to me on the pillow." (어릴 때 새 신발이 생기면 베개 위 내 옆에 두고 잤던 기억이 난다.) — Hacker News 댓글, 2024-04-05, https://news.ycombinator.com/item?id=39939972, 2026-11-30 접속
+[^5]: [매체] "설날이나 추석이면 머리맡에 새 옷과 새 신발을 두고, 다음 날 아침만 손꼽아 기다리며 억지로 잠을 청하던 그때의 나." — 「[소심한 여행자] 별것 아닌 고작 신발 이야기」, 우먼센스, Daum, 2026-07-16, https://v.daum.net/v/7aDG3oiPTq, 2026-11-30 접속
