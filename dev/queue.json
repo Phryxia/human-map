@@ -1,73 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-11-30T00:41:49.715Z",
-  "nextSeq": 7036,
-  "stops": 389,
+  "savedAt": "2026-11-30T03:39:16.001Z",
+  "nextSeq": 7048,
+  "stops": 390,
   "items": [
-    {
-      "id": "b8db2b78",
-      "title": "sharing-an-umbrella 보강: 학술 또는 SNS 파편",
-      "priority": 50,
-      "note": "2026-11-29 회차 386: 후보 Little Women 46장 'he held the umbrella all over Jo'(gutenberg 514 는 이미 4개 문서), 머니투데이 2023-12-08 2023120710353479713 '빌려주는 게 너무 오지랖인가 싶어서요'(기사에 실명), 보배드림 accident/858688 우산을 건넨 일",
-      "createdAt": "2026-11-29T18:30:40.711Z",
-      "seq": 7015
-    },
-    {
-      "id": "da3fc3ef",
-      "title": "loneliness 관계: heavy-drinking 결과",
-      "priority": 50,
-      "note": "2026-11-29 회차 387: Campaign to End Loneliness 블로그 2014-05-29 ?p=3299 Simon Antrobus 'Loneliness is an important factor in alcohol misuse among older people, both as a cause and a consequence.' 코메디닷컴 2026-07-09 kormedi.com/2832657 '외로움을 술로 달래고 요리에 익숙하지 못해 끼니를 거를 수도 있다.'(사별 남성)",
-      "createdAt": "2026-11-29T21:13:32.950Z",
-      "seq": 7022
-    },
-    {
-      "id": "b60ba8ae",
-      "title": "delaying-defining-the-relationship 관계: 원인 간선(관계가 끝날 두려움)",
-      "priority": 50,
-      "note": "2026-11-29 회차 387: 1985 Baxter·Wilmot 학술 파편 더함. 후보 Refinery29 2022-10-26 define-the-relationship-advice 'Some couples procrastinate making it official because they're scared that the outcome of the talk won't be what they wanted'(전문가 이름 듬), 더블유 코리아 2026-06-19 ?p=439360 '표현하지 않으면 적어도 거절당할 일이 없고, 상처받을 일도 없기 때문이죠.'(hesitating-to-confess-love 원인 후보). 거절 두려움 문서가 없어 대상 문서부터 필요",
-      "createdAt": "2026-11-29T21:17:39.581Z",
-      "seq": 7023
-    },
-    {
-      "id": "ab0be514",
-      "title": "pressing-drinks-on-others 관계: pressing-food-on-others·company-dinner-pressure 공통 상위",
-      "priority": 50,
-      "note": "2026-11-29 회차 387: heavy-drinking 결과는 BMC Series blog 2020-07-07 로 그음. 같은 글 'Ironically, to get rid of peer pressure many people gave in and drank more alcohol.' BPS Research Digest 2021-03-25 students-who-want-cut-down 후보. 음식과 술을 함께 권하는 대목은 아직 없음",
-      "createdAt": "2026-11-29T21:29:13.339Z",
-      "seq": 7024
-    },
-    {
-      "id": "296c70a0",
-      "title": "saving-the-best-bite-for-later 관계: saving-things-for-best",
-      "priority": 50,
-      "note": "2026-11-29 회차 383: 한국어 파편 아하 2024-06-22, 다음 뉴스1 2025-08-18 로 더함. 같은 아하 질문 46afe551 의 다른 답 '옛날엔 맛있는 것은 아꼈다가 나중에 먹었지요. 그러나 그건 없이 살았었을 때 이야기이고'(가난과 이어 말함). 인사이트 2022-04-04 389472 는 제목에 실명. 회차 387: 두 문서의 공통 상위(좋은 것 아껴 두기) 문서가 없음. 먼저 그 문서를 써야 함",
-      "createdAt": "2026-11-29T21:29:35.271Z",
-      "seq": 7025
-    },
-    {
-      "id": "9e89597e",
-      "title": "prying-into-personal-matters 관계: unsolicited-advice·nagging",
-      "priority": 50,
-      "note": "2026-11-29 회차 381: 상위 curiosity 는 Iezzoni 외 2015 로 그음. 후보 Straight Dope 437657 (2008-02-14). 회차 383: 서울신문 2024-09-15 20240915500021 은 인과 근거 없음. 회차 387: laughing-off-holiday-nagging 원인 후보로 찾았으나 한 문장 인과 없음. Above the Law 2016-11-23 thanksgiving-family-talk 'I usually tell these people that I am just getting by'(수입 질문에 둘러대기, 질문은 앞 문장)",
-      "createdAt": "2026-11-29T21:31:37.131Z",
-      "seq": 7026
-    },
-    {
-      "id": "4e871390",
-      "title": "new-clothes-excitement 보강: [^1] 재확인, 학술 파편",
-      "priority": 50,
-      "note": "2026-11-29 회차 386: gutenberg.pglaf.org 233 이 타임아웃이라 미확인. 회차 387: 다시 타임아웃(호스트 전체). 후보 Great Expectations 19장 'I went out in my new array, fearfully ashamed of having to pass the shopman'(1400 은 이미 4개 문서), Anne of Green Gables 'I knew that I must live up to those sleeves'(45 도 4개 문서), 학술 후보 Moody 외 2009 koreascience JAKO200934552418712",
-      "createdAt": "2026-11-29T21:37:27.924Z",
-      "seq": 7027
-    },
-    {
-      "id": "539cd80d",
-      "title": "pocketing-pebbles 보강: [^1] 재확인, 학술 파편",
-      "priority": 50,
-      "note": "2026-11-30 회차 388: gutenberg.pglaf.org 34392 Cape Cod 타임아웃으로 미확인. 학술 후보 Widner 1998 vtechworks ec6672db 'most thieves did not view taking a little chip as stealing'(규화목), Kowalewski 외 2014 PLoS ONE 10.1371/journal.pone.0083615(조개 줍기). 공공 후보 cumberland.gov.uk 2024-04-30 be-sure-leave-pebbles-beach, dlnr.hawaii.gov/dar/?p=5884 2023-03-15 돌려보내는 우편",
-      "createdAt": "2026-11-30T00:14:52.024Z",
-      "seq": 7032
-    },
     {
       "id": "0c7b6087",
       "title": "pocketing-pebbles 관계: returning-taken-stones-and-sand 원인·결과",
@@ -83,6 +19,46 @@
       "note": "2026-11-30 회차 388: gutenberg.pglaf.org 2397 타임아웃으로 미확인. 문학 후보 Les Misérables gutenberg 135 2부 3편 8장 코제트가 인형을 안고 잠(watching-a-loved-one-sleep 가 같은 글 씀). 매체 후보 우먼센스 2026-07-16 v.daum.net/v/7aDG3oiPTq '설날이나 추석이면 머리맡에 새 옷과 새 신발을 두고'. new-clothes-excitement 와 관계 후보",
       "createdAt": "2026-11-30T00:41:37.326Z",
       "seq": 7035
+    },
+    {
+      "id": "49dc775f",
+      "title": "delaying-defining-the-relationship 관계: 원인 fear-of-rejection",
+      "priority": 50,
+      "note": "2026-11-30 회차 389: fear-of-rejection 문서를 씀. Refinery29 2022-10-26 대목은 전문가 이름이 들어 다른 출처가 필요",
+      "createdAt": "2026-11-30T03:16:35.269Z",
+      "seq": 7043
+    },
+    {
+      "id": "6c39754a",
+      "title": "pressing-hospitality 보강: 학술 파편, 세대별 차이",
+      "priority": 50,
+      "note": "2026-11-30 회차 389: The Star 2025-03-20 다음 문장 'This practice remains prevalent among older generations, though younger Chinese people tend to prefer a more straightforward approach.'(같은 출처라 못 씀). 학술 후보 uiowa pressbooks russiancareer hospitality 'expectation to never refuse food and drink during feasts'(발행일 미상)",
+      "createdAt": "2026-11-30T03:30:57.856Z",
+      "seq": 7044
+    },
+    {
+      "id": "b7a0d870",
+      "title": "prying-into-personal-matters 관계: unsolicited-advice·nagging",
+      "priority": 50,
+      "note": "2026-11-29 회차 381: 상위 curiosity 는 Iezzoni 외 2015 로 그음. 후보 Straight Dope 437657 (2008-02-14). 회차 383: 서울신문 2024-09-15 20240915500021 은 인과 근거 없음. 회차 387: laughing-off-holiday-nagging 원인 후보로 찾았으나 한 문장 인과 없음. Above the Law 2016-11-23 thanksgiving-family-talk 'I usually tell these people that I am just getting by'(수입 질문에 둘러대기, 질문은 앞 문장). 회차 389: 남은 시간이 모자라 되돌림",
+      "createdAt": "2026-11-30T03:33:55.500Z",
+      "seq": 7045
+    },
+    {
+      "id": "c6a8573c",
+      "title": "new-clothes-excitement 보강: 학술 파편",
+      "priority": 50,
+      "note": "2026-11-30 회차 389: [^1] 은 재확인해 미확인 표시를 뗌. 학술 후보 Moody 외 2009 koreascience JAKO200934552418712",
+      "createdAt": "2026-11-30T03:36:01.809Z",
+      "seq": 7046
+    },
+    {
+      "id": "d4ab33b4",
+      "title": "pocketing-pebbles 보강: 학술 파편",
+      "priority": 50,
+      "note": "2026-11-30 회차 389: [^1] 재확인해 미확인 표시를 뗌. 학술 후보 Widner 1998 vtechworks ec6672db 'most thieves did not view taking a little chip as stealing'(규화목), Kowalewski 외 2014 PLoS ONE 10.1371/journal.pone.0083615(조개 줍기). 공공 후보 cumberland.gov.uk 2024-04-30, dlnr.hawaii.gov/dar/?p=5884 2023-03-15",
+      "createdAt": "2026-11-30T03:39:04.119Z",
+      "seq": 7047
     },
     {
       "id": "9ddd7f33",
@@ -3651,6 +3627,14 @@
       "note": "2026-11-30 회차 388: dlnr.hawaii.gov/dar/?p=5884 2023-03-15 'DAR receives anonymous mail from visitors to Hawai‘i who return something they regret having taken.' uk.news.yahoo.com tourists-mamma-mia-island-asked-130522492 2018-09-21 스키아토스 공항 반환함. pocketing-pebbles 의 결과 후보",
       "createdAt": "2026-11-30T00:14:52.121Z",
       "seq": 7033
+    },
+    {
+      "id": "d87dce59",
+      "title": "제안받은 도움을 움츠러들며 피하기",
+      "priority": 10,
+      "note": "2026-11-30 회차 389: Straight Dope 768526 (2016-10-14) 'offered to share it with a lady who had been caught out and was sheltering. And instead of accepting or politely declining she shrank back.' sharing-an-umbrella 와 대립 후보",
+      "createdAt": "2026-11-30T03:11:28.127Z",
+      "seq": 7042
     },
     {
       "id": "02b2f242",
