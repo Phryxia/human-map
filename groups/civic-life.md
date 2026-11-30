@@ -14,6 +14,7 @@
 - [길고양이에게 밥 주기](../docs/feeding-stray-cats.md) 동네의 주인 없는 고양이에게 사람이 사료나 물을 꾸준히 챙겨 준다.
 - [길에 쓰레기 버리기](../docs/littering.md) 밖에서 쓰레기가 생긴 사람이 쓰레기통이 아닌 길이나 주변에 두고 간다.
   - [담배꽁초 길에 버리기](../docs/tossing-cigarette-butts.md)
+  - [쓰레기 무단투기](../docs/fly-tipping.md)
 - [노력이 소용없다는 생각](../docs/feeling-ones-effort-makes-no-difference.md) 사람이 자기 한 사람의 행동이나 노력이 결과에 차이를 만들지 못한다고 생각한다.
   - [신고해도 소용없다는 믿음](../docs/believing-reporting-is-futile.md)
 - [다원적 무지](../docs/pluralistic-ignorance.md) 집단 안의 사람이 속으로는 이해하지 못하거나 동의하지 않으면서 다른 사람들은 이해하거나 동의한다고 믿고 겉으로 따른다.
@@ -33,7 +34,6 @@
 - [새끼 야생동물 데려오기](../docs/taking-home-young-wildlife.md) 혼자 있는 새끼 야생동물을 본 사람이 어미에게 버려졌다고 여겨 그 새끼를 데려온다.
 - [세금 공제를 노린 기부](../docs/tax-motivated-giving.md) 사람이 세금 공제를 받으려고 기부하거나 공제에 맞춰 기부의 시점과 금액을 정한다.
 - [쇼핑카트 반납하지 않기](../docs/not-returning-shopping-carts.md) 마트에서 쇼핑카트를 다 쓴 사람이 카트를 반납 장소에 돌려놓지 않고 주차장에 두거나 집까지 끌고 가 둔다.
-- [쓰레기 무단투기](../docs/fly-tipping.md) 집에서 나온 쓰레기나 대형 폐기물을 버리는 사람이 수수료를 내지 않으려고 정해진 배출 방법을 거치지 않고 길가나 인적 드문 곳에 몰래 버린다.
 - [야생동물에게 먹이 주기](../docs/feeding-wildlife.md) 공원이나 관광지를 찾은 사람이 그곳에 사는 야생동물에게 먹이를 준다.
   - [비둘기에게 먹이 주기](../docs/feeding-pigeons.md)
 - [양치하며 물 틀어 두기](../docs/leaving-tap-running-while-brushing.md) 이를 닦거나 설거지를 하는 사람이 그동안 수도꼭지를 잠그지 않고 물을 계속 틀어 둔다.

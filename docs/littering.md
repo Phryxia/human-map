@@ -31,6 +31,7 @@
 ## 하위
 
 - [담배꽁초 길에 버리기](tossing-cigarette-butts.md)
+- [쓰레기 무단투기](fly-tipping.md)
 
 ## 원인
 
