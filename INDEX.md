@@ -144,6 +144,7 @@
 - [길을 잃고도 길 묻지 않기](docs/not-asking-for-directions.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [김 서린 유리에 손가락으로 쓰기](docs/writing-on-fogged-glass.md) ([시간과 하루 습관](groups/daily-time.md))
 - [김장 품앗이](docs/kimjang-together.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
+- [깬 뒤 흐려지는 꿈](docs/dreams-fading-on-waking.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [꼼지락거리기](docs/fidgeting.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [꽃 눌러 말려 책에 끼워 두기](docs/pressing-flowers-in-books.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [꽃잎 뜯으며 사랑 점치기](docs/petal-plucking-love-divination.md) ([걱정과 기분](groups/worry-and-mood.md))
