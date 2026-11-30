@@ -20,7 +20,7 @@
 
 ## 상위
 
-없음.
+- [좋은 것 아껴 두기](saving-good-things-for-later.md)
 
 ## 하위
 
