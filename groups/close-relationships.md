@@ -9,6 +9,8 @@
 - [가족을 요양시설에 들인 죄책감](../docs/nursing-home-placement-guilt.md) 나이 든 가족을 요양시설에 들인 사람이 그 결정을 두고 죄책감을 느낀다.
 - [같은 이야기 되풀이](../docs/retelling-same-story.md) 자기 지난 일을 이야기하는 사람이 이미 그 이야기를 들은 상대에게 같은 이야기를 다시 들려준다.
 - [거듭 안심을 구하는 사람 곁에서 지치기](../docs/wearing-out-from-giving-reassurance.md) 가까운 사람이 거듭 안심을 구하면 안심시켜 주던 사람이 지치고 그 사람에게서 멀어진다.
+- [거절당할 두려움](../docs/fear-of-rejection.md) 사람이 다른 사람에게 다가가거나 마음을 드러낼 때 거절당할까 봐 두려워한다.
+  - [성관계 청을 거절당할 두려움](../docs/fear-of-sexual-rejection.md)
 - [결혼 재촉](../docs/pressuring-children-to-marry.md) 부모가 결혼하지 않은 성인 자녀에게 결혼하라고 거듭 재촉한다.
 - [결혼 전 불안](../docs/pre-wedding-doubts.md) 결혼을 앞둔 사람이 이 결혼을 해도 될지 의심하거나 두려워한다.
 - [결혼하지 않기로 하기](../docs/choosing-not-to-marry.md) 결혼하지 않은 성인이 결혼하지 않기로 스스로 정하거나 결혼할 생각이 없다고 여긴다.
@@ -84,7 +86,6 @@
 - [성관계 뒤의 슬픔](../docs/postcoital-dysphoria.md) 합의한 성관계를 마친 사람이 뚜렷한 이유 없이 슬픔, 눈물, 불안, 짜증을 느낀다.
 - [성관계 수행 불안](../docs/sexual-performance-anxiety.md) 성관계를 앞두거나 하는 중인 사람이 자기가 잘하지 못하거나 기대에 못 미칠까 걱정한다.
   - [첫 성경험 앞의 불안](../docs/first-time-sex-anxiety.md)
-- [성관계 청을 거절당할 두려움](../docs/fear-of-sexual-rejection.md) 연인이나 배우자가 있는 사람이 먼저 성관계를 청했다가 거절당할까 봐 두려워 청하기를 망설이거나 그만둔다.
 - [소개팅 주선](../docs/matchmaking.md) 사람이 자기가 아는 두 사람을 연인으로 이어 주려고 서로 소개한다.
 - [소문 옮기기](../docs/passing-on-rumors.md) 사람이 확인되지 않은 소문을 듣고 다른 사람에게 옮긴다.
   - [확신 없는 정보를 온라인에 공유하기](../docs/sharing-unverified-information-online.md)
