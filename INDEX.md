@@ -86,6 +86,7 @@
 - [고인과 이어 가는 유대](docs/continuing-bonds.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [고인에게 습관처럼 전화하려다 멈추기](docs/reaching-to-call-the-dead.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [고인의 물건 간직하기](docs/keeping-belongings-of-the-dead.md) ([돈과 소비](groups/money.md), [혼자 있음과 상실](groups/solitude-and-loss.md), [기억과 떠오르는 생각](groups/memory-and-thoughts.md))
+- [고인의 옷 입기](docs/wearing-the-deceaseds-clothes.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [고인의 전화번호 지우지 못하기](docs/keeping-deceaseds-phone-number.md) ([돈과 소비](groups/money.md), [혼자 있음과 상실](groups/solitude-and-loss.md), [기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [고인의 존재를 느끼기](docs/sensing-presence-of-the-dead.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [고자질](docs/tattling.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))

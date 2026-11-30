@@ -29,6 +29,7 @@
 - [고인의 물건 간직하기](keeping-belongings-of-the-dead.md)
 - [꿈에 나타나는 고인](dreams-of-the-deceased.md)
 - [고인의 존재를 느끼기](sensing-presence-of-the-dead.md)
+- [고인의 옷 입기](wearing-the-deceaseds-clothes.md)
 
 ## 원인
 

@@ -11,6 +11,7 @@
 - [고인과 이어 가는 유대](../docs/continuing-bonds.md) 가까운 사람을 잃은 사람이 고인에게 편지를 쓰거나 말을 걸거나 찾아가며 고인과 맺은 관계를 이어 간다.
   - [고인의 물건 간직하기](../docs/keeping-belongings-of-the-dead.md)
     - [고인의 전화번호 지우지 못하기](../docs/keeping-deceaseds-phone-number.md)
+  - [고인의 옷 입기](../docs/wearing-the-deceaseds-clothes.md)
   - [고인의 존재를 느끼기](../docs/sensing-presence-of-the-dead.md)
   - [꿈에 나타나는 고인](../docs/dreams-of-the-deceased.md)
   - [성묘](../docs/visiting-graves.md)
