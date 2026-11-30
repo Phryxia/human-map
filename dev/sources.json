@@ -35459,9 +35459,9 @@
   },
   "https://standardebooks.org/ebooks/charles-dickens/bleak-house/text/single-page": {
     "first": "2026-11-24",
-    "last": "2026-11-24",
+    "last": "2026-11-30",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-24"
+    "lastVerified": "2026-11-30"
   },
   "https://brunch.co.kr/@realhoo/135": {
     "first": "2026-11-24",
@@ -38866,6 +38866,36 @@
     "lastVerified": "2026-11-30"
   },
   "https://www.nature.com/articles/s44271-025-00191-z": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-30"
+  },
+  "https://ko.wikisource.org/wiki/%EB%A7%88%EC%9D%8C%EC%9D%98_%EC%9D%98%EC%9E%A5": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-30"
+  },
+  "https://news.ycombinator.com/item?id=523229": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-30"
+  },
+  "https://resou.osaka-u.ac.jp/en/research/2016/20160601_1": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-30"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6851132/": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-30"
+  },
+  "https://www.thedailystar.net/shout/news/birthday-blues-are-real-problem-3231421": {
     "first": "2026-11-30",
     "last": "2026-11-30",
     "result": "VERIFIED",

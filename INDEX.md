@@ -543,6 +543,7 @@
 - [생각 때문에 잠 못 이루기](docs/lying-awake-thinking.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [생각하려고 걷기](docs/walking-to-think.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [생색내기](docs/making-a-show-of-favors.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
+- [생일 우울](docs/birthday-blues.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [생일을 잊혀 서운해도 내색하지 않기](docs/hiding-hurt-over-forgotten-birthday.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [샤워 오래 하기](docs/taking-long-showers.md) ([시간과 하루 습관](groups/daily-time.md))
 - [서로 계산하겠다고 다투기](docs/fighting-over-the-bill.md) ([돈과 소비](groups/money.md))
