@@ -5690,27 +5690,27 @@
   },
   "https://www.gutenberg.org/cache/epub/5231/pg5231.txt": {
     "first": "2026-10-20",
-    "last": "2026-11-12",
-    "result": "VERIFIED",
+    "last": "2026-11-30",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-12"
   },
   "https://moneyadvicetrust.org/latest-news/4-7-million-starting-new-year-feeling-unable-to-cope-due-to-money-worries/": {
     "first": "2026-10-20",
-    "last": "2026-11-12",
+    "last": "2026-11-30",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-12"
+    "lastVerified": "2026-11-30"
   },
   "https://gall.dcinside.com/board/view/?id=drama_new3&no=17421744": {
     "first": "2026-10-20",
-    "last": "2026-11-12",
+    "last": "2026-11-30",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-12"
+    "lastVerified": "2026-11-30"
   },
   "https://www.onefamily.com/our-story/media-centre/2025/5-million-young-adults-avoid-checking-bills-due-to-money-anxiety/": {
     "first": "2026-10-20",
-    "last": "2026-11-17",
+    "last": "2026-11-30",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-17"
+    "lastVerified": "2026-11-30"
   },
   "https://www.gutenberg.org/cache/epub/768/pg768.txt": {
     "first": "2026-10-20",
@@ -6338,9 +6338,9 @@
   },
   "https://theintermediary.co.uk/2025/12/five-million-young-adults-avoid-checking-bills-due-to-money-anxiety-study-finds/": {
     "first": "2026-10-21",
-    "last": "2026-11-26",
+    "last": "2026-11-30",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-26"
+    "lastVerified": "2026-11-30"
   },
   "https://www.info.gov.hk/gia/general/201407/10/P201407100694.htm": {
     "first": "2026-10-21",
@@ -20385,15 +20385,15 @@
   },
   "https://mentalhealth-uk.org/blog/cost-of-living-money-worries-leading-to-suicidal-thoughts-and-relapse/": {
     "first": "2026-11-06",
-    "last": "2026-11-12",
+    "last": "2026-11-30",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-12"
+    "lastVerified": "2026-11-30"
   },
   "https://nation.cymru/feature/why-people-ignore-debt-letters-and-what-it-says-about-inequality-today/": {
     "first": "2026-11-06",
-    "last": "2026-11-12",
+    "last": "2026-11-30",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-12"
+    "lastVerified": "2026-11-30"
   },
   "https://inesad.edu.bo/developmentroast/?p=3058": {
     "first": "2026-11-06",
@@ -25247,15 +25247,15 @@
   },
   "https://boards.straightdope.com/t/white-envelope-inspires-terror-in-local-woman/228093": {
     "first": "2026-11-12",
-    "last": "2026-11-12",
+    "last": "2026-11-30",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-12"
+    "lastVerified": "2026-11-30"
   },
   "https://link.springer.com/article/10.1007/s00426-024-02019-7": {
     "first": "2026-11-12",
-    "last": "2026-11-12",
+    "last": "2026-11-30",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-12"
+    "lastVerified": "2026-11-30"
   },
   "https://www.psypost.org/new-psychology-research-connects-narcissism-to-grudge-holding/": {
     "first": "2026-11-12",
@@ -37423,8 +37423,8 @@
   },
   "https://gutenberg.pglaf.org/1/9/5/0/19500/19500-0.txt": {
     "first": "2026-11-27",
-    "last": "2026-11-28",
-    "result": "VERIFIED",
+    "last": "2026-11-30",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-28"
   },
   "https://singletrackworld.com/forum/off-topic/help-with-british-driving-licence-expired-in-november-will-i-get-a-fine/": {
@@ -39035,6 +39035,12 @@
     "lastVerified": "2026-11-30"
   },
   "https://community.sueryder.org/t/husbands-clothes-its-time/60623/59": {
+    "first": "2026-11-30",
+    "last": "2026-11-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-11-30"
+  },
+  "https://ko.wikisource.org/wiki/%EC%96%B4%EB%A6%B0_%EB%B2%97%EC%97%90%EA%B2%8C": {
     "first": "2026-11-30",
     "last": "2026-11-30",
     "result": "VERIFIED",
