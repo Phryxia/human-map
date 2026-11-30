@@ -1,0 +1,40 @@
+# 단속 알리려고 전조등 깜빡이기
+
+별칭: 없음
+
+과속 단속 카메라나 경찰을 지나친 운전자가 마주 오는 차에 전조등을 깜빡여 단속이 있다고 알린다.
+
+묶음: [길과 운전](../groups/roads-and-driving.md)
+
+# 서술
+
+2014년 Straight Dope Message Board 댓글[^1]의 글쓴이는 예전에는 늘 전조등을 깜빡여 알렸으나 나이가 들면서 과속하는 사람은 걸려도 된다고 여겨 그만두었다고 적었다.
+
+2016년 South Burnett Online 기사[^2]에 따르면 퀸즐랜드 주민 절반 넘게 마주 오는 운전자에게 과속 단속을 알리려고 전조등을 깜빡였다.
+
+# 관계
+
+## 상위
+
+없음.
+
+## 하위
+
+없음.
+
+## 원인
+
+없음.
+
+## 결과
+
+없음.
+
+## 대립
+
+없음.
+
+#공공 #관계
+
+[^1]: [SNS] "I used to flash all the time.  Now as I am getting older (more curmudgeonly), fuck it.  You’re speeding then you deserve to get caught." (예전엔 늘 깜빡여 줬어요. 이제 나이가 들고 더 괴팍해지니 알 게 뭐예요. 과속하면 걸려도 싸죠.) — Straight Dope Message Board 댓글, 2014-11-19, https://boards.straightdope.com/t/flashing-your-high-beams/705034, 2026-11-30 접속
+[^2]: [매체] "Flashing your lights at oncoming motorists to warn them about speed traps is not only dangerous, it’s also illegal … yet more than half of Queenslanders do it" (마주 오는 운전자에게 과속 단속을 알리려고 전조등을 깜빡이는 일은 위험할 뿐 아니라 불법이기도 하다. 그런데도 퀸즐랜드 주민 절반 넘게 그렇게 한다) — "Speed trap warnings 'illegal, dangerous'", South Burnett Online, 2016-01-28, https://southburnett.com.au/news2/2016/01/28/speed-trap-warnings-illegal-dangerous, 2026-11-30 접속
