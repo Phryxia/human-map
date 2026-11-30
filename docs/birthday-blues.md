@@ -18,6 +18,8 @@
 
 2023년 1월 The Daily Star 기사[^6]의 필자는 생일에 또 한 해가 지났는데 내세울 것이 없다는 생각만 들었다.
 
+2026년 6월 브런치 글[^7]의 필자는 자기가 왜 생일마다 실망하기를 되풀이하며 우울해하는지 의문을 품었다.
+
 # 관계
 
 ## 상위
@@ -48,3 +50,4 @@
 [^4]: [공공] "if people cannot celebrate personally significant days such as birthdays in a way that they had anticipated, mental stresses, such as a feelings of loneliness, increase" (사람들이 생일처럼 개인적으로 뜻깊은 날을 기대한 방식으로 축하하지 못하면 외로움 같은 정신적 스트레스가 커진다) — Osaka University, "A higher risk of death on and around birthdays demonstrated", 2016-06-01, https://resou.osaka-u.ac.jp/en/research/2016/20160601_1, 2026-11-30 접속
 [^5]: [학술] "we found that there were far more male suicides on the milestone birthdays of ages 20, 30, 40, and 60." (우리는 20, 30, 40, 60세라는 이정표가 되는 생일에 남성 자살이 훨씬 많다는 것을 발견했다.) — Tetsuya Matsubayashi, Myoung-jae Lee, Michiko Ueda, "Higher Risk of Suicide on Milestone Birthdays: Evidence from Japan", Scientific Reports, 2019-11-12, https://pmc.ncbi.nlm.nih.gov/articles/PMC6851132/, 2026-11-30 접속
 [^6]: [매체] "All I could think of was that another year had passed, and that there wasn't enough to show for it." (내가 떠올릴 수 있는 것은 또 한 해가 지났고 그 사이 내세울 만한 것이 별로 없다는 것뿐이었다.) — Taaseen Mohammed Islam, "Birthday blues are a real problem", The Daily Star, 2023-01-28, https://www.thedailystar.net/shout/news/birthday-blues-are-real-problem-3231421, 2026-11-30 접속
+[^7]: [매체] "나는 왜 매번 생일에 실망하기를 반복하며 우울해하는지에 대한 의문." — 유월, "생일을 기다리는 것", 브런치, 2026-06-23, https://brunch.co.kr/@jscoco03/232, 2026-11-30 접속
