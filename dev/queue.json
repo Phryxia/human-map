@@ -1,96 +1,72 @@
 {
   "version": 1,
-  "savedAt": "2026-11-30T18:37:32.457Z",
-  "nextSeq": 7105,
-  "stops": 395,
+  "savedAt": "2026-11-30T21:33:35.842Z",
+  "nextSeq": 7129,
+  "stops": 396,
   "items": [
     {
-      "id": "4debef45",
-      "title": "sleeping-with-new-things-by-the-pillow 보강: [^1] 재확인, 문학 파편, 관계",
-      "priority": 50,
-      "note": "2026-11-30 회차 391: 우먼센스 2026-07-16 을 [^5] 로 더함. gutenberg.pglaf.org 타임아웃, www.gutenberg.org 503 으로 [^1] 재확인 못 함. 문학 후보 Les Misérables gutenberg 135 코제트가 인형을 안고 잠. new-clothes-excitement 와 관계 후보, 인과 문장 필요",
-      "createdAt": "2026-11-30T12:29:42.289Z",
-      "seq": 7086
-    },
-    {
-      "id": "5c175d38",
-      "title": "dreams-fading-on-waking 보강: 관계, 문학 파편",
-      "priority": 50,
-      "note": "2026-11-30 회차 392: 이광수 사랑의 동명왕 제3장 '꿈 꾼 것만 생각이 나고 무슨 꿈인지 생각이 아니나는 그런 꿈과 같아서' 는 만남의 기억을 꿈에 빗댄 말이라 직접 대목 아님. Proust standardebooks chapter-1-1 'the memory of her would dissolve and vanish' 후보. 관계 상대 후보 필요",
-      "createdAt": "2026-11-30T12:29:53.903Z",
-      "seq": 7087
-    },
-    {
-      "id": "8e6e4264",
-      "title": "latchkey-children 보강: 학술·문학 파편, 혼자 있는 동안 하는 일",
-      "priority": 50,
-      "note": "2026-11-30 회차 394: 파편 3개(매체 1990, 공공 2013, 2021). Education Week 1984-05-30 schools-urged-to-seek-solutions-to-troubles-of-latchkey-children 에 아이들의 두려움 대목 있으나 연구자 실명 포함. 관계 후보 loneliness, homesickness",
-      "createdAt": "2026-11-30T18:22:15.159Z",
-      "seq": 7100
-    },
-    {
-      "id": "34de3790",
-      "title": "hazard-light-thank-you 보강: 공공·학술 파편, 경적에서 비상등으로",
-      "priority": 50,
-      "note": "2026-11-30 회차 394: Kotaku 2018 을 [^3] 으로 더함. Korea Herald 2026-09-03 article/10861479 의 'Hazard lights have largely taken over that role' 은 이미 [^5] 출처라 쓸 수 없음. 공공·학술 파편 없음. carsales flashing-hazards-43055 후보",
-      "createdAt": "2026-11-30T18:34:51.808Z",
-      "seq": 7102
-    },
-    {
-      "id": "b4ac7d5f",
-      "title": "thanking-drivers-at-crosswalks 보강: 파편 2개뿐, 관계",
-      "priority": 50,
-      "note": "2026-11-30 회차 394: 학술 2017 jstage, 매체 2024 brunch. 후보 insight.co.kr/news/108401 배꼽인사 초등생(발행일 이관값이라 미상), wtsc.wa.gov/download/9952 보행자 'thank you' 손짓. 관계 후보 hazard-light-thank-you, not-yielding-to-pedestrians",
-      "createdAt": "2026-11-30T18:37:03.919Z",
-      "seq": 7104
-    },
-    {
-      "id": "b9fea4aa",
-      "title": "prying-into-personal-matters 관계: unsolicited-advice·nagging",
+      "id": "02e2bae0",
+      "title": "latchkey-children 관계: loneliness 결과",
       "priority": 40,
-      "note": "2026-11-29 회차 381: 상위 curiosity 는 Iezzoni 외 2015 로 그음. 후보 Straight Dope 437657 (2008-02-14). 회차 383: 서울신문 2024-09-15 20240915500021 은 인과 근거 없음. 회차 387: laughing-off-holiday-nagging 원인 후보 인과 없음. Above the Law 2016-11-23 thanksgiving-family-talk. 회차 391: 영어 명절 질문 기사 검색(수입 질문 뒤 훈수)에서도 한 문장 인과 없음. 다섯 회차째 못 찾아 priority 를 40 으로 내림",
-      "createdAt": "2026-11-30T09:17:35.683Z",
-      "seq": 7074
+      "note": "2026-11-30 회차 395: Straight Dope 551197?page=2 의 'the younger one is lonely as he spends a good couple of hours alone right after school' 은 인과 문장이나 같은 URL 이 [^3]. 기형도 엄마 걱정 kbmaeil.com/article/202109280317039 문학 후보, 칼럼 발행일 확인 필요. ERIC ED438901 Belle 1999 외로움·두려움·지루함",
+      "createdAt": "2026-11-30T21:16:12.065Z",
+      "seq": 7118
     },
     {
-      "id": "59ecdfca",
-      "title": "birthday-blues 관계: hiding-hurt-over-forgotten-birthday",
+      "id": "7d72ecb3",
+      "title": "hazard-light-thank-you 보강: 공공 파편, 관계",
       "priority": 40,
-      "note": "2026-11-30 회차 390: 인과 문장 필요. 한국어 파편 brunch jscoco03/232 는 이미 [^8]. 회차 391: linkareer jayuu/6607031 은 아무도 생일을 몰라 비참했다는 글이나 서운함을 숨기는 대목이 없고 죽고 싶다는 말이 섞여 쓰지 않음. 매체 후보 Dazed 2026-06-16 article/70462",
-      "createdAt": "2026-11-30T09:19:17.689Z",
-      "seq": 7075
+      "note": "2026-11-30 회차 395: 일본 국회 회의록 1997-12-04 kokkai.ndl.go.jp/api/speech?issueID=114114720X00319971204&speechNumber=103&recordPacking=json 에 양보받을 때 고맙다는 뜻으로 ハザードランプ 를 점멸하고 本当に浸透 했다는 발언. 발언자 실명이 JSON 에 있음. 관계 후보 thanking-drivers-at-crosswalks",
+      "createdAt": "2026-11-30T21:21:36.750Z",
+      "seq": 7119
     },
     {
-      "id": "cccd9bf2",
-      "title": "year-end-emptiness 관계: birthday-blues",
+      "id": "b4dff91e",
+      "title": "thanking-drivers-at-crosswalks 관계: 인사받은 운전자의 기분",
       "priority": 40,
-      "note": "2026-11-30 회차 393: Frontiers 2023 Schneider 외를 [^6] 으로 더함. 생일 우울과 연말 우울을 함께 다룬 학술 HTML 없음. Liverpool 저장소 livrepository.liverpool.ac.uk/3168858 Gallagher 외 2022 'People with depression often struggle with Christmas' 초록, EMBO Reports 2024 Kamerlin europepmc PMC11624255 fullTextXML 'Holiday depression is of course likely to be exacerbated if one already has underlying mental health issues, and suddenly is left alone' 는 원인 후보(외로움)",
-      "createdAt": "2026-11-30T15:20:47.568Z",
-      "seq": 7090
+      "note": "2026-11-30 회차 395: 和歌山県 サイン＋サンクス運動 pref.wakayama.lg.jp/prefg/031300/d00210751.html(공공, 발행일 미상) 의 感謝の意を伝えられることで止まって良かった 대목, 神戸新聞 2022-03-30 0015177150 운전자 기분 대목, NZ Herald 2010-07-24 손을 안 들면 무례해 보여 든다는 대목. 관계 후보 hazard-light-thank-you",
+      "createdAt": "2026-11-30T21:26:15.574Z",
+      "seq": 7120
     },
     {
-      "id": "224542d8",
+      "id": "1d148aad",
+      "title": "sleeping-with-new-things-by-the-pillow 관계: new-clothes-excitement",
+      "priority": 40,
+      "note": "2026-11-30 회차 395: 문학 파편 Les Misérables 2-3-8 추가. new-clothes-excitement 와 원인 관계 후보, 새 물건이 설레서 머리맡에 둔다는 인과 문장 필요",
+      "createdAt": "2026-11-30T21:27:07.422Z",
+      "seq": 7121
+    },
+    {
+      "id": "cb095796",
+      "title": "flashing-headlights-to-warn-of-speed-traps 보강: 공공 파편, 관계",
+      "priority": 40,
+      "note": "2026-11-30 회차 395: MTSU First Amendment Encyclopedia 2009 학술 파편 추가. 1976 Ohio 판결 hallapproved.com/oh/cases/appeals/1976/4004757 은 사건명에 피고 성이 있어 보류. NYT 1999-08-01 drivers-allowed-to-flash-speed-trap-alerts 는 403. 관계 후보 hazard-light-thank-you",
+      "createdAt": "2026-11-30T21:30:03.435Z",
+      "seq": 7123
+    },
+    {
+      "id": "f39971d1",
+      "title": "hiding-hurt-over-forgotten-birthday 보강: 학술 파편",
+      "priority": 40,
+      "note": "2026-11-30 회차 395: 서울신문 2010, Straight Dope 631774 추가. 학술 없음. PubMed 27348498(2016 연인 사이 감정 표현 억제) 쿠키 확인 페이지라 못 읽음, PMC 나 출판사 초록 필요. instiz.net/name/65282692 애인이 생일 잊었는데 2주째 말 안 함",
+      "createdAt": "2026-11-30T21:32:34.502Z",
+      "seq": 7125
+    },
+    {
+      "id": "0ca25561",
       "title": "hearing-ones-name-called 관계: sensing-presence-of-the-dead",
       "priority": 40,
-      "note": "2026-11-30 회차 393: Waters 외 2018 을 europepmc REST fullTextXML 로 [^7] 에 더함. 관계 후보 sensing-presence-of-the-dead, 인과 파편 필요",
-      "createdAt": "2026-11-30T15:24:16.611Z",
-      "seq": 7091
+      "note": "2026-11-30 회차 393: Waters 외 2018 을 [^7] 에 더함. 관계 후보 sensing-presence-of-the-dead, 인과 파편 필요. 회차 395: 시간 부족으로 손대지 않고 되돌림",
+      "createdAt": "2026-11-30T21:32:59.698Z",
+      "seq": 7127
     },
     {
-      "id": "0821168b",
-      "title": "fly-tipping 관계: littering, 쓰레기봉투 값 인상",
+      "id": "d598cd4c",
+      "title": "fly-tipping 원인 간선: 쓰레기봉투 값 인상, 학술 파편",
       "priority": 40,
-      "note": "2026-11-30 회차 394: 서울신문 2016-07-10 20160711009005 는 봉투값 인상 뒤 무단투기 증가(인과 후보). littering 과 상위 관계 검토. 학술 파편 필요",
-      "createdAt": "2026-11-30T18:25:24.319Z",
-      "seq": 7101
-    },
-    {
-      "id": "7ab8e76b",
-      "title": "flashing-headlights-to-warn-of-speed-traps 보강: 공공·학술 파편, 관계",
-      "priority": 40,
-      "note": "2026-11-30 회차 394: 파편 4개(매체 2013·2015·2016, SNS 2014). fleetnews 2011-02-18 IAM 설문과 whichcar money.com.au 25% 는 403. 관계 후보 slowing-only-at-speed-cameras",
-      "createdAt": "2026-11-30T18:35:42.217Z",
-      "seq": 7103
+      "note": "2026-11-30 회차 394: 서울신문 2016-07-10 20160711009005 는 봉투값 인상 뒤 무단투기 증가(인과 후보). 회차 395: 상위 littering 그음. 학술 파편 필요",
+      "createdAt": "2026-11-30T21:33:20.210Z",
+      "seq": 7128
     },
     {
       "id": "9ddd7f33",
@@ -1059,6 +1035,30 @@
       "note": "회차 321: 2021 연구 [^2] 가 겉모습 걱정을 까닭으로 듦. 회차 385: 셀프뷰가 싫어 카메라를 끈다는 인과 문장 못 찾음. cornellsun 2021-05-03 은 같은 연구, techcommunity 'Not wanting to see myself on Teams' 는 카메라 끄기 말 없음. 남은 후보 Ratan 외 2022 초록 HTML 판",
       "createdAt": "2026-11-29T15:25:06.044Z",
       "seq": 7011
+    },
+    {
+      "id": "36cfdf35",
+      "title": "prying-into-personal-matters 관계: unsolicited-advice·nagging",
+      "priority": 30,
+      "note": "2026-11-29 회차 381: 상위 curiosity 는 Iezzoni 외 2015. 회차 383~391: 서울신문 20240915500021, Above the Law 2016-11-23, 영어 명절 질문 기사 모두 한 문장 인과 없음. 회차 395: 시간 부족으로 손대지 않고 되돌림, priority 30. laughing-off-holiday-nagging 원인 후보는 '질문 때문에 웃어넘긴다' 문장 필요",
+      "createdAt": "2026-11-30T21:27:56.357Z",
+      "seq": 7122
+    },
+    {
+      "id": "a654e721",
+      "title": "birthday-blues 관계: hiding-hurt-over-forgotten-birthday",
+      "priority": 30,
+      "note": "2026-11-30 회차 390~391: 인과 문장 못 찾음. 회차 395: 두 문서 사이 간선 종류가 맞지 않음. hiding-hurt 의 [^3] 은 잊힌 생일이 무가치함을 느끼게 한다는 말이라 '생일을 잊힘' 이라는 별도 현상이 생기면 그것이 birthday-blues 의 원인 후보. priority 30",
+      "createdAt": "2026-11-30T21:30:18.273Z",
+      "seq": 7124
+    },
+    {
+      "id": "d33297fe",
+      "title": "year-end-emptiness 관계: birthday-blues",
+      "priority": 30,
+      "note": "2026-11-30 회차 393: 생일 우울과 연말 우울을 함께 다룬 학술 HTML 없음. 회차 395: EMBO Reports 2024-11-11 PMC11624255 의 'suddenly is left alone while everyone else is celebrating' 은 혼자 남음이 홀리데이 우울을 키운다는 말이라 loneliness 원인 간선으로는 약함(외로움이 아니라 혼자 있음). 두 문서 사이 간선 종류 정하기 어려워 priority 30",
+      "createdAt": "2026-11-30T21:32:54.390Z",
+      "seq": 7126
     },
     {
       "id": "9634edf0",
