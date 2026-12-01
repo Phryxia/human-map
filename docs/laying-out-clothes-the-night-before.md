@@ -18,6 +18,8 @@
 
 직업 현장의 수면 관성을 다룬 2023년 논문[^5]은 자기 전에 옷을 꺼내 두는 일을 비공식 준비 활동의 예로 들었다. 이 준비는 출동 호출에 빨리 응하고 무언가 빠뜨릴 가능성을 줄이려는 것이었다.
 
+2026년 GQ Korea 기사[^6]는 아침에 옷장 앞에서 시간을 쓰는 까닭이 무엇을 입을지 그때 처음 고민하기 때문이라고 보고 자기 전에 옷을 꺼내 두면 고를 순간이 줄어든다고 적었다.
+
 # 관계
 
 ## 상위
@@ -47,3 +49,4 @@
 [^3]: [공공] "Lay out clothing for everyone the night before—including shoes and socks. This puts an end to those last-minute searches for the missing shoe." (신발과 양말까지 모두의 옷을 전날 밤 꺼내 두라. 그러면 마지막 순간에 없어진 신발을 찾는 일이 끝난다.) — Ohio State University Extension, "BB-F-1", Ohioline, 2010-12-09, https://ohioline.osu.edu/factsheet/BB-F-1, 2026-12-01 접속
 [^4]: [SNS] "I’ve decided that I need to start laying out clothes the night before, because not only am I fuzzy-brained when I wake up" (전날 밤 옷을 꺼내 두기 시작해야겠다고 마음먹었다. 일어날 때 머리가 흐릿할 뿐 아니라) — Straight Dope Message Board 댓글, 2013-11-04, https://boards.straightdope.com/t/ladies-does-anyone-else-plan-and-lay-out-their-work-clothes-for-a-week-ahead/672964, 2026-12-01 접속
 [^5]: [학술] "informal preparatory activities, such as laying out clothes before going to bed to facilitate a quick response to callouts and to reduce the chance of forgetting something" (출동 호출에 빨리 응하고 무언가 빠뜨릴 가능성을 줄이려고 자기 전에 옷을 꺼내 두는 것 같은 비공식 준비 활동) — Katya Kovac, Grace E Vincent, Jessica L Paterson, Cassie J Hilditch, Sally A Ferguson, "A preliminary framework for managing sleep inertia in occupational settings", Sleep Advances, 2023-11-18, https://pmc.ncbi.nlm.nih.gov/articles/PMC10693319/, 2026-12-01 접속
+[^6]: [매체] "아침마다 옷장 앞에서 시간을 쓰는 가장 큰 이유는 “뭘 입지?”를 그때 처음 고민하기 때문이다. 자기 전에 다음 날 입을 옷을 미리 꺼내두면 선택해야 하는 순간 자체가 줄어든다." — 주현욱, "준비 시간 확 단축하고 근사하게 외출 가능! 매일 입을 옷 고민 줄이는 법 7", 지큐 코리아, 2026-05-17, https://www.gqkorea.co.kr/?p=377891, 2026-12-01 접속
