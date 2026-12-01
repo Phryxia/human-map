@@ -33853,21 +33853,21 @@
   },
   "https://arxiv.org/abs/2309.17145": {
     "first": "2026-11-22",
-    "last": "2026-11-22",
+    "last": "2026-12-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-22"
+    "lastVerified": "2026-12-01"
   },
   "https://www.seoul.go.kr/news/news_report.do?nttNo=433606": {
     "first": "2026-11-22",
-    "last": "2026-11-22",
+    "last": "2026-12-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-22"
+    "lastVerified": "2026-12-01"
   },
   "https://news.ycombinator.com/item?id=39828151": {
     "first": "2026-11-22",
-    "last": "2026-11-22",
+    "last": "2026-12-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-22"
+    "lastVerified": "2026-12-01"
   },
   "https://jhr.uwpress.org/content/45/3/718.abstract": {
     "first": "2026-11-22",
@@ -33943,9 +33943,9 @@
   },
   "https://v.daum.net/v/20230528185207733": {
     "first": "2026-11-22",
-    "last": "2026-11-22",
+    "last": "2026-12-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-22"
+    "lastVerified": "2026-12-01"
   },
   "https://en.wikisource.org/wiki/Daddy-Long-Legs_(Webster)/Letter_2": {
     "first": "2026-11-22",
@@ -40138,6 +40138,12 @@
     "lastVerified": "2026-12-01"
   },
   "https://brunch.co.kr/@healtip/2899": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
+  },
+  "https://www.consumerreports.org/cro/news/2008/02/gym-complaints-soar/index.htm": {
     "first": "2026-12-01",
     "last": "2026-12-01",
     "result": "VERIFIED",
