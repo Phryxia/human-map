@@ -231,6 +231,7 @@
 - [냉장고 속 남은 음식 잊고 버리기](docs/forgotten-fridge-leftovers.md) ([돈과 소비](groups/money.md))
 - [넘어진 일 알리지 않기](docs/not-telling-about-falls.md) ([건강과 위험](groups/health-and-safety.md))
 - [넘어질까 봐 활동 줄이기](docs/fear-of-falling-activity-restriction.md) ([건강과 위험](groups/health-and-safety.md))
+- [네잎클로버 찾기](docs/four-leaf-clover-hunting.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [노년의 계속 일하기 희망](docs/wanting-to-keep-working-in-old-age.md) ([일터와 일자리](groups/work.md))
 - [노래가 불러낸 옛 기억](docs/music-evoked-memory.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [노력이 소용없다는 생각](docs/feeling-ones-effort-makes-no-difference.md) ([시민 참여와 공공의 일](groups/civic-life.md))
