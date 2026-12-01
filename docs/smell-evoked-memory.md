@@ -30,7 +30,7 @@
 
 ## 하위
 
-없음.
+- [냄새가 불러낸 외상 기억](trauma-smell-flashback.md)
 
 ## 원인
 

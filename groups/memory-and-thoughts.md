@@ -14,6 +14,7 @@
 - [낙엽 타는 냄새 좋아하기](../docs/liking-the-smell-of-burning-leaves.md) 사람이 긁어모은 낙엽을 태울 때 나는 냄새를 좋아하고 그 냄새를 맡으며 머문다.
 - [낯선 곳에서 깨어 어디인지 모르기](../docs/waking-disoriented-in-unfamiliar-place.md) 낯선 방에서 자고 깬 사람이 잠깐 자기가 어디에 있는지 몰라 당황하다가 곧 지난 일을 떠올린다.
 - [냄새가 불러낸 옛 기억](../docs/smell-evoked-memory.md) 냄새나 맛을 느낀 사람에게 오래전 일의 기억이 갑자기 떠오른다.
+  - [냄새가 불러낸 외상 기억](../docs/trauma-smell-flashback.md)
 - [노래가 불러낸 옛 기억](../docs/music-evoked-memory.md) 오래전에 듣던 노래를 다시 들은 사람에게 그 노래를 듣던 무렵의 장면과 사정이 떠오른다.
 - [노스탤지어](../docs/nostalgia.md) 사람이 지나간 시절을 떠올리며 그때를 그리워하고 달콤함과 씁쓸함이 섞인 기분을 느낀다.
   - [가난했던 시절 그리워하기](../docs/missing-leaner-times.md)
