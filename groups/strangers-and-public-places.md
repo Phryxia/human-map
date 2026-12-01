@@ -16,6 +16,7 @@
 - [낯선 사람과 눈이 마주치면 시선 돌리기](../docs/averting-gaze-from-strangers.md) 길이나 대중교통에서 낯선 사람과 눈이 마주친 사람이 곧 눈을 내리거나 다른 데로 돌린다.
 - [낯선 사람마다 저만의 삶이 있다고 느끼기](../docs/sensing-strangers-inner-lives.md) 붐비는 곳에서 낯선 사람들을 보는 사람이 그들 하나하나가 자기만큼 복잡한 삶과 비밀을 지니고 있다고 느낀다.
 - [낯선 사람에게 속내 털어놓기](../docs/confiding-in-strangers.md) 다시 만나지 않을 낯선 사람과 함께 있게 된 사람이 가까운 사람에게도 하지 않던 속내를 그 사람에게 털어놓는다.
+- [낯선 사람을 아는 사람으로 잘못 알아보기](../docs/mistaking-strangers-for-acquaintances.md) 거리나 모임에서 낯선 사람을 아는 사람으로 잘못 알아본 사람이 인사하거나 손을 흔들거나 뒤쫓았다가 다른 사람임을 알고 무안해한다.
 - [낯선 사람의 대화 엿듣기](../docs/eavesdropping-on-strangers.md) 공공장소에서 사람이 가까이 있는 낯선 사람들이 나누는 대화를 몰래 귀 기울여 듣는다.
 - [늘 앉던 자리에 앉기](../docs/sitting-in-the-usual-seat.md) 지정석이 없는 강의실이나 공원 같은 곳을 되풀이해 찾는 사람이 늘 앉던 자리에 다시 앉는다.
 - [다녀간 자리에 이름 새기기](../docs/carving-names-at-visited-places.md) 명소나 숲, 유적을 찾은 사람이 그 자리의 나무나 벽, 바위에 자기 이름이나 아는 사람의 이름을 새기거나 써서 남긴다.
