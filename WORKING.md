@@ -1,4 +1,4 @@
 # 편집 잠금
 
 편집 잠금(mutation-lock) 목록이다. 형식과 규칙은 CLAUDE.md 0.5절에 있다.
-없음.
+- 2026-12-01T18:05Z | 2026-12-01T18:22Z | never-returning-a-dish-empty 추가 | never-returning-a-dish-empty dev/groups.json
