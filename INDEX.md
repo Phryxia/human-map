@@ -396,6 +396,7 @@
 - [물때 놓쳐 갯벌에 갇히기](docs/cut-off-by-the-tide.md) ([건강과 위험](groups/health-and-safety.md))
 - [물려받은 옷 싫어하기](docs/disliking-hand-me-downs.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [물려받을 재산 기대하기](docs/counting-on-inheritance.md) ([돈과 소비](groups/money.md))
+- [물수제비뜨기](docs/stone-skipping.md) ([시간과 하루 습관](groups/daily-time.md))
 - [물에 빠진 이를 구하러 뛰어들기](docs/jumping-in-to-rescue-drowning.md) ([건강과 위험](groups/health-and-safety.md))
 - [물티슈 변기에 버리기](docs/flushing-wet-wipes.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [미래 기억 실패](docs/prospective-memory-failure.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
