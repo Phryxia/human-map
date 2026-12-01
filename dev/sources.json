@@ -40268,5 +40268,11 @@
     "last": "2026-12-01",
     "result": "VERIFIED",
     "lastVerified": "2026-12-01"
+  },
+  "https://arxiv.org/abs/2001.02479": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
   }
 }
