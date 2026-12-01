@@ -433,6 +433,7 @@
     "title": "메시지와 휴대전화",
     "summary": "사람이 휴대전화, 메신저, 온라인 서비스를 쓰며 느끼고 하는 일이다.",
     "roots": [
+      "verifying-online-information",
       "agreeing-without-reading-terms",
       "avoiding-read-receipts",
       "checking-parcel-tracking",
