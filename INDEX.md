@@ -724,6 +724,7 @@
 - [얼굴로 성격 짐작하기](docs/judging-character-from-faces.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [엄살](docs/exaggerating-pain.md) ([건강과 위험](groups/health-and-safety.md))
 - [엄숙한 자리에서 터지는 웃음](docs/laughing-at-solemn-occasions.md) ([남의 시선과 창피함](groups/others-gaze.md))
+- [업무 도구를 제 돈으로 사기](docs/buying-work-tools-with-own-money.md) ([일터와 일자리](groups/work.md))
 - [업무 실수 숨기기](docs/hiding-mistakes-at-work.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [엉뚱한 대상에게 화풀이하기](docs/displaced-aggression.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [에너지 요금 때문에 식비 줄이기](docs/heat-or-eat.md) ([돈과 소비](groups/money.md))

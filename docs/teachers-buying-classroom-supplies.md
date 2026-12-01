@@ -26,7 +26,7 @@
 
 ## 상위
 
-없음.
+- [업무 도구를 제 돈으로 사기](buying-work-tools-with-own-money.md)
 
 ## 하위
 

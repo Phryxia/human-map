@@ -8,7 +8,6 @@
 - [감정노동](../docs/emotional-labor.md) 고객을 응대하는 노동자가 일이 요구하는 표정과 말투를 지으려고 실제로 느끼는 감정을 누르거나 꾸민다.
 - [건강보험 때문에 직장에 남기](../docs/staying-in-job-for-health-insurance.md) 그만두거나 옮기고 싶은 직장인이 지금 직장을 통해 받는 건강보험을 잃을까 봐 그 직장에 남는다.
 - [고용 불안](../docs/job-insecurity.md) 일하는 사람이 지금의 일자리를 잃을지 모른다고 걱정한다.
-- [교사가 수업 물품을 제 돈으로 사기](../docs/teachers-buying-classroom-supplies.md) 학교 교사가 수업 물품과 책을 돌려받지 못할 제 돈으로 산다.
 - [구직 단념](../docs/giving-up-job-search.md) 일할 뜻과 능력이 있는 사람이 일자리를 찾다가 원하는 일자리가 없거나 될 것 같지 않다고 여겨 구직을 그만둔다.
 - [근무 중 사적인 인터넷 사용](../docs/cyberloafing.md) 직장인이 근무 시간에 업무와 상관없는 웹사이트와 SNS 를 본다.
 - [긴 통근 감수](../docs/accepting-long-commute.md) 직장인이 집값이 싼 먼 곳에 살며 긴 출퇴근 시간을 받아들인다.
@@ -34,6 +33,8 @@
 - [손님의 폭언](../docs/customer-verbal-abuse.md) 손님이나 민원인이 자기를 응대하는 직원이나 공무원에게 소리 지르거나 욕한다.
 - [심리적 계약 위반 지각](../docs/psychological-contract-breach.md) 직원이 회사가 고용 때 약속한 의무를 지키지 않았다고 느끼고 회사를 덜 믿게 된다.
 - [아는 것을 모르는 척하기](../docs/feigning-ignorance.md) 알고 있는 것에 대해 질문이나 요청을 받은 사람이 답하거나 내주지 않으려고 모르는 척한다.
+- [업무 도구를 제 돈으로 사기](../docs/buying-work-tools-with-own-money.md) 직장에서 일하는 사람이 일에 쓰는 장비나 도구를 회사 돈이 아닌 제 돈으로 산다.
+  - [교사가 수업 물품을 제 돈으로 사기](../docs/teachers-buying-classroom-supplies.md)
 - [연봉 협상하지 않기](../docs/not-negotiating-salary.md) 일자리 제안을 받은 사람이 돈을 더 달라고 하기가 불편하거나 제안이 철회될까 걱정해 연봉을 협상하지 않고 처음 제시된 금액을 받아들인다.
 - [윗사람에게 아첨하기](../docs/flattering-superiors.md) 아랫사람이 상사나 힘 있는 사람의 호감을 사려고 그를 추어올리거나 낮은 자세를 보인다.
   - [윗사람에게 일부러 져 주기](../docs/letting-superiors-win.md)
