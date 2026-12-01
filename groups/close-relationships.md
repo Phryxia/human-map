@@ -66,6 +66,7 @@
 - [무성애](../docs/asexuality.md) 어떤 사람은 성별과 상관없이 다른 사람에게 성적 끌림을 거의 또는 전혀 느끼지 않는다.
 - [물려받은 옷 싫어하기](../docs/disliking-hand-me-downs.md) 손위 형제나 남이 입던 옷을 물려받아 입는 아이가 그 옷을 싫어하거나 원래 주인과 다른 아이들 앞에서 드러날까 봐 부끄러워한다.
 - [배우자 가족 호칭의 어색함](../docs/in-law-address-awkwardness.md) 결혼한 사람이 배우자의 가족을 정해진 호칭으로 부르기를 어색해하거나 그 호칭을 빼고 말한다.
+- [배우자의 외도를 안 뒤의 충격](../docs/discovering-partner-infidelity.md) 배우자나 연인의 외도를 알게 된 사람이 배신감과 충격을 느끼고 그 장면을 거듭 떠올린다.
 - [벅찬 감정에 압도되기](../docs/overwhelmed-by-positive-emotion.md) 아주 귀엽거나 기쁜 것을 마주한 사람이 감당하기 어려울 만큼 강한 긍정 감정에 휩싸인다.
   - [기뻐서 울기](../docs/tears-of-joy.md)
 - [벌이 없는 식구의 미안함](../docs/dependent-family-member-guilt.md) 벌이가 없어 가족의 살림에 기대는 사람이 그 가족에게 미안해하며 하고 싶은 말이나 부탁을 삼간다.

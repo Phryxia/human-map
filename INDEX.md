@@ -445,6 +445,7 @@
 - [배우자 몰래 비상금 모으기](docs/secret-stash-from-spouse.md) ([돈과 소비](groups/money.md))
 - [배우자 사별 뒤의 외로움](docs/loneliness-after-losing-a-spouse.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [배우자에게 재정 정보 숨기기](docs/spouse-financial-concealment.md) ([돈과 소비](groups/money.md))
+- [배우자의 외도를 안 뒤의 충격](docs/discovering-partner-infidelity.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [배터리 부족 불안](docs/low-battery-anxiety.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [백신 망설임](docs/vaccine-hesitancy.md) ([건강과 위험](groups/health-and-safety.md))
 - [백업 미루기](docs/putting-off-backups.md) ([걱정과 기분](groups/worry-and-mood.md))
