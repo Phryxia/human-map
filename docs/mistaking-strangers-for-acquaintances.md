@@ -26,7 +26,7 @@
 
 ## 하위
 
-없음.
+- [낯선 사람을 고인으로 잘못 알아보기](mistaking-strangers-for-the-deceased.md)
 
 ## 원인
 
