@@ -4,6 +4,7 @@
 
 [문서 묶음](../README.md#문서-묶음), [전체 문서 목록](../INDEX.md)
 
+- [구걸하는 사람에게 줄지 망설이기](../docs/hesitating-to-give-to-beggars.md) 길이나 전철에서 돈을 청하는 사람을 만난 행인이 줄지 말지 망설이고 주지 못하면 무안해한다.
 - [금연구역에서 담배 피우기](../docs/smoking-in-no-smoking-areas.md) 흡연자가 건물 비상계단, 지하철 출입구, 병원 구내 같은 금연구역에서 담배를 피운다.
 - [기념으로 가져간 돌과 모래 돌려보내기](../docs/returning-taken-stones-and-sand.md) 여행지에서 기념으로 돌이나 모래, 산호를 집에 가져간 사람이 나중에 그것을 우편으로 그곳에 돌려보낸다.
 - [길에서 마주 오는 사람에게 비켜 주기](../docs/stepping-aside-for-oncoming-pedestrians.md) 길에서 마주 오는 사람과 부딪힐 듯할 때 걷던 사람이 자기 쪽에서 옆으로 비켜 길을 내준다.
