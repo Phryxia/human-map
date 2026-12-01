@@ -1102,9 +1102,9 @@
   },
   "https://www.sciencedaily.com/releases/2012/08/120801093615.htm": {
     "first": "2026-10-18",
-    "last": "2026-11-21",
+    "last": "2026-12-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-21"
+    "lastVerified": "2026-12-01"
   },
   "https://www.clien.net/service/board/park/10204233": {
     "first": "2026-10-18",
@@ -32804,15 +32804,15 @@
   },
   "https://www.villagevoice.com/trend-alert-pretending-you-dont-notice-a-friend/": {
     "first": "2026-11-21",
-    "last": "2026-11-21",
+    "last": "2026-12-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-21"
+    "lastVerified": "2026-12-01"
   },
   "https://digitalcommons.usu.edu/fchd_facpub/876": {
     "first": "2026-11-21",
-    "last": "2026-11-21",
+    "last": "2026-12-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-21"
+    "lastVerified": "2026-12-01"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4196720/": {
     "first": "2026-11-21",
@@ -40150,6 +40150,12 @@
     "lastVerified": "2026-12-01"
   },
   "https://digitalcommons.usf.edu/psy_facpub/1197": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
+  },
+  "https://gutenberg.pglaf.org/2/6/3/2638/2638-0.txt": {
     "first": "2026-12-01",
     "last": "2026-12-01",
     "result": "VERIFIED",
