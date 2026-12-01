@@ -1,0 +1,43 @@
+# 눈사람 만들기
+
+별칭: 없음
+
+눈이 쌓인 날 밖에 나간 사람이 눈을 뭉치고 굴려 사람 모양을 만든다.
+
+묶음: [시간과 하루 습관](../groups/daily-time.md)
+
+# 서술
+
+1850년 단편[^1]의 한 아이는 눈으로 여자아이 모양을 만들어 겨울 내내 함께 뛰어놀 동생으로 삼자고 말했다.
+
+2011년 Straight Dope 댓글[^2]의 글쓴이는 눈 온 날 가족이 몇 시간 동안 밖에서 놀며 눈사람을 만들었고 추워지면 소파에서 함께 영화를 보았다고 적었다.
+
+2017년 PBS 기사[^3]는 1960년 눈 온 날 도시 곳곳에 저마다 다른 모양의 눈사람이 생겼다는 당시 뉴스 보도를 옮겼다.
+
+# 관계
+
+## 상위
+
+없음.
+
+## 하위
+
+없음.
+
+## 원인
+
+없음.
+
+## 결과
+
+없음.
+
+## 대립
+
+없음.
+
+#마음
+
+[^1]: [문학] "Let us make an image out of snow,—an image of a little girl,—and it shall be our sister, and shall run about and play with us all winter long. Won’t it be nice?" (눈으로 모양을 만들자. 여자아이 모양으로. 그 아이는 우리 동생이 되어 겨울 내내 우리와 같이 뛰어다니며 놀 거야. 좋지 않아?) — Nathaniel Hawthorne, "The Snow-Image: A Childish Miracle", Project Gutenberg, 1850, https://gutenberg.pglaf.org/cache/epub/30376/pg30376-images.html, 2026-12-01 접속
+[^2]: [SNS] "I was sick but he played outside with our daughter for hours in the snow. He asked for snow cream and they built snowmen and when they got cold we snuggled on the couch and watched kid movies." (나는 아팠지만 그는 딸과 몇 시간 동안 눈밭에서 놀았다. 그는 눈 아이스크림을 달라고 했고 둘은 눈사람을 만들었으며 추워지자 우리는 소파에 붙어 앉아 아이들 영화를 보았다.) — Straight Dope Message Board 댓글, 2011-01-12, https://boards.straightdope.com/t/whats-your-favorite-thing-about-a-snow-day/567284, 2026-12-01 접속
+[^3]: [매체] "“Snow-people spring up all over the city today,” the newsman reported. “Beatnik snowmen, abominable snowmen, and just plain old carrot-nosed snowmen.” The year was 1960!" ("오늘 도시 곳곳에 눈사람이 생겨났습니다" 하고 뉴스 진행자가 전했다. "비트족 눈사람, 설인 눈사람, 그리고 그냥 당근 코를 단 평범한 눈사람까지." 1960년의 일이다.) — PBS American Experience, "Finding Frosty", 2017-06-09, https://www.pbs.org/wgbh/americanexperience/features/finding-frosty, 2026-12-01 접속
