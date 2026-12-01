@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-01T03:38:12.425Z",
-  "nextSeq": 7160,
-  "stops": 398,
+  "savedAt": "2026-12-01T06:39:31.336Z",
+  "nextSeq": 7186,
+  "stops": 399,
   "items": [
     {
       "id": "7d72ecb3",
@@ -107,6 +107,54 @@
       "note": "2026-11-30 회차 395: Straight Dope 551197?page=2 의 'the younger one is lonely as he spends a good couple of hours alone right after school' 은 인과 문장이나 같은 URL 이 [^3]. 기형도 엄마 걱정 kbmaeil.com/article/202109280317039 문학 후보, 칼럼 발행일 확인 필요. ERIC ED438901 Belle 1999 외로움·두려움·지루함(2026-12-01 eric 페이지가 초록 없이 옴)",
       "createdAt": "2026-12-01T03:38:02.090Z",
       "seq": 7159
+    },
+    {
+      "id": "706f8a61",
+      "title": "listening-to-the-sea-in-a-seashell 보강: 학술 파편",
+      "priority": 40,
+      "note": "2026-12-01 회차 398: 문학 1798, SNS 2003, 공공 2016, 매체 2022. 남은 후보: Wordsworth The Excursion 1814 내륙 아이가 껍데기 웅얼거림에 얼굴이 밝아지는 대목(gutenberg.pglaf.org 56361, 편집자 각주 표시가 끼어 있음), livescience.com 33041 2022. 학술 출처 없음",
+      "createdAt": "2026-12-01T06:26:25.451Z",
+      "seq": 7179
+    },
+    {
+      "id": "2fcb8dea",
+      "title": "splashing-in-puddles 보강: SNS·학술 파편",
+      "priority": 40,
+      "note": "2026-12-01 회차 398: 문학 1903, 매체 1997 CSM, 공공 2025 UNL, 매체 2026 브런치. 남은 후보: Tolstoy Little Girls Wiser Than Men en.wikisource.org/wiki/Twenty-three_Tales/Little_Girls_Wiser_Than_Men 의 엄마가 꾸짖을 거라며 동생을 말리는 대목(번역판 발행 연도 확인 필요), CSM 같은 글의 It was childhood exuberance 대목. SNS·학술 없음",
+      "createdAt": "2026-12-01T06:29:47.455Z",
+      "seq": 7180
+    },
+    {
+      "id": "195a7ac9",
+      "title": "laying-out-clothes-the-night-before 관계: sleepless-before-exciting-day",
+      "priority": 40,
+      "note": "2026-12-01 회차 398: 6파편(문학 1909, 매체 2010, 공공 2010, SNS 2013, 학술 2023, 매체 2026 GQ Korea). 남은 후보: Dubliners Clay 미사 전날 대목(Gutenberg 2814 는 이미 4문서). 설레는 날 전날 옷을 꺼내 두는 인과 문장 필요",
+      "createdAt": "2026-12-01T06:37:48.110Z",
+      "seq": 7182
+    },
+    {
+      "id": "e80f2296",
+      "title": "building-snowmen 보강: 공공·학술 파편",
+      "priority": 40,
+      "note": "2026-12-01 회차 398: 문학 1850, 문학 1861, SNS 2011, 매체 2017 PBS, 매체 2025 CSM. 공공·학술 없음. 관계 후보 first-footprints-in-fresh-snow",
+      "createdAt": "2026-12-01T06:38:13.750Z",
+      "seq": 7183
+    },
+    {
+      "id": "92f30364",
+      "title": "stone-skipping 보강: 공공 파편, 관계",
+      "priority": 40,
+      "note": "2026-12-01 회차 398: 문학 1882, SNS 2003, 학술 2004, 매체 2022 경기일보, 매체 2023 GBH, 매체 2026 오마이뉴스. 남은 후보: arXiv physics/0210015 2002, Little Women 1868 skipping stones 대목(Gutenberg 514 는 이미 4문서). 공공 출처 없음. 관계 후보 pocketing-pebbles",
+      "createdAt": "2026-12-01T06:38:51.007Z",
+      "seq": 7184
+    },
+    {
+      "id": "7cd86466",
+      "title": "first-footprints-in-fresh-snow 보강: 문학·SNS 파편",
+      "priority": 40,
+      "note": "2026-12-01 회차 398: 매체 2001 CSM, 매체 2010 매일신문, 공공 2018 NAU, 매체 2024 한국일보 숫눈, 매체 2026 보스톤코리아. Gutenberg 약 50권 grep 에 문학 대목 없음. 남은 후보: 1000awesomethings.com/2014/01/20/589-making-the-first-footprint-in-fresh-snow-2(블로그, 발행일 2013-11-30 과 2014-01-20 이 함께 찍힘)",
+      "createdAt": "2026-12-01T06:39:19.842Z",
+      "seq": 7185
     },
     {
       "id": "9ddd7f33",
@@ -1099,6 +1147,14 @@
       "note": "2026-11-30 회차 393: 생일 우울과 연말 우울을 함께 다룬 학술 HTML 없음. 회차 395: EMBO Reports 2024-11-11 PMC11624255 의 'suddenly is left alone while everyone else is celebrating' 은 혼자 남음이 홀리데이 우울을 키운다는 말이라 loneliness 원인 간선으로는 약함(외로움이 아니라 혼자 있음). 두 문서 사이 간선 종류 정하기 어려워 priority 30",
       "createdAt": "2026-11-30T21:32:54.390Z",
       "seq": 7126
+    },
+    {
+      "id": "6621d0af",
+      "title": "four-leaf-clover-hunting 보강: 2010년대 학술 파편",
+      "priority": 30,
+      "note": "2026-12-01 회차 398: 학술 1888, 문학 1891, 공공 1997, SNS 2000, 매체 2005, 매체 2026 브런치. 남은 후보: news.uga.edu/four-leaf-clover-spotting 2022-03-11, New England Magazine 1893 시 Luck(wikisource)",
+      "createdAt": "2026-12-01T06:37:13.862Z",
+      "seq": 7181
     },
     {
       "id": "9634edf0",
