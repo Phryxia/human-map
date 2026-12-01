@@ -60,6 +60,7 @@
 - [결백한데 의심받을까 겁내기](docs/fear-of-false-suspicion.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [결혼 재촉](docs/pressuring-children-to-marry.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [결혼 전 불안](docs/pre-wedding-doubts.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [결혼 전후 이름을 헷갈려 서명하기](docs/signing-the-wrong-name-around-marriage.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [결혼하지 않기로 하기](docs/choosing-not-to-marry.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [경보 피로](docs/alarm-fatigue.md) ([건강과 위험](groups/health-and-safety.md))
 - [경쟁 집단의 불행에 대한 기쁨](docs/intergroup-schadenfreude.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
