@@ -1039,6 +1039,7 @@
 - [착륙하자마자 일어서기](docs/standing-up-right-after-landing.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [참아 온 불만의 폭발](docs/suppressed-anger-outburst.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [참으려고 입술 깨물기](docs/biting-lips-to-hold-back.md) ([남의 시선과 창피함](groups/others-gaze.md))
+- [찻잔 받침에 따라 마시기](docs/drinking-from-the-saucer.md) ([시간과 하루 습관](groups/daily-time.md))
 - [창밖 바라보기](docs/gazing-out-the-window.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [창피한 순간에 아무렇지 않은 척하기](docs/feigning-nonchalance-after-embarrassment.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [창피한 일을 꾸며 둘러대기](docs/covering-up-embarrassment.md) ([남의 시선과 창피함](groups/others-gaze.md))
