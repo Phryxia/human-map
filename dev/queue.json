@@ -1,9 +1,17 @@
 {
   "version": 1,
-  "savedAt": "2026-12-01T15:37:29.083Z",
-  "nextSeq": 7239,
-  "stops": 402,
+  "savedAt": "2026-12-01T18:35:37.531Z",
+  "nextSeq": 7249,
+  "stops": 403,
   "items": [
+    {
+      "id": "ba6e8544",
+      "title": "never-returning-a-dish-empty 보강: 문학 파편, 받는 쪽의 부담",
+      "priority": 50,
+      "note": "Gutenberg 본 사이트 점검 중이라 소설 장면 못 찾음. 82cook 2013-08-17 num=1631478 '빈그릇은 그냥 줄 수 없어 엄청 부담되요' 는 이 환경에서 안 열림. 우리역사넷 km_010_0050_0020_0010 돌떡 그릇 씻지 않고 답례. disboards 1896219 2008 주는 쪽은 답례 바라지 않음",
+      "createdAt": "2026-12-01T18:22:16.932Z",
+      "seq": 7246
+    },
     {
       "id": "3c341bf7",
       "title": "arrogance 관계: vanity 와의 관계",
@@ -1131,6 +1139,14 @@
       "note": "2026-12-01 회차 401: 파편 발행일 2018~2025. 문학 후보 Madame Bovary gutenberg.pglaf.org 2413-0.txt 'The new delight of independence soon made his loneliness bearable. He could now change his meal-times' (혼자 먹는다는 말 없음), A Christmas Carol 46 'melancholy dinner' (혼자라는 말 없음)",
       "createdAt": "2026-12-01T15:37:19.532Z",
       "seq": 7238
+    },
+    {
+      "id": "61a3cb2d",
+      "title": "thank-you-gift 관계: never-returning-a-dish-empty 와의 관계",
+      "priority": 30,
+      "note": "Upworthy 2026-10-07 surcie 는 쪽지 없이 고맙다고 말하는 것과 같다. 상위 후보",
+      "createdAt": "2026-12-01T18:22:17.002Z",
+      "seq": 7247
     },
     {
       "id": "9634edf0",
@@ -3795,6 +3811,14 @@
       "note": "2026-12-01 회차 396: buzzer.translink.ca/2011/09/the-results-of-the-august-do-you-say-thanks-to-bus-drivers-poll (공공, 2011-09-13) 'those people who always thank the bus driver may be doing so because they truly want to express their gratitude' (같은 블로그 다른 글이 sources.json 에 있음). 미열람 후보 railforums 282795, thejournal.ie 2226043, oldnewthing 21263. 관계 후보 thanking-drivers-at-crosswalks, hazard-light-thank-you",
       "createdAt": "2026-12-01T00:41:03.391Z",
       "seq": 7146
+    },
+    {
+      "id": "fabf7a23",
+      "title": "길에서 돌이나 깡통 차며 걷기",
+      "priority": 10,
+      "note": "문학 후보 gutenberg.pglaf.org/cache/epub/4217/pg4217.txt Joyce 1916 'walking by himself kicking a stone before him'. reedsy cub73b 발행일 미상. latintimes 537142 2022 은 실명 개인 기사라 안 씀. SNS·한국어 출처 미발견",
+      "createdAt": "2026-12-01T18:35:29.526Z",
+      "seq": 7248
     },
     {
       "id": "02b2f242",
