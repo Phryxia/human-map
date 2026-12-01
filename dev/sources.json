@@ -39770,5 +39770,23 @@
     "last": "2026-12-01",
     "result": "VERIFIED",
     "lastVerified": "2026-12-01"
+  },
+  "https://gutenberg.pglaf.org/cache/epub/4007/pg4007-images.html": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
+  },
+  "https://askdruniverse.wsu.edu/2016/08/25/seashell/": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
+  },
+  "https://theconversation.com/curious-kids-why-do-seashells-sound-like-the-ocean-when-you-put-them-to-your-ear-188650": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
   }
 }

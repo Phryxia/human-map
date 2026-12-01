@@ -39,6 +39,7 @@
 - [서머타임 전환 뒤의 피로](../docs/tiredness-after-daylight-saving-shift.md) 서머타임이 시작되어 시계를 한 시간 앞당긴 뒤 며칠 동안 사람들이 잠이 모자라고 피곤하다고 느낀다.
 - [설레는 날 전날 밤 잠 못 들기](../docs/sleepless-before-exciting-day.md) 즐거운 일을 앞둔 사람이 그 전날 밤 들떠서 쉽게 잠들지 못한다.
 - [세탁기 덜 채워 돌리기](../docs/washing-partial-loads.md) 빨래를 하는 사람이 세탁기가 다 차지 않은 채로 세탁기를 돌린다.
+- [소라껍데기 귀에 대고 바다 소리 듣기](../docs/listening-to-the-sea-in-a-seashell.md) 소라나 조개껍데기를 손에 든 사람이 그것을 귀에 대고 그 안에서 바다 소리를 듣는다.
 - [수업 중 졸기](../docs/dozing-off-in-class.md) 강의나 수업을 듣는 학생이 자리에 앉은 채 졸거나 잠든다.
 - [시간 부족으로 운동하지 않기](../docs/no-time-to-exercise.md) 일이나 학업에 쫓기는 사람이 운동할 시간이 없다고 여기고 규칙적인 운동을 하지 않는다.
 - [시간에 쫓기는 느낌](../docs/feeling-rushed.md) 일과 집안일을 하는 사람이 할 일에 비해 시간이 모자란다고 느끼며 늘 쫓긴다.

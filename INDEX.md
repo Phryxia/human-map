@@ -588,6 +588,7 @@
 - [셀프 계산대 피하기](docs/avoiding-self-checkout.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [소개팅 주선](docs/matchmaking.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [소득 상실 우려](docs/income-loss-worry.md) ([돈과 소비](groups/money.md))
+- [소라껍데기 귀에 대고 바다 소리 듣기](docs/listening-to-the-sea-in-a-seashell.md) ([시간과 하루 습관](groups/daily-time.md))
 - [소문 옮기기](docs/passing-on-rumors.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [소셜 미디어 속 남과 자기 견주기](docs/comparing-oneself-on-social-media.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [소액 보험금 청구하지 않기](docs/not-claiming-small-insurance-payouts.md) ([돈과 소비](groups/money.md))
