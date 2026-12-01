@@ -34,6 +34,7 @@
   - [보내지 않는 편지 쓰기](../docs/unsent-letters.md)
 - [알림 배지 지우기](../docs/clearing-notification-badges.md) 앱 아이콘에 안 읽은 알림 숫자가 뜬 사람이 그 숫자를 그냥 두지 못하고 앱을 열거나 알림을 밀어서 지운다.
 - [약관 읽지 않고 동의하기](../docs/agreeing-without-reading-terms.md) 온라인 서비스에 가입하는 사람이 이용약관이나 개인정보 처리방침을 읽지 않고 동의 버튼을 누른다.
+  - [쿠키 배너에서 모두 수락 누르기](../docs/accepting-all-cookies.md)
 - [온라인 자기 노출](../docs/online-self-disclosure.md) 사람이 소셜 미디어 같은 온라인 공간에서 자기 사생활과 개인적인 일을 스스로 드러낸다.
   - [여행 중 실시간으로 올리기](../docs/posting-travel-in-real-time.md)
   - [프라이버시 역설](../docs/privacy-paradox.md)
