@@ -39548,5 +39548,17 @@
     "last": "2026-12-01",
     "result": "VERIFIED",
     "lastVerified": "2026-12-01"
+  },
+  "https://www.sciencedaily.com/releases/1999/08/990830184718.htm": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
+  },
+  "https://boards.straightdope.com/t/why-is-it-the-traffic-lane-you-just-moved-into-is-always-the-one-that-stops/327758": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
   }
 }
