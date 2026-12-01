@@ -16,6 +16,8 @@
 
 2015년 3월 돌봄 게시판의 댓글[^5]은 97세 어머니가 늙어 보인다는 이유로 지팡이는 쓰지 않고 등산 스틱은 쓴다고 적었다.
 
+2026년 5월 블로그 글[^6]은 보청기가 필요한 사람들이 늙어 보인다, 불편하다, 답답하다, 생각보다 잘 안 들린다고 호소하며 착용을 꺼린다고 적었다.
+
 # 관계
 
 ## 상위
@@ -45,3 +47,4 @@
 [^3]: [매체] "Many people chose to endure the inconveniences of aging, rather than wear the overly obvious devices that might have eased vision and hearing losses." (많은 사람이 시력과 청력 손실을 덜어 주었을 너무 눈에 띄는 기구를 쓰느니 노화의 불편을 견디기를 택했다.) — ARA, "Technology makes it easier than ever to age gracefully", Great Bend Tribune, 2010-09-09, https://www.gbtribune.com/news/life/lifestyle/mind-body/technology-makes-it-easier-than-ever-to-age-gracefully/, 2026-11-04 접속
 [^4]: [매체] "There are probably many reasons, but surely, one is not wanting to be perceived as “old”, and wearing a hearing aid is a little like wearing a sign saying “I’m getting old”." (아마 이유는 많겠지만 분명 하나는 "늙은" 사람으로 보이기 싫은 마음이고, 보청기를 끼는 것은 "나는 늙어 가고 있다" 고 적힌 표지를 다는 것과 조금 비슷하다.) — Al Martin, "Reluctance to use Hearing Aids", Over 65 블로그 The Hastings Center, 2014-06-30, https://over65.thehastingscenter.org/reluctance-to-use-hearing-aids/, 2026-11-04 접속
 [^5]: [SNS] "My mom is 97 and won't use a cane (because it makes her look old) but she WILL use a hiking pole." (우리 엄마는 97세인데 지팡이는 늙어 보인다며 쓰지 않지만 등산 스틱은 쓴다.) — AgingCare 댓글, 2015-03, https://www.agingcare.com/questions/mom-does-not-want-to-use-cane-178228.htm, 2026-11-08 접속
+[^6]: [매체] "난청 탓에 보청기가 필요한 사람들은 △늙어 보인다 △불편하다 △답답하다 △생각보다 잘 안 들린다 등을 호소하면서 착용을 꺼립니다." — 힐팁, "보청기 적응은 착용자만의 몫?", 브런치, 2026-05-28, https://brunch.co.kr/@healtip/2899, 2026-12-01 접속
