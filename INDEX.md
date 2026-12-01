@@ -1170,6 +1170,7 @@
 - [헤어진 연인의 SNS 들여다보기](docs/checking-an-exs-social-media.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [헬스장 등록하고 안 가기](docs/gym-membership-nonuse.md) ([돈과 소비](groups/money.md))
 - [현관 밖에 예비 열쇠 숨겨 두기](docs/hiding-spare-key-outside.md) ([건강과 위험](groups/health-and-safety.md))
+- [현상 유지 편향](docs/status-quo-bias.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [형편을 넘는 손님 대접](docs/hosting-beyond-means.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [호기심](docs/curiosity.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [혹시 몰라 챙겨 두기](docs/just-in-case-keeping.md) ([걱정과 기분](groups/worry-and-mood.md))
