@@ -190,6 +190,7 @@
 - [남 탓하기](docs/blaming-others.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [남몰래 먹기](docs/secret-eating.md) ([건강과 위험](groups/health-and-safety.md))
 - [남몰래 울기](docs/crying-in-secret.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [남에게 흔든 손에 마주 손 흔들기](docs/waving-back-at-a-wave-meant-for-someone-else.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [남은 날 세기](docs/counting-down-the-days.md) ([시간과 하루 습관](groups/daily-time.md))
 - [남은 돈 세어 보기](docs/counting-remaining-cash.md) ([돈과 소비](groups/money.md))
 - [남은 약 다시 먹기](docs/reusing-leftover-medicine.md) ([건강과 위험](groups/health-and-safety.md))
