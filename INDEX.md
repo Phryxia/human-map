@@ -102,6 +102,7 @@
 - [과도한 안심 구하기](docs/excessive-reassurance-seeking.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [과속 운전](docs/speeding.md) ([길과 운전](groups/roads-and-driving.md))
 - [과음](docs/heavy-drinking.md) ([건강과 위험](groups/health-and-safety.md))
+- [교사가 수업 물품을 제 돈으로 사기](docs/teachers-buying-classroom-supplies.md) ([일터와 일자리](groups/work.md))
 - [교차로 꼬리물기](docs/blocking-the-intersection.md) ([길과 운전](groups/roads-and-driving.md))
 - [구급차 대신 제 차로 응급실 가기](docs/getting-to-the-er-without-ambulance.md) ([건강과 위험](groups/health-and-safety.md))
 - [구독 해지 포기](docs/abandoning-subscription-cancellation.md) ([돈과 소비](groups/money.md))

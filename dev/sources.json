@@ -39422,5 +39422,29 @@
     "last": "2026-11-30",
     "result": "VERIFIED",
     "lastVerified": "2026-11-30"
+  },
+  "https://eric.ed.gov/?id=EJ739308": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
+  },
+  "https://thejournal.com/articles/2010/07/08/teachers-spend-1,-d-,3-billion-out-of-pocket-on-classroom-materials.aspx": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
+  },
+  "https://nces.ed.gov/pubs2018/2018097/index.asp": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
+  },
+  "https://www.chalkbeat.org/2024/10/01/teachers-buying-classroom-supplies-with-their-own-money": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
   }
 }
