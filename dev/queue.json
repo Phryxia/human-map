@@ -1,160 +1,16 @@
 {
   "version": 1,
-  "savedAt": "2026-12-01T09:05:26.543Z",
-  "nextSeq": 7186,
-  "stops": 399,
+  "savedAt": "2026-12-01T09:21:04.362Z",
+  "nextSeq": 7219,
+  "stops": 400,
   "items": [
     {
-      "id": "7d72ecb3",
-      "title": "hazard-light-thank-you 보강: 공공 파편, 관계",
+      "id": "bdc6c7f8",
+      "title": "hazard-light-thank-you 관계: 비상등 오해와 사고",
       "priority": 40,
-      "note": "2026-11-30 회차 395: 일본 국회 회의록 1997-12-04 kokkai.ndl.go.jp/api/speech?issueID=114114720X00319971204&speechNumber=103&recordPacking=json 에 양보받을 때 고맙다는 뜻으로 ハザードランプ 를 점멸하고 本当に浸透 했다는 발언. 발언자 실명이 JSON 에 있음. 관계 후보 thanking-drivers-at-crosswalks",
-      "createdAt": "2026-11-30T21:21:36.750Z",
-      "seq": 7119
-    },
-    {
-      "id": "b4dff91e",
-      "title": "thanking-drivers-at-crosswalks 관계: 인사받은 운전자의 기분",
-      "priority": 40,
-      "note": "2026-11-30 회차 395: 和歌山県 サイン＋サンクス運動 pref.wakayama.lg.jp/prefg/031300/d00210751.html(공공, 발행일 미상) 의 感謝の意を伝えられることで止まって良かった 대목, 神戸新聞 2022-03-30 0015177150 운전자 기분 대목, NZ Herald 2010-07-24 손을 안 들면 무례해 보여 든다는 대목. 관계 후보 hazard-light-thank-you",
-      "createdAt": "2026-11-30T21:26:15.574Z",
-      "seq": 7120
-    },
-    {
-      "id": "1d148aad",
-      "title": "sleeping-with-new-things-by-the-pillow 관계: new-clothes-excitement",
-      "priority": 40,
-      "note": "2026-11-30 회차 395: 문학 파편 Les Misérables 2-3-8 추가. new-clothes-excitement 와 원인 관계 후보, 새 물건이 설레서 머리맡에 둔다는 인과 문장 필요",
-      "createdAt": "2026-11-30T21:27:07.422Z",
-      "seq": 7121
-    },
-    {
-      "id": "cb095796",
-      "title": "flashing-headlights-to-warn-of-speed-traps 보강: 공공 파편, 관계",
-      "priority": 40,
-      "note": "2026-11-30 회차 395: MTSU First Amendment Encyclopedia 2009 학술 파편 추가. 1976 Ohio 판결 hallapproved.com/oh/cases/appeals/1976/4004757 은 사건명에 피고 성이 있어 보류. NYT 1999-08-01 drivers-allowed-to-flash-speed-trap-alerts 는 403. 관계 후보 hazard-light-thank-you",
-      "createdAt": "2026-11-30T21:30:03.435Z",
-      "seq": 7123
-    },
-    {
-      "id": "f39971d1",
-      "title": "hiding-hurt-over-forgotten-birthday 보강: 학술 파편",
-      "priority": 40,
-      "note": "2026-11-30 회차 395: 서울신문 2010, Straight Dope 631774 추가. 학술 없음. PubMed 27348498(2016 연인 사이 감정 표현 억제) 쿠키 확인 페이지라 못 읽음, PMC 나 출판사 초록 필요. instiz.net/name/65282692 애인이 생일 잊었는데 2주째 말 안 함",
-      "createdAt": "2026-11-30T21:32:34.502Z",
-      "seq": 7125
-    },
-    {
-      "id": "0ca25561",
-      "title": "hearing-ones-name-called 관계: sensing-presence-of-the-dead",
-      "priority": 40,
-      "note": "2026-11-30 회차 393: Waters 외 2018 을 [^7] 에 더함. 관계 후보 sensing-presence-of-the-dead, 인과 파편 필요. 회차 395: 시간 부족으로 손대지 않고 되돌림",
-      "createdAt": "2026-11-30T21:32:59.698Z",
-      "seq": 7127
-    },
-    {
-      "id": "d598cd4c",
-      "title": "fly-tipping 원인 간선: 쓰레기봉투 값 인상, 학술 파편",
-      "priority": 40,
-      "note": "2026-11-30 회차 394: 서울신문 2016-07-10 20160711009005 는 봉투값 인상 뒤 무단투기 증가(인과 후보). 회차 395: 상위 littering 그음. 학술 파편 필요",
-      "createdAt": "2026-11-30T21:33:20.210Z",
-      "seq": 7128
-    },
-    {
-      "id": "7cff4958",
-      "title": "teachers-buying-classroom-supplies 관계: 원인 간선, 상위",
-      "priority": 40,
-      "note": "2026-12-01 회차 397: 한국교육신문 2013, 블라인드 2022, Education Week 2023 추가. edweek 2023 의 'not because teachers have to, but because they want to' 는 동기 대목(같은 출처라 못 씀). NEA Today 2023-08-31 neatoday.org why-are-educators-still-buying 의 districts aren’t supplying everything 대목 후보. 상위 후보 '업무 물품을 제 돈으로 사기'",
-      "createdAt": "2026-12-01T03:09:14.239Z",
-      "seq": 7154
-    },
-    {
-      "id": "623b8562",
-      "title": "copying-out-favorite-passages 관계: writing-in-book-margins 와 공통 상위",
-      "priority": 40,
-      "note": "2026-12-01 회차 397: CSM 1999, 매일신문 2025-02-06, 클리앙 2026 추가. CSM 1999 원문 B 'When reading a book, I mark passages of interest' 는 밑줄 뒤 옮겨 적기. 공통 상위 후보 '읽은 글을 기록으로 남기기'. Gutenberg 60637 Hackett 1919 My Commonplace Book 문학 후보(미러만 열림)",
-      "createdAt": "2026-12-01T03:18:17.092Z",
-      "seq": 7155
-    },
-    {
-      "id": "c6ce95f3",
-      "title": "hesitating-to-give-to-beggars 관계: 걸인이 진짜인지 따지기",
-      "priority": 40,
-      "note": "2026-12-01 회차 397: McIntosh 2000, popcenter 2002, Straight Dope 693041 추가. McIntosh 초록의 'how real or genuine beggars are became crucial when deciding to give or not' 는 repec 페이지에 따옴표가 깨져 있음. thejournal.ie 2013-02-01 poll-do-you-give-money-to-street-beggars-778445 의 'don’t give ... because they think they might spend it on something they shouldn’t' 는 인과 대목. 새 현상 후보 '걸인이 진짜인지 따지기'",
-      "createdAt": "2026-12-01T03:24:13.887Z",
-      "seq": 7156
-    },
-    {
-      "id": "2a38c845",
-      "title": "signing-the-wrong-name-around-marriage 보강: 학술 파편",
-      "priority": 40,
-      "note": "2026-12-01 회차 397: Straight Dope 102006(2002), Offbeat Home 2013 추가. Offbeat Home 같은 글의 'You spend years learning how to sign your name until it becomes a reflex' 대목. 학술 출처 없음, WeddingWire 2020-03-30 'muscle memory takes over and I sign my old name' 미확인",
-      "createdAt": "2026-12-01T03:34:51.692Z",
-      "seq": 7157
-    },
-    {
-      "id": "fcde702d",
-      "title": "switching-to-a-faster-looking-lane 보강: 학술·공공 파편",
-      "priority": 40,
-      "note": "2026-12-01 회차 397: Stanford Magazine 1999-11(Lane envy), Science News 2002, 고양신문 2025 추가. Redelmeier & Tibshirani 1999 PubMed 10485701 껍데기만 옴. magazine.utoronto.ca perceptions-of-speed-study 1999-12-27 'Drivers in heavy traffic often change lanes because they think another lane is moving faster' 후보. NEXCO東日本 lane_availability_leveling 의 少しでも早く進みたい 공공 후보(발행일 미상)",
-      "createdAt": "2026-12-01T03:36:59.130Z",
-      "seq": 7158
-    },
-    {
-      "id": "2b191868",
-      "title": "latchkey-children 관계: loneliness 결과",
-      "priority": 40,
-      "note": "2026-11-30 회차 395: Straight Dope 551197?page=2 의 'the younger one is lonely as he spends a good couple of hours alone right after school' 은 인과 문장이나 같은 URL 이 [^3]. 기형도 엄마 걱정 kbmaeil.com/article/202109280317039 문학 후보, 칼럼 발행일 확인 필요. ERIC ED438901 Belle 1999 외로움·두려움·지루함(2026-12-01 eric 페이지가 초록 없이 옴)",
-      "createdAt": "2026-12-01T03:38:02.090Z",
-      "seq": 7159
-    },
-    {
-      "id": "706f8a61",
-      "title": "listening-to-the-sea-in-a-seashell 보강: 학술 파편",
-      "priority": 40,
-      "note": "2026-12-01 회차 398: 문학 1798, SNS 2003, 공공 2016, 매체 2022. 남은 후보: Wordsworth The Excursion 1814 내륙 아이가 껍데기 웅얼거림에 얼굴이 밝아지는 대목(gutenberg.pglaf.org 56361, 편집자 각주 표시가 끼어 있음), livescience.com 33041 2022. 학술 출처 없음",
-      "createdAt": "2026-12-01T06:26:25.451Z",
-      "seq": 7179
-    },
-    {
-      "id": "2fcb8dea",
-      "title": "splashing-in-puddles 보강: SNS·학술 파편",
-      "priority": 40,
-      "note": "2026-12-01 회차 398: 문학 1903, 매체 1997 CSM, 공공 2025 UNL, 매체 2026 브런치. 남은 후보: Tolstoy Little Girls Wiser Than Men en.wikisource.org/wiki/Twenty-three_Tales/Little_Girls_Wiser_Than_Men 의 엄마가 꾸짖을 거라며 동생을 말리는 대목(번역판 발행 연도 확인 필요), CSM 같은 글의 It was childhood exuberance 대목. SNS·학술 없음",
-      "createdAt": "2026-12-01T06:29:47.455Z",
-      "seq": 7180
-    },
-    {
-      "id": "195a7ac9",
-      "title": "laying-out-clothes-the-night-before 관계: sleepless-before-exciting-day",
-      "priority": 40,
-      "note": "2026-12-01 회차 398: 6파편(문학 1909, 매체 2010, 공공 2010, SNS 2013, 학술 2023, 매체 2026 GQ Korea). 남은 후보: Dubliners Clay 미사 전날 대목(Gutenberg 2814 는 이미 4문서). 설레는 날 전날 옷을 꺼내 두는 인과 문장 필요",
-      "createdAt": "2026-12-01T06:37:48.110Z",
-      "seq": 7182
-    },
-    {
-      "id": "e80f2296",
-      "title": "building-snowmen 보강: 공공·학술 파편",
-      "priority": 40,
-      "note": "2026-12-01 회차 398: 문학 1850, 문학 1861, SNS 2011, 매체 2017 PBS, 매체 2025 CSM. 공공·학술 없음. 관계 후보 first-footprints-in-fresh-snow",
-      "createdAt": "2026-12-01T06:38:13.750Z",
-      "seq": 7183
-    },
-    {
-      "id": "92f30364",
-      "title": "stone-skipping 보강: 공공 파편, 관계",
-      "priority": 40,
-      "note": "2026-12-01 회차 398: 문학 1882, SNS 2003, 학술 2004, 매체 2022 경기일보, 매체 2023 GBH, 매체 2026 오마이뉴스. 남은 후보: arXiv physics/0210015 2002, Little Women 1868 skipping stones 대목(Gutenberg 514 는 이미 4문서). 공공 출처 없음. 관계 후보 pocketing-pebbles",
-      "createdAt": "2026-12-01T06:38:51.007Z",
-      "seq": 7184
-    },
-    {
-      "id": "7cd86466",
-      "title": "first-footprints-in-fresh-snow 보강: 문학·SNS 파편",
-      "priority": 40,
-      "note": "2026-12-01 회차 398: 매체 2001 CSM, 매체 2010 매일신문, 공공 2018 NAU, 매체 2024 한국일보 숫눈, 매체 2026 보스톤코리아. Gutenberg 약 50권 grep 에 문학 대목 없음. 남은 후보: 1000awesomethings.com/2014/01/20/589-making-the-first-footprint-in-fresh-snow-2(블로그, 발행일 2013-11-30 과 2014-01-20 이 함께 찍힘)",
-      "createdAt": "2026-12-01T06:39:19.842Z",
-      "seq": 7185
+      "note": "2026-12-01 회차 399: 1997-12-04 참의원 지방행정위 회의록 같은 발언에 パッシングやハザードランプによる合図が時にはドライバー間の誤解を呼んで大変大きな事故につながっている 지적. 관계 후보 thanking-drivers-at-crosswalks 는 아직 간선 근거 없음",
+      "createdAt": "2026-12-01T09:06:27.046Z",
+      "seq": 7203
     },
     {
       "id": "9ddd7f33",
@@ -1157,6 +1013,102 @@
       "seq": 7181
     },
     {
+      "id": "f60277b7",
+      "title": "thanking-drivers-at-crosswalks 관계: 인사받은 운전자의 기분",
+      "priority": 30,
+      "note": "2026-12-01 회차 399: 와카야마현 공공 파편을 [^1] 로 더함. 남은 후보 神戸新聞 2022-03-30 0015177150 운전자 기분 대목, NZ Herald 2010-07-24 손을 안 들면 무례해 보여 든다는 대목. 관계 상대 문서 없음",
+      "createdAt": "2026-12-01T09:07:10.572Z",
+      "seq": 7204
+    },
+    {
+      "id": "4347bb29",
+      "title": "sleeping-with-new-things-by-the-pillow 관계: new-clothes-excitement",
+      "priority": 30,
+      "note": "2026-11-30 회차 395: 새 물건이 설레서 머리맡에 둔다는 인과 문장 필요. 2026-12-01 회차 399: 영문 so excited new shoes slept with them, 한글 새 신발 머리맡·설레서 새 옷 머리맡 검색 실패. 확인한 곳 maily.so/soil, brunch gomtaengii/177, mood25/29, clien 18887811, churchofjesuschrist friend 1985-04 new-shoes 에 해당 대목 없음",
+      "createdAt": "2026-12-01T09:07:53.999Z",
+      "seq": 7205
+    },
+    {
+      "id": "6c959550",
+      "title": "flashing-headlights-to-warn-of-speed-traps 보강: 공공 파편",
+      "priority": 30,
+      "note": "2026-12-01 회차 399: NZ Herald 2024-11-29 를 [^6] 로 더함. 공공 후보 dorset.police.uk FOI warning-of-a-speed-trap 은 Cloudflare 403. kokkai.ndl.go.jp 검색 パッシング 取締り 결과 없음",
+      "createdAt": "2026-12-01T09:09:08.362Z",
+      "seq": 7206
+    },
+    {
+      "id": "e33f1973",
+      "title": "hiding-hurt-over-forgotten-birthday 보강: 학술 파편",
+      "priority": 30,
+      "note": "2026-12-01 회차 399: Ray 외 2019 JPSP On being forgotten(PMID 30113192) 초록은 잊혀짐 일반의 영향뿐, 내색하지 않음은 없음. 본문 abdn.elsevierpure.com/files/119264330 은 PDF. 잊혀서 서운함 새 현상 후보로도 쓸 수 있음",
+      "createdAt": "2026-12-01T09:09:33.629Z",
+      "seq": 7207
+    },
+    {
+      "id": "e786a6c1",
+      "title": "hearing-ones-name-called 관계: sensing-presence-of-the-dead",
+      "priority": 30,
+      "note": "2026-11-30 회차 393: Waters 외 2018 을 [^7] 에 더함. 인과 파편 필요. 2026-12-01 회차 399: 사별 뒤 고인이 이름을 부르는 소리 검색, understandingvoices.com bereavement·cruse.org.uk·PMC8388006·tcd.ie 에 이름 부름 대목 없음. 수면 부족 문서가 생기면 Waters 2018 로 원인 간선 가능",
+      "createdAt": "2026-12-01T09:10:27.910Z",
+      "seq": 7208
+    },
+    {
+      "id": "21cd1eca",
+      "title": "splashing-in-puddles 보강: 학술 파편",
+      "priority": 30,
+      "note": "2026-12-01 회차 399: HN 40202409 SNS 파편 추가. 학술 없음",
+      "createdAt": "2026-12-01T09:11:04.075Z",
+      "seq": 7209
+    },
+    {
+      "id": "1147a28d",
+      "title": "switching-to-a-faster-looking-lane 보강: 학술 파편",
+      "priority": 30,
+      "note": "2026-12-01 회차 399: NEXCO 동일본 공공 파편 추가. 학술 후보 Redelmeier & Tibshirani 1999 PubMed 10485701 껍데기만 옴. magazine.utoronto.ca perceptions-of-speed-study 1999-12-27 매체 후보",
+      "createdAt": "2026-12-01T09:12:00.140Z",
+      "seq": 7210
+    },
+    {
+      "id": "2b960b4c",
+      "title": "teachers-buying-classroom-supplies 관계: 원인 간선",
+      "priority": 30,
+      "note": "2026-12-01 회차 399: 상위 buying-work-tools-with-own-money 그음. NEA Today 2023-08-31 neatoday.org why-are-educators-still-buying 의 districts aren’t supplying everything 대목 후보, 원인 상대 문서 필요",
+      "createdAt": "2026-12-01T09:14:01.484Z",
+      "seq": 7211
+    },
+    {
+      "id": "3c0b359e",
+      "title": "copying-out-favorite-passages 관계: writing-in-book-margins 와 공통 상위",
+      "priority": 30,
+      "note": "2026-12-01 회차 397 note 그대로: 공통 상위 후보 '읽은 글을 기록으로 남기기'. Gutenberg 60637 Hackett 1919 My Commonplace Book 문학 후보(미러만 열림). 회차 399: HN keep a reading log 검색 결과 없음",
+      "createdAt": "2026-12-01T09:14:59.992Z",
+      "seq": 7212
+    },
+    {
+      "id": "69050d83",
+      "title": "laying-out-clothes-the-night-before 관계: sleepless-before-exciting-day",
+      "priority": 30,
+      "note": "2026-12-01 회차 398 note: 설레는 날 전날 옷을 꺼내 두는 인과 문장 필요. 회차 399: educationpost.org first-day-jitters-teachers-get-them-too 에 'I've picked out my first-day outfit' 와 'I can't sleep' 이 같은 글에 있으나 Cloudflare 차단. 인과 아님",
+      "createdAt": "2026-12-01T09:19:54.459Z",
+      "seq": 7216
+    },
+    {
+      "id": "f610c215",
+      "title": "building-snowmen 보강: 학술 파편, 관계",
+      "priority": 30,
+      "note": "2026-12-01 회차 399: 서울시 내 손안에 서울 2024-01-08 공공 파편 추가. 학술 없음. 같은 글에 눈 발자국도 그리며 대목, 관계 후보 first-footprints-in-fresh-snow",
+      "createdAt": "2026-12-01T09:20:46.542Z",
+      "seq": 7217
+    },
+    {
+      "id": "e66f8fcd",
+      "title": "first-footprints-in-fresh-snow 보강: 문학·SNS 파편",
+      "priority": 30,
+      "note": "2026-12-01 회차 398 후보 1000awesomethings.com 589(발행일 둘). 회차 399: HN algolia first to walk on fresh snow, untouched snow footprints 검색 결과 없음. 서울시 mediahub 2009922 '눈 발자국도 그리며' 공공 대목(building-snowmen 에 씀)",
+      "createdAt": "2026-12-01T09:21:03.417Z",
+      "seq": 7218
+    },
+    {
       "id": "9634edf0",
       "title": "ignoring-voicemail 보강: 학술 파편, 한국어 파편, not-answering-unknown-numbers 관계",
       "priority": 25,
@@ -2003,6 +1955,30 @@
       "note": "2026-11-28 Gutenberg grep 후보: Mill on the Floss 6688 'Tom bit his lips hard; he felt as if the tears were rising, and he would rather die than let them.', Vanity Fair 599 'bit his lips, clenched his hands, and didn't cry a bit' 는 둘 다 이미 4개 문서가 써서 못 씀. 2554 는 이 문서가 씀. 4274 'bit my lips, to keep from crying out' 은 소리 지르기. 이전: Anna Karenina 1399 4개 문서, maily 7rolj 인과 표지 없음",
       "createdAt": "2026-11-28T15:33:56.231Z",
       "seq": 6905
+    },
+    {
+      "id": "2174aec6",
+      "title": "signing-the-wrong-name-around-marriage 보강: 학술 파편",
+      "priority": 20,
+      "note": "2026-12-01 회차 397: 학술 출처 없음, WeddingWire 2020-03-30 'muscle memory takes over and I sign my old name' 미확인. 회차 399: action slip maiden name 검색, 성 바꾸기 태도 연구뿐(Frontiers 2021 MacEacheron 등), 서명 실수 대목 없음",
+      "createdAt": "2026-12-01T09:17:21.283Z",
+      "seq": 7213
+    },
+    {
+      "id": "ba101af6",
+      "title": "listening-to-the-sea-in-a-seashell 보강: 학술 파편",
+      "priority": 20,
+      "note": "2026-12-01 회차 398 후보: Wordsworth The Excursion 1814(gutenberg.pglaf.org 56361), livescience.com 33041 2022. 회차 399: Europe PMC seashell ocean ear 검색 결과 없음",
+      "createdAt": "2026-12-01T09:17:55.214Z",
+      "seq": 7214
+    },
+    {
+      "id": "e1ab46b9",
+      "title": "stone-skipping 보강: 공공 파편, 관계",
+      "priority": 20,
+      "note": "2026-12-01 회차 398: 남은 후보 arXiv physics/0210015 2002, Little Women 1868(Gutenberg 514 는 이미 4문서). 관계 후보 pocketing-pebbles. 회차 399: nps.gov piro 50-things-to-do 에 'Skip a stone' 목록 한 줄뿐",
+      "createdAt": "2026-12-01T09:18:25.598Z",
+      "seq": 7215
     },
     {
       "id": "9c55db6a",
