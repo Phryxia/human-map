@@ -52,6 +52,7 @@
 - [렌즈를 수돗물로 헹구기](../docs/rinsing-lenses-with-tap-water.md) 콘택트렌즈 착용자가 렌즈 용액 대신 수돗물로 렌즈를 헹구거나 수돗물에 담가 둔다.
 - [말라리아 예방약 거르기](../docs/skipping-malaria-prophylaxis.md) 말라리아가 도는 지역으로 가는 여행자가 예방약을 먹지 않거나 먹다가 일찍 그만둔다.
 - [멀티탭에 기기 몰아 꽂기](../docs/overloading-power-strips.md) 콘센트가 모자란 집이나 일터의 사람이 멀티탭 하나에 여러 전기기기를 꽂거나 멀티탭을 연달아 이어 쓴다.
+- [모기 기피제 바르지 않기](../docs/skipping-mosquito-repellent.md) 모기에 물릴 수 있는 곳에서 지내는 사람이 모기 기피제를 바르지 않거나 날마다 바르지는 않는다.
 - [무더위 쉼터 가지 않기](../docs/not-using-cooling-centers.md) 폭염 때 노인이 지자체가 연 무더위 쉼터에 가지 않고 집이나 다른 곳에서 더위를 보낸다.
 - [문손잡이와 버튼 맨손으로 만지지 않기](../docs/avoiding-touching-door-handles.md) 공공장소에 있는 사람이 세균이 묻을까 봐 문손잡이나 엘리베이터 버튼을 맨손으로 만지지 않고 종이타월, 소매, 발, 엉덩이로 열거나 누른다.
 - [물때 놓쳐 갯벌에 갇히기](../docs/cut-off-by-the-tide.md) 갯벌이나 모래톱에 들어간 사람이 물때를 확인하지 않거나 놓쳐 밀물에 갇힌다.
