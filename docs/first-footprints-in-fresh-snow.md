@@ -14,6 +14,8 @@
 
 2018년 Northern Arizona University 학생 안내 글[^3]은 쌓인 눈이 손대지 않은 눈에 처음 닿는 사람이 된 듯한 기분을 준다고 썼다.
 
+2026년 보스톤코리아 칼럼[^4]의 필자는 눈발이 잦아든 틈에 외투와 부츠를 챙겨 나가 아무도 밟지 않은 눈길에 발자국을 새겼다고 적었다.
+
 # 관계
 
 ## 상위
@@ -41,3 +43,4 @@
 [^1]: [매체] "This trail hasn't been hiked since the last snowfall, and the surface is almost pristine. I experience the joy of making "first tracks."" (이 길은 지난번 눈이 온 뒤로 아무도 걷지 않아 표면이 거의 그대로다. 나는 "첫 자국"을 내는 기쁨을 맛본다.) — Penelope Mathiesen, "I warm to winter's embrace", The Christian Science Monitor, 2001-02-01, https://csmonitor.com/2001/0201/p18s1.html, 2026-12-01 접속
 [^2]: [매체] "아무도 밟지 않은 눈밭 위에 발자국으로 예쁜 해바라기를 만들고, 눈사람 눈썹은 숯으로 입술은 붉은 건고추로" — 매일신문, "[살아가는 이야기] 눈", 2010-01-23, https://www.imaeil.com/page/view/2010012307284405264, 2026-12-01 접속
 [^3]: [공공] "it creates a surreal feeling that you are the first person to make contact with the untouched snow." (그것은 손대지 않은 눈에 처음 닿는 사람이 된 듯한 꿈같은 기분을 준다.) — Northern Arizona University, "Outdoor Adventures: Hiking in a Winter Wonderland", Peer Jacks, 2018-12-05, https://in.nau.edu/peer-jacks/outdoor-adventures-hiking-in-a-winter-wonderland/, 2026-12-01 접속
+[^4]: [매체] "눈발이 잦아든 틈을 타 홀린 듯이 두꺼운 외투를 챙겨 입는다. 부츠를 찾아 신고 현관문을 연다. 아무도 밟지 않은 눈길 위로 발자국을 새긴다." — 보스톤코리아, "[보스톤코리아 칼럼 -인류연재] 삽질과 겸손", 2026-02-11, https://bostonkorea.com/news/%EB%B3%B4%EC%8A%A4%ED%86%A4%EC%BD%94%EB%A6%AC%EC%95%84-%EC%B9%BC%EB%9F%BC-%EC%9D%B8%EB%A5%98%EC%97%B0%EC%9E%AC-%EC%82%BD%EC%A7%88%EA%B3%BC-%EA%B2%B8%EC%86%90/, 2026-12-01 접속
