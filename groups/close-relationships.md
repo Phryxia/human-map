@@ -121,6 +121,7 @@
 - [연인과 헤어지기](../docs/breaking-up.md) 연애하거나 함께 사는 두 사람 가운데 한쪽 또는 양쪽이 관계를 끝내고 헤어진다.
   - [고스팅](../docs/ghosting.md)
 - [연인끼리 부르는 애칭](../docs/pet-names-between-partners.md) 연인이나 부부가 서로를 본명 대신 둘만 쓰는 다정한 이름으로 부른다.
+- [연인에게 맞춰 취향 바꾸기](../docs/changing-tastes-for-a-partner.md) 연애하는 사람이 연인이 좋아하는 음식, 음악, 취미를 따라 하거나 좋아하게 되어 자기 취향을 상대 쪽으로 옮긴다.
 - [연인을 일부러 질투하게 만들기](../docs/inducing-partner-jealousy.md) 연인을 둔 사람이 연인의 관심을 확인하거나 앙갚음하려고 다른 사람과 가까운 척하며 연인이 질투하게 만든다.
 - [옛 친구를 다시 만나 처지 견주기](../docs/comparing-lives-with-old-friends.md) 오랜만에 옛 친구나 동창을 만난 사람이 상대의 직업, 지위, 형편을 듣고 자기 처지와 견주며 기분이나 태도가 바뀐다.
 - [옛 친구에게 연락하기 망설이기](../docs/hesitating-to-contact-old-friends.md) 연락이 끊긴 친구를 다시 보고 싶은 사람이 상대가 이상하게 보거나 어색해할까 봐 먼저 연락하기를 망설인다.

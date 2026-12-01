@@ -754,6 +754,7 @@
 - [연인 이상화](docs/idealizing-partner.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [연인과 헤어지기](docs/breaking-up.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [연인끼리 부르는 애칭](docs/pet-names-between-partners.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [연인에게 맞춰 취향 바꾸기](docs/changing-tastes-for-a-partner.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [연인을 일부러 질투하게 만들기](docs/inducing-partner-jealousy.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [연인의 지난 연애 질투하기](docs/retroactive-jealousy.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [연인의 휴대폰 몰래 보기](docs/snooping-on-partners-phone.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
