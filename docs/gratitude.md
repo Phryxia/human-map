@@ -24,7 +24,8 @@
 
 ## 하위
 
-없음.
+- [멈춰 준 운전자에게 인사하기](thanking-drivers-at-crosswalks.md)
+- [비상등으로 고마움 전하기](hazard-light-thank-you.md)
 
 ## 원인
 

@@ -4,7 +4,7 @@
 
 횡단보도에서 차가 멈춰 길을 건너게 된 보행자가 운전자에게 손짓이나 목례로 고마움을 전한다.
 
-묶음: [낯선 사람과 공공장소](../groups/strangers-and-public-places.md)
+묶음: [선물, 대접과 예의](../groups/gifts-and-hospitality.md)
 
 # 서술
 
@@ -24,7 +24,7 @@
 
 ## 상위
 
-없음.
+- [고마움](gratitude.md)
 
 ## 하위
 

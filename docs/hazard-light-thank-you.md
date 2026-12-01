@@ -4,7 +4,7 @@
 
 끼어들기나 차선 변경을 양보받은 운전자가 비상등을 잠깐 깜빡여 뒤차에 고마움이나 미안함을 전한다.
 
-묶음: [길과 운전](../groups/roads-and-driving.md)
+묶음: [선물, 대접과 예의](../groups/gifts-and-hospitality.md)
 
 # 서술
 
@@ -28,7 +28,7 @@
 
 ## 상위
 
-없음.
+- [고마움](gratitude.md)
 
 ## 하위
 
