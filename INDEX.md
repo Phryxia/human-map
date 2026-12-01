@@ -441,6 +441,7 @@
 - [벅찬 감정에 압도되기](docs/overwhelmed-by-positive-emotion.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [번아웃](docs/burnout.md) ([일터와 일자리](groups/work.md))
 - [벌금 내지 않기](docs/not-paying-fines.md) ([돈과 소비](groups/money.md))
+- [벌레 물림 예방 조치 하지 않기](docs/skipping-insect-bite-precautions.md) ([건강과 위험](groups/health-and-safety.md))
 - [벌이 없는 식구의 미안함](docs/dependent-family-member-guilt.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [벌초 대행 맡기기](docs/outsourcing-grave-mowing.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [범죄 피해 신고하지 않기](docs/not-reporting-crime.md) ([시민 참여와 공공의 일](groups/civic-life.md))

@@ -52,7 +52,6 @@
 - [렌즈를 수돗물로 헹구기](../docs/rinsing-lenses-with-tap-water.md) 콘택트렌즈 착용자가 렌즈 용액 대신 수돗물로 렌즈를 헹구거나 수돗물에 담가 둔다.
 - [말라리아 예방약 거르기](../docs/skipping-malaria-prophylaxis.md) 말라리아가 도는 지역으로 가는 여행자가 예방약을 먹지 않거나 먹다가 일찍 그만둔다.
 - [멀티탭에 기기 몰아 꽂기](../docs/overloading-power-strips.md) 콘센트가 모자란 집이나 일터의 사람이 멀티탭 하나에 여러 전기기기를 꽂거나 멀티탭을 연달아 이어 쓴다.
-- [모기 기피제 바르지 않기](../docs/skipping-mosquito-repellent.md) 모기에 물릴 수 있는 곳에서 지내는 사람이 모기 기피제를 바르지 않거나 날마다 바르지는 않는다.
 - [무더위 쉼터 가지 않기](../docs/not-using-cooling-centers.md) 폭염 때 노인이 지자체가 연 무더위 쉼터에 가지 않고 집이나 다른 곳에서 더위를 보낸다.
 - [문손잡이와 버튼 맨손으로 만지지 않기](../docs/avoiding-touching-door-handles.md) 공공장소에 있는 사람이 세균이 묻을까 봐 문손잡이나 엘리베이터 버튼을 맨손으로 만지지 않고 종이타월, 소매, 발, 엉덩이로 열거나 누른다.
 - [물때 놓쳐 갯벌에 갇히기](../docs/cut-off-by-the-tide.md) 갯벌이나 모래톱에 들어간 사람이 물때를 확인하지 않거나 놓쳐 밀물에 갇힌다.
@@ -61,6 +60,9 @@
 - [발이 저려 절룩이기](../docs/foot-falling-asleep.md) 한 자세로 오래 앉아 있던 사람이 발이나 다리가 저려 감각이 둔해지고 일어선 뒤 한동안 절룩이며 걷는다.
 - [백신 망설임](../docs/vaccine-hesitancy.md) 예방접종을 받을 수 있는 사람이나 그 자녀의 보호자가 접종을 미루거나 거부한다.
   - [독감 예방접종 거르기](../docs/skipping-flu-vaccine.md)
+- [벌레 물림 예방 조치 하지 않기](../docs/skipping-insect-bite-precautions.md) 야외에서 모기나 진드기 같은 벌레에 물릴 수 있는 사람이 기피제를 바르거나 몸을 가리는 옷을 입는 예방 조치를 하지 않거나 가끔만 한다.
+  - [모기 기피제 바르지 않기](../docs/skipping-mosquito-repellent.md)
+  - [진드기 예방 조치 하지 않기](../docs/skipping-tick-precautions.md)
 - [보청기 쓰지 않기](../docs/not-wearing-hearing-aids.md) 청력이 떨어진 사람이 보청기가 도움이 될 만한데도 보청기를 쓰지 않는다.
 - [불난 집에 다시 들어가기](../docs/reentering-burning-home.md) 불난 집에서 빠져나온 사람이 불을 끄거나 물건을 챙기거나 사람을 구하려고 다시 안으로 들어간다.
 - [불이 나면 직접 끄려 하기](../docs/fighting-fire-oneself.md) 집이나 일터에서 불이 난 것을 본 사람이 신고나 대피보다 먼저 스스로 불을 끄려 한다.
@@ -111,7 +113,6 @@
 - [주사 공포](../docs/fear-of-needles.md) 주사나 채혈을 앞둔 사람이 바늘을 무서워해 겁을 내거나 주사 맞는 일을 피한다.
 - [지붕에 올라 눈 치우기](../docs/clearing-snow-from-roofs.md) 폭설이 내린 뒤 집 주인이 떨어질 위험이 있는데도 지붕에 올라가 쌓인 눈을 치운다.
 - [진단 없이 음식 피하기](../docs/self-diagnosed-food-avoidance.md) 어떤 음식을 먹은 뒤 몸이 불편했다고 여기는 사람이 의학적 진단 없이 그 음식을 먹지 않는다.
-- [진드기 예방 조치 하지 않기](../docs/skipping-tick-precautions.md) 풀밭이나 숲에서 시간을 보내는 사람이 기피제를 바르거나 돌아와 몸에 진드기가 붙었는지 살피는 일을 하지 않는다.
 - [진료 예약 부도](../docs/missing-medical-appointments.md) 병원이나 의원에 진료를 예약한 환자가 취소 연락 없이 예약한 때에 나타나지 않는다.
 - [진료를 미루다 응급실 가기](../docs/delayed-care-emergency-visits.md) 진료비 부담 때문에 진료를 미룬 사람이 상태가 나빠진 뒤 응급실을 찾는다.
 - [진통제 먹기 꺼리기](../docs/avoiding-painkillers.md) 통증이 있는 사람이 중독이나 내성, 부작용을 걱정해 진통제를 먹지 않고 통증을 참는다.

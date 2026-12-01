@@ -309,7 +309,6 @@
     "title": "건강과 위험",
     "summary": "사람이 병, 감염, 사고, 재난의 위험 앞에서 몸을 돌보거나 돌보지 않는 일이다.",
     "roots": [
-      "skipping-mosquito-repellent",
       "not-protecting-pipes-from-freezing",
       "hiding-spare-key-outside",
       "foot-falling-asleep",
@@ -396,7 +395,6 @@
       "tinnitus",
       "secret-eating",
       "swimming-against-rip-current",
-      "skipping-tick-precautions",
       "taking-bags-during-evacuation",
       "hesitating-to-perform-cpr",
       "sharing-prescription-medicine",
@@ -427,7 +425,8 @@
       "underestimating-own-weight-status",
       "parental-fever-phobia",
       "photic-sneezing",
-      "not-inviting-guests-during-bedbugs"
+      "not-inviting-guests-during-bedbugs",
+      "skipping-insect-bite-precautions"
     ]
   },
   {

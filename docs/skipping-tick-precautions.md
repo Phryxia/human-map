@@ -20,7 +20,7 @@
 
 ## 상위
 
-없음.
+- [벌레 물림 예방 조치 하지 않기](skipping-insect-bite-precautions.md)
 
 ## 하위
 
