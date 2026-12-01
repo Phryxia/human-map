@@ -39602,5 +39602,23 @@
     "last": "2026-12-01",
     "result": "VERIFIED",
     "lastVerified": "2026-12-01"
+  },
+  "https://econpapers.repec.org/RePEc:sae:socres:v:5:y:2000:i:1:p:107-115": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
+  },
+  "https://popcenter.asu.edu/problems/panhandling/1": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
+  },
+  "https://boards.straightdope.com/t/do-you-give-cash-to-panhandlers/693041": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
   }
 }
