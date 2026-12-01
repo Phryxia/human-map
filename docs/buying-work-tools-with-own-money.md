@@ -8,11 +8,15 @@
 
 # 서술
 
-2012년 HRreview 기사[^1]가 전한 조사에서 노동자 다섯 명 가운데 한 명 넘게 개인 보호 장비 값을 제 돈으로 냈다.
+1997년 일본 참의원 본회의 회의록[^1]에서 한 의원은 부대에 따라 워드프로세서와 컴퓨터부터 벌레 퇴치 크림과 장갑까지 자위대원이 사비로 사는 것이 실정이라고 말했다.
 
-2023년 Hacker News 댓글[^2]의 글쓴이는 모니터를 제 돈으로 샀고 그 덕에 하루 업무가 크게 나아졌으며 그만두면 가져갈 수 있다고 썼다.
+2012년 HRreview 기사[^2]가 전한 조사에서 노동자 다섯 명 가운데 한 명 넘게 개인 보호 장비 값을 제 돈으로 냈다.
 
-2026년 한국경제 기사[^3]가 전한 설문에서 응답자 53%가 유료 AI 서비스 이용료를 직접 냈다.
+2023년 Hacker News 댓글[^3]의 글쓴이는 모니터를 제 돈으로 샀고 그 덕에 하루 업무가 크게 나아졌으며 그만두면 가져갈 수 있다고 썼다.
+
+2024년 일본 중의원 안전보장위원회 회의록[^4]에서 한 의원은 자위대원들이 지급품 대신 더 쓰기 편하고 기능이 좋은 물건을 자기 돈으로 인터넷에서 사며 이것이 대원들 사이에서 당연한 일이 되었다고 말했다.
+
+2026년 한국경제 기사[^5]가 전한 설문에서 응답자 53%가 유료 AI 서비스 이용료를 직접 냈다.
 
 # 관계
 
@@ -38,6 +42,8 @@
 
 #일 #돈
 
-[^1]: [매체] "More than one in five workers are being forced to pay for personal protective equipment (PPE) out of their own pocket" (노동자 다섯 명 가운데 한 명 넘게 개인 보호 장비 값을 제 주머니에서 내야 하는 처지다) — "Workers forking out for own PPE, survey reveals", HRreview, 2012-07-27, https://hrreview.co.uk/hr-news/wellbeing-news/workers-forking-out-for-own-ppe-survey-reveals/37218, 2026-12-01 접속
-[^2]: [SNS] "I bought my own monitor.  It's great.  It significantly improves my workday, and I get to take it with me if I quit." (모니터를 내 돈으로 샀다. 아주 좋다. 하루 업무가 크게 나아졌고 그만두면 가져갈 수도 있다.) — Hacker News 댓글, 2023-02-01, https://news.ycombinator.com/item?id=34617051, 2026-12-01 접속
-[^3]: [매체] "응답자의 53%가 유료 AI 서비스 이용료를 직접 부담하고 있다고 답했다고 11일 밝혔다." — 유지희, 「직장인 절반 "자비 들여 AI 구독·공부"」, 한국경제, 2026-05-11, https://www.hankyung.com/article/2026051190511, 2026-12-01 접속
+[^1]: [공공] "部隊によってはワープロ、パソコンから防虫クリーム、手袋などに至るまで隊員が私費で購入しているのが実情でありまして、隊員が自腹を切って部隊の装備品を調えている国などは聞いたこともありません。" (부대에 따라서는 워드프로세서, 컴퓨터부터 방충 크림, 장갑 등에 이르기까지 대원이 사비로 구입하는 것이 실정이며, 대원이 제 돈을 들여 부대의 장비품을 갖추는 나라는 들어 본 적도 없습니다.) — 第141回国会 参議院 本会議 第2号 会議録, 国会会議録検索システム, 1997-10-02, https://kokkai.ndl.go.jp/api/speech?issueID=114115254X00219971002&speechNumber=2&recordPacking=json, 2026-12-01 접속
+[^2]: [매체] "More than one in five workers are being forced to pay for personal protective equipment (PPE) out of their own pocket" (노동자 다섯 명 가운데 한 명 넘게 개인 보호 장비 값을 제 주머니에서 내야 하는 처지다) — "Workers forking out for own PPE, survey reveals", HRreview, 2012-07-27, https://hrreview.co.uk/hr-news/wellbeing-news/workers-forking-out-for-own-ppe-survey-reveals/37218, 2026-12-01 접속
+[^3]: [SNS] "I bought my own monitor.  It's great.  It significantly improves my workday, and I get to take it with me if I quit." (모니터를 내 돈으로 샀다. 아주 좋다. 하루 업무가 크게 나아졌고 그만두면 가져갈 수도 있다.) — Hacker News 댓글, 2023-02-01, https://news.ycombinator.com/item?id=34617051, 2026-12-01 접속
+[^4]: [공공] "結果的に、彼ら隊員は、支給された官品ではなくて、自分で、自腹で、もっと使いやすい、機能のよいものをネットで購入しているのが現状でありまして、これはもはや隊員の間では当たり前になっております。" (결과적으로 그들 대원은 지급된 관급품이 아니라 스스로, 제 돈으로, 더 쓰기 편하고 기능이 좋은 것을 인터넷에서 구입하는 것이 현실이며, 이는 이미 대원들 사이에서 당연한 일이 되어 있습니다.) — 第213回国会 衆議院 安全保障委員会 第10号 会議録, 国会会議録検索システム, 2024-05-16, https://kokkai.ndl.go.jp/api/speech?issueID=121303815X01020240516&speechNumber=8&recordPacking=json, 2026-12-01 접속
+[^5]: [매체] "응답자의 53%가 유료 AI 서비스 이용료를 직접 부담하고 있다고 답했다고 11일 밝혔다." — 유지희, 「직장인 절반 "자비 들여 AI 구독·공부"」, 한국경제, 2026-05-11, https://www.hankyung.com/article/2026051190511, 2026-12-01 접속

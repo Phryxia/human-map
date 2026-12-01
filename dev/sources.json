@@ -39950,5 +39950,17 @@
     "last": "2026-12-01",
     "result": "VERIFIED",
     "lastVerified": "2026-12-01"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?issueID=114115254X00219971002&speechNumber=2&recordPacking=json": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?issueID=121303815X01020240516&speechNumber=8&recordPacking=json": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
   }
 }
