@@ -1,41 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-01T12:33:06.986Z",
-  "nextSeq": 7227,
-  "stops": 401,
+  "savedAt": "2026-12-01T15:37:29.083Z",
+  "nextSeq": 7239,
+  "stops": 402,
   "items": [
-    {
-      "id": "de68d68c",
-      "title": "waving-back-at-a-wave-meant-for-someone-else 보강: 2000년대 파편, 학술 파편",
-      "priority": 50,
-      "note": "2026-12-01 회차 400 신규. 후보: nzherald northern-advocate kevin-page-parking-up-the-wrong-street (2017-05-17) 'Who hasn't responded to a wave' 단 같은 필자 2023 칼럼을 mistaking-strangers-for-acquaintances 가 씀. psychonomic.org 2020-07-22 해설 블로그. vocal.media 2025-03-30. 학술은 Goksel 외 JPSP 2026 PDF 뿐",
-      "createdAt": "2026-12-01T12:26:36.286Z",
-      "seq": 7225
-    },
-    {
-      "id": "6ca3be1b",
-      "title": "mistaking-strangers-for-acquaintances 보강: 별칭, 1900년대 신문 파편",
-      "priority": 50,
-      "note": "2026-12-01 회차 400: Young Hay Ellis 1985 efetch 4075060 반영함. 별칭 근거 없음(nature s41598-023-35094-8 hitochigai 문장은 이미 쓴 출처). Papers Past AS19290216.2.189.77, HOG19290511.2.69 는 Incapsula 차단. Gutenberg 점검 뒤 23481, 43359, 7141 거리 인사 항목 후보",
-      "createdAt": "2026-12-01T12:32:26.138Z",
-      "seq": 7226
-    },
-    {
-      "id": "bdc6c7f8",
-      "title": "hazard-light-thank-you 관계: 비상등 오해와 사고",
-      "priority": 40,
-      "note": "2026-12-01 회차 399: 1997-12-04 참의원 지방행정위 회의록 같은 발언에 パッシングやハザードランプによる合図が時にはドライバー間の誤解を呼んで大変大きな事故につながっている 지적. 관계 후보 thanking-drivers-at-crosswalks 는 아직 간선 근거 없음",
-      "createdAt": "2026-12-01T09:06:27.046Z",
-      "seq": 7203
-    },
-    {
-      "id": "9ddd7f33",
-      "title": "self-pity 관계: 분노 반추, 외로움",
-      "priority": 30,
-      "note": "2026-11-14 회차 263: self-pity→loneliness·rumination 인과 문장 검색 실패(영문 연구는 상관뿐, albertellis.org Poor Me Syndrome 은 Mod_Security 406). 2026-11-21 회차 321: 다시 검색, Stöber(people.uncw.edu/hakanr/documents/selfpity.pdf, kar.kent.ac.uk) 는 상관과 이론 언급뿐. 기존 후보: gutenberg 284, brunch peanutjamjam/439",
-      "createdAt": "2026-11-21T15:13:30.955Z",
-      "seq": 6061
-    },
     {
       "id": "3c341bf7",
       "title": "arrogance 관계: vanity 와의 관계",
@@ -1125,6 +1093,46 @@
       "seq": 7218
     },
     {
+      "id": "ce0be90d",
+      "title": "waving-back-at-a-wave-meant-for-someone-else 보강: 2000년대 파편, 학술 파편",
+      "priority": 30,
+      "note": "2026-12-01 회차 401: CBS 2013, Yahoo!知恵袋 q11179469606 2017 더함. 2000년대 글 못 찾음(straightdope t=446396 없음). 학술 후보 Kadambi 외 2020 AP&P doi 10.3758/s13414-019-01948-5 Springer 로그인 리다이렉트, par.nsf.gov PDF. psychonomic.org 2020-07-22 해설. 한국어 후보 hkn24 111702·etoday 657720 (2012-11-23) 은 하이파이브 장면",
+      "createdAt": "2026-12-01T15:12:20.849Z",
+      "seq": 7233
+    },
+    {
+      "id": "47b1e437",
+      "title": "hazard-light-thank-you 관계: 비상등 오해와 사고",
+      "priority": 30,
+      "note": "2026-12-01 회차 401: 상위 gratitude 넣음. 결과 간선 상대가 될 '운전자 신호 오해' 문서 없음. 근거 후보 1997-12-04 참의원 지방행정위 회의록 パッシングやハザードランプによる合図が時にはドライバー間の誤解を呼んで大変大きな事故につながっている",
+      "createdAt": "2026-12-01T15:17:31.216Z",
+      "seq": 7234
+    },
+    {
+      "id": "194c7fbe",
+      "title": "avoiding-aids-that-look-old 보강: 2000년 이전 파편",
+      "priority": 30,
+      "note": "2026-12-01 회차 401: brunch healtip 2026 더함. 후보 Collingwood Adventures in Silence 1923 gutenberg 61918(점검 중이라 못 읽음), TIME 1939-11-06 time.com/archive/6762098 'badge of disgrace' curl 406. beckerexhibits.wustl.edu Deafness in Disguise 연결 안 됨",
+      "createdAt": "2026-12-01T15:24:35.252Z",
+      "seq": 7236
+    },
+    {
+      "id": "d0c6766b",
+      "title": "excessive-reassurance-seeking 보강: 문학 파편",
+      "priority": 30,
+      "note": "2026-12-01 회차 401: Swann·Bosson 1999 더함. 문학 후보 Anna Karenina gutenberg.pglaf.org 1399-0.txt 'he wanted her to reassure him herself', Sense and Sensibility 161-0.txt 'Are you quite sure of it?' (상대가 하인)",
+      "createdAt": "2026-12-01T15:29:54.632Z",
+      "seq": 7237
+    },
+    {
+      "id": "1875e47c",
+      "title": "eating-alone-feelings 보강: 2000년 이전 파편",
+      "priority": 30,
+      "note": "2026-12-01 회차 401: 파편 발행일 2018~2025. 문학 후보 Madame Bovary gutenberg.pglaf.org 2413-0.txt 'The new delight of independence soon made his loneliness bearable. He could now change his meal-times' (혼자 먹는다는 말 없음), A Christmas Carol 46 'melancholy dinner' (혼자라는 말 없음)",
+      "createdAt": "2026-12-01T15:37:19.532Z",
+      "seq": 7238
+    },
+    {
       "id": "9634edf0",
       "title": "ignoring-voicemail 보강: 학술 파편, 한국어 파편, not-answering-unknown-numbers 관계",
       "priority": 25,
@@ -1995,6 +2003,14 @@
       "note": "2026-12-01 회차 398: 남은 후보 arXiv physics/0210015 2002, Little Women 1868(Gutenberg 514 는 이미 4문서). 관계 후보 pocketing-pebbles. 회차 399: nps.gov piro 50-things-to-do 에 'Skip a stone' 목록 한 줄뿐",
       "createdAt": "2026-12-01T09:18:25.598Z",
       "seq": 7215
+    },
+    {
+      "id": "eb3a136e",
+      "title": "self-pity 관계: 분노 반추, 외로움",
+      "priority": 20,
+      "note": "2026-12-01 회차 401: 세 번째로 미룸. 2026-11-14·11-21 두 차례 인과 문장 검색 실패(영문 연구는 상관뿐, albertellis.org 406, Stöber selfpity.pdf 상관뿐). 기존 후보: gutenberg 284, brunch peanutjamjam/439",
+      "createdAt": "2026-12-01T15:17:40.335Z",
+      "seq": 7235
     },
     {
       "id": "9c55db6a",
