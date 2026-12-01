@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-01T18:35:37.531Z",
-  "nextSeq": 7249,
-  "stops": 403,
+  "savedAt": "2026-12-01T21:34:32.601Z",
+  "nextSeq": 7261,
+  "stops": 404,
   "items": [
     {
       "id": "ba6e8544",
@@ -1149,6 +1149,54 @@
       "seq": 7247
     },
     {
+      "id": "e010bac2",
+      "title": "body-doubling 관계: behaving-better-when-watched, procrastination",
+      "priority": 30,
+      "note": "2026-12-01 회차 403 신규. thelinknewspaper 2021 원문 A 'With no one but myself to keep me accountable academically, I got into the habit of ignoring schoolwork' 는 혼자일 때 미루기. HN 8893203 (2015-01-15) 아무도 화면을 못 보면 고양이 영상, 카페에선 집중. 블라인드 2021-10-06 스카 같이 공부할 사람. 내일신문 646015 2021 온라인 독서실, 캠스터디",
+      "createdAt": "2026-12-01T21:09:35.523Z",
+      "seq": 7255
+    },
+    {
+      "id": "44d2407f",
+      "title": "changing-tastes-for-a-partner 보강: 한국어 SNS 파편, 관계",
+      "priority": 30,
+      "note": "2026-12-01 회차 403 신규. greatergood how_your_relationship_can_expand_your_sense_of_self 2022 'take on each other’s characteristics, quirks, interests'. bustle 2021-09-23 relationship-chameleon. frontiersin fpsyg.2020.00938 자기 개념 통합. 한국어 SNS 미발견",
+      "createdAt": "2026-12-01T21:15:07.458Z",
+      "seq": 7256
+    },
+    {
+      "id": "ef99c8c4",
+      "title": "asexuality 관계: sexual-desire-discrepancy, 금욕과의 구별",
+      "priority": 30,
+      "note": "2026-12-01 회차 403 신규. scientificamerican bering-in-mind 2009-10-29 'aren’t simply celibate, which is a lifestyle choice'. khan 201408271703235 성욕저하와 구분(고통 없음), 고등학생 게시글 1인칭",
+      "createdAt": "2026-12-01T21:18:19.415Z",
+      "seq": 7257
+    },
+    {
+      "id": "2f46b516",
+      "title": "masturbation-guilt 보강: 관계, 학술 다른 시기",
+      "priority": 30,
+      "note": "2026-12-01 회차 403 신규. 종교성과 죄책감 인과 후보 straightdope 22718. postcoital-dysphoria 관계 후보(kormedi 1726485 자위 후 우울). smsna masturbation-and-guilt 발행일 미상 8%. huffingtonpost.kr 82015 2019 첫 자위 뒤 순결 서약(화자 이름이 바로 뒤). Ellis 13610 은 이미 4문서 사용. PMC12013116 은 봇 확인이라 BMC 판으로 씀",
+      "createdAt": "2026-12-01T21:22:48.242Z",
+      "seq": 7258
+    },
+    {
+      "id": "f8520df6",
+      "title": "discovering-partner-infidelity 관계: romantic-jealousy, 의심하고 확인하기",
+      "priority": 30,
+      "note": "2026-12-01 회차 403 신규. kormedi 2703567 '탐정처럼 상대방을 의심하고 추적할 수도'. mdpi 1660-4601/20/5/3904 intrusive images, rumination. Madame Bovary #2413 편지 발견 뒤 집을 뒤짐(이미 3문서 사용)",
+      "createdAt": "2026-12-01T21:31:03.951Z",
+      "seq": 7259
+    },
+    {
+      "id": "3b1762d5",
+      "title": "status-quo-bias 관계: loss-aversion 원인, exiting-the-way-you-came 하위 후보",
+      "priority": 30,
+      "note": "2026-12-01 회차 403 신규. sas.upenn.edu/~baron/journal/06002 Gal 2006 'status quo bias ... is similarly attributed to loss aversion'(저자는 반대). ohmynews A0002756604 대안이 많을수록 현상유지 심리 강해짐(조건). economist ecn201709100010 '고집의 오류'. gsb.stanford.edu power-doing-nothing 2018 default effect",
+      "createdAt": "2026-12-01T21:34:16.291Z",
+      "seq": 7260
+    },
+    {
       "id": "9634edf0",
       "title": "ignoring-voicemail 보강: 학술 파편, 한국어 파편, not-answering-unknown-numbers 관계",
       "priority": 25,
@@ -2269,14 +2317,6 @@
       "seq": 732
     },
     {
-      "id": "bd50d1b5",
-      "title": "남을 불편하게 할까 봐 말 꺼내지 않기",
-      "priority": 10,
-      "note": "2026-10-24 avoiding-death-talk [^3] christiantoday 2014-05-13 Dying Matters 조사 80% 가 죽음이 남을 불편하게 한다고 여겨 이야기하지 않음. avoiding-death-talk 의 원인 간선 후보",
-      "createdAt": "2026-10-24T15:14:27.088Z",
-      "seq": 1593
-    },
-    {
       "id": "90f3fa4d",
       "title": "평가 염려로 돕기가 늘어남: behaving-better-when-watched 하위 후보",
       "priority": 10,
@@ -2309,68 +2349,12 @@
       "seq": 2621
     },
     {
-      "id": "e648c7d5",
-      "title": "배우자의 외도를 알게 된 뒤의 반응",
-      "priority": 10,
-      "note": "#12 사랑·애착·성 요청",
-      "createdAt": "2026-10-29T09:07:14.156Z",
-      "seq": 2652
-    },
-    {
-      "id": "10395267",
-      "title": "성적 끌림을 느끼지 않음(무성애)",
-      "priority": 10,
-      "note": "#12 사랑·애착·성 요청",
-      "createdAt": "2026-10-29T09:07:15.608Z",
-      "seq": 2661
-    },
-    {
-      "id": "bb717eb2",
-      "title": "자위 뒤의 죄책감",
-      "priority": 10,
-      "note": "#12 사랑·애착·성 요청",
-      "createdAt": "2026-10-29T09:07:15.787Z",
-      "seq": 2662
-    },
-    {
-      "id": "5c979083",
-      "title": "연인의 과거 연애에 대한 질투",
-      "priority": 10,
-      "note": "#12 사랑·애착·성 요청",
-      "createdAt": "2026-10-29T09:07:17.071Z",
-      "seq": 2669
-    },
-    {
-      "id": "8a7c944f",
-      "title": "연인에게 맞춰 취향 바꾸기",
-      "priority": 10,
-      "note": "#12 사랑·애착·성 요청",
-      "createdAt": "2026-10-29T09:07:17.238Z",
-      "seq": 2670
-    },
-    {
-      "id": "d18f07d6",
-      "title": "외상 기억을 불러내는 냄새",
-      "priority": 10,
-      "note": "2026-10-29 smell-evoked-memory 보강 중. pubmed 12633130 Vermetten & Bremner 2003 외상 관련 냄새가 외상 기억을 촉발, 17285093(smell-evoked-memory 에 씀). smell-evoked-memory 의 하위 후보",
-      "createdAt": "2026-10-29T15:25:59.504Z",
-      "seq": 2697
-    },
-    {
       "id": "4a3d72a5",
       "title": "skipping-holiday-homecoming 과 laughing-off-holiday-nagging 관계",
       "priority": 10,
       "note": "서울신문 2009-09-30 신입사원이 부모의 '시집' 타령에 이골이 나 업무 핑계로 귀성 안 함('이골이 났기 때문이다' 인과). laughing-off 와 직접 간선 근거 없음. 2026-10-29 skipping-holiday-gatherings 문서가 있어 잔소리 원인 간선은 그쪽과 먼저 맞춰 볼 것. 한국어 SNS 파편 필요",
       "createdAt": "2026-10-29T15:45:59.036Z",
       "seq": 2701
-    },
-    {
-      "id": "1517e3be",
-      "title": "바디 더블링: 혼자서는 일을 못 해 남이 있는 자리 찾기",
-      "priority": 10,
-      "note": "2026-10-29 링커리어 jayuu/6300512 댓글 (2026-07-27) 집에 혼자 있으면 아무것도 못 해 스카 정기권, 디코 같이 하는 방, 바디더블링 사이트. behaving-better-when-watched 와 관계 후보. HN 8893203 (2015-01-15) 볼 사람 있으면 집중",
-      "createdAt": "2026-10-29T21:36:54.862Z",
-      "seq": 2728
     },
     {
       "id": "97e5ebfd",
@@ -2387,14 +2371,6 @@
       "note": "2026-10-30 네이트판 202712787 (2010) 은 헤어진 뒤 마주 앉아 운 이야기라 맞지 않음. 이별 때문에 울음을 참았다는 인과 대목 여전히 없음",
       "createdAt": "2026-10-30T09:26:02.945Z",
       "seq": 2812
-    },
-    {
-      "id": "fff7d670",
-      "title": "앞날에 대한 불안",
-      "priority": 10,
-      "note": "2026-10-30 consulting-fortune-tellers [^6] 영남일보 2026-03-01 이 사회·경제적 불확실성 고민 때문에 운세를 본다고 함. 신설하면 consulting-fortune-tellers 원인 간선",
-      "createdAt": "2026-10-30T09:37:34.359Z",
-      "seq": 2826
     },
     {
       "id": "3bac0b19",
@@ -2501,30 +2477,6 @@
       "seq": 3250
     },
     {
-      "id": "e995004b",
-      "title": "현상 유지 편향",
-      "priority": 10,
-      "note": "2026-11-02 exiting-the-way-you-came 의 상위 후보(위급할 때도 익숙한 출구를 고름). delayed-evacuation 과는 원인 파편이 없어 관계를 긋지 않음. 후보: Lund 1999 lup.lub.lu.se/record/783746 익숙한 출구 선택",
-      "createdAt": "2026-11-02T21:31:50.513Z",
-      "seq": 3385
-    },
-    {
-      "id": "6c8ef9ef",
-      "title": "기쁨의 눈물",
-      "priority": 10,
-      "note": "2026-11-03 overwhelmed-by-positive-emotion 작업 중 APS 2014 보도자료 'tears-of-joy-may-help-us-maintain-emotional-balance' 에서 봄. 강한 긍정 감정에 우는 이형 표현, overwhelmed-by-positive-emotion 의 결과 후보",
-      "createdAt": "2026-11-03T03:23:49.983Z",
-      "seq": 3430
-    },
-    {
-      "id": "3703aadf",
-      "title": "좋아하는 음식 마지막에 먹기",
-      "priority": 10,
-      "note": "2026-11-03 후보. 매체: gutenberg 33997 Morris The Jonathan Papers (1912 수필) 'He liked the mince best, therefore he saved it until the last, and', thetakeout.com eat-best-part-food-first-or-delay-gratification-1838014684 (2019-09-10) 마시멜로 마지막에, psychologicalscience.org Halloween candy (2013-10-31). 학술 PubMed 22241815 O'Brien Ellsworth 2012 초록 없음. 대립 후보 gutenberg 770 Nesbit 살구 먼저. 매체 아닌 종류 필요. saving-things-for-best 와 관계 검토",
-      "createdAt": "2026-11-03T06:29:45.361Z",
-      "seq": 3444
-    },
-    {
       "id": "0389050d",
       "title": "산후 우울",
       "priority": 10,
@@ -2555,14 +2507,6 @@
       "note": "not-asking-for-loan-back 의 결과 후보. 매체: starlingbank 2023-07-07 'writing off debts to avoid difficult conversations'(not-asking-for-loan-back [^5] 와 같은 URL), PayPal AU Avoid_the_awkward_tax 2024-07-30 '44% say they decide not to chase money'. 학술 후보(미확인): Morvinski & Shani OBHDP, Social Forces 2019(daily.jstor.org when-you-know-that-loan-wont-be-repaid). SNS·문학 필요",
       "createdAt": "2026-11-04T15:10:39.305Z",
       "seq": 3721
-    },
-    {
-      "id": "37404cf8",
-      "title": "리머런스(사랑에 빠진 상태의 집착)",
-      "priority": 10,
-      "note": "#12 사랑·애착·성 주제 제안. romantic-jealousy, partner-conflict 관계 후보. hoping-to-run-into-a-crush 의 Wyant 2021 PMC8641115 가 리머런스 사례, 그 문서를 하위로 둘지 볼 것",
-      "createdAt": "2026-11-04T15:10:39.415Z",
-      "seq": 3722
     },
     {
       "id": "28bea7be",
