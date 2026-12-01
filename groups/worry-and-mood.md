@@ -106,6 +106,7 @@
 - [음악 듣다 돋는 소름](../docs/music-chills.md) 음악을 듣던 사람이 곡의 어느 대목에서 등줄기나 목덜미에 소름이 돋는 전율을 느낀다.
 - [자기 불구화](../docs/self-handicapping.md) 실패할 수 있는 과제를 앞둔 사람이 준비를 덜 하거나 불리한 조건을 내세워 실패를 그 탓으로 돌릴 자리를 미리 만든다.
 - [자기 연민](../docs/self-pity.md) 괴로운 일을 겪은 사람이 자기 처지를 불쌍히 여기며 자기만 힘들다고 느낀다.
+- [자위 뒤의 죄책감](../docs/masturbation-guilt.md) 자위를 한 사람이 그 뒤에 죄책감이나 수치심을 느낀다.
 - [잠든 아기의 숨 확인하기](../docs/checking-sleeping-babys-breathing.md) 어린 아기를 돌보는 부모가 잠든 아기가 숨을 쉬는지 되풀이해 들여다보고 만져 본다.
 - [잠이 오지 않을 때 자리에서 일어나기](../docs/getting-up-when-unable-to-sleep.md) 잠자리에 누워도 잠이 오지 않는 사람이 계속 누워 있지 않고 일어나 다른 일을 하다가 다시 눕는다.
   - [잠이 오지 않아 밤에 걷기](../docs/sleepless-night-walking.md)

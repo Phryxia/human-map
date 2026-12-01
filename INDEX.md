@@ -907,6 +907,7 @@
 - [자식에게 해 주지 못하는 미안함](docs/guilt-over-not-providing-for-children.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [자외선 차단제 안 바르기](docs/sunscreen-nonuse.md) ([건강과 위험](groups/health-and-safety.md))
 - [자원봉사 하지 않기](docs/not-volunteering.md) ([시민 참여와 공공의 일](groups/civic-life.md))
+- [자위 뒤의 죄책감](docs/masturbation-guilt.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [자전거 헬멧 미착용](docs/bicycle-helmet-nonuse.md) ([건강과 위험](groups/health-and-safety.md))
 - [작별 인사 길게 끌기](docs/lingering-goodbye.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [작심삼일](docs/abandoning-resolutions.md) ([시간과 하루 습관](groups/daily-time.md))
