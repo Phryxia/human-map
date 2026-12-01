@@ -39794,5 +39794,23 @@
     "last": "2026-12-01",
     "result": "VERIFIED",
     "lastVerified": "2026-12-01"
+  },
+  "https://gutenberg.pglaf.org/cache/epub/498/pg498-images.html": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
+  },
+  "https://www.csmonitor.com/1997/0514/051497.home.home.2.html": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
+  },
+  "https://newsroom.unl.edu/announce/lancasterextension/18300/100162": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
   }
 }

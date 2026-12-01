@@ -398,6 +398,7 @@
 - [물려받을 재산 기대하기](docs/counting-on-inheritance.md) ([돈과 소비](groups/money.md))
 - [물수제비뜨기](docs/stone-skipping.md) ([시간과 하루 습관](groups/daily-time.md))
 - [물에 빠진 이를 구하러 뛰어들기](docs/jumping-in-to-rescue-drowning.md) ([건강과 위험](groups/health-and-safety.md))
+- [물웅덩이 첨벙거리기](docs/splashing-in-puddles.md) ([시간과 하루 습관](groups/daily-time.md))
 - [물티슈 변기에 버리기](docs/flushing-wet-wipes.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [미래 기억 실패](docs/prospective-memory-failure.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [미래 불안](docs/future-anxiety.md) ([걱정과 기분](groups/worry-and-mood.md))
