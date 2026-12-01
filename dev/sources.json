@@ -40232,5 +40232,11 @@
     "last": "2026-12-01",
     "result": "VERIFIED",
     "lastVerified": "2026-12-01"
+  },
+  "https://contents.history.go.kr/mobile/km/view.do?levelId=km_010_0050_0020_0010": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
   }
 }
