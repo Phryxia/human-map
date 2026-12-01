@@ -14,7 +14,9 @@
 
 2017년 PBS 기사[^4]는 1960년 눈 온 날 도시 곳곳에 저마다 다른 모양의 눈사람이 생겼다는 당시 뉴스 보도를 옮겼다.
 
-2025년 Christian Science Monitor 기사[^5]는 눈사람이 오래가지 않으니 새로 만든 눈사람과 사진을 찍어 남겨 두라고 권했다.
+2024년 서울시 소식지 글[^5]은 겨울 놀이터에서 밤새 내린 눈으로 눈사람을 만들고 눈싸움을 하며 추억을 쌓는 모습을 적었다.
+
+2025년 Christian Science Monitor 기사[^6]는 눈사람이 오래가지 않으니 새로 만든 눈사람과 사진을 찍어 남겨 두라고 권했다.
 
 # 관계
 
@@ -44,4 +46,5 @@
 [^2]: [문학] "He had been brought into existence amid the joyous shouts of boys, the jingling of sleigh bells, and the slashing of whips." (그는 소년들의 즐거운 함성과 썰매 방울 소리, 채찍 휘두르는 소리 속에서 생겨났다.) — Hans Christian Andersen, "The Snow Man", Hans Andersen's Fairy Tales, Second Series, Project Gutenberg, 1861, https://gutenberg.pglaf.org/cache/epub/32572/pg32572-images.html, 2026-12-01 접속
 [^3]: [SNS] "I was sick but he played outside with our daughter for hours in the snow. He asked for snow cream and they built snowmen and when they got cold we snuggled on the couch and watched kid movies." (나는 아팠지만 그는 딸과 몇 시간 동안 눈밭에서 놀았다. 그는 눈 아이스크림을 달라고 했고 둘은 눈사람을 만들었으며 추워지자 우리는 소파에 붙어 앉아 아이들 영화를 보았다.) — Straight Dope Message Board 댓글, 2011-01-12, https://boards.straightdope.com/t/whats-your-favorite-thing-about-a-snow-day/567284, 2026-12-01 접속
 [^4]: [매체] "“Snow-people spring up all over the city today,” the newsman reported. “Beatnik snowmen, abominable snowmen, and just plain old carrot-nosed snowmen.” The year was 1960!" ("오늘 도시 곳곳에 눈사람이 생겨났습니다" 하고 뉴스 진행자가 전했다. "비트족 눈사람, 설인 눈사람, 그리고 그냥 당근 코를 단 평범한 눈사람까지." 1960년의 일이다.) — PBS American Experience, "Finding Frosty", 2017-06-09, https://www.pbs.org/wgbh/americanexperience/features/finding-frosty, 2026-12-01 접속
-[^5]: [매체] "Of course, be mindful that Old Man Winter – and every snowman – is ephemeral. We suggest snapping a selfie so that your new snow-packed pal is frozen in time forever." (물론 겨울 할아버지도, 모든 눈사람도 덧없다는 것을 기억하라. 눈으로 다진 새 친구가 영원히 그 모습으로 남도록 셀카를 찍어 두기를 권한다.) — Victoria Hoffmann, "Here are the Frosty facts on the history of snowmen", The Christian Science Monitor, 2025-12-18, https://www.csmonitor.com/Arts-Culture/2025/1218/snowmen-history-frosty, 2026-12-01 접속
+[^5]: [공공] "겨울밤을 뒤로하고 밤새 내린 하얀 눈으로 눈사람도 만들고 눈싸움도 하고 눈 발자국도 그리며 추억을 쌓는다." — 「눈썰매, 빙어잡기, 컬링체험…이곳에서 겨울방학 신나게 즐겨요」, 내 손안에 서울, 서울특별시, 2024-01-08, https://mediahub.seoul.go.kr/archives/2009922, 2026-12-01 접속
+[^6]: [매체] "Of course, be mindful that Old Man Winter – and every snowman – is ephemeral. We suggest snapping a selfie so that your new snow-packed pal is frozen in time forever." (물론 겨울 할아버지도, 모든 눈사람도 덧없다는 것을 기억하라. 눈으로 다진 새 친구가 영원히 그 모습으로 남도록 셀카를 찍어 두기를 권한다.) — Victoria Hoffmann, "Here are the Frosty facts on the history of snowmen", The Christian Science Monitor, 2025-12-18, https://www.csmonitor.com/Arts-Culture/2025/1218/snowmen-history-frosty, 2026-12-01 접속
