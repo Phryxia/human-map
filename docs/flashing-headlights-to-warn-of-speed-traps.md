@@ -18,6 +18,8 @@
 
 2016년 South Burnett Online 기사[^5]에 따르면 퀸즐랜드 주민 절반 넘게 마주 오는 운전자에게 과속 단속을 알리려고 전조등을 깜빡였다.
 
+2024년 NZ Herald 기사[^6]에서 뉴질랜드 자동차협회 대변인은 정확히 재기는 어렵지만 전조등을 깜빡이는 일이 예전보다 드물어진 것 같다고 말했다.
+
 # 관계
 
 ## 상위
@@ -47,3 +49,4 @@
 [^3]: [SNS] "I used to flash all the time.  Now as I am getting older (more curmudgeonly), fuck it.  You’re speeding then you deserve to get caught." (예전엔 늘 깜빡여 줬어요. 이제 나이가 들고 더 괴팍해지니 알 게 뭐예요. 과속하면 걸려도 싸죠.) — Straight Dope Message Board 댓글, 2014-11-19, https://boards.straightdope.com/t/flashing-your-high-beams/705034, 2026-11-30 접속
 [^4]: [매체] "A SURVEY BY RACQ Insurance revealed that 44% of all Queensland motorists flashed their headlights on a regular basis to warn others about speed cameras in the area." (RACQ 보험의 조사에서 퀸즐랜드 운전자의 44%가 근처의 과속 단속 카메라를 다른 운전자에게 알리려고 전조등을 자주 깜빡였다.) — "Motorists ready to warn others of speed traps", Practical Motoring, 2015-03-08, https://practicalmotoring.com.au/car-news/motorists-ready-to-warn-others-of-speed-traps/, 2026-11-30 접속
 [^5]: [매체] "Flashing your lights at oncoming motorists to warn them about speed traps is not only dangerous, it’s also illegal … yet more than half of Queenslanders do it" (마주 오는 운전자에게 과속 단속을 알리려고 전조등을 깜빡이는 일은 위험할 뿐 아니라 불법이기도 하다. 그런데도 퀸즐랜드 주민 절반 넘게 그렇게 한다) — "Speed trap warnings 'illegal, dangerous'", South Burnett Online, 2016-01-28, https://southburnett.com.au/news2/2016/01/28/speed-trap-warnings-illegal-dangerous, 2026-11-30 접속
+[^6]: [매체] "It’s not something that can be easily measured to know for sure but, anecdotally, flashing lights appears to be less common now than it was in the past." (확실히 알 만큼 쉽게 잴 수 있는 일은 아니지만, 겪은 바로는 전조등 깜빡임이 예전보다 덜 흔해진 것 같다.) — Shayne Currie, "The Great New Zealand Road Trip: Are fewer New Zealand motorists flashing their lights to warn of about police patrols, speed cameras?", NZ Herald, 2024-11-29, https://www.nzherald.co.nz/nz/the-great-new-zealand-road-trip-are-fewer-new-zealand-motorists-flashing-their-lights-to-warn-of-about-police-patrols-speed-cameras/5QC5UT5TQ5C43HYJKQFPKCKST4/, 2026-12-01 접속
