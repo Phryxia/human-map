@@ -39300,15 +39300,15 @@
   },
   "https://www.jstage.jst.go.jp/article/jatp/33/1/33_13/_article/-char/en": {
     "first": "2026-11-30",
-    "last": "2026-11-30",
+    "last": "2026-12-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-30"
+    "lastVerified": "2026-12-01"
   },
   "https://brunch.co.kr/@bluestar67/87": {
     "first": "2026-11-30",
-    "last": "2026-11-30",
+    "last": "2026-12-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-30"
+    "lastVerified": "2026-12-01"
   },
   "https://digital.library.upenn.edu/women/keller/life/life.html": {
     "first": "2026-11-30",
@@ -39377,21 +39377,21 @@
   },
   "https://www2.ljworld.com/news/2006/jan/30/crossing/": {
     "first": "2026-11-30",
-    "last": "2026-11-30",
+    "last": "2026-12-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-30"
+    "lastVerified": "2026-12-01"
   },
   "https://boards.straightdope.com/t/drivers-that-stop-for-you/656890": {
     "first": "2026-11-30",
-    "last": "2026-11-30",
+    "last": "2026-12-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-30"
+    "lastVerified": "2026-12-01"
   },
   "https://www.bengo4.com/c_2/n_18593/": {
     "first": "2026-11-30",
-    "last": "2026-11-30",
+    "last": "2026-12-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-30"
+    "lastVerified": "2026-12-01"
   },
   "https://standardebooks.org/ebooks/victor-hugo/les-miserables/isabel-f-hapgood/text/chapter-2-3-8": {
     "first": "2026-11-30",
@@ -39898,6 +39898,12 @@
     "lastVerified": "2026-12-01"
   },
   "https://kokkai.ndl.go.jp/api/speech?issueID=114114720X00319971204&speechNumber=103&recordPacking=json": {
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-01"
+  },
+  "https://www.pref.wakayama.lg.jp/prefg/031300/d00210751.html": {
     "first": "2026-12-01",
     "last": "2026-12-01",
     "result": "VERIFIED",
