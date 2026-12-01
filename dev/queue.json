@@ -1,9 +1,25 @@
 {
   "version": 1,
-  "savedAt": "2026-12-01T09:21:04.362Z",
-  "nextSeq": 7219,
-  "stops": 400,
+  "savedAt": "2026-12-01T12:33:06.986Z",
+  "nextSeq": 7227,
+  "stops": 401,
   "items": [
+    {
+      "id": "de68d68c",
+      "title": "waving-back-at-a-wave-meant-for-someone-else 보강: 2000년대 파편, 학술 파편",
+      "priority": 50,
+      "note": "2026-12-01 회차 400 신규. 후보: nzherald northern-advocate kevin-page-parking-up-the-wrong-street (2017-05-17) 'Who hasn't responded to a wave' 단 같은 필자 2023 칼럼을 mistaking-strangers-for-acquaintances 가 씀. psychonomic.org 2020-07-22 해설 블로그. vocal.media 2025-03-30. 학술은 Goksel 외 JPSP 2026 PDF 뿐",
+      "createdAt": "2026-12-01T12:26:36.286Z",
+      "seq": 7225
+    },
+    {
+      "id": "6ca3be1b",
+      "title": "mistaking-strangers-for-acquaintances 보강: 별칭, 1900년대 신문 파편",
+      "priority": 50,
+      "note": "2026-12-01 회차 400: Young Hay Ellis 1985 efetch 4075060 반영함. 별칭 근거 없음(nature s41598-023-35094-8 hitochigai 문장은 이미 쓴 출처). Papers Past AS19290216.2.189.77, HOG19290511.2.69 는 Incapsula 차단. Gutenberg 점검 뒤 23481, 43359, 7141 거리 인사 항목 후보",
+      "createdAt": "2026-12-01T12:32:26.138Z",
+      "seq": 7226
+    },
     {
       "id": "bdc6c7f8",
       "title": "hazard-light-thank-you 관계: 비상등 오해와 사고",
