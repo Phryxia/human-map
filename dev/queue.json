@@ -1,9 +1,65 @@
 {
   "version": 1,
-  "savedAt": "2026-11-30T21:33:35.842Z",
-  "nextSeq": 7129,
-  "stops": 396,
+  "savedAt": "2026-12-01T00:41:11.913Z",
+  "nextSeq": 7147,
+  "stops": 397,
   "items": [
+    {
+      "id": "0785787e",
+      "title": "teachers-buying-classroom-supplies 보강: 원인 간선, 한국 교사 사례",
+      "priority": 50,
+      "note": "2026-12-01 회차 396: 공공 NCES 2021, 학술 Lao 2005 등 4개로 추가. Lao 2005 는 교사들이 책을 사는 이유를 나열(Teachers listed a variety of reasons). 한국 교사 학급운영비 사비 지출 기사 필요. 상위 후보 '업무 물품을 제 돈으로 사기'",
+      "createdAt": "2026-12-01T00:09:09.195Z",
+      "seq": 7138
+    },
+    {
+      "id": "e082388e",
+      "title": "verifying-online-information 관계: sharing-unverified-information-online 대립",
+      "priority": 50,
+      "note": "2026-12-01 회차 396: Eurostat 2021, CBS 2024 공공 파편으로 추가. CBS 2024 의 'Over 20 percent do not check information because they assume it to be untrue' 는 확인하지 않는 조건. 같은 사람 안에서 확인과 확인 없는 공유가 반대로 민다는 파편 필요",
+      "createdAt": "2026-12-01T00:12:43.646Z",
+      "seq": 7139
+    },
+    {
+      "id": "faf801ca",
+      "title": "copying-out-favorite-passages 보강: 관계, 필사책 판매",
+      "priority": 50,
+      "note": "2026-12-01 회차 396: 서울신문 2025-02-14 의 교보문고 필사책 판매 692.8% 증가 대목, vogue.co.kr 2025-01-09 필사 취미 기사(미열람). Emma 1권 9장 Miss Nash 가 300편 넘게 옮겨 적은 것을 보고 따라 함. 관계 후보 writing-in-book-margins, completing-a-collection",
+      "createdAt": "2026-12-01T00:17:35.540Z",
+      "seq": 7140
+    },
+    {
+      "id": "03bca7ec",
+      "title": "hesitating-to-give-to-beggars 보강: 관계, 진짜 필요한지 따지기",
+      "priority": 50,
+      "note": "2026-12-01 회차 396: The Society Pages ssn/?p=1887 의 'Respondents reported making considerable efforts to assess authentic needs behind requests for help' 대목(같은 출처라 못 씀). 관계 후보 disliking-fundraising-solicitation, distrust-of-charities. WNYC To Give or Not to Give 는 실명 대목뿐",
+      "createdAt": "2026-12-01T00:22:03.246Z",
+      "seq": 7141
+    },
+    {
+      "id": "88d1dbc7",
+      "title": "skipping-mosquito-repellent 관계: skipping-tick-precautions 와 공통 상위",
+      "priority": 50,
+      "note": "2026-12-01 회차 396: EID 2005, MMWR 2017, AARP 2026 으로 추가. AARP 원문 'only a third of Americans use bug spray regularly' 는 진드기도 함께 말함. 공통 상위 후보 '벌레 물림 예방 조치 하지 않기', 관련 skipping-malaria-prophylaxis. SNS 파편과 한국 출처 없음, CBS News americans-ignore-mosquito-risks 미열람",
+      "createdAt": "2026-12-01T00:30:07.781Z",
+      "seq": 7142
+    },
+    {
+      "id": "320a5f95",
+      "title": "signing-the-wrong-name-around-marriage 보강: 학술·SNS 파편, 새 이름 낯섦",
+      "priority": 50,
+      "note": "2026-12-01 회차 396: Collins 1875, phillymag 2011 두 파편뿐. bustle 73031 (2015-03-31) 'I can’t seem to get comfortable with this person whose name is on all my credit cards' 는 새 이름의 낯섦(별개 현상 후보). theknot, weddingwire new-signature 포럼 403",
+      "createdAt": "2026-12-01T00:33:31.404Z",
+      "seq": 7143
+    },
+    {
+      "id": "0a82c17f",
+      "title": "switching-to-a-faster-looking-lane 보강: 학술·공공 파편, 계산대 줄 옮기기",
+      "priority": 50,
+      "note": "2026-12-01 회차 396: ScienceDaily 1999, Straight Dope 327758 두 파편. Redelmeier & Tibshirani Nature 1999 원문 미확보(nature.com/articles/43014 404). magazine.utoronto.ca perceptions-of-speed-study 70%·65% 미열람. stanfordmag 'lane envy' 별칭 후보 미열람",
+      "createdAt": "2026-12-01T00:38:01.674Z",
+      "seq": 7145
+    },
     {
       "id": "02e2bae0",
       "title": "latchkey-children 관계: loneliness 결과",
@@ -3675,6 +3731,22 @@
       "note": "2026-11-30 회차 390: birthday-blues 탐색 중. 학술 PMC4260584 Alter, Hershfield 2014 'adults undertake a search for existential meaning when they approach a new decade in age'. 반대 결과 PMC4371915 Kühne 외 2015 'no evidence'. birthday-blues 와 관계 후보",
       "createdAt": "2026-11-30T06:24:00.376Z",
       "seq": 7060
+    },
+    {
+      "id": "9fd0f46d",
+      "title": "여행 뒤 남은 외화 두기",
+      "priority": 10,
+      "note": "2026-12-01 회차 396: Yahoo Finance UK 2021-03-20 holiday-cash-britons-hoarding (22% 만 환전, 18% 잊음, 원문 미확인), nzherald Accor 조사 64% 집에 둠(미열람), venturesquare 837939 한국 가정 외국 동전. 공공 출처 미확보: 관광청·총무성 조사, Bundesbank 지급행태 조사 후보. 관련 keeping-cash-at-home",
+      "createdAt": "2026-12-01T00:35:07.188Z",
+      "seq": 7144
+    },
+    {
+      "id": "3173876c",
+      "title": "내릴 때 버스 기사에게 고맙다고 말하기",
+      "priority": 10,
+      "note": "2026-12-01 회차 396: buzzer.translink.ca/2011/09/the-results-of-the-august-do-you-say-thanks-to-bus-drivers-poll (공공, 2011-09-13) 'those people who always thank the bus driver may be doing so because they truly want to express their gratitude' (같은 블로그 다른 글이 sources.json 에 있음). 미열람 후보 railforums 282795, thejournal.ie 2226043, oldnewthing 21263. 관계 후보 thanking-drivers-at-crosswalks, hazard-light-thank-you",
+      "createdAt": "2026-12-01T00:41:03.391Z",
+      "seq": 7146
     },
     {
       "id": "02b2f242",
