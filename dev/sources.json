@@ -11480,27 +11480,27 @@
   },
   "https://oee.nrcan.gc.ca/transportation/idling/facts.cfm": {
     "first": "2026-10-27",
-    "last": "2026-10-29",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-29"
+    "lastVerified": "2026-12-02"
   },
   "https://psmag.com/environment/american-idling-ecological-engine-running-3771/": {
     "first": "2026-10-27",
-    "last": "2026-10-29",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-29"
+    "lastVerified": "2026-12-02"
   },
   "https://www.highwaysmagazine.co.uk/news/strategic-road-network/nearly-quarter-drivers-admit-idling": {
     "first": "2026-10-27",
-    "last": "2026-10-29",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-29"
+    "lastVerified": "2026-12-02"
   },
   "https://www.centralbedfordshire.gov.uk/news/2023/council-and-residents-united-call-action-engine-idling": {
     "first": "2026-10-27",
-    "last": "2026-10-29",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-29"
+    "lastVerified": "2026-12-02"
   },
   "https://www.nbcnews.com/news/amp/wbna22132580": {
     "first": "2026-10-27",
@@ -12409,9 +12409,9 @@
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=23734527&rettype=abstract&retmode=text": {
     "first": "2026-10-28",
-    "last": "2026-10-29",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-29"
+    "lastVerified": "2026-12-02"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC28658/": {
     "first": "2026-10-28",
@@ -13476,15 +13476,15 @@
   },
   "https://www.clien.net/service/board/cm_car/1432607": {
     "first": "2026-10-29",
-    "last": "2026-10-29",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-29"
+    "lastVerified": "2026-12-02"
   },
   "https://mobile.newsis.com/view/NISX20251128_0003420519": {
     "first": "2026-10-29",
-    "last": "2026-10-29",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-29"
+    "lastVerified": "2026-12-02"
   },
   "https://news.ycombinator.com/item?id=47672527": {
     "first": "2026-10-29",
@@ -30666,15 +30666,15 @@
   },
   "https://saemobilus.sae.org/content/2018-01-0609": {
     "first": "2026-11-18",
-    "last": "2026-11-18",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-18"
+    "lastVerified": "2026-12-02"
   },
   "https://www.torquenews.com/1083/half-ford-bronco-sport-owners-despise-feature": {
     "first": "2026-11-18",
-    "last": "2026-11-18",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-18"
+    "lastVerified": "2026-12-02"
   },
   "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6006a1.htm": {
     "first": "2026-11-18",
@@ -30820,15 +30820,15 @@
   },
   "https://911uk.com/porsche/auto-stop-start-annoying.61309/": {
     "first": "2026-11-18",
-    "last": "2026-11-18",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-18"
+    "lastVerified": "2026-12-02"
   },
   "https://www.clien.net/service/board/cm_car/18779576": {
     "first": "2026-11-18",
-    "last": "2026-11-18",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-18"
+    "lastVerified": "2026-12-02"
   },
   "https://www.talkofthevillages.com/forums/archive/index.php/t-160344.html": {
     "first": "2026-11-18",
@@ -40731,6 +40731,12 @@
     "lastVerified": "2026-12-02"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12875565/fullTextXML": {
+    "first": "2026-12-02",
+    "last": "2026-12-02",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-02"
+  },
+  "https://servicereset.net/maintenance/fiat-panda-2012-present-start-stop-disable/": {
     "first": "2026-12-02",
     "last": "2026-12-02",
     "result": "VERIFIED",

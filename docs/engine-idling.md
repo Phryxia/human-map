@@ -22,6 +22,8 @@
 
 2025년 12월 뉴시스 기사[^7]는 날씨가 추워지면 차에 시동을 미리 걸어야 한다는 인식이 널리 퍼져 있다고 적었다.
 
+2026년 6월 차량 정비 안내 글[^8]은 스톱앤고 기능을 끄면 그 주행이 끝날 때까지 엔진이 멈출 때마다 평소처럼 공회전한다고 적었다.
+
 # 관계
 
 ## 상위
@@ -34,7 +36,7 @@
 
 ## 원인
 
-없음.
+- [스톱앤고 기능 끄기](disabling-auto-stop-start.md)[^8]
 
 ## 결과
 
@@ -53,3 +55,4 @@
 [^5]: [매체] "However, this leaves 22% of drivers who admit to regularly idling their engines." (그래도 운전자의 22%는 습관적으로 엔진을 공회전시킨다고 인정했다.) — William Eichler, "Nearly a quarter of drivers admit to idling", Highways Magazine, 2022-06-16, https://www.highwaysmagazine.co.uk/news/strategic-road-network/nearly-quarter-drivers-admit-idling, 2026-10-27 접속
 [^6]: [공공] "Contrary to a common misconception, idling for more than 10 seconds uses more fuel and gives off more emissions than stopping and restarting your engine." (흔한 오해와 달리 10초 넘게 공회전하는 것이 엔진을 껐다가 다시 켜는 것보다 연료를 더 쓰고 배출가스도 더 낸다.) — Central Bedfordshire Council, "Council and residents united in call for action on engine idling", 2023-09-05, https://www.centralbedfordshire.gov.uk/news/2023/council-and-residents-united-call-action-engine-idling, 2026-10-27 접속
 [^7]: [매체] "날씨가 추워지면 차에 시동을 미리 걸어야 한다는 인식이 만연하지만, 사실 현대식 차량에서는 "겨울철 운행 전 장시간 예열이 불필요하다"는 전문가들의 목소리가 높다." — 한민아, 「겨울철 시동 미리 건다고?…현대 차량엔 불필요한 습관」, 뉴시스, 2025-12-01, https://mobile.newsis.com/view/NISX20251128_0003420519, 2026-10-29 접속
+[^8]: [매체] "With Start&Stop switched off, the indicator light shows the system is disabled and the engine idles normally at every stop for the rest of that drive." (스타트앤스톱을 끄면 표시등이 시스템이 꺼졌음을 보여 주고 그 주행이 끝날 때까지 엔진은 멈출 때마다 평소처럼 공회전한다.) — servicereset.net, "How to Disable Start and Stop on a Fiat Panda (2012–present)", 2026-06-06, https://servicereset.net/maintenance/fiat-panda-2012-present-start-stop-disable/, 2026-12-02 접속

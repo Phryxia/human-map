@@ -16,6 +16,8 @@
 
 2024년 8월 클리앙 게시글[^4]의 글쓴이는 ISG 가 기본으로 켜져 있어 끄게 되어 있는 것에 불만을 적었다. 시동을 걸면서 그 기능을 끄는 일이 습관이 됐다고 썼다.
 
+2026년 6월 차량 정비 안내 글[^5]은 스톱앤고 기능을 끄면 그 주행이 끝날 때까지 엔진이 멈출 때마다 평소처럼 공회전한다고 적었다.
+
 # 관계
 
 ## 상위
@@ -32,7 +34,7 @@
 
 ## 결과
 
-없음.
+- [정차 중 공회전](engine-idling.md)[^5]
 
 ## 대립
 
@@ -44,3 +46,4 @@
 [^2]: [학술] "ESS is not so popular among the customers, due to the complexities of the system operation and poor integration of the system design with the driver behavior." (ESS 는 시스템 작동의 복잡함과 시스템 설계가 운전자 행동에 잘 맞지 않는 탓에 고객 사이에서 그다지 인기가 없다) — Gopal Athani, Srinivasa Raju Gavarraju, Punit Jain, Shashank Addala, Satishkumar P, "An Engine Stop Start System with Driver Behavior Learning and Adaption for Improving the User Experience", SAE Technical Paper 2018-01-0609, 2018-04-03, https://saemobilus.sae.org/content/2018-01-0609, 2026-11-18 접속
 [^3]: [매체] "The last big group making up 13% of respondents, is the one that I personally fall into, which is the response, “It bugs me in certain scenarios like heavy traffic, so I turn it off once in a while.”" (응답자의 13%를 차지하는 마지막 큰 무리는 나도 속한 무리로, "막히는 길 같은 몇몇 상황에서 거슬려서 가끔 끈다" 고 답했다.) — "Half of Ford Bronco Sport Owners Despise This Feature", Torque News, 2023-10-26, https://www.torquenews.com/1083/half-ford-bronco-sport-owners-despise-feature, 2026-11-18 접속
 [^4]: [SNS] "1. ISG: 있는 건 그렇다 쳐도 켜고 싶을 때 켤 수 있게 하지 왜 기본적으로 켜 있고 끄게 해놓았는지 모르겠네요. 그나마 이제 시동 걸면서 끄는 게 습관화 됐습니다." — 클리앙, 게시글, 2024-08-07, https://www.clien.net/service/board/cm_car/18779576, 2026-11-18 접속
+[^5]: [매체] "With Start&Stop switched off, the indicator light shows the system is disabled and the engine idles normally at every stop for the rest of that drive." (스타트앤스톱을 끄면 표시등이 시스템이 꺼졌음을 보여 주고 그 주행이 끝날 때까지 엔진은 멈출 때마다 평소처럼 공회전한다.) — servicereset.net, "How to Disable Start and Stop on a Fiat Panda (2012–present)", 2026-06-06, https://servicereset.net/maintenance/fiat-panda-2012-present-start-stop-disable/, 2026-12-02 접속
