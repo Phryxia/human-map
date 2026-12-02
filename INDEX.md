@@ -791,6 +791,7 @@
 - [외국인에게 반말하기](docs/banmal-to-foreigners.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [외국인에게 크고 느리게 말하기](docs/foreigner-talk.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [외로움](docs/loneliness.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
+- [외모 지적 뒤 그 부위 의식하기](docs/self-consciousness-after-appearance-remark.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [외상으로 사기](docs/buying-on-credit-at-local-shops.md) ([돈과 소비](groups/money.md))
 - [외출 전 옷 여러 번 갈아입기](docs/trying-on-outfits-before-going-out.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [요리 기름 싱크대에 붓기](docs/pouring-cooking-oil-down-the-sink.md) ([시민 참여와 공공의 일](groups/civic-life.md))

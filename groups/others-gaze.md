@@ -55,6 +55,7 @@
 - [얼굴 붉어짐](../docs/blushing.md) 사람이 남의 시선이나 칭찬이나 창피한 일 앞에서 얼굴이 붉어진다.
 - [엄숙한 자리에서 터지는 웃음](../docs/laughing-at-solemn-occasions.md) 장례식이나 예배처럼 엄숙한 자리에 있는 사람에게 웃음이 치밀어 그 사람이 웃음을 참으려 애쓰거나 끝내 웃는다.
 - [외국어 말하기 불안](../docs/foreign-language-speaking-anxiety.md) 외국어를 배운 사람이 그 말로 말해야 하는 자리에서 긴장하고 실수와 남의 평가를 두려워한다.
+- [외모 지적 뒤 그 부위 의식하기](../docs/self-consciousness-after-appearance-remark.md) 남에게서 자기 몸이나 차림에 대한 한마디를 들은 사람이 그때까지 신경 쓰지 않던 그 부위를 그 뒤로 의식하고 부끄러워한다.
 - [외출 전 옷 여러 번 갈아입기](../docs/trying-on-outfits-before-going-out.md) 외출을 앞둔 사람이 입을 옷을 정하지 못해 여러 벌을 입어 보고 갈아입는다.
 - [원할 때 대화 끝내지 못하기](../docs/not-ending-conversations.md) 대화를 끝내고 싶은 사람이 먼저 끝내자고 말하지 못하고 대화를 이어 간다.
   - [손님이 가 주기를 바라기](../docs/wishing-guests-would-leave.md)
