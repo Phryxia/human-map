@@ -1,9 +1,17 @@
 {
   "version": 1,
-  "savedAt": "2026-12-02T12:31:40.898Z",
-  "nextSeq": 7345,
-  "stops": 409,
+  "savedAt": "2026-12-02T15:37:30.831Z",
+  "nextSeq": 7347,
+  "stops": 410,
   "items": [
+    {
+      "id": "ea784061",
+      "title": "hypnic-jerk 보강: 시기 변화, 원인 간선",
+      "priority": 50,
+      "note": "2026-12-02 문학 후보 예비: Twain A Tramp Abroad ch13 pg119 'physical jerk ... tumbling backward over a precipice', Norris Vandover ch15 pg14712, Conrad Lord Jim ch25 pg5658 'violent convulsive start of awakening'. 1893 Carroll 추가함",
+      "createdAt": "2026-12-02T15:37:27.876Z",
+      "seq": 7346
+    },
     {
       "id": "41d8f2f5",
       "title": "ignoring-boil-water-advisories 보강: 원인(번거로움), 한국어 파편",
@@ -259,14 +267,6 @@
       "note": "2026-11-26 재시도. minding-what-others-think 는 결정에서 남의 평가를 의식하는 것이라 상위로 보지 않음. 인과 원문 없음. Schulze 2013 Front Hum Neurosci PMC3863960 'a biased self-referential perception of gaze directions may underlie the fear of being the center of attention' 는 추정이고 대상 문서 없음. Walk Wheel Cycle Trust 2022 'I’ve had the feeling of being followed a number of times.' 는 인과 낱말 없음",
       "createdAt": "2026-11-26T09:19:06.002Z",
       "seq": 6690
-    },
-    {
-      "id": "e16bf5c3",
-      "title": "hypnic-jerk 보강: 소설이나 시 파편",
-      "priority": 30,
-      "note": "2026-11-26 재시도. Standard Ebooks 15권 grep 결과 몸의 움찔 대목 없음. War and Peace 3권 3부 9장 Pierre 가 잠들 때 포성을 듣고 깨는 대목은 소리 환각이라 맞지 않음(exploding-head 류 후보). Gutenberg 점검 중이었음",
-      "createdAt": "2026-11-26T09:24:49.827Z",
-      "seq": 6691
     },
     {
       "id": "93973f68",
