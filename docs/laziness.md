@@ -14,6 +14,8 @@
 
 2023년 미코 게시글[^4]의 글쓴이는 씻기만 하면 몸과 정신에 기운이 도는 것을 알면서도 거기까지 가는 과정이 너무 귀찮다고 썼다.
 
+2024년 인도 푸두체리의 대학생 조사[^5]는 과제를 미룬 이유의 한 갈래로 게으름을 두었고 학기 보고서를 쓰기에 그냥 너무 게을렀다는 문항에 5점 척도 평균 3.02가 나왔다.
+
 # 관계
 
 ## 상위
@@ -30,7 +32,7 @@
 
 ## 결과
 
-없음.
+- [미루기](procrastination.md)[^5]
 
 ## 대립
 
@@ -42,3 +44,4 @@
 [^2]: [문학] "his slippers were long, soft, and broad, to the end that, whenever he lowered his legs from the bed to the floor without looking at what he was doing, his feet might fit into the slippers at once." (그의 슬리퍼는 길고 부드럽고 넓었다. 침대에서 바닥으로 다리를 내릴 때 무엇을 하는지 보지 않아도 발이 곧바로 슬리퍼에 들어가게 하려는 것이었다.) — Ivan Goncharov, Oblomov, C. J. Hogarth 역, 1859, https://www.gutenberg.org/cache/epub/54700/pg54700.txt, 2026-11-14 접속
 [^3]: [학술] "Behavioral and economic theories have long maintained that actions are chosen so as to minimize demands for exertion or work, a principle sometimes referred to as the “law of less work.”" (행동 이론과 경제 이론은 오래전부터 행동이 수고나 일의 요구를 최소로 하도록 선택된다고 주장해 왔고 이 원리는 때로 “덜 일하기의 법칙”이라 불린다.) — Wouter Kool, Joseph T McGuire, Zev B Rosen, Matthew M Botvinick, "Decision Making and the Avoidance of Cognitive Demand", Journal of Experimental Psychology: General, 2010-11, https://pmc.ncbi.nlm.nih.gov/articles/PMC2970648/, 2026-11-14 접속
 [^4]: [SNS] "씻기만 하면 몸이고 정신이고 확 기운이 도는걸 알긴 아는데 거기까지 가는 과정이 너무 귀찮군여" — 미코 게시글, 2023-05-18, https://meeco.kr/anonymous/37169742, 2026-11-14 접속
+[^5]: [학술] "Laziness Didn’t have enough energy to begin the task 2.88 ± 1.49 Just felt too lazy to write a term paper 3.02 ± 1.48" (게으름: 과제를 시작할 기운이 없었다 2.88 ± 1.49, 학기 보고서를 쓰기에 그냥 너무 게을렀다 3.02 ± 1.48) — Souriya Govindan, Mathan Kaliaperumal, M Arulmozhi, "Procrastination as a Marker of Anxiety Disorder Among College Students: An Institution-Based Cross-Sectional Study From Puducherry, India", Cureus, 2024-05-25, https://pmc.ncbi.nlm.nih.gov/articles/PMC11194534/, 2026-12-02 접속

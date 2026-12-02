@@ -18,9 +18,11 @@
 
 2022년 기사[^8]는 잠이 모자라면 자기조절이 약해져 미루는 경향이 더 커지고 그것이 악순환을 이룬다고 적는다.
 
-2024년 블로그 글[^10]은 늘 늦는 사람들이 시간 맞추기와 미루기에 어려움을 겪고 그것이 반복되는 지각으로 이어진다고 적는다.
+2024년 인도 푸두체리의 대학생 조사[^10]는 미룬 이유를 5점 척도로 물었고 학기 보고서를 쓰기에 그냥 너무 게을렀다는 문항의 평균은 3.02, 과제를 시작할 기운이 없었다는 문항의 평균은 2.88이었다.
 
-2026년 1월 닥터나우 질문 글의 글쓴이는 미리 준비하면 다음 날 일이 수월한 줄 알면서도 너무 하기 싫고 스트레스가 높아져 일을 미루고 결국 당일에 한꺼번에 처리한다고 적었다.[^11]
+2024년 블로그 글[^11]은 늘 늦는 사람들이 시간 맞추기와 미루기에 어려움을 겪고 그것이 반복되는 지각으로 이어진다고 적는다.
+
+2026년 1월 닥터나우 질문 글의 글쓴이는 미리 준비하면 다음 날 일이 수월한 줄 알면서도 너무 하기 싫고 스트레스가 높아져 일을 미루고 결국 당일에 한꺼번에 처리한다고 적었다.[^12]
 
 # 관계
 
@@ -44,6 +46,7 @@
 
 ## 원인
 
+- [게으름](laziness.md)[^10]
 - [잠자리 미루기](bedtime-procrastination.md)[^8]
 - [실패에 대한 두려움](fear-of-failure.md)[^6]
 - [완벽주의](perfectionism.md)[^9]
@@ -51,7 +54,7 @@
 
 ## 결과
 
-- [상습 지각](chronic-lateness.md)[^10]
+- [상습 지각](chronic-lateness.md)[^11]
 - [잠자리 미루기](bedtime-procrastination.md)[^8]
 - [미래 기억 실패](prospective-memory-failure.md)[^7]
 - [리베이트 받지 않기](rebate-slippage.md)
@@ -72,5 +75,6 @@
 [^7]: [학술] "Results show that participants' self-reports as well as their actual procrastination behavior predicted the number of PM failures, corroborating the impact of procrastination on PM." (결과는 참가자의 자기보고와 실제 미루기 행동 모두가 미래 기억 실패 횟수를 예측했음을 보여 주며, 미루기가 미래 기억에 미치는 영향을 뒷받침한다.) — S. Zuber, N. Ballhausen, M. Haas, S. Cauvin, C. Da Silva Coelho, A.-S. Daviet, A. Ihle, M. Kliegel, "I could do it now, but I'd rather (forget to) do it later: Examining links between procrastination and prospective memory failures", Psychological Research 85(4), 2021, https://research.tilburguniversity.edu/en/publications/i-could-do-it-now-but-id-rather-forget-to-do-it-later-examining-l/, 2026-10-23 접속
 [^8]: [매체] "In addition, lack of sleep worsens self-regulation, which can further increase the tendency to procrastinate—a vicious cycle." (게다가 잠이 모자라면 자기조절이 나빠지고, 이것이 미루는 경향을 더 키울 수 있다. 악순환이다.) — Janosch Deeg, "It Goes by the Name 'Bedtime Procrastination,' and You Can Probably Guess What It Is", Scientific American, 2022-07-19, https://www.scientificamerican.com/article/it-goes-by-the-name-bedtime-procrastination-and-you-can-probably-guess-what-it-is, 2026-10-27 접속
 [^9]: [매체] "완벽주의 성향을 가진 사람들은 모든 일을 잘 해내야 한다고 생각하기 때문에 아예 시작을 하지 않거나 이런저런 핑계로 시작을 미룬다." — GQ Korea, 「잘 하고 싶어서 미루는, 게으른 완벽주의자의 특징 5」, GQ Korea, 2023-06-13, https://www.gqkorea.co.kr/2023/06/13/%ec%9e%98-%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%96%b4%ec%84%9c-%eb%af%b8%eb%a3%a8%eb%8a%94-%ea%b2%8c%ec%9c%bc%eb%a5%b8-%ec%99%84%eb%b2%bd%ec%a3%bc%ec%9d%98%ec%9e%90%ec%9d%98-%ed%8a%b9%ec%a7%95-5/, 2026-10-21 접속
-[^10]: [매체] "Such late people often struggle with timing and procrastination, contributing to their recurring tardiness." (그렇게 늦는 사람들은 흔히 시간 맞추기와 미루기에 어려움을 겪고 이것이 반복되는 지각에 기여한다.) — Jacob, "The Intriguing Psychology Of Chronic Lateness: Exploring Why Some People are Always Late", Reason Future Tech, 2024-08-08, https://www.tryreason.com/blog/the-intriguing-psychology-of-chronic-lateness-exploring-why-some-people-are-always-late/, 2026-10-17 접속
-[^11]: [SNS] "일이 많음을 인지하고 미리 미리 이것 저것을 준비해놔야 내일 나의 일이 수월해짐을 알고 있지만 너무 하기싫고 스트레스가 높아져 일을 미루게 되고 결국 당일 많은일을 한꺼번에 처리 하게 됩니다" — 닥터나우 Q&A 게시글, 2026-01-01, https://doctornow.co.kr/content/qna/16650f6d862241dc8ea87398d164d731, 2026-10-17 접속
+[^10]: [학술] "Laziness Didn’t have enough energy to begin the task 2.88 ± 1.49 Just felt too lazy to write a term paper 3.02 ± 1.48" (게으름: 과제를 시작할 기운이 없었다 2.88 ± 1.49, 학기 보고서를 쓰기에 그냥 너무 게을렀다 3.02 ± 1.48) — Souriya Govindan, Mathan Kaliaperumal, M Arulmozhi, "Procrastination as a Marker of Anxiety Disorder Among College Students: An Institution-Based Cross-Sectional Study From Puducherry, India", Cureus, 2024-05-25, https://pmc.ncbi.nlm.nih.gov/articles/PMC11194534/, 2026-12-02 접속
+[^11]: [매체] "Such late people often struggle with timing and procrastination, contributing to their recurring tardiness." (그렇게 늦는 사람들은 흔히 시간 맞추기와 미루기에 어려움을 겪고 이것이 반복되는 지각에 기여한다.) — Jacob, "The Intriguing Psychology Of Chronic Lateness: Exploring Why Some People are Always Late", Reason Future Tech, 2024-08-08, https://www.tryreason.com/blog/the-intriguing-psychology-of-chronic-lateness-exploring-why-some-people-are-always-late/, 2026-10-17 접속
+[^12]: [SNS] "일이 많음을 인지하고 미리 미리 이것 저것을 준비해놔야 내일 나의 일이 수월해짐을 알고 있지만 너무 하기싫고 스트레스가 높아져 일을 미루게 되고 결국 당일 많은일을 한꺼번에 처리 하게 됩니다" — 닥터나우 Q&A 게시글, 2026-01-01, https://doctornow.co.kr/content/qna/16650f6d862241dc8ea87398d164d731, 2026-10-17 접속
