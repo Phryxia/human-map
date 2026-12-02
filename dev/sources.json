@@ -9170,9 +9170,9 @@
   },
   "https://www.segye.com/view/20231116516323": {
     "first": "2026-10-24",
-    "last": "2026-11-22",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-22"
+    "lastVerified": "2026-12-02"
   },
   "https://hrcopinion.co.kr/archives/11764": {
     "first": "2026-10-24",
@@ -9590,9 +9590,9 @@
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10358355/": {
     "first": "2026-10-24",
-    "last": "2026-10-29",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-29"
+    "lastVerified": "2026-12-02"
   },
   "https://news.ycombinator.com/item?id=7648856": {
     "first": "2026-10-24",
@@ -10280,8 +10280,8 @@
   },
   "https://www.gutenberg.org/cache/epub/205/pg205-images.html": {
     "first": "2026-10-25",
-    "last": "2026-11-09",
-    "result": "VERIFIED",
+    "last": "2026-12-02",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-09"
   },
   "https://www.gutenberg.org/cache/epub/550/pg550.txt": {
@@ -10994,15 +10994,15 @@
   },
   "https://news.ycombinator.com/item?id=8952036": {
     "first": "2026-10-26",
-    "last": "2026-10-29",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-29"
+    "lastVerified": "2026-12-02"
   },
   "https://news.ycombinator.com/item?id=48429608": {
     "first": "2026-10-26",
-    "last": "2026-10-29",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-29"
+    "lastVerified": "2026-12-02"
   },
   "https://news.ycombinator.com/item?id=36404085": {
     "first": "2026-10-26",
@@ -13291,9 +13291,9 @@
   },
   "https://mobile.newsis.com/view/NISX20201011_0001192838": {
     "first": "2026-10-29",
-    "last": "2026-10-29",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-29"
+    "lastVerified": "2026-12-02"
   },
   "https://www.seoul.co.kr/news/1993/08/13/19930813009003": {
     "first": "2026-10-29",
@@ -27339,27 +27339,27 @@
   },
   "https://www.fnnews.com/news/201711240814139685": {
     "first": "2026-11-14",
-    "last": "2026-11-14",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-14"
+    "lastVerified": "2026-12-02"
   },
   "https://www.fnnews.com/news/202304281406219679": {
     "first": "2026-11-14",
-    "last": "2026-11-14",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-14"
+    "lastVerified": "2026-12-02"
   },
   "https://www.clien.net/service/board/park/19277280": {
     "first": "2026-11-14",
-    "last": "2026-11-14",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-14"
+    "lastVerified": "2026-12-02"
   },
   "https://research.polyu.edu.hk/en/publications/lunch-breaks-unpacked-the-role-of-autonomy-as-a-moderator-of-reco/": {
     "first": "2026-11-14",
-    "last": "2026-11-14",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-14"
+    "lastVerified": "2026-12-02"
   },
   "https://www.pewresearch.org/internet/2016/10/25/the-political-environment-on-social-media/": {
     "first": "2026-11-14",
@@ -27668,15 +27668,15 @@
   },
   "https://m.seoul.co.kr/news/2008/11/18/20081118023200": {
     "first": "2026-11-14",
-    "last": "2026-11-14",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-14"
+    "lastVerified": "2026-12-02"
   },
   "https://www.gqkorea.co.kr/?p=360619": {
     "first": "2026-11-14",
-    "last": "2026-11-14",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-14"
+    "lastVerified": "2026-12-02"
   },
   "https://dpilab.comm.ucsb.edu/news/worn-out-tuned-out-does-politics-fatigue-social-media-foster-participatory-inequality-among": {
     "first": "2026-11-14",
@@ -27878,9 +27878,9 @@
   },
   "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0002906074": {
     "first": "2026-11-14",
-    "last": "2026-11-14",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-14"
+    "lastVerified": "2026-12-02"
   },
   "https://www.dailian.co.kr/news/view/1064313/": {
     "first": "2026-11-14",
@@ -40623,6 +40623,12 @@
     "lastVerified": "2026-12-02"
   },
   "https://www.nationalgeographic.com/science/article/what-are-you-looking-at-people-follow-each-others-gazes-but-without-a-tipping-point": {
+    "first": "2026-12-02",
+    "last": "2026-12-02",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-02"
+  },
+  "https://www.upworthy.com/eating-lunch-in-car-real-reason": {
     "first": "2026-12-02",
     "last": "2026-12-02",
     "result": "VERIFIED",
