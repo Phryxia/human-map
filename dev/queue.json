@@ -1,9 +1,17 @@
 {
   "version": 1,
-  "savedAt": "2026-12-02T03:34:47.654Z",
-  "nextSeq": 7330,
-  "stops": 406,
+  "savedAt": "2026-12-02T06:33:06.325Z",
+  "nextSeq": 7332,
+  "stops": 407,
   "items": [
+    {
+      "id": "0e27a798",
+      "title": "늦은 귀가 숨기기: 학술 또는 SNS 파편",
+      "priority": 50,
+      "note": "2026-12-02 sneaking-in-late 신설(문학 Jacobs 1907, 매체 Kveller 2017). 후보: Tom Sawyer pg74 'crept in at his bedroom window'(이미 4개 문서가 씀), Ulysses pg4300 'coming in at 4 in the morning'(동기 없음, 7개 문서가 씀). waiting-up-for-family 와 관계 근거 찾기",
+      "createdAt": "2026-12-02T06:32:53.181Z",
+      "seq": 7331
+    },
     {
       "id": "4e1527af",
       "title": "grade-pressure 와 test-anxiety 관계",
