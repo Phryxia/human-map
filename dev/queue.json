@@ -1,65 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-02T06:33:06.325Z",
-  "nextSeq": 7332,
-  "stops": 407,
+  "savedAt": "2026-12-02T09:39:56.323Z",
+  "nextSeq": 7340,
+  "stops": 408,
   "items": [
-    {
-      "id": "0e27a798",
-      "title": "늦은 귀가 숨기기: 학술 또는 SNS 파편",
-      "priority": 50,
-      "note": "2026-12-02 sneaking-in-late 신설(문학 Jacobs 1907, 매체 Kveller 2017). 후보: Tom Sawyer pg74 'crept in at his bedroom window'(이미 4개 문서가 씀), Ulysses pg4300 'coming in at 4 in the morning'(동기 없음, 7개 문서가 씀). waiting-up-for-family 와 관계 근거 찾기",
-      "createdAt": "2026-12-02T06:32:53.181Z",
-      "seq": 7331
-    },
-    {
-      "id": "4e1527af",
-      "title": "grade-pressure 와 test-anxiety 관계",
-      "priority": 30,
-      "note": "2026-11-24 grade-pressure 신설. 성적 압박 때문에 시험 불안이 생긴다는 원문이 있으면 원인 간선. challengesuccess 2019 같은 쪽 '74% worry quite a bit or a lot about taking assessments'(인과 표현 없음)",
-      "createdAt": "2026-11-24T15:17:01.121Z",
-      "seq": 6517
-    },
-    {
-      "id": "603e5a18",
-      "title": "drunken-confession 보강: 원인 간선",
-      "priority": 30,
-      "note": "2026-11-24 kormedi.com/1733599 (2024-11-04) 사진 설명 '술은 전두엽의 기능을 떨어뜨려 억눌렸던 속마음을 털어놓게 만들기도 한다' 는 술 일반이라 heavy-drinking 원인 근거로 약함. '과음하면' 꼴 원문 미발견. 이전: aol 2024-12-14, Ingham 1977(403)",
-      "createdAt": "2026-11-24T15:18:01.781Z",
-      "seq": 6518
-    },
-    {
-      "id": "27e2fc2e",
-      "title": "nitpicking 보강: 원인 간선",
-      "priority": 30,
-      "note": "2026-11-17 원한·화풀이→트집 인과 대목 재검색 실패. 가까운 것: marriage.com displaced-anger 2023-08-14 목록 'Becoming impatient or critical over small things'(인과가 목록으로 떨어짐), fnnews 202604061436166299 짜증. 남은 길: 판결문 '앙심을 품고' '트집', Gutenberg 'out of spite' 'found fault'. 이전: Spokesman 1997-05-12 immaturity-adds-to-marital-problems, PMC8474672",
-      "createdAt": "2026-11-24T15:18:10.565Z",
-      "seq": 6519
-    },
-    {
-      "id": "68947bbf",
-      "title": "pretending-to-understand 보강: 결과 간선",
-      "priority": 30,
-      "note": "2026-10-22: 결과 상대 문서 없음(지시를 잘못 따름, 복약 오류 등). 후보: superookie.com/contents/5f55ac838b129f4015137a8b (발행일 미상) 무조건 Yes 가 비웃음거리가 됨, hearinghealthmatters 2013 'bluffing, which is a powerful recipe for trouble'. '의사 지시를 잘못 이해한 채 따르기' 신규 문서와 함께 처리",
-      "createdAt": "2026-11-24T15:23:32.418Z",
-      "seq": 6526
-    },
-    {
-      "id": "983ac175",
-      "title": "clearing-notification-badges 보강: 학술 파편, muting-chat-notifications 관계",
-      "priority": 30,
-      "note": "2026-11-24 매체 2(Rosen 2018-03, 인사이트 2018-05)와 SNS 1. 학술 후보 PMC9246170 배지 클릭 실험은 이 환경에서 20KB 봇 페이지. 인사이트 기사 뒷부분은 배지 표시 끄는 방법이라 muting-chat-notifications 와 이어질 수 있으나 인과 문장 없음",
-      "createdAt": "2026-11-24T15:25:51.692Z",
-      "seq": 6527
-    },
-    {
-      "id": "b6ed1804",
-      "title": "disabling-auto-stop-start 보강: engine-idling 관계",
-      "priority": 30,
-      "note": "2026-11-18 SNS 파편 둘 더함. 2026-11-24 끈 탓에 정차 중 공회전이 는다는 인과 대목 재검색 실패(motor1 804812, carscoops 2025-07, consumerreports 연비). 후보: talkofthevillages 358835, 클리앙 park/18796047, z4-forum 136144",
-      "createdAt": "2026-11-24T15:26:19.329Z",
-      "seq": 6528
-    },
     {
       "id": "41d8f2f5",
       "title": "ignoring-boil-water-advisories 보강: 원인(번거로움), 한국어 파편",
@@ -979,6 +923,30 @@
       "note": "2026-11-24 학술 Curran 외 2018 더함. 후보 McLachlan 2022 Current Psychology s12144-022-03671-1 'the higher status interlocutor ... generally fails to join in the laughter of the lower status patient', 'instigator of a solidary sign of joint laughter typically occupies the higher status role'. 2026-12-02 회차 405 인과·대립 근거 아님으로 봄, 다른 문장 필요",
       "createdAt": "2026-12-02T03:34:05.486Z",
       "seq": 7326
+    },
+    {
+      "id": "b720a0b8",
+      "title": "sneaking-in-late 와 waiting-up-for-family 관계",
+      "priority": 30,
+      "note": "2026-12-02 SNS 파편 2개 더함. Substack sparklewednesday 댓글은 부모가 창가에 선 것을 보고 뒷문으로 들어갔다고 쓰나 인과 표현이 없음. 학술 후보 PMC10991080(깨우지 않으려고 몰래 들어옴, 동기 다름)",
+      "createdAt": "2026-12-02T09:12:44.255Z",
+      "seq": 7337
+    },
+    {
+      "id": "f593f9a9",
+      "title": "displaced-aggression 과 nitpicking 관계",
+      "priority": 30,
+      "note": "2026-12-02 후보: 블라인드 teamblind.com/kr/post/상사한테-불합리한건-따져도돼-aw3BWHui (2020-06-19) '자기 기분 나쁠때 나한테 트집잡으면서 짜증내는 상사', neurolaunch.com/emotional-displacement (2024-10-18) 'So the anger travels'",
+      "createdAt": "2026-12-02T09:28:40.949Z",
+      "seq": 7338
+    },
+    {
+      "id": "238b6d58",
+      "title": "pretending-to-understand 보강: 결과 간선",
+      "priority": 30,
+      "note": "2026-10-22: 결과 상대 문서 없음(지시를 잘못 따름, 복약 오류 등). 후보: superookie.com/contents/5f55ac838b129f4015137a8b (발행일 미상) 무조건 Yes 가 비웃음거리가 됨, hearinghealthmatters 2013 'bluffing, which is a powerful recipe for trouble'. '의사 지시를 잘못 이해한 채 따르기' 신규 문서와 함께 처리",
+      "createdAt": "2026-12-02T09:28:47.300Z",
+      "seq": 7339
     },
     {
       "id": "9634edf0",
