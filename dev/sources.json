@@ -27309,21 +27309,21 @@
   },
   "https://www.nngroup.com/articles/participation-inequality/": {
     "first": "2026-11-14",
-    "last": "2026-11-20",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-20"
+    "lastVerified": "2026-12-02"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4469645/": {
     "first": "2026-11-14",
-    "last": "2026-11-20",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-20"
+    "lastVerified": "2026-12-02"
   },
   "https://www.clien.net/service/board/park/19235940": {
     "first": "2026-11-14",
-    "last": "2026-11-20",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-20"
+    "lastVerified": "2026-12-02"
   },
   "https://www.clien.net/service/board/park/19021500": {
     "first": "2026-11-14",
@@ -27333,9 +27333,9 @@
   },
   "https://www.clien.net/service/board/park/19190921": {
     "first": "2026-11-14",
-    "last": "2026-11-20",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-20"
+    "lastVerified": "2026-12-02"
   },
   "https://www.fnnews.com/news/201711240814139685": {
     "first": "2026-11-14",
@@ -27375,9 +27375,9 @@
   },
   "https://www.clien.net/service/board/park/19241265": {
     "first": "2026-11-14",
-    "last": "2026-11-20",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-20"
+    "lastVerified": "2026-12-02"
   },
   "https://www.clien.net/service/board/park/19189193": {
     "first": "2026-11-14",
@@ -28502,15 +28502,15 @@
   },
   "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.700664/full": {
     "first": "2026-11-15",
-    "last": "2026-11-15",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-15"
+    "lastVerified": "2026-12-02"
   },
   "https://www.koreaherald.com/article/3322511": {
     "first": "2026-11-15",
-    "last": "2026-11-15",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-15"
+    "lastVerified": "2026-12-02"
   },
   "https://kormedi.com/1187463/": {
     "first": "2026-11-15",
@@ -28730,8 +28730,8 @@
   },
   "https://www.gutenberg.org/cache/epub/33485/pg33485-images.html": {
     "first": "2026-11-15",
-    "last": "2026-11-15",
-    "result": "VERIFIED",
+    "last": "2026-12-02",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-15"
   },
   "https://news.ycombinator.com/item?id=15512969": {
@@ -28988,9 +28988,9 @@
   },
   "https://macaudailytimes.com.mo/?p=68328": {
     "first": "2026-11-15",
-    "last": "2026-11-15",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-15"
+    "lastVerified": "2026-12-02"
   },
   "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1510765/full": {
     "first": "2026-11-15",
@@ -32038,9 +32038,9 @@
   },
   "https://gonggam.korea.kr/newsContentView.es?mid=a12603000000&section_id=NCCD_PUBLISH&content=NC002&code_cd=&news_id=0b985322-7aa3-45a0-83a3-9c0a6b88d9b0": {
     "first": "2026-11-20",
-    "last": "2026-11-20",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-20"
+    "lastVerified": "2026-12-02"
   },
   "https://www.ons.gov.uk/economy/environmentalaccounts/articles/howhaslockdownchangedourrelationshipwithnature/2021-04-26": {
     "first": "2026-11-20",
@@ -40611,6 +40611,12 @@
     "lastVerified": "2026-12-02"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11194534/": {
+    "first": "2026-12-02",
+    "last": "2026-12-02",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-02"
+  },
+  "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1298357/full": {
     "first": "2026-12-02",
     "last": "2026-12-02",
     "result": "VERIFIED",
