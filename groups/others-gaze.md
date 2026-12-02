@@ -57,7 +57,7 @@
 - [외국어 말하기 불안](../docs/foreign-language-speaking-anxiety.md) 외국어를 배운 사람이 그 말로 말해야 하는 자리에서 긴장하고 실수와 남의 평가를 두려워한다.
 - [외모 지적 뒤 그 부위 의식하기](../docs/self-consciousness-after-appearance-remark.md) 남에게서 자기 몸이나 차림에 대한 한마디를 들은 사람이 그때까지 신경 쓰지 않던 그 부위를 그 뒤로 의식하고 부끄러워한다.
 - [외출 전 옷 여러 번 갈아입기](../docs/trying-on-outfits-before-going-out.md) 외출을 앞둔 사람이 입을 옷을 정하지 못해 여러 벌을 입어 보고 갈아입는다.
-- [웃느라 얼굴이 아픔](../docs/aching-face-from-smiling.md) 행사나 모임에서 웃는 얼굴을 오래 지킨 사람이 볼과 턱이 아프거나 표정이 굳는다.
+- [웃느라 얼굴이 아픔](../docs/aching-face-from-smiling.md) 행사나 모임, 대화에서 웃는 얼굴을 오래 지킨 사람이 볼과 턱이 아프거나 표정이 굳는다.
 - [원할 때 대화 끝내지 못하기](../docs/not-ending-conversations.md) 대화를 끝내고 싶은 사람이 먼저 끝내자고 말하지 못하고 대화를 이어 간다.
   - [손님이 가 주기를 바라기](../docs/wishing-guests-would-leave.md)
 - [유리창에 비친 제 모습 흘끗 보기](../docs/glancing-at-own-reflection-in-windows.md) 길을 걷는 사람이 상점 진열창 같은 유리에 비친 자기 모습을 걸음을 멈추지 않고 흘끗 확인한다.
