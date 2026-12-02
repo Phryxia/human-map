@@ -18,6 +18,8 @@
 
 2024년 연구[^5]에서 고등학교 1학년 학생의 79.8%가 시험 불안 증상을 보였다.
 
+2024년 영국심리학회 보도자료[^6]에서 한 학자는 15세에서 18세 학생이 받는 압박이 위험할 만큼 높은 불안으로 이어지고 있다고 말했다.
+
 # 관계
 
 ## 상위
@@ -30,7 +32,7 @@
 
 ## 원인
 
-없음.
+- [성적 압박](grade-pressure.md)[^6]
 
 ## 결과
 
@@ -47,3 +49,4 @@
 [^3]: [매체] "그 결과 시험불안이 높은 학생의 수능성적 평균은 266.1점으로 시험불안이 낮은 학생들의 평균 수능성적 275.4점에 비해 9.3점 낮은 것으로 나타났다." — 조찬제, 「'시험 불안' 평균9점 손해본다」, 경향신문, 2003-10-19, https://www.khan.co.kr/article/200310191943331, 2026-11-08 접속
 [^4]: [SNS] "I sat down, read the paper, and was completely unable to string the words I was reading into coherent sentences in my head." (나는 앉아서 시험지를 읽었는데 읽고 있는 낱말을 머릿속에서 말이 되는 문장으로 전혀 엮을 수 없었다.) — Hacker News 댓글, 2010-11-01, https://news.ycombinator.com/item?id=1856655, 2026-11-08 접속
 [^5]: [학술] "The study found that 79.8% of first year high school students exhibited symptoms of exam anxiety, with varying degrees of severity observed." (연구에서 고등학교 1학년 학생의 79.8%가 정도는 다양했으나 시험 불안 증상을 보였다.) — X. Y. Xing, G. M. Wang, Y. Li 외, "Current status and influencing factors of test anxiety of senior one students in Yanji, China: a cross-sectional study", Frontiers in Psychology, 2024-07-23, https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1414215/full, 2026-11-08 접속
+[^6]: [매체] "A potentially large number of students aged 15 to 18 years may be underachieving and exposed to pressures that are leading to dangerously high levels of anxiety." (15세에서 18세 사이의 학생 상당수가 실력보다 낮은 성적을 내고 있을 수 있으며 위험할 만큼 높은 불안으로 이어지는 압박에 노출되어 있을 수 있다.) — BPS Communications, "Adolescent exam anxiety can be intensified by pressure to achieve, says academic", British Psychological Society, 2024-11-04, https://www.bps.org.uk/news/adolescent-exam-anxiety-can-be-intensified-pressure-achieve-says-academic, 2026-12-02 접속

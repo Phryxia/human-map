@@ -21816,33 +21816,33 @@
   },
   "https://www.gutenberg.org/cache/epub/24632/pg24632-images.html": {
     "first": "2026-11-08",
-    "last": "2026-11-08",
-    "result": "VERIFIED",
+    "last": "2026-12-02",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-08"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2571647/": {
     "first": "2026-11-08",
-    "last": "2026-11-08",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-08"
+    "lastVerified": "2026-12-02"
   },
   "https://www.khan.co.kr/article/200310191943331": {
     "first": "2026-11-08",
-    "last": "2026-11-08",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-08"
+    "lastVerified": "2026-12-02"
   },
   "https://news.ycombinator.com/item?id=1856655": {
     "first": "2026-11-08",
-    "last": "2026-11-08",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-08"
+    "lastVerified": "2026-12-02"
   },
   "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1414215/full": {
     "first": "2026-11-08",
-    "last": "2026-11-08",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-08"
+    "lastVerified": "2026-12-02"
   },
   "https://www.gutenberg.org/cache/epub/1480/pg1480-images.html": {
     "first": "2026-11-08",
@@ -31258,9 +31258,9 @@
   },
   "https://challengesuccess.org/resources/insights-into-how-why-students-cheat-at-high-performing-schools/": {
     "first": "2026-11-19",
-    "last": "2026-11-24",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-24"
+    "lastVerified": "2026-12-02"
   },
   "https://link.springer.com/article/10.1007/s10805-023-09480-w": {
     "first": "2026-11-19",
@@ -31360,9 +31360,9 @@
   },
   "https://weekly.khan.co.kr/article/8677": {
     "first": "2026-11-19",
-    "last": "2026-11-24",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-24"
+    "lastVerified": "2026-12-02"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:22157169&resultType=core&format=json": {
     "first": "2026-11-19",
@@ -35573,9 +35573,9 @@
   },
   "https://news.seoul.go.kr/welfare/?p=122134": {
     "first": "2026-11-24",
-    "last": "2026-11-24",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-24"
+    "lastVerified": "2026-12-02"
   },
   "https://insurance-edge.net/2024/03/08/30-of-brits-think-its-fine-to-scoot-around-thailand-with-no-helmet/": {
     "first": "2026-11-24",
@@ -40689,6 +40689,12 @@
     "lastVerified": "2026-12-02"
   },
   "https://sparklewednesday.substack.com/p/what-did-you-do-growing-up-that-got/comments": {
+    "first": "2026-12-02",
+    "last": "2026-12-02",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-02"
+  },
+  "https://www.bps.org.uk/news/adolescent-exam-anxiety-can-be-intensified-pressure-achieve-says-academic": {
     "first": "2026-12-02",
     "last": "2026-12-02",
     "result": "VERIFIED",
