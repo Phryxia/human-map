@@ -1,48 +1,32 @@
 {
   "version": 1,
-  "savedAt": "2026-12-02T18:55:21.681Z",
-  "nextSeq": 7353,
-  "stops": 411,
+  "savedAt": "2026-12-02T21:30:12.853Z",
+  "nextSeq": 7374,
+  "stops": 412,
   "items": [
     {
-      "id": "ea784061",
-      "title": "hypnic-jerk 보강: 시기 변화, 원인 간선",
+      "id": "d04fe82c",
+      "title": "nap-aversion 보강: 한국어 파편, 낮잠 뒤 두통",
       "priority": 50,
-      "note": "2026-12-02 문학 후보 예비: Twain A Tramp Abroad ch13 pg119 'physical jerk ... tumbling backward over a precipice', Norris Vandover ch15 pg14712, Conrad Lord Jim ch25 pg5658 'violent convulsive start of awakening'. 1893 Carroll 추가함",
-      "createdAt": "2026-12-02T15:37:27.876Z",
-      "seq": 7346
+      "note": "2026-12-02 brunch @zero500/86 낮잠 두통 후보(계정 미사용 확인 필요). SD 999245 2024-03-24 'I hate naps' 는 인용 안 다른 글쓴이 말과 섞임",
+      "createdAt": "2026-12-02T21:23:39.261Z",
+      "seq": 7370
     },
     {
-      "id": "3babc200",
-      "title": "standing-alone-at-parties 와 social-anxiety-safety-behaviors 관계",
+      "id": "2411d46d",
+      "title": "walking-tours 보강: SNS·학술 파편, 1900~2000 시기 파편",
       "priority": 50,
-      "note": "2026-12-02 Evans 2021 PMC7611485 [^7] 가 무리 가장자리 머물기를 회피 안전 행동으로 분류. 상위 간선 근거가 되는지 검토. 학술 후보 Luan 2022 dovepress NDT.S371402 'At parties ... still get nervous'",
-      "createdAt": "2026-12-02T18:12:24.388Z",
-      "seq": 7350
+      "note": "2026-12-02 파편 3개(1818 Keats, 1881 Stevenson, 2021 fnnews). mcst.go.kr 보도자료는 이 환경에서 연결 실패",
+      "createdAt": "2026-12-02T21:25:54.185Z",
+      "seq": 7371
     },
     {
-      "id": "93889e90",
-      "title": "standing-alone-at-parties 보강: 한국어 파편(결혼식, 모임에서 꿔다 놓은 보릿자루)",
+      "id": "683091a7",
+      "title": "writing-off-owed-money 보강: 한국어 파편, 학술 파편",
       "priority": 50,
-      "note": "2026-12-02 한국어 출처 없음. SNS 후보 teamblind experience-at-a-party-just-now-29m-uta7zhoq 2022-11-27",
-      "createdAt": "2026-12-02T18:12:24.475Z",
-      "seq": 7351
-    },
-    {
-      "id": "f1104c16",
-      "title": "aching-face-from-smiling 보강: SNS 파편(결혼식 뒤 광대가 아프다)",
-      "priority": 50,
-      "note": "2026-12-02 WeddingWire, The Knot 포럼 403. 한국어 게시판 검색 실패. 예비 매체 offbeatwed.com/receiving-line-photos/ 2013-08-19",
-      "createdAt": "2026-12-02T18:55:12.148Z",
-      "seq": 7352
-    },
-    {
-      "id": "41d8f2f5",
-      "title": "ignoring-boil-water-advisories 보강: 원인(번거로움), 한국어 파편",
-      "priority": 30,
-      "note": "2026-11-18 SNS talkofthevillages t-160344 더함. 2026-11-24 '끓여 마시라 안내에도' 한국어 기사 검색 실패(도봉구, 인천시 안내 페이지뿐). 후보: gransnet 1336103 ?pg=5, city-data austin 974182, talkofthevillages t-27834. Reddit 403",
-      "createdAt": "2026-11-24T15:26:35.945Z",
-      "seq": 6529
+      "note": "2026-12-02 파편 3개(SNS 2, 매체 1). 학술 후보 Morvinski & Shani OBHDP, daily.jstor.org when-you-know-that-loan-wont-be-repaid. PayPal AU avoid-the-awkward-tax 403",
+      "createdAt": "2026-12-02T21:29:37.126Z",
+      "seq": 7373
     },
     {
       "id": "b415144a",
@@ -99,14 +83,6 @@
       "note": "2026-11-18 인과 한 문장 못 찾음. delaying 에 원인 fear-of-losing-independence 그음 / 2026-11-24 ajc.com/wellness/2025/08/should-i-still-be-driving/ 'One of the barriers for older adults is the fear of isolation, having to request rides and transportation,' 는 고립의 두려움이라 실제 고립 문서와의 원인 간선 근거로 약함. 고립 두려움 문서를 따로 둘지 정할 것",
       "createdAt": "2026-11-24T21:31:14.292Z",
       "seq": 6551
-    },
-    {
-      "id": "67c5a621",
-      "title": "declining-free-meals-out-of-pride 보강: 한국 노인 무료급식 파편",
-      "priority": 30,
-      "note": "2026-11-19 검색어 무료급식소 노인 체면·경로식당: 직접 대목 없음. koreascience JAKO201374652240697 (2013 침묵의 밥) 초록은 non-complaining 에 씀. jjan.kr 20210524732823 확인 필요. 2026-11-25 bravo.etoday 13052·13677, weekly.khan 16510 대목 없음. futurechosun.com/archives/66750 동대문 푸드마켓 어르신들이 민망해함(호스트가 프록시에서 끊김, 다른 경로로 열어 볼 것)",
-      "createdAt": "2026-11-25T03:20:08.347Z",
-      "seq": 6574
     },
     {
       "id": "b408d6b9",
@@ -971,6 +947,14 @@
       "note": "2026-10-22: 결과 상대 문서 없음(지시를 잘못 따름, 복약 오류 등). 후보: superookie.com/contents/5f55ac838b129f4015137a8b (발행일 미상) 무조건 Yes 가 비웃음거리가 됨, hearinghealthmatters 2013 'bluffing, which is a powerful recipe for trouble'. '의사 지시를 잘못 이해한 채 따르기' 신규 문서와 함께 처리",
       "createdAt": "2026-12-02T09:28:47.300Z",
       "seq": 7339
+    },
+    {
+      "id": "c2db016f",
+      "title": "ignoring-boil-water-advisories 보강: 원인(번거로움), 한국어 파편",
+      "priority": 30,
+      "note": "2026-11-18 SNS talkofthevillages t-160344 더함. 2026-11-24 한국어 기사 검색 실패. 2026-12-02 번거로움에 맞는 원인 문서 없음. 후보: gransnet 1336103 ?pg=5, city-data austin 974182",
+      "createdAt": "2026-12-02T21:16:33.059Z",
+      "seq": 7367
     },
     {
       "id": "9634edf0",
@@ -1997,6 +1981,14 @@
       "seq": 7328
     },
     {
+      "id": "e03b881f",
+      "title": "hypnic-jerk 보강: 어릴 적 '키 크는 꿈' 이라는 말(시기 변화)",
+      "priority": 20,
+      "note": "2026-12-02 kormedi 2866135 는 같은 출처라 못 씀. insight 577918, kormedi 1218797 에 없음. gqkorea 2024-05-09 는 떨어지는 꿈 해몽이라 움찔함과 다름. 한국어 게시판 회고글 필요",
+      "createdAt": "2026-12-02T21:16:26.006Z",
+      "seq": 7366
+    },
+    {
       "id": "9c55db6a",
       "title": "nonurgent-emergency-room-visits 와 medical-care-avoidance 관계",
       "priority": 15,
@@ -2333,14 +2325,6 @@
       "seq": 2988
     },
     {
-      "id": "d1ee0228",
-      "title": "걷기여행",
-      "priority": 10,
-      "note": "2026-11-01 fnnews 202103121501196452 2020 걷기여행 실태조사 참여 이유 자연과의 교감 64.1%, 스트레스 해소 56.2%. walking-to-think 과 별개 현상 후보",
-      "createdAt": "2026-11-01T00:24:18.342Z",
-      "seq": 3041
-    },
-    {
       "id": "f7926267",
       "title": "약속 취소 핑계가 거짓일 때의 서운함",
       "priority": 10,
@@ -2349,36 +2333,12 @@
       "seq": 3101
     },
     {
-      "id": "5af5949c",
-      "title": "낮잠 기피",
-      "priority": 10,
-      "note": "2026-11-01 Naitoh 1993 PMID 8500187 초록: 체온 최저점에 깨는 과정이 괴로워 'sleep (nap) aversion' 이 생김. daytime-napping 결과 후보. brunch @zero500/86 낮잠 두통도 후보",
-      "createdAt": "2026-11-01T09:27:41.481Z",
-      "seq": 3105
-    },
-    {
-      "id": "6c957349",
-      "title": "뛰어드는 사람을 위해 지하철 문 잡아 주기",
-      "priority": 10,
-      "note": "2026-11-01 rushing-closing-doors 탐색 중. NBC New York 2009-09-05 Blocking-Subway-Doors-Makes-Us-Late--57564812 'think they're being kind by holding the door to let someone rush in'. rushing-closing-doors 와 원인/결과 관계 후보",
-      "createdAt": "2026-11-01T12:13:02.488Z",
-      "seq": 3118
-    },
-    {
       "id": "4d59b071",
       "title": "가난한 친척 외면하기",
       "priority": 10,
       "note": "2026-11-01 문학 후보: Vanity Fair(Gutenberg 599, 이미 2개 문서) 44장 'denies a poor relation'. 비문학 파편 없음. Curl, Lareau, Wu 2018 Sociological Forum socf.12461 계층 상승자와 가족의 충돌(초록 못 읽음). philnews 2025-08-14 은 친척 돈 부탁을 피하려 가난한 척하기라 별개 현상 후보. embarrassed-by-parents 와 관계 검토",
       "createdAt": "2026-11-01T18:35:11.465Z",
       "seq": 3164
-    },
-    {
-      "id": "04d81fd3",
-      "title": "온라인 후기 믿지 않기, 가짜 후기 의심",
-      "priority": 10,
-      "note": "2026-11-02 reading-reviews-before-buying 작업 중. gov.uk fake-reviews-and-sneaky-hidden-fees (2025-04-06) 'top-rated seller ... despite what previous buyers said' 대목, reading-reviews-before-buying 와 대립 후보",
-      "createdAt": "2026-11-02T00:15:54.474Z",
-      "seq": 3198
     },
     {
       "id": "34d20b49",
@@ -2419,14 +2379,6 @@
       "note": "2026-11-03 privacy-concern [^6] PMC7394042 에서 봄. 개인정보 걱정 때문에 환자가 의료 정보를 말하지 않음, privacy-concern 의 결과 간선 후보",
       "createdAt": "2026-11-03T21:10:44.272Z",
       "seq": 3552
-    },
-    {
-      "id": "33c72c06",
-      "title": "받을 돈 포기하기",
-      "priority": 10,
-      "note": "not-asking-for-loan-back 의 결과 후보. 매체: starlingbank 2023-07-07 'writing off debts to avoid difficult conversations'(not-asking-for-loan-back [^5] 와 같은 URL), PayPal AU Avoid_the_awkward_tax 2024-07-30 '44% say they decide not to chase money'. 학술 후보(미확인): Morvinski & Shani OBHDP, Social Forces 2019(daily.jstor.org when-you-know-that-loan-wont-be-repaid). SNS·문학 필요",
-      "createdAt": "2026-11-04T15:10:39.305Z",
-      "seq": 3721
     },
     {
       "id": "28bea7be",
@@ -3747,6 +3699,38 @@
       "note": "2026-12-02 journals.openedition.org/bagf/2656 델리 몰 방문객이 가게에 못 들어감, careet.net/777 (2022) 에르메스 매장 구경이 부담스럽다. looking-at-unaffordable-goods 와 관계",
       "createdAt": "2026-12-02T12:30:49.960Z",
       "seq": 7344
+    },
+    {
+      "id": "ec3d5556",
+      "title": "친척 모임에서 대화에 끼지 못하고 겉돌기",
+      "priority": 10,
+      "note": "2026-12-02 standing-alone-at-parties 탐색 중 발견. 매체 후보 ohmynews A0002923466 2023-04-30 '꿔다 놓은 보릿자루처럼 앉아 있었다', 십여 년 뒤 대화에 끼게 됨(시기 변화). 상위 후보 standing-alone-at-parties 아님(친척 모임)",
+      "createdAt": "2026-12-02T21:12:47.802Z",
+      "seq": 7365
+    },
+    {
+      "id": "4940eb4f",
+      "title": "holding-doors-for-others 와 rushing-closing-doors 관계",
+      "priority": 10,
+      "note": "2026-12-02 NBC 2009 [^2] 'holding the door to let someone rush in'. 인과 문장 있는 출처 찾으면 원인 간선",
+      "createdAt": "2026-12-02T21:22:19.468Z",
+      "seq": 7368
+    },
+    {
+      "id": "592d44b4",
+      "title": "문을 잡아 줬는데 고맙다는 말이 없을 때의 불쾌함",
+      "priority": 10,
+      "note": "2026-12-02 holding-doors-for-others 탐색 중. 매체 후보 brunch @jypark211/9 2021-02-01 '고맙다는 말을 하지 않나, 저 사람은 뭐지', imaeil 2013120307120926591 2013-12-03 '문을 잡아 드리니 정말 고맙다고'. holding-doors-for-others 의 결과 후보",
+      "createdAt": "2026-12-02T21:22:19.544Z",
+      "seq": 7369
+    },
+    {
+      "id": "11493016",
+      "title": "distrusting-online-reviews 와 reading-reviews-before-buying 대립, 한국어 파편",
+      "priority": 10,
+      "note": "2026-12-02 Pew 2016 [^1] 에서 후기를 가끔 읽는 사람 61% 가 진실성 판단이 어렵다고 답함. 한국어 후보: 서울경제 2025-07-25 daum 20250725203741120 은 플랫폼 정렬 얘기라 사람의 의심이 아님",
+      "createdAt": "2026-12-02T21:27:08.273Z",
+      "seq": 7372
     },
     {
       "id": "02b2f242",
