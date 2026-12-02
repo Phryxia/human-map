@@ -40723,5 +40723,17 @@
     "last": "2026-12-02",
     "result": "VERIFIED",
     "lastVerified": "2026-12-02"
+  },
+  "https://arxiv.org/html/2207.03099v1": {
+    "first": "2026-12-02",
+    "last": "2026-12-02",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-02"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12875565/fullTextXML": {
+    "first": "2026-12-02",
+    "last": "2026-12-02",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-02"
   }
 }
