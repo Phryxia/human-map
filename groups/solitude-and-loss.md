@@ -18,6 +18,7 @@
   - [죽은 이에게 말 걸기](../docs/talking-to-the-dead.md)
 - [고인에게 습관처럼 전화하려다 멈추기](../docs/reaching-to-call-the-dead.md) 가까운 사람을 잃은 사람이 무언가 묻거나 알리고 싶을 때 습관처럼 고인에게 전화하려다가 그 사람이 없다는 것을 깨닫고 멈춘다.
 - [기댈 사람이 없다는 느낌](../docs/having-no-one-to-turn-to.md) 어떤 사람이 힘들거나 아플 때 속을 털어놓거나 도움을 부탁할 사람이 곁에 없다고 여긴다.
+  - [혼자 살며 아플 때의 서러움](../docs/sick-while-living-alone.md)
 - [기일 무렵 되살아나는 슬픔](../docs/anniversary-grief.md) 가까운 사람을 잃은 사람이 해마다 그 사람이 죽은 날이 돌아오면 그 무렵 슬픔이 다시 짙어진다.
 - [돌아온 고향의 낯섦](../docs/returning-home-feels-strange.md) 오래 떠나 있다가 고향이나 모국으로 돌아온 사람이 그곳이 기억이나 기대와 달라 낯설고 쓸쓸하다고 느낀다.
 - [등교 거부](../docs/school-refusal.md) 학생이 친구 관계나 괴롭힘 같은 학교 안의 어려움으로 학교에 가기를 꺼리고 집에 머문다.
@@ -56,7 +57,6 @@
 - [초상집 시계 멈추기](../docs/stopping-clocks-after-death.md) 사람이 집안에 죽은 이가 생기면 집 안의 시계를 멈춰 둔다.
 - [향수](../docs/homesickness.md) 고향을 떠난 사람이 두고 온 집과 풍경과 가족을 그리워한다.
 - [혼자 먹는 식사의 감정](../docs/eating-alone-feelings.md) 혼자 식사하는 사람은 쓸쓸함이나 함께 먹는 자리에 대한 그리움을 느끼기도 하고 여유나 자유를 느끼기도 한다.
-- [혼자 살며 아플 때의 서러움](../docs/sick-while-living-alone.md) 혼자 사는 사람이 아프거나 위급할 때 돌봐 줄 사람이 없어 서러워하거나 그때를 걱정한다.
 - [혼자 생각만 하는 시간 꺼리기](../docs/avoiding-being-alone-with-thoughts.md) 할 일 없이 혼자 생각만 하며 있어야 하는 사람이 그 시간을 즐기지 않고 무엇이든 하려 한다.
 - [혼자 술 마시기](../docs/drinking-alone.md) 술을 마시는 사람이 함께 마실 사람 없이 집 같은 곳에서 혼자 술을 마신다.
 - [혼자 여가 보내기](../docs/solo-leisure.md) 여가 시간이 생긴 사람이 가족이나 친구와 함께하지 않고 혼자서 여가활동을 한다.

@@ -26,7 +26,7 @@
 
 ## 하위
 
-없음.
+- [혼자 살며 아플 때의 서러움](sick-while-living-alone.md)
 
 ## 원인
 
