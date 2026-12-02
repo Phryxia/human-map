@@ -1,305 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-02T00:37:24.473Z",
-  "nextSeq": 7268,
-  "stops": 405,
+  "savedAt": "2026-12-02T03:34:47.654Z",
+  "nextSeq": 7330,
+  "stops": 406,
   "items": [
-    {
-      "id": "3c341bf7",
-      "title": "arrogance 관계: vanity 와의 관계",
-      "priority": 30,
-      "note": "2026-11-14 clien 19191222 SNS 파편 추가. 남은 후보: PMC5500344 Milyavsky 2017 Johnson 외 정의 'exaggerated sense of superiority, which is often accomplished by disparaging others'. 2026-11-21 회차 321: PMC5500344 는 브라우저·curl UA 모두 reCAPTCHA",
-      "createdAt": "2026-11-21T15:13:49.925Z",
-      "seq": 6062
-    },
-    {
-      "id": "7699dec2",
-      "title": "laziness 관계: procrastination 과의 관계",
-      "priority": 30,
-      "note": "2026-11-21 회차 321: [^1] 을 Rip Van Winkle 의 조건 대목(남의 일은 하고 제 농장은 못 돌봄)으로 바꿈. procrastination 과 간선이 될 인과 문장은 아직 못 찾음",
-      "createdAt": "2026-11-21T15:15:21.533Z",
-      "seq": 6063
-    },
-    {
-      "id": "ccc16bb4",
-      "title": "lurking 관계: 원인·결과 간선",
-      "priority": 30,
-      "note": "2026-11-14 눈팅을 끝내는 계기는 clien 19190921·19221086 으로 반영됨. 2026-11-21 회차 321: 남은 일은 간선. uoguelph Nonnecke 'just reading/browsing is enough' 53.9% 는 PDF",
-      "createdAt": "2026-11-21T15:15:35.309Z",
-      "seq": 6064
-    },
-    {
-      "id": "65662704",
-      "title": "miserliness 관계: tightwad-spending 과의 관계, 인색한 선택의 결과",
-      "priority": 30,
-      "note": "2026-11-14 회차 263: 두 문서 모두 19세기 소설(1833 Eugénie Grandet, 1861 Silas Marner)로 돈 아끼기를 보임. 공통 상위(돈 아끼기·절약) 문서 없음. 이전 note: Dunn 외 2010 PMID 20460419 403, PMC12220072 척도 문항 'hoarding money for future catastrophes (Miserliness)'",
-      "createdAt": "2026-11-21T15:22:07.553Z",
-      "seq": 6065
-    },
-    {
-      "id": "1e157eee",
-      "title": "following-others 보강: 시선 따라 보기, 자기 답을 알면서 따르기",
-      "priority": 30,
-      "note": "2026-11-21 회차 321: mt.co.kr 2026 더함. discovermagazine 1854 (2012-04-23) curl 403, PMC12372704 (2024-07-18) curl 로는 본문 없음(서브 에이전트는 받음). straightdope 993667/10 렌즈 찾는 척. 하위 후보 laughing-at-the-bosss-jokes",
-      "createdAt": "2026-11-21T15:23:23.660Z",
-      "seq": 6066
-    },
-    {
-      "id": "a20c3c9a",
-      "title": "eating-lunch-apart-from-coworkers 원인 간선: 함께 먹는 자리의 부담",
-      "priority": 30,
-      "note": "2026-11-14 eating-alone-feelings 결과 간선 넣음. company-dinner-pressure 와 점심 혼밥을 인과로 묶는 문장 미발견. 후보 권혜진·주영아 2018 koreascience JAKO201819360817369 PDF '불편한 사람과의 식사를 피하기 위해서 혼자 밥을 먹기 시작하였다'. stomp.sg 2025-09-13, upworthy eating-lunch-in-car-real-reason 2024-11-01. 2026-11-21 회차 321: 원인 쪽이 될 '불편한 사람과 식사 피하기' 문서가 없음",
-      "createdAt": "2026-11-21T15:23:37.611Z",
-      "seq": 6067
-    },
-    {
-      "id": "558aa1d0",
-      "title": "illusion-of-control 보강: 2000년대 한국어 파편, 하위 후보",
-      "priority": 30,
-      "note": "2026-11-21 회차 321: straightdope 973627 2022 SNS 더함. 2026-11-17 웹 검색에서 2000년대 한국어 기사 못 찾음. dailian 1311340 은 이미 씀. 하위 후보 buying-lottery-tickets, gamblers-fallacy",
-      "createdAt": "2026-11-21T15:26:54.094Z",
-      "seq": 6070
-    },
-    {
-      "id": "c845e4ba",
-      "title": "refusing-pennies-as-change 보강: 학술 파편, keeping-loose-change-in-jars 관계",
-      "priority": 30,
-      "note": "2026-11-21 회차 321 신규. 파편 3개(SNS 2007 straightdope 427603, 공공 2012 캐나다 예산, SNS 2025 straightdope 1013421). 매체 후보 mises.org give-penny-take-penny 403, 1000awesomethings 2009 819 406. straightdope 532541 (2010) 1센트를 쓰레기통에 버림",
-      "createdAt": "2026-11-21T15:32:36.140Z",
-      "seq": 6072
-    },
-    {
-      "id": "1cfbd9d2",
-      "title": "choosing-not-to-marry 관계: pressuring-children-to-marry",
-      "priority": 30,
-      "note": "2026-11-14 데일리안 2021 매체 파편 더함. 재촉과 비혼의 인과 문장 미발견. jamaicaobserver 2016-11-19 Pressured to wed(인과 아님). shethepeople pushing-children-towards-marriage 2022 재촉 때문에 가족을 피함. e.vnexpress 4570622 2023 재촉의 이유. 2026-11-21 회차 321 건너뜀",
-      "createdAt": "2026-11-21T15:32:41.616Z",
-      "seq": 6073
-    },
-    {
-      "id": "ca6099e8",
-      "title": "delaying-childbearing 원인 간선: 집값·주거비",
-      "priority": 30,
-      "note": "2026-11-14 money-worry 원인 간선 넣음. biz.sbs.co.kr/amp/article/20000151219 (2024-01-03) 국토연구원 '첫째 자녀 출산에는 집값·전셋값 상승이 결정적인 원인'. 상대 문서(주거비 부담) 없음. 2026-11-21 회차 321 건너뜀",
-      "createdAt": "2026-11-21T15:32:50.190Z",
-      "seq": 6074
-    },
-    {
-      "id": "19ba09c3",
-      "title": "return-migration 보강: 공공 파편, returning-home-feels-strange 관계",
-      "priority": 30,
-      "note": "2026-11-14 서울신문 2009 매체 파편 더함. 공공 후보: oecd.org return-reintegration-and-re-migration_625fb5e6-en component-7 (2024) 'The main driver for return migration to origin countries is family related'(2026-11-21 curl·iPhone UA 모두 403). oka.go.kr 재외동포청 PDF. statcan 91-528-x chap9 (점검 페이지). pcbs.gov.ps 2010 이주 조사 메타데이터는 문항뿐",
-      "createdAt": "2026-11-21T15:33:52.887Z",
-      "seq": 6075
-    },
-    {
-      "id": "aabaa825",
-      "title": "liking-the-smell-of-burning-leaves 보강: 학술 파편",
-      "priority": 30,
-      "note": "2026-11-22 공공(Iowa DNR 2019) 추가. 학술 후보 없음: Europe PMC 전문 검색, Herz 2016 PMC5039451, Chu & Downes 2000 Chemical Senses 403. Muscatine 시 보도자료 'nostalgic smell of autumn' 은 PDF뿐. KJAN 2019 기사 'some people like the smell of burning leaves'(매체) 미확인",
-      "createdAt": "2026-11-22T15:15:25.812Z",
-      "seq": 6227
-    },
-    {
-      "id": "8d956b0c",
-      "title": "typing-indicator-anxiety 보강: 2010년 이전 파편",
-      "priority": 30,
-      "note": "2026-11-23 New Republic 2014 추가했다. 2010년 이전 메신저 입력 중 표시 글 못 찾음. 후보: Glushakow 2007 석사논문 interruptions.net PDF, Camerini 외 2022 Frontiers fpsyg.2022.840845 입력 중 표시 피부전도 실험",
-      "createdAt": "2026-11-23T09:20:44.022Z",
-      "seq": 6360
-    },
-    {
-      "id": "4a50656c",
-      "title": "overclaiming-own-contribution 관계: 원인·결과 근거",
-      "priority": 30,
-      "note": "2026-11-23 다시 봄. 파편 6개 가운데 원인·결과를 말하는 것 없음. credit-stolen-resentment·self-serving-justification 모두 근거 없음. TODAY 2015, NPR 2005 transcripts/4662116 후보",
-      "createdAt": "2026-11-23T09:22:12.511Z",
-      "seq": 6363
-    },
-    {
-      "id": "372dda00",
-      "title": "first-time-sex-anxiety 보강: fear-of-sexual-rejection 관계",
-      "priority": 30,
-      "note": "2026-11-23 문학 1883 Une Vie, 1913 Sons and Lovers 추가. Sons and Lovers 11장 미리엄의 실망시켜 떠날까 두려움은 거절 두려움과 가깝지만 '때문에' 근거 아님",
-      "createdAt": "2026-11-23T15:15:43.295Z",
-      "seq": 6408
-    },
-    {
-      "id": "c6fecb7b",
-      "title": "letting-superiors-win 보강: 학술 파편",
-      "priority": 30,
-      "note": "2026-11-23 매체 2002 CFO, 매체 2013 매일신문 추가. 상급자에게 일부러 지는 행동의 학술 출처 못 찾음. Henagan & Bedeian 2009 JASP 동료 상대 socially motivated underachievement 는 PDF. 루이 14세 당구 일화 Papers Past 1886 Lake Wakatip Mail 은 Incapsula 차단",
-      "createdAt": "2026-11-23T15:20:41.060Z",
-      "seq": 6409
-    },
-    {
-      "id": "920eb42d",
-      "title": "destroying-private-papers-before-death 보강: 학술 또는 공공 파편",
-      "priority": 30,
-      "note": "2026-11-23 Daniel Deronda 7469 대목은 남편 사후 아버지 상자를 태우려던 것이라 '죽음 앞두고' 와 맞지 않아 버림. oprah.com 'The Burning Question', nextavenue.org what-should-i-do-with-my-diaries 는 curl 로 본문 못 받음. Wermie & Latulipe 2026 GI 포스터는 디지털 유산",
-      "createdAt": "2026-11-23T15:21:29.676Z",
-      "seq": 6411
-    },
-    {
-      "id": "526865ce",
-      "title": "anxious-self-improvement 보강: 공공 파편, accesson.kr 재확인",
-      "priority": 30,
-      "note": "2026-11-23 15시 accesson.kr 여전히 타임아웃. 공공 검색 재시도도 잡코리아·세계일보 등 매체뿐",
-      "createdAt": "2026-11-23T15:22:17.714Z",
-      "seq": 6412
-    },
-    {
-      "id": "c3ee201e",
-      "title": "having-no-one-to-turn-to 보강: sick-while-living-alone, help-seeking-avoidance 관계",
-      "priority": 30,
-      "note": "2026-11-23 결과 loneliness(코메디닷컴 2022) 걸었다. 나머지 두 관계 근거 아직 없다. 피앰아이 2026 조사(wikitree 1158323) 1인 가구 47.0% 속마음 털어놓을 사람 없음",
-      "createdAt": "2026-11-23T15:25:13.369Z",
-      "seq": 6413
-    },
-    {
-      "id": "7bbb59a8",
-      "title": "unretirement 보강: retirement-emptiness 관계",
-      "priority": 30,
-      "note": "2026-11-23 원인 boredom(HN 2024), wanting-to-keep-working-in-old-age(KDI 2025) 걸었다. ONS 2022-09-27 wave2 후보",
-      "createdAt": "2026-11-23T15:25:34.798Z",
-      "seq": 6414
-    },
-    {
-      "id": "368aa374",
-      "title": "hurt-when-new-look-goes-unnoticed 보강: 학술 파편, spotlight-effect·sulking 관계",
-      "priority": 30,
-      "note": "2026-11-23 GQ Korea ?p=303453 과 ?p=231735 는 요령 글이라 뺌. 기존 후보 Psychology Today 1998-09 in-the-spotlight, pubmed 10707330, distractify 2023-09-27 미확인",
-      "createdAt": "2026-11-23T15:26:11.328Z",
-      "seq": 6417
-    },
-    {
-      "id": "4d7394a7",
-      "title": "credit-stolen-resentment 보강: 관계",
-      "priority": 30,
-      "note": "2026-11-23 SNS 2007 Straight Dope 420575 추가. overclaiming-own-contribution, passed-over-for-promotion 관계 근거 아직 없다. Digital Engineering 247 2005-02 'Taking Credit Where Credit Is Due' 미확인 후보",
-      "createdAt": "2026-11-23T15:31:51.557Z",
-      "seq": 6421
-    },
-    {
-      "id": "a45c9799",
-      "title": "kibitzing 보강: 학술 파편, 바둑·장기 훈수",
-      "priority": 30,
-      "note": "2026-11-23 매체 1929 Norwalk Hour(CSB News 재게재) 추가. Korea JoongAng Daily 2004-08-26 길거리 체스 kibitzer 는 대목마다 실명. Papers Past, Utah Digital Newspapers 는 봇 차단. 학술 Charlton·Starkey 2020 AAP 는 403",
-      "createdAt": "2026-11-23T15:33:53.688Z",
-      "seq": 6422
-    },
-    {
-      "id": "c0c57698",
-      "title": "spotlight-effect 관계: 결과 간선(춤 피하기, 혼자 외출 불안)",
-      "priority": 30,
-      "note": "후보: creators.yahoo.com spotlight-illusion 2026-03-05 공연장에서 too self-conscious to move. thedecisionlab spotlight-effect 2019-08-16 'Because of the spotlight effect, many people feel uncomfortable doing things alone in public.' 맞는 문서 없음, 신규 현상 큐에 넣음. blushing·사진 회피·헬멧 인과 출처 못 찾음",
-      "createdAt": "2026-11-23T15:34:08.565Z",
-      "seq": 6424
-    },
-    {
-      "id": "bf946d6b",
-      "title": "caught-between-quarreling-sides 관계: mother-in-law-conflict 원인 간선",
-      "priority": 30,
-      "note": "2026-11-23 학술 Etkin 2014 experts.umn.edu 추가함. 고부갈등 때문에 남편이 중간에 낀다는 인과 문장 미발견. koreascience JAKO198811919387985 1988 'compremiser' 남편 역할 대목(인과 약함). Grych 2004 cambridge 56B6A37C 'more likely to feel triangulated' 후보",
-      "createdAt": "2026-11-23T21:23:54.801Z",
-      "seq": 6439
-    },
-    {
-      "id": "dda481fe",
-      "title": "fear-of-false-suspicion 관계: fear-of-being-found-out 대비",
-      "priority": 30,
-      "note": "2026-11-23 Straight Dope 538343/20 2010-05-05 'I never get nervous about them uncovering the crime that I’m not committing; I just get nervous because they’re cops.' 들킬까 겁내기와 구분하는 대목. 같은 스레드 /17 을 이미 씀(같은 출처). 대립 근거 아님",
-      "createdAt": "2026-11-23T21:26:42.735Z",
-      "seq": 6440
-    },
-    {
-      "id": "d251b701",
-      "title": "eating-past-fullness 관계: emotional-eating 원인 간선",
-      "priority": 30,
-      "note": "2026-11-23 vogue.co.kr 2019/03/11 감정의 허기 '감정적 과식으로 이어지는 경우 배가 더부룩한 데도 계속해서 억지로 음식을 먹곤 하죠' 후보(인과 약함, '정상적인' 평가어). clean-plate-pressure 는 하위로 둠",
-      "createdAt": "2026-11-23T21:32:24.106Z",
-      "seq": 6441
-    },
-    {
-      "id": "13314169",
-      "title": "not-wearing-glasses 와 avoiding-aids-that-look-old 관계",
-      "priority": 30,
-      "note": "2026-11-17 Straight Dope 'reading glasses' 'look old' 검색: 666865 #8 2013 목걸이 줄에 달아 늙어 보였다는 대목, 545955 #51 2010 돋보기가 필요해 늙은 느낌이라는 대목, 673633 #249 2013 돋보기를 안 사지만 허영은 아니라는 대목. 늙어 보여 안 쓴다는 인과 대목 없음. 이전: HN 3083304, opticianonline 403. 2026-11-23 두 문서는 상위 관계가 아니다(안경 안 쓰기의 이유가 여럿). 둘 다의 하위인 '늙어 보여 돋보기 안 쓰기' 문서 후보",
-      "createdAt": "2026-11-23T21:36:36.510Z",
-      "seq": 6442
-    },
-    {
-      "id": "84c58906",
-      "title": "not-paying-fines 와 leaving-mail-unopened 관계",
-      "priority": 30,
-      "note": "2026-11-23 인과 대목 미발견. wrekin.com 2022-10-11 우편물 미루기 칼럼은 fine 없음, wemoney 2026-08 연체료. Papers Past 1937 'HE OPENS NO LETTERS' 본문 미추출, 다시 볼 것. MoneySavingExpert 포럼 'ignored the letters' fine 검색 후보. 이전: 2026-11-17 Straight Dope, Russell Webster 2024",
-      "createdAt": "2026-11-23T21:39:23.370Z",
-      "seq": 6443
-    },
-    {
-      "id": "9a46993c",
-      "title": "comparing-lives-with-old-friends 관계: flattering-superiors",
-      "priority": 30,
-      "note": "2026-11-24 envy 결과 간선은 mags-clarksmith 2021 로 그음. 1883 단편 [^1] 의 아첨 장면이 flattering-superiors 결과 간선 후보, 인과 대목 필요",
-      "createdAt": "2026-11-24T03:14:07.009Z",
-      "seq": 6457
-    },
-    {
-      "id": "cd57c332",
-      "title": "rereading-received-messages 관계: 원인 간선(그리움, 사별)",
-      "priority": 30,
-      "note": "2026-11-24 결과 쪽 근거는 [^6] 확보, 상대 문서 '헤어진 연인 그리워하기' 없음. 그리움 때문에 다시 읽는다는 원인 대목 미발견, continuing bonds 질적 연구 후보",
-      "createdAt": "2026-11-24T03:19:59.064Z",
-      "seq": 6459
-    },
-    {
-      "id": "28ada265",
-      "title": "sensation-seeking 보강: 공공 파편",
-      "priority": 30,
-      "note": "2026-11-24 Cantwell 2010 파편과 speeding 간선 추가, [^1] psychologytoday 문구 바뀌어 소멸. 공공 후보 aic.gov.au crg-1301-02(503), rosap.ntl.bts.gov NHTSA Motivations for Speeding(403). 예비: huji Peer & Rosenbloom 2013, psychologytoday 200011 Zuckerman reckless driving",
-      "createdAt": "2026-11-24T03:27:47.685Z",
-      "seq": 6461
-    },
-    {
-      "id": "ebd75ebe",
-      "title": "pressure-to-get-likes 와 checking-likes-after-posting 관계",
-      "priority": 30,
-      "note": "2026-11-24 인과 대목 미발견. seoul.co.kr 20210626500019 사진 설명 '확인하느라 스마트폰에서 눈을 떼지 못하는'(본문 실명 사례), psychology.org.au 2024 aps-in-the-media 229자, womensmediacenter fbomb the-problem-with-likes 2014 좋아요 적으면 사진 삭제. 후보 psypost fear-of-missing-out 디지털 좋아요 기사, gall.dcinside weekhealthy/5797. 이전: HN 18583879, PMC12351196",
-      "createdAt": "2026-11-24T03:37:15.009Z",
-      "seq": 6464
-    },
-    {
-      "id": "d2ee76cc",
-      "title": "sniff-testing-past-date-food 와 discarding-food-by-date-label 대립",
-      "priority": 30,
-      "note": "2026-11-24 uneasy-eating 대립은 매일신문 2012-03-03 으로 그음. discarding 과의 같은 사람 안 대립 근거 없음. 후보: 2016 덴마크 보도(감각을 믿는 참가자가 버려야 할 음식을 맛봄)는 사람 사이 차이라 약함. 날짜는 지났는데 냄새는 괜찮아 망설이는 게시글을 찾을 것",
-      "createdAt": "2026-11-24T09:12:31.438Z",
-      "seq": 6474
-    },
-    {
-      "id": "57c67e09",
-      "title": "laughing-at-own-jokes 와 laughing-at-the-bosss-jokes 관계",
-      "priority": 30,
-      "note": "2026-11-24 학술 파편(Frontiers 2018 Curran 외)은 더함. 관계 후보: McLachlan 2022 Current Psychology link.springer.com/article/10.1007/s12144-022-03671-1 (curl UA 로 열림) 'the higher status interlocutor ... generally fails to join in the laughter of the lower status patient' 198자, 'instigator of a solidary sign of joint laughter typically occupies the higher status role' 171자. 대립이나 원인 근거인지 검토",
-      "createdAt": "2026-11-24T09:16:35.082Z",
-      "seq": 6475
-    },
-    {
-      "id": "0e7ea8ca",
-      "title": "wiping-glasses-to-buy-time 보강: SNS 또는 학술 파편",
-      "priority": 30,
-      "note": "2026-11-24 westsidetoastmasters chap13 은 저자 표시가 없고 2014 몸짓 사전과 같은 면이라 미사용. 'clean my glasses' buy time/stall 포럼 검색, online-literature t-77443, andyeklund p=7675 에 해당 대목 없음",
-      "createdAt": "2026-11-24T15:14:24.379Z",
-      "seq": 6515
-    },
-    {
-      "id": "86c38101",
-      "title": "blame-contagion 보강: 공공 파편",
-      "priority": 30,
-      "note": "2026-11-17 문서는 최소 조건 충족, 공공 출처 탐색이 여러 회차 실패해 priority 낮춤. 2026-11-16 gov.uk 검색 API 약 150건, gov.scot 41건, PSNet 에서 전염·하향 방향 공공 대목 없음. 남은 후보: committees.parliament.uk, 호주 왕립위원회 HTML, 국회입법조사처",
-      "createdAt": "2026-11-24T15:14:30.093Z",
-      "seq": 6516
-    },
     {
       "id": "4e1527af",
       "title": "grade-pressure 와 test-anxiety 관계",
@@ -1197,6 +901,78 @@
       "seq": 7267
     },
     {
+      "id": "d5a5f91e",
+      "title": "following-others 보강: 자기 답을 알면서 따르기, 하위 후보",
+      "priority": 30,
+      "note": "2026-12-02 회차 405: NatGeo 2012 시선 따라 보기 27% 더함. 남은 일: 하위 후보 laughing-at-the-bosss-jokes, PMC12372704 (2024-07-18)",
+      "createdAt": "2026-12-02T03:17:24.437Z",
+      "seq": 7301
+    },
+    {
+      "id": "c31e7a7e",
+      "title": "return-migration 보강: returning-home-feels-strange 관계",
+      "priority": 30,
+      "note": "2026-12-02 회차 405: 공공 CSO 2020 더함. 남은 일: returning-home-feels-strange 와의 인과 문장. CSO 2025 featurearticles migrationandireland 후보",
+      "createdAt": "2026-12-02T03:23:00.590Z",
+      "seq": 7307
+    },
+    {
+      "id": "d814112d",
+      "title": "first-time-sex-anxiety 보강: fear-of-sexual-rejection 관계",
+      "priority": 30,
+      "note": "2026-11-23 문학 1883 Une Vie, 1913 Sons and Lovers 추가. Sons and Lovers 11장 미리엄의 실망시켜 떠날까 두려움은 거절 두려움과 가깝지만 '때문에' 근거 아님. 2026-12-02 회차 405 시간 부족으로 되돌림",
+      "createdAt": "2026-12-02T03:23:30.457Z",
+      "seq": 7310
+    },
+    {
+      "id": "7e78f18a",
+      "title": "rereading-received-messages 관계: 사별 원인 간선",
+      "priority": 30,
+      "note": "2026-12-02 회차 405: long-distance-longing 원인 간선 넣음. 남은 일: 사별(bereavement 관련 문서)과 잇는 인과 문장. [^3] 2017 게시글, [^5] 2018 에세이가 사별 뒤 문자 읽기",
+      "createdAt": "2026-12-02T03:26:18.550Z",
+      "seq": 7314
+    },
+    {
+      "id": "5ca02506",
+      "title": "having-no-one-to-turn-to 보강: help-seeking-avoidance 관계",
+      "priority": 30,
+      "note": "2026-12-02 회차 405: sick-while-living-alone 을 하위로 둠. 남은 일: help-seeking-avoidance 와의 인과 문장",
+      "createdAt": "2026-12-02T03:26:45.927Z",
+      "seq": 7315
+    },
+    {
+      "id": "66b0d0a4",
+      "title": "hurt-when-new-look-goes-unnoticed 보강: 학술 파편, spotlight-effect·sulking 관계",
+      "priority": 30,
+      "note": "2026-12-02 회차 405: Psychology Today 1998-09 Bad Hair Day 대목 더함. 학술 후보 Gilovich·Kruger·Medvec 2002 JESP spotlight effect revisited(Bad Hair Day 원 논문). spotlight-effect 와의 인과 문장은 아직 없음",
+      "createdAt": "2026-12-02T03:28:38.274Z",
+      "seq": 7316
+    },
+    {
+      "id": "9636353f",
+      "title": "credit-stolen-resentment 보강: overclaiming-own-contribution, passed-over-for-promotion 관계",
+      "priority": 30,
+      "note": "2026-12-02 회차 405: 결과 deciding-to-quit-job(MPA 2017-07-24 BambooHR 17%) 걸었다. 나머지 두 관계 근거 아직 없음. Digital Engineering 247 2005-02 미확인 후보",
+      "createdAt": "2026-12-02T03:30:27.686Z",
+      "seq": 7317
+    },
+    {
+      "id": "f3778de3",
+      "title": "kibitzing 보강: 학술 파편",
+      "priority": 30,
+      "note": "2026-12-02 회차 405: 전북일보 2007 바둑·장기 훈수 칼럼 더함. 학술 Charlton·Starkey 2020 AAP 403. 같은 칼럼의 소외감 대목은 원인 간선 후보(소외 불안 문서 필요)",
+      "createdAt": "2026-12-02T03:31:24.132Z",
+      "seq": 7318
+    },
+    {
+      "id": "06bf453c",
+      "title": "laughing-at-own-jokes 와 laughing-at-the-bosss-jokes 관계",
+      "priority": 30,
+      "note": "2026-11-24 학술 Curran 외 2018 더함. 후보 McLachlan 2022 Current Psychology s12144-022-03671-1 'the higher status interlocutor ... generally fails to join in the laughter of the lower status patient', 'instigator of a solidary sign of joint laughter typically occupies the higher status role'. 2026-12-02 회차 405 인과·대립 근거 아님으로 봄, 다른 문장 필요",
+      "createdAt": "2026-12-02T03:34:05.486Z",
+      "seq": 7326
+    },
+    {
       "id": "9634edf0",
       "title": "ignoring-voicemail 보강: 학술 파편, 한국어 파편, not-answering-unknown-numbers 관계",
       "priority": 25,
@@ -2075,6 +1851,150 @@
       "note": "2026-12-01 회차 401: 세 번째로 미룸. 2026-11-14·11-21 두 차례 인과 문장 검색 실패(영문 연구는 상관뿐, albertellis.org 406, Stöber selfpity.pdf 상관뿐). 기존 후보: gutenberg 284, brunch peanutjamjam/439",
       "createdAt": "2026-12-01T15:17:40.335Z",
       "seq": 7235
+    },
+    {
+      "id": "478ff482",
+      "title": "illusion-of-control 보강: 2000년대 한국어 파편, 하위 후보",
+      "priority": 20,
+      "note": "2026-12-02 회차 405: 2003~2007 한국어 기사 다시 못 찾음. 후보 v.daum.net/v/20250906150249311 (2025, 멍거 오판의 심리학 4편, 로또 수동 선택). 하위 후보 buying-lottery-tickets 는 상위 간선 근거 문장 필요. 이전: straightdope 973627, dailian 1311340 이미 씀",
+      "createdAt": "2026-12-02T03:19:01.251Z",
+      "seq": 7302
+    },
+    {
+      "id": "e8a947e0",
+      "title": "refusing-pennies-as-change 보강: 학술 파편, keeping-loose-change-in-jars 관계",
+      "priority": 20,
+      "note": "2026-12-02 회차 405: 학술 못 찾음. 매체 후보 YouGov 2018-01-18 today.yougov.com/news/2018/01/18/one-two-americans-would-stop-pick-penny(55세 이상 70%, 젊은 밀레니얼 37% 가 1센트를 주우려고 멈춤), mybanktracker 2021. 이전: mises.org 403, 1000awesomethings 406, straightdope 532541",
+      "createdAt": "2026-12-02T03:19:14.870Z",
+      "seq": 7303
+    },
+    {
+      "id": "cd6276f3",
+      "title": "choosing-not-to-marry 관계: pressuring-children-to-marry",
+      "priority": 20,
+      "note": "2026-12-02 회차 405: 한국어 검색에서도 재촉 때문에 비혼을 택했다는 인과 문장 없음. instiz.net/name/67056644 반발 후기(호스트 막힘). 이전: jamaicaobserver 2016-11-19, shethepeople 2022, e.vnexpress 4570622",
+      "createdAt": "2026-12-02T03:19:35.817Z",
+      "seq": 7304
+    },
+    {
+      "id": "2319b5a1",
+      "title": "liking-the-smell-of-burning-leaves 보강: 학술 파편",
+      "priority": 20,
+      "note": "2026-12-02 회차 405: 학술 HTML 후보 없음. PMC11809653·PMC10017607·PMC4017720 reCAPTCHA, Hackländer 2018·fpsyg.2016.01267·pone.0073392 해당 대목 없음, Hirsch 1992 acrwebsite 404. 남은 길: Senses and Society 2009 The Aroma of Recollection, UCL Bembibre Smell of Heritage(PDF). 매체 후보 cbc.ca/1.5265513",
+      "createdAt": "2026-12-02T03:22:40.989Z",
+      "seq": 7306
+    },
+    {
+      "id": "cf23a8e4",
+      "title": "typing-indicator-anxiety 보강: 2010년 이전 파편",
+      "priority": 20,
+      "note": "2026-12-02 회차 405: forums.anandtech.com/threads/user-is-typing-a-message.1759542 은 봇 확인 페이지. 2005~2008 MSN 입력 중 표시 글 검색 다시 실패. 이전 후보: Glushakow 2007 interruptions.net PDF, Camerini 외 2022 fpsyg.2022.840845",
+      "createdAt": "2026-12-02T03:23:15.840Z",
+      "seq": 7308
+    },
+    {
+      "id": "1e8d0ec0",
+      "title": "overclaiming-own-contribution 관계: 원인·결과 근거",
+      "priority": 20,
+      "note": "2026-12-02 회차 405: NPR 2005-05-22 transcripts/4662116 은 배우자가 혼자 할 때 한 일이 안 보인다는 원인 설명뿐, 상대 문서가 될 현상 없음. TODAY 2015 후보 남음",
+      "createdAt": "2026-12-02T03:23:25.396Z",
+      "seq": 7309
+    },
+    {
+      "id": "38f1e614",
+      "title": "sensation-seeking 보강: 공공 파편",
+      "priority": 20,
+      "note": "2026-11-24 Cantwell 2010 파편과 speeding 간선 추가. 공공 후보 aic.gov.au crg-1301-02(503), rosap.ntl.bts.gov NHTSA Motivations for Speeding(403). 2026-12-02 회차 405: nida·cdc·samhsa 사이트 검색에서 공공 페이지 없음",
+      "createdAt": "2026-12-02T03:23:43.985Z",
+      "seq": 7311
+    },
+    {
+      "id": "67bf9d14",
+      "title": "letting-superiors-win 보강: 학술 파편",
+      "priority": 20,
+      "note": "2026-11-23 매체 2002 CFO, 매체 2013 매일신문 추가. 학술 출처 못 찾음. Henagan & Bedeian 2009 JASP 는 PDF. Papers Past 1886 Lake Wakatip Mail Incapsula 차단. 2026-12-02 회차 405 시간 부족으로 되돌림",
+      "createdAt": "2026-12-02T03:23:48.258Z",
+      "seq": 7312
+    },
+    {
+      "id": "d0ab7da3",
+      "title": "anxious-self-improvement 보강: 공공 파편, accesson.kr 재확인",
+      "priority": 20,
+      "note": "2026-11-23 accesson.kr 타임아웃. 2026-12-02 회차 405: 다시 타임아웃, 공공 검색도 잡코리아·세계일보 2015·아시아경제 2023 등 매체뿐",
+      "createdAt": "2026-12-02T03:24:48.025Z",
+      "seq": 7313
+    },
+    {
+      "id": "8bebc6a5",
+      "title": "spotlight-effect 관계: 결과 간선(춤 피하기, 혼자 외출 불안)",
+      "priority": 20,
+      "note": "thedecisionlab spotlight-effect 2019-08-16 'Because of the spotlight effect, many people feel uncomfortable doing things alone in public.'(2026-12-02 curl 확인) 맞는 문서 없음. eating-alone-feelings 는 쓸쓸함·자유라 남의 눈 의식과 다름. creators.yahoo.com spotlight-illusion 2026-03-05 공연장 too self-conscious to move",
+      "createdAt": "2026-12-02T03:31:38.683Z",
+      "seq": 7319
+    },
+    {
+      "id": "7accfcf2",
+      "title": "caught-between-quarreling-sides 관계: mother-in-law-conflict 원인 간선",
+      "priority": 20,
+      "note": "2026-12-02 회차 405: 경향신문 2017-09-30 201709301000045 '남편 또한 양자 사이에서 괴롭기는 마찬가지다'(인과 약함, 주변 대목은 가명·나이). 이전: Etkin 2014 추가, koreascience JAKO198811919387985, Grych 2004 cambridge 56B6A37C",
+      "createdAt": "2026-12-02T03:31:56.961Z",
+      "seq": 7320
+    },
+    {
+      "id": "dd5683e2",
+      "title": "fear-of-false-suspicion 관계: fear-of-being-found-out 대비",
+      "priority": 20,
+      "note": "2026-11-23 Straight Dope 538343/20 2010-05-05 대목은 구분일 뿐 대립 근거 아님. 같은 스레드 /17 을 이미 씀. 2026-12-02 회차 405: 대립(한 사람 안에서 반대로 미는) 문장 아니면 관계 없음으로 둘 것",
+      "createdAt": "2026-12-02T03:32:00.355Z",
+      "seq": 7321
+    },
+    {
+      "id": "5ecac41b",
+      "title": "not-wearing-glasses 와 avoiding-aids-that-look-old 관계",
+      "priority": 20,
+      "note": "2026-11-23 두 문서는 상위 관계 아님. 하위 '늙어 보여 돋보기 안 쓰기' 문서 후보. 2026-12-02 회차 405: invisionmag.com male-presbyopes-often-in-denial 2014-08-04 'still feel they look older and less attractive in them'(회피 인과 아님), wtop 2015-06-09 Alcon 조사(회피 문장 없음), BMC Public Health 2024-12 s12889-024-19508-4 사우디 87% 낙인 없음. optometrytimes bl-survey 여성 당혹감 미확인",
+      "createdAt": "2026-12-02T03:33:21.513Z",
+      "seq": 7322
+    },
+    {
+      "id": "81fea7a0",
+      "title": "not-paying-fines 와 leaving-mail-unopened 관계",
+      "priority": 20,
+      "note": "2026-12-02 회차 405: MSE 포럼 5875250 은 편지 못 받은 법원 벌금 글이라 맞지 않음. 후보: 검색 요약에 나온 MSE 글(스팸인 줄 알고 안 열었더니 £100 이 £170 으로) URL 미확인, ideas42 NYC 주차 위반 브리프는 PDF. 이전: wrekin.com 2022-10-11, Papers Past 1937 'HE OPENS NO LETTERS'",
+      "createdAt": "2026-12-02T03:33:41.340Z",
+      "seq": 7323
+    },
+    {
+      "id": "a6028693",
+      "title": "comparing-lives-with-old-friends 관계: flattering-superiors",
+      "priority": 20,
+      "note": "2026-11-24 envy 결과 간선 mags-clarksmith 2021. 1883 단편 [^1] 아첨 장면, 인과 대목 필요. 2026-12-02 회차 405 시간 부족으로 되돌림",
+      "createdAt": "2026-12-02T03:33:46.780Z",
+      "seq": 7324
+    },
+    {
+      "id": "27d6e2e9",
+      "title": "pressure-to-get-likes 와 checking-likes-after-posting 관계",
+      "priority": 20,
+      "note": "2026-12-02 회차 405: Pew 2018·2023 십대 조사는 압박 비율만, 확인 행동과의 인과 없음. 이전 후보: seoul.co.kr 20210626500019, psychology.org.au 2024, womensmediacenter 2014, psypost FOMO, gall.dcinside weekhealthy/5797, HN 18583879, PMC12351196",
+      "createdAt": "2026-12-02T03:33:57.220Z",
+      "seq": 7325
+    },
+    {
+      "id": "d4e30fe4",
+      "title": "sniff-testing-past-date-food 와 discarding-food-by-date-label 대립",
+      "priority": 20,
+      "note": "2026-11-24 uneasy-eating 대립은 매일신문 2012-03-03. 같은 사람 안 대립 근거 없음. 2026-12-02 회차 405: 한국어 검색은 상한 우유 판별 요령 기사뿐. 날짜는 지났는데 냄새는 괜찮아 망설이는 게시글 필요",
+      "createdAt": "2026-12-02T03:34:18.871Z",
+      "seq": 7327
+    },
+    {
+      "id": "0c1e4588",
+      "title": "wiping-glasses-to-buy-time 보강: SNS 또는 학술 파편",
+      "priority": 20,
+      "note": "2026-11-24 westsidetoastmasters chap13 미사용, online-literature t-77443, andyeklund p=7675 대목 없음. 2026-12-02 회차 405: Gutenberg 검색 'polishing his glasses' 'to gain time' 결과 없음",
+      "createdAt": "2026-12-02T03:34:32.781Z",
+      "seq": 7328
     },
     {
       "id": "9c55db6a",
@@ -3779,6 +3699,38 @@
       "note": "Pride and Prejudice 1813 29장 standardebooks chapter-29 'your Ladyship can hardly expect me to own it'. understating-age 와 다름: 줄여 말하지 않고 답을 피함",
       "createdAt": "2026-12-02T00:12:27.285Z",
       "seq": 7266
+    },
+    {
+      "id": "1920d260",
+      "title": "arrogance 상위 후보: vanity",
+      "priority": 10,
+      "note": "2026-12-02 회차 405: aestheticrealism.net/tro/arrogance-the-self-beautifully-understood (2015-05-20, Eli Siegel 1948 강연 필기) 'Arrogance is a phase of vanity and comes from disproportion of self'. 원인 간선 vanity→arrogance 는 이미 있음",
+      "createdAt": "2026-12-02T03:12:39.335Z",
+      "seq": 7299
+    },
+    {
+      "id": "fbb67b8f",
+      "title": "miserliness 관계: tightwad-spending 과의 관계, 인색한 선택의 결과",
+      "priority": 10,
+      "note": "2026-12-02 회차 405: 다시 검색. Rick 외 2008 보도자료(phys.org 2008-03 tightwads-outnumber-spendthrifts)는 선물 지출에서 tightwad·spendthrift 차이가 가장 작다고만 함. 인색함과의 인과·대립 문장 없음. 이전: 회차 263 공통 상위 문서 없음, Dunn 외 2010 PMID 20460419 403",
+      "createdAt": "2026-12-02T03:16:31.428Z",
+      "seq": 7300
+    },
+    {
+      "id": "362f939e",
+      "title": "delaying-childbearing 원인 간선: 집값·주거비",
+      "priority": 10,
+      "note": "2026-12-02 회차 405: SBS Biz 2024-01-03 20000151219 국토연구원 보고서는 집값이 첫째 출산율을 낮춘다는 말이고 출산을 미룬다는 말이 아님. 상대 문서(주거비 부담 같은 사람의 현상) 없음",
+      "createdAt": "2026-12-02T03:19:57.133Z",
+      "seq": 7305
+    },
+    {
+      "id": "77d482fd",
+      "title": "blame-contagion 보강: 공공 파편",
+      "priority": 10,
+      "note": "2026-11-16 gov.uk·gov.scot·PSNet 대목 없음. 남은 후보: committees.parliament.uk, 호주 왕립위원회 HTML, 국회입법조사처. 2026-12-02 회차 405 시간 부족으로 되돌림",
+      "createdAt": "2026-12-02T03:34:40.565Z",
+      "seq": 7329
     },
     {
       "id": "02b2f242",
