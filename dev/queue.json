@@ -1,17 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-01T21:34:32.601Z",
-  "nextSeq": 7261,
-  "stops": 404,
+  "savedAt": "2026-12-02T00:37:24.473Z",
+  "nextSeq": 7268,
+  "stops": 405,
   "items": [
-    {
-      "id": "ba6e8544",
-      "title": "never-returning-a-dish-empty 보강: 문학 파편, 받는 쪽의 부담",
-      "priority": 50,
-      "note": "Gutenberg 본 사이트 점검 중이라 소설 장면 못 찾음. 82cook 2013-08-17 num=1631478 '빈그릇은 그냥 줄 수 없어 엄청 부담되요' 는 이 환경에서 안 열림. 우리역사넷 km_010_0050_0020_0010 돌떡 그릇 씻지 않고 답례. disboards 1896219 2008 주는 쪽은 답례 바라지 않음",
-      "createdAt": "2026-12-01T18:22:16.932Z",
-      "seq": 7246
-    },
     {
       "id": "3c341bf7",
       "title": "arrogance 관계: vanity 와의 관계",
@@ -1195,6 +1187,14 @@
       "note": "2026-12-01 회차 403 신규. sas.upenn.edu/~baron/journal/06002 Gal 2006 'status quo bias ... is similarly attributed to loss aversion'(저자는 반대). ohmynews A0002756604 대안이 많을수록 현상유지 심리 강해짐(조건). economist ecn201709100010 '고집의 오류'. gsb.stanford.edu power-doing-nothing 2018 default effect",
       "createdAt": "2026-12-01T21:34:16.291Z",
       "seq": 7260
+    },
+    {
+      "id": "1ff01e02",
+      "title": "never-returning-a-dish-empty 보강: 문학 파편, 받는 쪽의 부담",
+      "priority": 30,
+      "note": "2026-12-02 회차 404: 1891 Bacon 일본 답례 상자 더함. pglaf 미러 영어 소설 약 1,700권 정규식 검색에서 문학 장면 못 찾음. Alice Brown Country Neighbors pg24540 은 주는 쪽이 빈 그릇 회수하는 장면이라 다름. 받는 쪽 부담 파편 아직 없음",
+      "createdAt": "2026-12-02T00:37:18.460Z",
+      "seq": 7267
     },
     {
       "id": "9634edf0",
@@ -3763,6 +3763,22 @@
       "note": "문학 후보 gutenberg.pglaf.org/cache/epub/4217/pg4217.txt Joyce 1916 'walking by himself kicking a stone before him'. reedsy cub73b 발행일 미상. latintimes 537142 2022 은 실명 개인 기사라 안 씀. SNS·한국어 출처 미발견",
       "createdAt": "2026-12-01T18:35:29.526Z",
       "seq": 7248
+    },
+    {
+      "id": "78bfb1f5",
+      "title": "말썽 날까 반대 생각을 속으로만 하기",
+      "priority": 10,
+      "note": "Huckleberry Finn 1884 1장 standardebooks chapter-1 'But I never said so, because it would only make trouble'. self-silencing 의 하위 후보",
+      "createdAt": "2026-12-02T00:12:21.042Z",
+      "seq": 7265
+    },
+    {
+      "id": "cd5bb8fd",
+      "title": "나이 묻는 말에 직답 피하기",
+      "priority": 10,
+      "note": "Pride and Prejudice 1813 29장 standardebooks chapter-29 'your Ladyship can hardly expect me to own it'. understating-age 와 다름: 줄여 말하지 않고 답을 피함",
+      "createdAt": "2026-12-02T00:12:27.285Z",
+      "seq": 7266
     },
     {
       "id": "02b2f242",
