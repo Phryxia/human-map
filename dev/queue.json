@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-02T15:37:30.831Z",
-  "nextSeq": 7347,
-  "stops": 410,
+  "savedAt": "2026-12-02T18:55:21.681Z",
+  "nextSeq": 7353,
+  "stops": 411,
   "items": [
     {
       "id": "ea784061",
@@ -11,6 +11,30 @@
       "note": "2026-12-02 문학 후보 예비: Twain A Tramp Abroad ch13 pg119 'physical jerk ... tumbling backward over a precipice', Norris Vandover ch15 pg14712, Conrad Lord Jim ch25 pg5658 'violent convulsive start of awakening'. 1893 Carroll 추가함",
       "createdAt": "2026-12-02T15:37:27.876Z",
       "seq": 7346
+    },
+    {
+      "id": "3babc200",
+      "title": "standing-alone-at-parties 와 social-anxiety-safety-behaviors 관계",
+      "priority": 50,
+      "note": "2026-12-02 Evans 2021 PMC7611485 [^7] 가 무리 가장자리 머물기를 회피 안전 행동으로 분류. 상위 간선 근거가 되는지 검토. 학술 후보 Luan 2022 dovepress NDT.S371402 'At parties ... still get nervous'",
+      "createdAt": "2026-12-02T18:12:24.388Z",
+      "seq": 7350
+    },
+    {
+      "id": "93889e90",
+      "title": "standing-alone-at-parties 보강: 한국어 파편(결혼식, 모임에서 꿔다 놓은 보릿자루)",
+      "priority": 50,
+      "note": "2026-12-02 한국어 출처 없음. SNS 후보 teamblind experience-at-a-party-just-now-29m-uta7zhoq 2022-11-27",
+      "createdAt": "2026-12-02T18:12:24.475Z",
+      "seq": 7351
+    },
+    {
+      "id": "f1104c16",
+      "title": "aching-face-from-smiling 보강: SNS 파편(결혼식 뒤 광대가 아프다)",
+      "priority": 50,
+      "note": "2026-12-02 WeddingWire, The Knot 포럼 403. 한국어 게시판 검색 실패. 예비 매체 offbeatwed.com/receiving-line-photos/ 2013-08-19",
+      "createdAt": "2026-12-02T18:55:12.148Z",
+      "seq": 7352
     },
     {
       "id": "41d8f2f5",
