@@ -40926,5 +40926,17 @@
     "last": "2026-12-02",
     "result": "VERIFIED",
     "lastVerified": "2026-12-02"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=8500187&rettype=abstract&retmode=text": {
+    "first": "2026-12-02",
+    "last": "2026-12-02",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-02"
+  },
+  "https://boards.straightdope.com/t/do-you-feel-disoriented-and-feel-like-a-lot-of-time-has-passed-after-a-nap/695862": {
+    "first": "2026-12-02",
+    "last": "2026-12-02",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-02"
   }
 }

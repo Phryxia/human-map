@@ -216,6 +216,7 @@
 - [남이 버린 꽁초 주워 피우기](docs/picking-up-cigarette-butts.md) ([돈과 소비](groups/money.md))
 - [낮은 자존감](docs/low-self-esteem.md) ([성향과 기질](groups/traits.md))
 - [낮잠](docs/daytime-napping.md) ([시간과 하루 습관](groups/daily-time.md))
+- [낮잠 기피](docs/nap-aversion.md) ([시간과 하루 습관](groups/daily-time.md))
 - [낯선 곳에서 깨어 어디인지 모르기](docs/waking-disoriented-in-unfamiliar-place.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [낯선 사람과 눈이 마주치면 시선 돌리기](docs/averting-gaze-from-strangers.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [낯선 사람마다 저만의 삶이 있다고 느끼기](docs/sensing-strangers-inner-lives.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))

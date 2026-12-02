@@ -41,6 +41,7 @@
 ## 결과
 
 - [쉬는 데 죄책감 느끼기](guilt-about-resting.md)[^12]
+- [낮잠 기피](nap-aversion.md)
 
 ## 대립
 

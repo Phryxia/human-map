@@ -1,0 +1,40 @@
+# 낮잠 기피
+
+별칭: 없음
+
+낮잠에서 깬 뒤 멍하고 괴로웠던 사람이 낮잠을 싫어하거나 자지 않으려 한다.
+
+묶음: [시간과 하루 습관](../groups/daily-time.md)
+
+# 서술
+
+1993년 연구[^1]에서 일주기 체온이 가장 낮은 시간대에 잠에서 깨는 과정이 몹시 괴로워 저자들이 수면(낮잠) 혐오라 부른 상태가 생겼다.
+
+2014년 게시판 글[^2]의 글쓴이는 평생 낮잠이 개운하다고 말하는 사람들에게 둘러싸여 살았고 낮잠이 싫다고 하면 그들이 자기를 다른 행성에서 온 사람처럼 본다고 썼다.
+
+# 관계
+
+## 상위
+
+없음.
+
+## 하위
+
+없음.
+
+## 원인
+
+- [낮잠](daytime-napping.md)[^1]
+
+## 결과
+
+없음.
+
+## 대립
+
+없음.
+
+#건강 #시간
+
+[^1]: [학술] "An extreme form of sleep inertia was observed, when the process of waking up during the period of the circadian body temperature trough became so traumatic that it created "sleep (nap) aversion."" (극단적인 형태의 수면 관성이 관찰됐는데, 일주기 체온 최저점 동안 깨어나는 과정이 너무 고통스러워 "수면(낮잠) 혐오" 가 생겼다.) — P. Naitoh, T. Kelly, H. Babkoff, "Sleep inertia: best time not to wake up?", Chronobiology International 10(2), 1993-04, https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=8500187&rettype=abstract&retmode=text, 2026-12-02 접속
+[^2]: [SNS] "Yet all my life I’ve been surrounded by people who babble on and on about how refreshing and invigorating naps are. When I tell them I hate naps, they look at me like I’m from another planet." (그런데 평생 나는 낮잠이 얼마나 개운하고 기운 나는지 끝없이 떠드는 사람들에게 둘러싸여 살았다. 내가 낮잠이 싫다고 하면 그들은 나를 다른 행성에서 온 사람처럼 본다.) — Straight Dope Message Board 게시글, 2014-08-19, https://boards.straightdope.com/t/do-you-feel-disoriented-and-feel-like-a-lot-of-time-has-passed-after-a-nap/695862, 2026-12-02 접속
