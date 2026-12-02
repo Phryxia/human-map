@@ -811,6 +811,7 @@
 - [운전자의 신호 대기 조급함](docs/driver-impatience-at-red-light.md) ([길과 운전](groups/roads-and-driving.md))
 - [울고 난 뒤 후련함](docs/relief-after-crying.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [울리지 않은 휴대전화 진동 느끼기](docs/phantom-phone-vibration.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
+- [웃느라 얼굴이 아픔](docs/aching-face-from-smiling.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [원한 품기](docs/holding-a-grudge.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [원할 때 대화 끝내지 못하기](docs/not-ending-conversations.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [위기 때 생필품 사재기](docs/panic-buying.md) ([돈과 소비](groups/money.md))
