@@ -25,6 +25,7 @@
 - [단골 가게 두기](../docs/being-a-regular.md) 사람이 식당, 카페, 동네 가게 가운데 한 곳을 정해 두고 되풀이해 찾아간다.
 - [닫히는 문으로 뛰어들어 타기](../docs/rushing-closing-doors.md) 승객이 열차나 지하철의 문이 닫히는 중에 뛰어들거나 팔을 넣어 타려 한다.
 - [도서관 책 훼손](../docs/defacing-library-books.md) 도서관 책을 빌린 이용자가 책에 밑줄을 긋고 메모하거나 필요한 쪽을 찢어 간다.
+- [뒤따르는 사람을 위해 문 잡아 주기](../docs/holding-doors-for-others.md) 문을 지나는 사람이 뒤따라오는 사람이나 닫히는 지하철 문으로 달려오는 사람을 위해 문을 잡아 둔다.
 - [말을 섞지 않으려고 시늉하기](../docs/feigning-to-avoid-interaction.md) 남과 말을 나누고 싶지 않은 사람이 못 본 척, 바쁜 척, 자는 척 같은 시늉으로 대화나 응대를 피한다.
   - [말을 피하려고 다른 일에 몰두한 척하기](../docs/feigning-absorption-to-avoid-talk.md)
   - [말을 피하려고 자는 척하기](../docs/pretending-to-sleep-to-avoid-talk.md)
