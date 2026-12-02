@@ -13285,9 +13285,9 @@
   },
   "https://knewsla.com/usa/2026081520022352191/": {
     "first": "2026-10-29",
-    "last": "2026-11-15",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-15"
+    "lastVerified": "2026-12-02"
   },
   "https://mobile.newsis.com/view/NISX20201011_0001192838": {
     "first": "2026-10-29",
@@ -13595,27 +13595,27 @@
   },
   "https://www.gutenberg.org/cache/epub/25474/pg25474-images.html": {
     "first": "2026-10-30",
-    "last": "2026-11-15",
-    "result": "VERIFIED",
+    "last": "2026-12-02",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-15"
   },
   "https://pubmed.ncbi.nlm.nih.gov/29518200/": {
     "first": "2026-10-30",
-    "last": "2026-11-15",
+    "last": "2026-12-02",
     "result": "UNREACHABLE",
     "lastVerified": "2026-11-01"
   },
   "https://fortune.com/2019/06/17/passed-over-for-promotion/": {
     "first": "2026-10-30",
-    "last": "2026-11-15",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-15"
+    "lastVerified": "2026-12-02"
   },
   "https://www.wikitree.co.kr/articles/588249": {
     "first": "2026-10-30",
-    "last": "2026-11-15",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-15"
+    "lastVerified": "2026-12-02"
   },
   "https://www.gutenberg.org/cache/epub/4274/pg4274-images.html": {
     "first": "2026-10-30",
@@ -15766,9 +15766,9 @@
   },
   "https://www.empowerwork.org/blog/how-to-quit-your-job-leave-without-feeling-guilty": {
     "first": "2026-10-31",
-    "last": "2026-11-15",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-15"
+    "lastVerified": "2026-12-02"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4209911/": {
     "first": "2026-10-31",
@@ -28256,9 +28256,9 @@
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9878490/": {
     "first": "2026-11-15",
-    "last": "2026-11-15",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-15"
+    "lastVerified": "2026-12-02"
   },
   "https://www.gutenberg.org/cache/epub/54230/pg54230-images.html": {
     "first": "2026-11-15",
@@ -34543,21 +34543,21 @@
   },
   "https://www.foxbusiness.com/features/theres-a-good-chance-your-managers-are-taking-credit-for-employees-successes": {
     "first": "2026-11-23",
-    "last": "2026-11-23",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-23"
+    "lastVerified": "2026-12-02"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8895274/": {
     "first": "2026-11-23",
-    "last": "2026-11-23",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-23"
+    "lastVerified": "2026-12-02"
   },
   "https://www.wikitree.co.kr/articles/1136598": {
     "first": "2026-11-23",
-    "last": "2026-11-23",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-23"
+    "lastVerified": "2026-12-02"
   },
   "https://kormedi.com/1219101": {
     "first": "2026-11-23",
@@ -34926,9 +34926,9 @@
   },
   "https://boards.straightdope.com/t/what-to-do-when-your-boss-steals-credit-for-your-work/420575": {
     "first": "2026-11-23",
-    "last": "2026-11-23",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-23"
+    "lastVerified": "2026-12-02"
   },
   "https://csbnews.org/en/bridge-humor-common-sense-no-its-kibitzer-now-19-oct-1929": {
     "first": "2026-11-23",
@@ -40647,6 +40647,12 @@
     "lastVerified": "2026-12-02"
   },
   "https://www.kiplinger.com/retirement/why-more-retirees-might-come-out-of-retirement": {
+    "first": "2026-12-02",
+    "last": "2026-12-02",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-02"
+  },
+  "https://www.mpamag.com/au/news/general/most-unacceptable-boss-behaviours-revealed/294155": {
     "first": "2026-12-02",
     "last": "2026-12-02",
     "result": "VERIFIED",
