@@ -11930,15 +11930,15 @@
   },
   "https://ko.wikisource.org/wiki/%ED%96%89%EB%9E%91%EC%9E%90%EC%8B%9D": {
     "first": "2026-10-27",
-    "last": "2026-10-30",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-30"
+    "lastVerified": "2026-12-02"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=31103443&rettype=abstract&retmode=text": {
     "first": "2026-10-27",
-    "last": "2026-10-30",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-30"
+    "lastVerified": "2026-12-02"
   },
   "https://eric.ed.gov/?id=ED157052": {
     "first": "2026-10-27",
@@ -13697,15 +13697,15 @@
   },
   "https://www.mancunianmatters.co.uk/?p=97399": {
     "first": "2026-10-30",
-    "last": "2026-10-30",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-30"
+    "lastVerified": "2026-12-02"
   },
   "https://amp.cbc.ca/lite/story/1.7117978": {
     "first": "2026-10-30",
-    "last": "2026-10-30",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-30"
+    "lastVerified": "2026-12-02"
   },
   "https://www.gutenberg.org/cache/epub/2142/pg2142-images.html": {
     "first": "2026-10-30",
@@ -19031,9 +19031,9 @@
   },
   "https://www.segye.com/newsView/20230117524967": {
     "first": "2026-11-04",
-    "last": "2026-11-05",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-05"
+    "lastVerified": "2026-12-02"
   },
   "https://www.ourcommons.ca/DocumentViewer/en/44-1/AGRI/meeting-57/evidence": {
     "first": "2026-11-04",
