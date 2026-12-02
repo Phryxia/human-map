@@ -34,7 +34,7 @@
 
 ## 결과
 
-없음.
+- [받을 돈 포기하기](writing-off-owed-money.md)[^5]
 
 ## 대립
 
