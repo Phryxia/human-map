@@ -40741,5 +40741,40 @@
     "last": "2026-12-02",
     "result": "VERIFIED",
     "lastVerified": "2026-12-02"
+  },
+  "https://gutenberg.pglaf.org/cache/epub/2302/pg2302.txt": {
+    "first": "2026-12-02",
+    "last": "2026-12-02",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-02"
+  },
+  "https://gutenberg.pglaf.org/cache/epub/8387/pg8387.txt": {
+    "first": "2026-12-02",
+    "last": "2026-12-02",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-02"
+  },
+  "https://tile.loc.gov/text-services/word-coordinates-service?segment=/service/ndnp/gu/batch_gu_kraken_ver01/data/sn88071001/00529044689/1949070401/0468.xml&format=alto_xml&full_text=1": {
+    "first": "2026-12-02",
+    "last": "2026-12-02",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-02"
+  },
+  "https://mg.co.za/article/2008-08-15-shopping-mall-cinderella": {
+    "first": "2026-12-02",
+    "last": "2026-12-02",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-02"
+  },
+  "https://boards.straightdope.com/t/stores-you-go-to-often-but-never-buy-anything-from/605086?page=3": {
+    "first": "2026-12-02",
+    "last": "2026-12-02",
+    "result": "UNREACHABLE"
+  },
+  "https://journals.openedition.org/bagf/2656": {
+    "first": "2026-12-02",
+    "last": "2026-12-02",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-02"
   }
 }

@@ -71,6 +71,7 @@
 - [사기 피해 뒤 자책](../docs/self-blame-after-fraud.md) 사기를 당한 사람이 속아 넘어간 자신을 부끄러워하고 탓한다.
 - [사칭 문자 링크 누르기](../docs/clicking-impersonation-message-links.md) 지인, 택배 회사, 기관을 사칭한 문자나 이메일을 받은 사람이 그 안의 링크를 누른다.
 - [사칭 전화에 겁먹고 따르기](../docs/complying-with-impersonation-calls.md) 검찰, 금융기관, 가족을 사칭한 전화를 받은 사람이 겁이나 다급함에 상대가 시키는 대로 한다.
+- [살 수 없는 물건 구경만 하기](../docs/looking-at-unaffordable-goods.md) 살 형편이 안 되는 사람이 가게나 진열창 앞에서 갖고 싶은 물건을 들여다보고 만지기만 하다가 사지 않고 돌아선다.
 - [손실 추격](../docs/loss-chasing.md) 돈을 걸었다가 잃은 사람이 잃은 돈을 되찾으려고 더 건다.
 - [식사비 낼 사람 정하기](../docs/deciding-who-pays-for-meals.md) 다른 사람과 함께 밥을 먹은 사람이 상대의 나이, 성별, 친한 정도와 자리의 성격에 따라 누가 식사비를 낼지 정한다.
   - [계산 피하기](../docs/dodging-the-bill.md)
