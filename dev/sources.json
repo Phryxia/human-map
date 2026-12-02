@@ -14429,8 +14429,8 @@
   },
   "https://www.gutenberg.org/cache/epub/105/pg105.txt": {
     "first": "2026-10-30",
-    "last": "2026-11-14",
-    "result": "VERIFIED",
+    "last": "2026-12-02",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-14"
   },
   "https://www.gutenberg.org/cache/epub/844/pg844.txt": {
@@ -27087,21 +27087,21 @@
   },
   "https://www.gutenberg.org/cache/epub/174/pg174.txt": {
     "first": "2026-11-14",
-    "last": "2026-11-14",
-    "result": "VERIFIED",
+    "last": "2026-12-02",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-14"
   },
   "https://scholars.uky.edu/en/publications/excessive-image-concern-and-willingness-to-incur-personal-cost-in/": {
     "first": "2026-11-14",
-    "last": "2026-11-14",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-14"
+    "lastVerified": "2026-12-02"
   },
   "https://brunch.co.kr/@sohee290928/72": {
     "first": "2026-11-14",
-    "last": "2026-11-14",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-14"
+    "lastVerified": "2026-12-02"
   },
   "https://www.gutenberg.org/cache/epub/141/pg141.txt": {
     "first": "2026-11-14",
@@ -27177,21 +27177,21 @@
   },
   "https://www.gutenberg.org/cache/epub/821/pg821.txt": {
     "first": "2026-11-14",
-    "last": "2026-11-14",
-    "result": "VERIFIED",
+    "last": "2026-12-02",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-14"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8101990/": {
     "first": "2026-11-14",
-    "last": "2026-11-14",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-14"
+    "lastVerified": "2026-12-02"
   },
   "https://ppss.kr/archives/255439": {
     "first": "2026-11-14",
-    "last": "2026-11-14",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-14"
+    "lastVerified": "2026-12-02"
   },
   "https://www.gutenberg.org/cache/epub/6157/pg6157.txt": {
     "first": "2026-11-14",
@@ -27291,9 +27291,9 @@
   },
   "https://www.clien.net/service/board/park/19191222": {
     "first": "2026-11-14",
-    "last": "2026-11-14",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-14"
+    "lastVerified": "2026-12-02"
   },
   "https://www.clien.net/service/board/park/18292658": {
     "first": "2026-11-14",
@@ -27656,9 +27656,9 @@
   },
   "https://www.mt.co.kr/living/2020/04/09/2020040811281971198": {
     "first": "2026-11-14",
-    "last": "2026-11-24",
+    "last": "2026-12-02",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-24"
+    "lastVerified": "2026-12-02"
   },
   "https://www.gutenberg.org/cache/epub/600/pg600.txt": {
     "first": "2026-11-14",
@@ -40599,6 +40599,12 @@
     "lastVerified": "2026-12-02"
   },
   "https://gutenberg.pglaf.org/cache/epub/32449/pg32449.txt": {
+    "first": "2026-12-02",
+    "last": "2026-12-02",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-02"
+  },
+  "https://exploringyourmind.com/conceited-people-traits-and-behaviors/": {
     "first": "2026-12-02",
     "last": "2026-12-02",
     "result": "VERIFIED",
