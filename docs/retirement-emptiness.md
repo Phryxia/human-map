@@ -16,6 +16,8 @@
 
 2023년 급여 대행사 글[^7]이 전한 조사에서 은퇴자의 52%는 지루해서 일터로 돌아갈 생각을 한다고 답했다.
 
+2023년 12월 Kiplinger 기사[^8]는 은퇴자가 다시 일터로 돌아오려는 까닭이 돈만이 아니고 은퇴 생활에 목적이 없다는 데 있을 때가 많다고 적었다.
+
 # 관계
 
 ## 상위
@@ -32,6 +34,7 @@
 
 ## 결과
 
+- [은퇴 번복](unretirement.md)[^8]
 - [노년의 계속 일하기 희망](wanting-to-keep-working-in-old-age.md)[^7]
 
 ## 대립
@@ -47,3 +50,4 @@
 [^5]: [학술] "some but not all people decline in sense of purpose following retirement, and some view it as nonessential to maintain a purpose specifically during retirement." (어떤 사람은 퇴직 뒤 목적의식이 줄지만 모두 그런 것은 아니며, 어떤 사람은 특히 은퇴 기간에 목적을 유지하는 것을 필수적이지 않다고 본다.) — R. Best, G. Pfund, M. T. Cardador 외, 「Older Adults Place Greater Importance on a Purposeful Retirement」, Innovation in Aging 5(Suppl 1), 2021-12-17, https://pmc.ncbi.nlm.nih.gov/articles/PMC8682595/, 2026-10-23 접속
 [^6]: [SNS] "Now that I am retired at 68, I was lost without a life purpose." (68세에 은퇴한 지금 나는 삶의 목적 없이 길을 잃었다.) — Hacker News, 댓글, 2022-12-19, https://news.ycombinator.com/item?id=34056049, 2026-10-24 접속
 [^7]: [매체] "But nearly as many are thinking of going back to work because they’re bored (52%)." (그러나 거의 같은 수가 지루해서 일터로 돌아갈 생각을 한다(52%).) — Paychex, 「Are Retirees Quietly Rejoining the Workforce?」, 2023-02-07, https://www.paychex.com/articles/human-resources/retirees-rejoining-the-workforce, 2026-10-26 접속
+[^8]: [매체] "It’s often not solely because of financial reasons, but because of a lack of purpose in retirement." (그것은 흔히 돈 때문만이 아니라 은퇴 생활에 목적이 없기 때문이다.) — Chris Blunt, "Why More Retirees Might Come Out of Retirement", Kiplinger, 2023-12-04, https://www.kiplinger.com/retirement/why-more-retirees-might-come-out-of-retirement, 2026-12-02 접속
