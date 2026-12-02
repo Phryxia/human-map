@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-02T09:39:56.323Z",
-  "nextSeq": 7340,
-  "stops": 408,
+  "savedAt": "2026-12-02T12:31:40.898Z",
+  "nextSeq": 7345,
+  "stops": 409,
   "items": [
     {
       "id": "41d8f2f5",
@@ -3707,6 +3707,22 @@
       "note": "2026-11-16 gov.uk·gov.scot·PSNet 대목 없음. 남은 후보: committees.parliament.uk, 호주 왕립위원회 HTML, 국회입법조사처. 2026-12-02 회차 405 시간 부족으로 되돌림",
       "createdAt": "2026-12-02T03:34:40.565Z",
       "seq": 7329
+    },
+    {
+      "id": "6d2578bd",
+      "title": "점원에게 구경만 한다고 말하는 겸연쩍음",
+      "priority": 10,
+      "note": "2026-12-02 mg.co.za/article/2008-08-15-shopping-mall-cinderella 'I gave her a sheepish smile and told her, I'm just looking' 대목. looking-at-unaffordable-goods 와 관계",
+      "createdAt": "2026-12-02T12:30:49.889Z",
+      "seq": 7343
+    },
+    {
+      "id": "2b29b1c0",
+      "title": "고급 매장에 들어가기 꺼리기",
+      "priority": 10,
+      "note": "2026-12-02 journals.openedition.org/bagf/2656 델리 몰 방문객이 가게에 못 들어감, careet.net/777 (2022) 에르메스 매장 구경이 부담스럽다. looking-at-unaffordable-goods 와 관계",
+      "createdAt": "2026-12-02T12:30:49.960Z",
+      "seq": 7344
     },
     {
       "id": "02b2f242",
