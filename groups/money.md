@@ -89,6 +89,7 @@
 - [연금 조기 수령](../docs/early-pension-claiming.md) 공적 연금을 받을 나이가 다가온 사람이 늦게 받을수록 액수가 커지는데도 생활비가 필요하거나 오래 살지 못할까 봐 깎인 액수로 일찍 받기 시작한다.
 - [연장 보증 구매](../docs/buying-extended-warranties.md) 가전제품이나 전자제품을 사는 사람이 매장에서 권하는 연장 보증을 본 제품과 함께 산다.
 - [예비적 저축](../docs/precautionary-saving.md) 앞날의 소득과 경제를 불안하게 여기는 가계가 지금 쓰는 돈을 줄이고 만일에 대비해 저축을 늘린다.
+- [온라인 후기 의심하기](../docs/distrusting-online-reviews.md) 물건이나 가게를 고르려는 사람이 온라인 후기가 가짜이거나 치우쳤다고 여겨 그대로 믿지 않는다.
 - [위기 때 생필품 사재기](../docs/panic-buying.md) 재난이나 감염병 소식을 들은 사람이 평소보다 많은 생필품을 한꺼번에 사 둔다.
 - [위조품인 줄 알고 사기](../docs/buying-counterfeits-knowingly.md) 물건을 사는 사람이 위조품인 줄 알면서 값이 싸다는 이유로 그것을 산다.
 - [유산 다툼](../docs/inheritance-disputes.md) 가족이나 친족이 누군가 죽은 뒤 남은 재산을 두고 서로 의심하고 다툰다.
