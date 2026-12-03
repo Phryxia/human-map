@@ -1,81 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-03T12:34:40.026Z",
-  "nextSeq": 7428,
-  "stops": 417,
+  "savedAt": "2026-12-03T15:34:19.189Z",
+  "nextSeq": 7440,
+  "stops": 418,
   "items": [
-    {
-      "id": "1ab02a8f",
-      "title": "own-face-in-photos 보강: disliking-recorded-own-voice 관계",
-      "priority": 30,
-      "note": "2026-11-18 매체 대목 둘(upworthy 2023-03-12, dazeddigital 62596 2024-05-14). 2026-11-24 Straight Dope 목소리 스레드 449043, 582431, 589365 에 사진 언급 없음. 학술·SNS 대목 필요",
-      "createdAt": "2026-11-24T15:29:53.632Z",
-      "seq": 6531
-    },
-    {
-      "id": "ca6af6a3",
-      "title": "prospective-memory-failure 보강: 결과 간선(기분 저하)",
-      "priority": 30,
-      "note": "2026-10-23 Mogle 2019 [^4] 실패한 날 부정 정서 높음, 기분 저하 문서가 생기면 결과 간선. clien park/2822600 (2012-05-18) / 2026-11-24 기분 저하 문서 아직 없음(find 기분: mood-repair 등 회복 쪽뿐)",
-      "createdAt": "2026-11-24T15:30:02.128Z",
-      "seq": 6532
-    },
-    {
-      "id": "3832c986",
-      "title": "posting-voting-selfies 와 not-voting, claiming-to-have-voted 관계",
-      "priority": 30,
-      "note": "2026-11-24 학술 Adi 2018, PhotoShelter 2018 더함. Butkowski 2022 New Media & Society (SAGE 403) 는 아직 미확인. Bond 2012 PMC3834737 'I Voted' 버튼은 인접 현상(투표 사실 알리기) 후보",
-      "createdAt": "2026-11-24T21:14:35.302Z",
-      "seq": 6548
-    },
-    {
-      "id": "e93f6cab",
-      "title": "laughing-at-solemn-occasions 보강: 원인 간선(긴장, 불안)",
-      "priority": 30,
-      "note": "2026-10-23 확인: 일반 불안·긴장 문서 없음. 후보: vice.com/en/article/experts-explain-why-you-laugh-when-you-shouldnt/ (2018-01-18) 'our own body makes us start laughing to relieve the tension'. PubMed 9325589 Keltner·Bonanno 1997 / 2026-11-24 일반 불안 문서 아직 없음",
-      "createdAt": "2026-11-24T21:22:41.881Z",
-      "seq": 6549
-    },
-    {
-      "id": "b408d6b9",
-      "title": "working-through-heat 와 job-insecurity 관계 보강: 학술 근거",
-      "priority": 30,
-      "note": "2026-11-25 Lam 2013 PMC4015616(감독자 눈치·돈 벌려고 일을 끊지 않음) 더해 income-loss-worry 원인 근거로 씀. 남은 후보: segye 20240807518194 건설노조, PMC8562852 Pan 2021 은 반대 방향",
-      "createdAt": "2026-11-25T03:21:29.960Z",
-      "seq": 6575
-    },
-    {
-      "id": "dc3121e7",
-      "title": "withholding-diagnosis-from-patient 와 hiding-illness-from-family 관계",
-      "priority": 30,
-      "note": "2026-11-25 공통 이웃 mutual-pretense-about-dying 신설(상위 avoiding-death-talk). 두 숨기기를 mutual-pretense 하위로 둘지 볼 것. 후보: revistas.ucm.es Psicooncología 2008 conspiracy of silence in families of terminal oncological patients, PMC6388587 Indian J Palliat Care 2019(reCAPTCHA)",
-      "createdAt": "2026-11-25T03:28:17.805Z",
-      "seq": 6577
-    },
-    {
-      "id": "75ea76e8",
-      "title": "gazing-at-a-sleeping-face 보강: 1950~2013 시기 파편, 잠든 연인을 바라보는 학술 원문",
-      "priority": 30,
-      "note": "2026-11-25 Anna Karenina(1399 pglaf) 'Sometimes for half an hour at a stretch he would sit silently gazing at the saffron-red, downy, wrinkled face of the sleeping baby' 는 한 문장이 200자 넘어 못 씀. Of Human Bondage(351) 는 얼굴 응시가 아님. 82cook bn=15 num=2296884, 2095504, 1408960 은 연결 끊김. 이전: socresonline 12/5/2, 15/2/5 403, PMC4840086",
-      "createdAt": "2026-11-25T06:32:18.497Z",
-      "seq": 6582
-    },
-    {
-      "id": "5d87549c",
-      "title": "sleepless-night-walking 보강: 공공 파편",
-      "priority": 30,
-      "note": "2026-11-25 학술 PMC8353174 추가. 공공 글은 일어나 다른 방에서 조용히 지내라는 권고뿐. 매체 후보 anthropology-news.org/articles/conversations-with-the-night 2023-01-05 'I now feel an incessant need to walk.'",
-      "createdAt": "2026-11-25T09:20:36.234Z",
-      "seq": 6588
-    },
-    {
-      "id": "cffdbe00",
-      "title": "destroying-private-papers-before-death 보강: 종이 편지 태우기 학술 파편",
-      "priority": 30,
-      "note": "2026-11-25 디지털 기록 지우기 공공 2012·학술 2026 추가. 남은 후보 aha.confex.com/aha/2011/webprogram/Paper5234.html Henle 2011 Burn This 초록(실존 인물 대목), health.osu.edu swedish-death-cleaning 2026-02-05 매체",
-      "createdAt": "2026-11-25T09:33:38.113Z",
-      "seq": 6589
-    },
     {
       "id": "9507a412",
       "title": "summit-fever 보강: 한국어 공공 파편, 목표 고착 관계",
@@ -955,6 +883,46 @@
       "note": "2026-10-23 공공 파편 재탐색 실패(news.seoul 572998, aifs 봇, ag.gov.au 끊김). 이혼이나 결혼 만족 문서가 생기면 [^5] 로 결과 간선 / 2026-11-24 이혼 문서 아직 없음 / 2026-12-03 post-holiday-divorce-filing 만 있음, 명절 뒤라는 조건이 달라 간선 대상 아님",
       "createdAt": "2026-12-03T09:34:13.948Z",
       "seq": 7423
+    },
+    {
+      "id": "501d0a09",
+      "title": "prospective-memory-failure 보강: 결과 간선(기분 저하)",
+      "priority": 30,
+      "note": "2026-10-23 Mogle 2019 [^4] 실패한 날 부정 정서 높음, 기분 저하 문서가 생기면 결과 간선. clien park/2822600 (2012-05-18) / 2026-12-03 기분 저하 문서 아직 없음",
+      "createdAt": "2026-12-03T15:13:39.945Z",
+      "seq": 7434
+    },
+    {
+      "id": "244e826e",
+      "title": "posting-voting-selfies 와 not-voting 관계",
+      "priority": 30,
+      "note": "2026-12-03 claiming-to-have-voted 는 overreporting-desirable-behavior 하위로 둠. 남은 것: Bond 2012 PMC3834737 'I Voted' 게시가 친구의 투표 참여를 늘림(원인 근거 후보), Butkowski 2022 New Media & Society (SAGE 403)",
+      "createdAt": "2026-12-03T15:14:07.722Z",
+      "seq": 7435
+    },
+    {
+      "id": "e08228ab",
+      "title": "laughing-at-solemn-occasions 와 nervous-laughter 관계",
+      "priority": 30,
+      "note": "2026-12-03 nervous-laughter 신설. 엄숙한 자리의 웃음이 긴장 때문이라는 파편이 있으면 원인 간선 또는 상위. 후보: vice.com/en/article/experts-explain-why-you-laugh-when-you-shouldnt/ 'You can be talking about something very tense, and your body responds by laughing.', Berkeleyan 1997 keltner",
+      "createdAt": "2026-12-03T15:23:05.095Z",
+      "seq": 7436
+    },
+    {
+      "id": "15578357",
+      "title": "gazing-at-a-sleeping-face 보강: 1950~2013 시기 파편, 잠든 연인을 바라보는 학술 원문",
+      "priority": 30,
+      "note": "2026-11-25 Anna Karenina(1399 pglaf) 'Sometimes for half an hour at a stretch he would sit silently gazing at the saffron-red, downy, wrinkled face of the sleeping baby' 는 한 문장이 200자 넘어 못 씀. Of Human Bondage(351) 는 얼굴 응시가 아님. 82cook bn=15 num=2296884, 2095504, 1408960 은 연결 끊김. 이전: socresonline 12/5/2, 15/2/5 403, PMC4840086",
+      "createdAt": "2026-12-03T15:27:49.407Z",
+      "seq": 7438
+    },
+    {
+      "id": "f681072f",
+      "title": "destroying-private-papers-before-death 보강: 종이 편지 태우기 학술 파편",
+      "priority": 30,
+      "note": "2026-12-03 Henle 2011 AHA 초록은 누가 없앴는지 말하지 않고 다음 구절이 실존 인물이라 못 씀. 막힘: PMC3677784 Ekerdt(reCAPTCHA, cambridge 봇 확인), erudit Archivaria 2023 1108082ar, Project MUSE 845368. 매체 후보 nextavenue.org/what-should-i-do-with-my-diaries/, oprah.com The Burning Question",
+      "createdAt": "2026-12-03T15:34:06.532Z",
+      "seq": 7439
     },
     {
       "id": "9634edf0",
@@ -3715,6 +3683,14 @@
       "note": "2026-12-03 후보 id watching-reactions-to-mentioning-the-dead. Lewis A Grief Observed fadedpage 20150436 은 쿠키 리다이렉트로 source-check NOT_FOUND(dev 항목 있음). HuffPost 2021-10-25 Kate Suddes 'When I mention him now, I can imagine what everyone's thinking' 는 uk.finance.yahoo.com 판이 429. Macmillan 포럼 268303, csn.cancer.org/node/217316 은 본문이 스크립트. annemoss.com 은 다른 문서가 이미 씀. avoiding-the-grieving-and-ill 의 상대 쪽",
       "createdAt": "2026-12-03T03:23:42.960Z",
       "seq": 7410
+    },
+    {
+      "id": "7762732b",
+      "title": "withholding-diagnosis-from-patient 와 hiding-illness-from-family 관계",
+      "priority": 10,
+      "note": "2026-12-03 판단: 둘 다 한쪽만 아는 숨기기라 mutual-pretense-about-dying 하위가 아님. 한쪽의 숨기기가 다른 쪽의 숨기기를 부른다는 원인 근거가 있으면 원인 간선. 후보: revistas.ucm.es Psicooncología 2008 conspiracy of silence",
+      "createdAt": "2026-12-03T15:27:46.158Z",
+      "seq": 7437
     },
     {
       "id": "02b2f242",
