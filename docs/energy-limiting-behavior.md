@@ -28,6 +28,7 @@
 
 - [추위와 연료비 때문에 늦게까지 잠자리에 머물기](staying-in-bed-to-keep-warm.md)
 - [추위와 연료비 때문에 일찍 잠자리에 들기](going-to-bed-early-to-keep-warm.md)
+- [난방 대신 껴입기](wrapping-up-instead-of-heating.md)
 
 ## 원인
 

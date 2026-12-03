@@ -31,6 +31,7 @@
 - [남이 버린 꽁초 주워 피우기](../docs/picking-up-cigarette-butts.md) 담배 살 돈이 모자란 흡연자가 남이 버린 담배꽁초를 주워 피운다.
 - [낱개 담배 사 피우기](../docs/buying-single-cigarettes.md) 흡연자가 담배를 한 갑이 아니라 한 개비씩 사서 피운다.
 - [냉난방 참기](../docs/energy-limiting-behavior.md) 전기요금이나 연료비를 부담스러워하는 사람이 더위나 추위 속에서도 냉방이나 난방을 켜지 않거나 줄이고 버틴다.
+  - [난방 대신 껴입기](../docs/wrapping-up-instead-of-heating.md)
   - [추위와 연료비 때문에 늦게까지 잠자리에 머물기](../docs/staying-in-bed-to-keep-warm.md)
   - [추위와 연료비 때문에 일찍 잠자리에 들기](../docs/going-to-bed-early-to-keep-warm.md)
 - [냉장고 속 남은 음식 잊고 버리기](../docs/forgotten-fridge-leftovers.md) 먹다 남은 음식을 나중에 먹으려고 냉장고에 넣어 둔 사람이 그것을 먹지 않고 있다가 버린다.
