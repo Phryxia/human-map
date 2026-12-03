@@ -147,6 +147,7 @@
 - [긴 통근 감수](docs/accepting-long-commute.md) ([일터와 일자리](groups/work.md))
 - [긴급전화 장난 신고](docs/prank-emergency-calls.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [긴급차량에 길 비켜 주지 않기](docs/not-yielding-to-emergency-vehicles.md) ([길과 운전](groups/roads-and-driving.md))
+- [긴장해서 웃기](docs/nervous-laughter.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [길고양이에게 밥 주기](docs/feeding-stray-cats.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [길에 쓰레기 버리기](docs/littering.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [길에서 마주 오는 사람에게 비켜 주기](docs/stepping-aside-for-oncoming-pedestrians.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
