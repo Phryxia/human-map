@@ -29,6 +29,7 @@
 ## 원인
 
 - [손실 회피](loss-aversion.md)[^6]
+- [자기 수명 짧게 내다보기](underestimating-own-survival.md)[^1]
 
 ## 결과
 

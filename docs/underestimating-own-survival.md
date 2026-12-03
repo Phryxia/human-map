@@ -32,7 +32,7 @@
 
 ## 결과
 
-없음.
+- [연금 조기 수령](early-pension-claiming.md)
 
 ## 대립
 
