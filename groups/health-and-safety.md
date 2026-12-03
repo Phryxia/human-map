@@ -67,6 +67,7 @@
 - [벌집 직접 없애기](../docs/removing-wasp-nests-oneself.md) 집 둘레에서 말벌이나 쌍살벌의 집을 발견한 사람이 업체나 기관을 부르지 않고 스스로 벌집을 부수거나 없애려 한다.
 - [보청기 쓰지 않기](../docs/not-wearing-hearing-aids.md) 청력이 떨어진 사람이 보청기가 도움이 될 만한데도 보청기를 쓰지 않는다.
 - [불난 집에 다시 들어가기](../docs/reentering-burning-home.md) 불난 집에서 빠져나온 사람이 불을 끄거나 물건을 챙기거나 사람을 구하려고 다시 안으로 들어간다.
+- [불발 폭죽에 다시 다가가기](../docs/returning-to-dud-fireworks.md) 불을 붙인 폭죽이 터지지 않자 사람이 그 폭죽에 다시 다가가 들여다보거나 다시 불을 붙이거나 주워 간다.
 - [불이 나면 직접 끄려 하기](../docs/fighting-fire-oneself.md) 집이나 일터에서 불이 난 것을 본 사람이 신고나 대피보다 먼저 스스로 불을 끄려 한다.
   - [기름 불에 물 붓기](../docs/pouring-water-on-oil-fire.md)
 - [비상 탈출 때 짐 챙기기](../docs/taking-bags-during-evacuation.md) 항공기에서 비상 탈출하는 승객이 승무원의 지시에도 기내 가방과 소지품을 챙겨 나가려 한다.
