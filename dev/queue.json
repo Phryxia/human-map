@@ -1,57 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-03T06:33:41.008Z",
-  "nextSeq": 7418,
-  "stops": 415,
+  "savedAt": "2026-12-03T09:34:21.696Z",
+  "nextSeq": 7424,
+  "stops": 416,
   "items": [
-    {
-      "id": "a0367e2e",
-      "title": "removing-wasp-nests-oneself 보강: 학술 파편",
-      "priority": 50,
-      "note": "2026-12-03 파편 4개(SD 2001, 매일신문 2014, PSU 2026, UKY 2026). 학술 파편 없음. Pazos 2022 PMC9439987 은 방제 참여 설문이라 약함",
-      "createdAt": "2026-12-03T03:10:30.793Z",
-      "seq": 7399
-    },
-    {
-      "id": "ba192eb3",
-      "title": "running-outside-during-earthquake 보강: 공공 파편",
-      "priority": 50,
-      "note": "2026-12-03 파편 4개(학술 2, 매체 2). usgs.gov, cdc.gov 403, teara.govt.nz 봇 확인. 기상청 2016 지진연보 PDF 뿐",
-      "createdAt": "2026-12-03T03:13:00.343Z",
-      "seq": 7400
-    },
-    {
-      "id": "f423bc16",
-      "title": "walking-tours 보강: SNS·학술 파편",
-      "priority": 50,
-      "note": "2026-12-03 파편 4개(1818 Keats, 1881 Stevenson, 1913 Trevelyan, 2021 fnnews). backpackinglight.com why-i-walk 는 본문이 스크립트로 와 못 읽음, forum.alzheimers.org.uk post 1632571 403",
-      "createdAt": "2026-12-03T03:13:48.392Z",
-      "seq": 7401
-    },
-    {
-      "id": "d52a0101",
-      "title": "writing-off-owed-money 보강: 한국어 파편, 학술 파편",
-      "priority": 50,
-      "note": "2026-12-02 파편 3개(SNS 2, 매체 1). 2026-12-03 학술 후보: Morvinski & Shani 2022 OBHDP doi 10.1016/j.obhdp.2022.104117 (초록 열리는 판 못 찾음), Wherry 외 2019 Social Forces 98(2) 초록이 collaborate.princeton.edu 에서 curl 로 안 보임",
-      "createdAt": "2026-12-03T03:13:56.137Z",
-      "seq": 7402
-    },
-    {
-      "id": "d9b2a796",
-      "title": "psychological-reactance 보강: 나타나는 나이",
-      "priority": 50,
-      "note": "2026-12-03 후보: Brehm 1981 Sex Roles link.springer.com/doi/10.1007/BF00290976 초록(1·6학년, 남아만 예측대로. 쓸 문장에 연구자 실명이 들어 약함), Frank 외 1998 experts.umn.edu 초록(입원 청소년), 센다이시 육아 안내 int.sentia-sendai.jp age2-3(반발 용어 없음). Van Petegem 2015 PMID 25702962 는 봇 확인",
-      "createdAt": "2026-12-03T06:33:34.861Z",
-      "seq": 7417
-    },
-    {
-      "id": "b415144a",
-      "title": "pre-wedding-doubts 보강: 결과 간선(이혼 문서가 생기면)",
-      "priority": 30,
-      "note": "2026-10-23 공공 파편 재탐색 실패(news.seoul 572998, aifs 봇, ag.gov.au 끊김). 이혼이나 결혼 만족 문서가 생기면 [^5] 로 결과 간선 / 2026-11-24 이혼 문서 아직 없음",
-      "createdAt": "2026-11-24T15:29:28.776Z",
-      "seq": 6530
-    },
     {
       "id": "1ab02a8f",
       "title": "own-face-in-photos 보강: disliking-recorded-own-voice 관계",
@@ -987,6 +939,22 @@
       "note": "2026-12-03 두 문서 모두 금지가 하고 싶음을 키우는 면. 원인 간선 근거 파편 필요",
       "createdAt": "2026-12-03T06:21:48.207Z",
       "seq": 7416
+    },
+    {
+      "id": "13a58286",
+      "title": "removing-wasp-nests-oneself 보강: 직접 제거를 말하는 학술 파편",
+      "priority": 30,
+      "note": "2026-12-03 Choi 2019 JME(119 제거 요청 건수) 추가. 직접 제거 후보: 김지혜·이경열 2013 한국응급구조학회지 17(1) koreascience JAKO201334065043789 는 PDF 뿐, .page HTML 에 문장 없음. 같은 회차 PubMed·KCI·J-STAGE 검색에서 다른 학술 증례 못 찾음",
+      "createdAt": "2026-12-03T09:32:57.092Z",
+      "seq": 7422
+    },
+    {
+      "id": "24896eb8",
+      "title": "pre-wedding-doubts 보강: 결과 간선(이혼 문서가 생기면)",
+      "priority": 30,
+      "note": "2026-10-23 공공 파편 재탐색 실패(news.seoul 572998, aifs 봇, ag.gov.au 끊김). 이혼이나 결혼 만족 문서가 생기면 [^5] 로 결과 간선 / 2026-11-24 이혼 문서 아직 없음 / 2026-12-03 post-holiday-divorce-filing 만 있음, 명절 뒤라는 조건이 달라 간선 대상 아님",
+      "createdAt": "2026-12-03T09:34:13.948Z",
+      "seq": 7423
     },
     {
       "id": "9634edf0",
