@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-03T15:34:19.189Z",
-  "nextSeq": 7440,
-  "stops": 418,
+  "savedAt": "2026-12-03T18:28:59.302Z",
+  "nextSeq": 7445,
+  "stops": 419,
   "items": [
     {
       "id": "9507a412",
@@ -923,6 +923,14 @@
       "note": "2026-12-03 Henle 2011 AHA 초록은 누가 없앴는지 말하지 않고 다음 구절이 실존 인물이라 못 씀. 막힘: PMC3677784 Ekerdt(reCAPTCHA, cambridge 봇 확인), erudit Archivaria 2023 1108082ar, Project MUSE 845368. 매체 후보 nextavenue.org/what-should-i-do-with-my-diaries/, oprah.com The Burning Question",
       "createdAt": "2026-12-03T15:34:06.532Z",
       "seq": 7439
+    },
+    {
+      "id": "58f05e4c",
+      "title": "reluctance-to-name-the-first-price 보강: SNS 파편, 관계",
+      "priority": 30,
+      "note": "2026-12-03 Kellogg 2014 더함. 남은 후보: pon.harvard.edu making-the-first-move-2 (2009-12-21), boards.straightdope.com/t/salary-negotiations/163917 (2003, 연봉 숫자 말하기 두려움. 원문만으로는 약함). 관계 후보 avoiding-haggling, not-negotiating-salary",
+      "createdAt": "2026-12-03T18:24:47.891Z",
+      "seq": 7444
     },
     {
       "id": "9634edf0",
