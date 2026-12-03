@@ -1179,6 +1179,7 @@
 - [함께 묻히기를 바라기](docs/wishing-to-be-buried-together.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [핫핸드 믿음](docs/hot-hand-belief.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [해 진 뒤 하산하기](docs/descending-after-dark.md) ([건강과 위험](groups/health-and-safety.md))
+- [해동한 음식 다시 얼리기](docs/refreezing-thawed-food.md) ([건강과 위험](groups/health-and-safety.md))
 - [해장술](docs/morning-drink-for-hangover.md) ([건강과 위험](groups/health-and-safety.md))
 - [햇빛 보면 나는 재채기](docs/photic-sneezing.md) ([건강과 위험](groups/health-and-safety.md))
 - [행복할 때 뒤따를 불행 두려워하기](docs/fear-of-happiness.md) ([걱정과 기분](groups/worry-and-mood.md))

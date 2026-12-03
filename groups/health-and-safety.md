@@ -141,6 +141,7 @@
 - [폭염에 취약하지 않다고 여기기](../docs/not-seeing-oneself-as-heat-vulnerable.md) 나이 든 사람이 폭염이 와도 자신은 더위에 취약하지 않다고 여긴다.
 - [폭풍 때 파도 구경하기](../docs/storm-wave-watching.md) 태풍이나 폭풍이 올 때 사람들이 높은 파도를 보고 찍으려고 바닷가 물가까지 나간다.
 - [해 진 뒤 하산하기](../docs/descending-after-dark.md) 산에 오른 사람이 해 지는 시각 안에 산행을 끝내지 못하고 어두워진 산에서 내려오거나 갇힌다.
+- [해동한 음식 다시 얼리기](../docs/refreezing-thawed-food.md) 가정에서 사람이 녹인 고기나 음식을 다 쓰지 못하면 남은 것을 다시 냉동실에 넣어 얼린다.
 - [해장술](../docs/morning-drink-for-hangover.md) 전날 술을 마신 사람이 숙취를 덜려고 다음 날 아침이나 술이 깨기 전에 다시 술을 마신다.
 - [햇빛 보면 나는 재채기](../docs/photic-sneezing.md) 밝은 햇빛이나 불빛을 갑자기 본 사람이 코가 간지러워지거나 재채기를 한다.
 - [헌혈 꺼림](../docs/avoiding-blood-donation.md) 헌혈할 수 있는 나이의 사람이 헌혈을 무서워하거나 꺼려 헌혈하지 않는다.
