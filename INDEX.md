@@ -454,6 +454,7 @@
 - [배터리 부족 불안](docs/low-battery-anxiety.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [백신 망설임](docs/vaccine-hesitancy.md) ([건강과 위험](groups/health-and-safety.md))
 - [백업 미루기](docs/putting-off-backups.md) ([걱정과 기분](groups/worry-and-mood.md))
+- [뱀을 잡거나 죽이려 하기](docs/trying-to-kill-or-catch-snakes.md) ([건강과 위험](groups/health-and-safety.md))
 - [벅찬 감정에 압도되기](docs/overwhelmed-by-positive-emotion.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [번아웃](docs/burnout.md) ([일터와 일자리](groups/work.md))
 - [벌금 내지 않기](docs/not-paying-fines.md) ([돈과 소비](groups/money.md))

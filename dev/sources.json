@@ -40986,5 +40986,41 @@
     "last": "2026-12-02",
     "result": "VERIFIED",
     "lastVerified": "2026-12-02"
+  },
+  "https://www.environment.nsw.gov.au/topics/animals-and-plants/native-animals/native-animal-facts/reptiles/snakes": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC1026007/": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
+  },
+  "https://www.sciencedaily.com/releases/2016/06/160624101103.htm": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
+  },
+  "https://www.mja.com.au/journal/2017/207/3/australian-snakebite-project-2005-2015-asp-20": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
+  },
+  "https://www.cdc.gov/niosh/bulletin/2019/venomous-snakes.html": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
+  },
+  "https://www.newsis.com/view/NISX20240514_0002734401": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
   }
 }

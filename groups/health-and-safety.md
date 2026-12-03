@@ -60,6 +60,7 @@
 - [발이 저려 절룩이기](../docs/foot-falling-asleep.md) 한 자세로 오래 앉아 있던 사람이 발이나 다리가 저려 감각이 둔해지고 일어선 뒤 한동안 절룩이며 걷는다.
 - [백신 망설임](../docs/vaccine-hesitancy.md) 예방접종을 받을 수 있는 사람이나 그 자녀의 보호자가 접종을 미루거나 거부한다.
   - [독감 예방접종 거르기](../docs/skipping-flu-vaccine.md)
+- [뱀을 잡거나 죽이려 하기](../docs/trying-to-kill-or-catch-snakes.md) 뱀을 마주친 사람이 물러나지 않고 뱀을 잡거나 죽이거나 손으로 다루려 한다.
 - [벌레 물림 예방 조치 하지 않기](../docs/skipping-insect-bite-precautions.md) 야외에서 모기나 진드기 같은 벌레에 물릴 수 있는 사람이 기피제를 바르거나 몸을 가리는 옷을 입는 예방 조치를 하지 않거나 가끔만 한다.
   - [모기 기피제 바르지 않기](../docs/skipping-mosquito-repellent.md)
   - [진드기 예방 조치 하지 않기](../docs/skipping-tick-precautions.md)
