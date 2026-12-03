@@ -41080,7 +41080,7 @@
   "https://www.mdpi.com/1660-4601/13/11/1137/htm": {
     "first": "2026-12-03",
     "last": "2026-12-03",
-    "result": "VERIFIED",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-12-03"
   },
   "https://www.rnz.co.nz/news/ourchangingworld/547182/what-we-do-during-an-earthquake-and-why-it-matters": {
@@ -41323,6 +41323,12 @@
     "lastVerified": "2026-12-03"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7709934/fullTextXML": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
+  },
+  "https://www.wremo.nz/hazards/earthquakes": {
     "first": "2026-12-03",
     "last": "2026-12-03",
     "result": "VERIFIED",
