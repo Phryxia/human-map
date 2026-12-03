@@ -5,6 +5,7 @@
 - ["내가 뭐랬어" 하기](docs/saying-i-told-you-so.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [13일의 금요일 꺼리기](docs/avoiding-friday-the-13th.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [1센트 동전 거스름돈 받지 않기](docs/refusing-pennies-as-change.md) ([돈과 소비](groups/money.md))
+- [가 보지 않은 길로 가기](docs/taking-an-unfamiliar-route.md) ([시간과 하루 습관](groups/daily-time.md))
 - [가게 물건 훔치기](docs/shoplifting.md) ([돈과 소비](groups/money.md))
 - [가계부 쓰기](docs/keeping-household-accounts.md) ([돈과 소비](groups/money.md))
 - [가구 배치 바꾸기](docs/rearranging-furniture.md) ([걱정과 기분](groups/worry-and-mood.md))
