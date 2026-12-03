@@ -95,6 +95,7 @@
   - [독초를 산나물로 알고 먹기](../docs/eating-poisonous-plants-as-wild-greens.md)
   - [야생 버섯 따 먹기](../docs/eating-foraged-wild-mushrooms.md)
 - [야식 먹기](../docs/late-night-eating.md) 저녁 식사를 마친 사람이 잠들기 전 밤늦은 시간에 다시 음식을 먹는다.
+- [어두운 데서 책 읽으면 눈이 나빠진다는 믿음](../docs/reading-in-dim-light-belief.md) 어두운 곳에서 책을 읽으면 눈이 나빠진다고 여기는 사람이 그 말을 아이나 가까운 사람에게 일러 준다.
 - [언 물 위에 들어가기](../docs/walking-on-frozen-water.md) 겨울에 사람들이 얼어붙은 강, 저수지, 호수, 연못의 얼음 위를 걷거나 그 위에서 낚시하고 논다.
 - [엄살](../docs/exaggerating-pain.md) 아프거나 힘든 사람이 그 아픔을 실제보다 크게 소리 내거나 말한다.
 - [에어컨이 있어도 켜지 않기](../docs/not-using-air-conditioner.md) 작동하는 에어컨이 있는 사람이 더운 날에도 찬 바람이 싫거나 덥지 않다고 여겨 에어컨을 켜지 않는다.
