@@ -2,4 +2,4 @@
 
 편집 잠금(mutation-lock) 목록이다. 형식과 규칙은 CLAUDE.md 0.5절에 있다.
 
-없음.
+- 2026-12-03T21:04 | 2026-12-03T21:34Z | being-cancelled-on 와 urge-to-cancel-plans 대립 | being-cancelled-on urge-to-cancel-plans
