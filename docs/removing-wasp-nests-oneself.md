@@ -1,0 +1,41 @@
+# 벌집 직접 없애기
+
+별칭: 없음
+
+집 둘레에서 말벌이나 쌍살벌의 집을 발견한 사람이 업체나 기관을 부르지 않고 스스로 벌집을 부수거나 없애려 한다.
+
+묶음: [건강과 위험](../groups/health-and-safety.md)
+
+# 서술
+
+2001년 게시글[^1]의 글쓴이는 보호복 없이 말벌 집을 없애려다 벌떼에 여러 번 쏘였고 그것을 자기 탓이라고 적었다.
+
+2026년 미국 펜실베이니아 주립대 확장교육 자료[^2]는 방제 업체를 부를 때의 주된 단점으로 비용과 일정을 꼽았고 벌집 제거 비용이 보통 100달러를 넘는다고 썼다. 2026년 켄터키 대학 확장교육 자료[^3]는 벌집에 휘발유를 붓거나 호스로 물을 뿌리는 민간요법이 성공하는 일이 드물고 여러 번 쏘이는 결과를 낳을 수 있다고 썼다.
+
+# 관계
+
+## 상위
+
+없음.
+
+## 하위
+
+없음.
+
+## 원인
+
+없음.
+
+## 결과
+
+없음.
+
+## 대립
+
+없음.
+
+#건강 #돈
+
+[^1]: [SNS] "Last year I was attacked by a swarm of wasps and stung many times (OK, it was my fault; I was trying to destroy their nest without the proper protective clothing)." (작년에 나는 말벌 떼의 공격을 받아 여러 번 쏘였다(그래, 내 잘못이었다. 제대로 된 보호복 없이 벌집을 부수려 했으니까).) — Straight Dope 게시글, 2001-06-06, https://boards.straightdope.com/t/wasp-stings/67808, 2026-12-03 접속
+[^2]: [공공] "The primary downsides of hiring a pest control service are cost and scheduling. Prices vary by situation and company, but stinging insect nest removals typically cost over $100." (방제 업체를 부를 때의 주된 단점은 비용과 일정이다. 가격은 상황과 업체마다 다르지만 쏘는 곤충의 집 제거는 보통 100달러가 넘는다.) — Penn State Extension, 「Getting Rid of Paper Wasps, Yellowjackets, and Other Stinging Insects」, 2026-01-29, https://extension.psu.edu/getting-rid-of-paper-wasps-yellowjackets-and-other-stinging-insects, 2026-12-03 접속
+[^3]: [공공] "‘Folk’ remedies such as dousing nests with gasoline or a garden hose are seldom successful and can result in multiple stings." (벌집에 휘발유를 붓거나 정원 호스로 물을 뿌리는 '민간' 요법은 성공하는 일이 드물고 여러 번 쏘이는 결과를 낳을 수 있다.) — University of Kentucky Entomology, 「Controlling Wasps, Hornets, and Yellowjackets」, 2026-03, https://entomology.mgcafe.uky.edu/ef620, 2026-12-03 접속

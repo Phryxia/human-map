@@ -64,6 +64,7 @@
 - [벌레 물림 예방 조치 하지 않기](../docs/skipping-insect-bite-precautions.md) 야외에서 모기나 진드기 같은 벌레에 물릴 수 있는 사람이 기피제를 바르거나 몸을 가리는 옷을 입는 예방 조치를 하지 않거나 가끔만 한다.
   - [모기 기피제 바르지 않기](../docs/skipping-mosquito-repellent.md)
   - [진드기 예방 조치 하지 않기](../docs/skipping-tick-precautions.md)
+- [벌집 직접 없애기](../docs/removing-wasp-nests-oneself.md) 집 둘레에서 말벌이나 쌍살벌의 집을 발견한 사람이 업체나 기관을 부르지 않고 스스로 벌집을 부수거나 없애려 한다.
 - [보청기 쓰지 않기](../docs/not-wearing-hearing-aids.md) 청력이 떨어진 사람이 보청기가 도움이 될 만한데도 보청기를 쓰지 않는다.
 - [불난 집에 다시 들어가기](../docs/reentering-burning-home.md) 불난 집에서 빠져나온 사람이 불을 끄거나 물건을 챙기거나 사람을 구하려고 다시 안으로 들어간다.
 - [불이 나면 직접 끄려 하기](../docs/fighting-fire-oneself.md) 집이나 일터에서 불이 난 것을 본 사람이 신고나 대피보다 먼저 스스로 불을 끄려 한다.
