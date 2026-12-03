@@ -16,7 +16,9 @@
 
 2019년 캐나다 온타리오주 도박 연구 기관의 자료[^5]는 즉석복권에서 잭팟에 조금 못 미친 결과가 돈을 잃은 결과인데도 하는 사람에게 크게 작용한다고 적는다.
 
-2026년 기사[^6]는 도박하는 사람들이 아깝게 진 결과에 거의 이긴 것처럼 반응한다고 적는다.
+2019년 10월 앨버타 대학의 발표[^6]는 아깝게 빗나간 결과가 도박을 계속하게 만든다는 결론적이고 재현 가능한 증거가 없어 보인다고 적었다.
+
+2026년 기사[^7]는 도박하는 사람들이 아깝게 진 결과에 거의 이긴 것처럼 반응한다고 적는다.
 
 # 관계
 
@@ -47,4 +49,5 @@
 [^3]: [매체] "Interestingly, this effect was stronger when players thought they were able to control the gambling game by choosing which icons appeared in the reel." (흥미롭게도 이 효과는 참가자가 릴에 나타날 그림을 골라 게임을 조종할 수 있다고 여길 때 더 강했다.) — Laura Sanders, "For gamblers' brains, almost counts", Science News, 2009-02-11, https://www.sciencenews.org/article/gamblers-brains-almost-counts, 2026-11-26 접속
 [^4]: [매체] "왜 사람들은 게임에 매번 지면서도 계속 돈을 거는 것일까? 이는 거의 이길 뻔한 경우와 정말 이겼을 때 뇌 활동이 같기 때문이라는 연구결과가 나왔다." — 손인규, "게임 루저들, 왜 계속 베팅할까?", 코메디닷컴, 2010-02-06, https://kormedi.com/1192458/, 2026-12-03 접속
 [^5]: [공공] "One such feature is the near-miss: an outcome that falls just short of a jackpot win. Despite being a monetary loss, scratch card near-misses impact gamblers significantly." (그런 특징 하나가 니어미스, 곧 잭팟에 조금 못 미치는 결과다. 돈을 잃은 것인데도 즉석복권의 니어미스는 하는 사람에게 크게 작용한다.) — Gambling Research Exchange Ontario, "Evidence brief: Scratch card near-miss outcomes", Drugs and Alcohol (Health Research Board), 2019, https://www.drugsandalcohol.ie/32713, 2026-11-26 접속
-[^6]: [매체] "Gamblers react like they almost won." (도박하는 사람들은 거의 이긴 것처럼 반응한다.) — Corey Levitan, "VEGAS MYTHS BUSTED: Near Misses are Close", Casino.org, 2026-09-07, https://casino.org/news/vegas-myths-busted-near-misses-are-close, 2026-11-26 접속
+[^6]: [매체] "there seems to be no conclusive, replicable evidence to show that near-miss events encourage gambling persistence" (아깝게 빗나간 사건이 도박을 계속하게 만든다는 결론적이고 재현 가능한 증거는 없어 보인다) — University of Alberta, 「Near misses on slot machines may not encourage continued gambling」, ScienceDaily, 2019-10-17, https://www.sciencedaily.com/releases/2019/10/191017125242.htm, 2026-12-03 접속
+[^7]: [매체] "Gamblers react like they almost won." (도박하는 사람들은 거의 이긴 것처럼 반응한다.) — Corey Levitan, "VEGAS MYTHS BUSTED: Near Misses are Close", Casino.org, 2026-09-07, https://casino.org/news/vegas-myths-busted-near-misses-are-close, 2026-11-26 접속
