@@ -4515,15 +4515,15 @@
   },
   "https://www.grammarly.com/blog/workplace-email-report/": {
     "first": "2026-10-20",
-    "last": "2026-11-15",
+    "last": "2026-12-03",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-15"
+    "lastVerified": "2026-12-03"
   },
   "https://news.ycombinator.com/item?id=40657815": {
     "first": "2026-10-20",
-    "last": "2026-11-05",
+    "last": "2026-12-03",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-05"
+    "lastVerified": "2026-12-03"
   },
   "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.01088/full": {
     "first": "2026-10-20",
@@ -13619,14 +13619,14 @@
   },
   "https://www.gutenberg.org/cache/epub/4274/pg4274-images.html": {
     "first": "2026-10-30",
-    "last": "2026-11-11",
-    "result": "VERIFIED",
+    "last": "2026-12-03",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-11"
   },
   "https://www.gutenberg.org/cache/epub/5231/pg5231-images.html": {
     "first": "2026-10-30",
-    "last": "2026-11-05",
-    "result": "VERIFIED",
+    "last": "2026-12-03",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-05"
   },
   "https://ideas.repec.org/a/ecj/econjl/v97y1987i387p666-84.html": {
@@ -14662,9 +14662,9 @@
   },
   "https://vrbib.rutgers.edu/full-record?entry=5410": {
     "first": "2026-10-30",
-    "last": "2026-11-05",
+    "last": "2026-12-03",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-05"
+    "lastVerified": "2026-12-03"
   },
   "https://pubmed.ncbi.nlm.nih.gov/42437210/": {
     "first": "2026-10-30",
@@ -20242,15 +20242,15 @@
   },
   "https://www.gutenberg.org/cache/epub/1245/pg1245-images.html": {
     "first": "2026-11-05",
-    "last": "2026-11-06",
-    "result": "VERIFIED",
+    "last": "2026-12-03",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-06"
   },
   "https://brunch.co.kr/@kchemw/625": {
     "first": "2026-11-05",
-    "last": "2026-11-05",
+    "last": "2026-12-03",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-05"
+    "lastVerified": "2026-12-03"
   },
   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0239033": {
     "first": "2026-11-05",
@@ -41275,6 +41275,12 @@
     "lastVerified": "2026-12-03"
   },
   "https://gutenberg.pglaf.org/cache/epub/5343/pg5343.txt": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
+  },
+  "https://gutenberg.pglaf.org/2/9/4/2946/2946-0.txt": {
     "first": "2026-12-03",
     "last": "2026-12-03",
     "result": "VERIFIED",
