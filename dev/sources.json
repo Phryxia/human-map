@@ -41351,5 +41351,23 @@
     "last": "2026-12-03",
     "result": "VERIFIED",
     "lastVerified": "2026-12-03"
+  },
+  "https://stacks.cdc.gov/view/cdc/64563": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
+  },
+  "https://www.foodsafetynews.com/2012/03/why-do-some-people-drink-raw-milk/": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
+  },
+  "https://www.fda.gov/food/buy-store-serve-safe-food/food-safety-and-raw-milk": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
   }
 }
