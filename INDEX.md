@@ -673,6 +673,7 @@
 - [실패 사실 숨기기](docs/concealing-failure.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [실패에 대한 두려움](docs/fear-of-failure.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [심리적 계약 위반 지각](docs/psychological-contract-breach.md) ([일터와 일자리](groups/work.md))
+- [심리적 반발](docs/psychological-reactance.md) ([성향과 기질](groups/traits.md))
 - [심장 증상에도 도움 청하기 미루기](docs/delaying-help-for-heart-symptoms.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [심적 회계](docs/mental-accounting.md) ([돈과 소비](groups/money.md))
 - [심폐소생술 망설이기](docs/hesitating-to-perform-cpr.md) ([건강과 위험](groups/health-and-safety.md))
