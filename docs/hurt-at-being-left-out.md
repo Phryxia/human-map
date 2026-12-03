@@ -20,6 +20,8 @@
 
 2022년 문헌 검토[^6]에 실린 청소년들은 행사에 초대받지 못하는 일과 메시지에 답이 오지 않는 일을 은근한 온라인 배제로 이야기했다.
 
+2024년 12월 기사[^7]는 자기가 초대받지 못한 것을 소셜 미디어로 알게 된 사람이 FOMO 를 느끼기 쉽다고 적었다.
+
 # 관계
 
 ## 상위
@@ -36,7 +38,7 @@
 
 ## 결과
 
-없음.
+- [놓칠까 두려운 마음](fear-of-missing-out.md)[^7]
 
 ## 대립
 
@@ -50,3 +52,4 @@
 [^4]: [SNS] "페북을 보니 친구들이 저만 빼고 여행을 갔더라구요." — 네이트 판 게시글, 2019-08-17, https://pann.nate.com/talk/347464211, 2026-11-25 접속
 [^5]: [매체] "Not tagging someone can be perceived as intentional or unintentional ostracism, elicit negative emotions and feelings of uncertainty, and threaten fundamental needs." (누군가를 태그하지 않는 것은 의도적이거나 의도치 않은 따돌림으로 받아들여질 수 있고, 부정적 감정과 불확실감을 일으키며, 기본 욕구를 위협한다.) — Universität Basel, "Social media: users who aren't tagged feel excluded", idw – Informationsdienst Wissenschaft, 2021-11-23, https://idw-online.de/en/news781325, 2026-11-25 접속
 [^6]: [학술] "Adolescents also described subtle online exclusion, including the lack of invitation to events and unresponsiveness to messages." (청소년들은 행사에 초대받지 못하는 것, 메시지에 답이 없는 것 같은 은근한 온라인 배제도 이야기했다.) — Anjali Popat, Carolyn Tarrant, "Exploring adolescents' perspectives on social media and mental health and well-being – A qualitative literature review", Clinical Child Psychology and Psychiatry, 2022-06-07, https://pmc.ncbi.nlm.nih.gov/articles/PMC9902994, 2026-11-25 접속
+[^7]: [매체] "If social media is how you found out you’re not invited, you’ll probably have FOMO." (초대받지 못했다는 것을 소셜 미디어로 알게 됐다면 아마 FOMO 를 느낄 것이다.) — Madeline Howard, "So You Weren’t Invited—Here’s How to Not Spiral (or Crash the Party)", Wondermind, 2024-12-23, https://wondermind.com/article/feeling-left-out/, 2026-12-03 접속
