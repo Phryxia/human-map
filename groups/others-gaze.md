@@ -10,7 +10,10 @@
 - [나이 줄여 말하기](../docs/understating-age.md) 사람이 남에게 자기 나이를 실제보다 적게 말한다.
 - [남은 음식 포장 요청 부끄러워하기](../docs/embarrassment-asking-for-doggy-bag.md) 식당에서 음식을 남긴 손님이 남은 음식을 싸 달라고 하기를 부끄러워해 요청하지 않는다.
 - [남의 시선 의식하기](../docs/minding-what-others-think.md) 사람이 무엇을 할지 정할 때 다른 사람이 자기를 어떻게 볼지를 의식한다.
-- [녹음된 자기 목소리 싫어하기](../docs/disliking-recorded-own-voice.md) 녹음된 자기 목소리를 듣는 사람이 그 소리를 낯설고 불편하게 느끼거나 싫어한다.
+- [녹음되거나 찍힌 자기와 마주하는 불편](../docs/self-confrontation-discomfort.md) 녹음된 자기 목소리나 사진과 영상에 찍힌 자기 모습을 보고 듣는 사람이 그것을 낯설거나 불편하게 느낀다.
+  - [녹음된 자기 목소리 싫어하기](../docs/disliking-recorded-own-voice.md)
+  - [사진 속 내 얼굴의 낯섦](../docs/own-face-in-photos.md)
+  - [화상 회의에서 자기 얼굴 보기의 불편함](../docs/video-call-self-view-discomfort.md)
 - [누가 보는 것 같은 느낌](../docs/feeling-of-being-stared-at.md) 사람들 사이나 혼자 있는 자리에서 누군가 자기를 쳐다보고 있다고 문득 느끼고 그쪽을 돌아본다.
 - [단체 사진과 신문에서 자기부터 찾기](../docs/looking-for-oneself-first.md) 자기가 함께 찍힌 단체 사진이나 자기 일이 실렸을 신문을 받아 든 사람이 다른 사람이나 기사보다 자기 얼굴이나 이름부터 찾아본다.
 - [대화 뒤 되짚기](../docs/replaying-conversations-afterward.md) 사람이 사회적 상호작용이 끝난 뒤 그 장면을 되풀이해 떠올리며 자기가 남에게 어떻게 비쳤는지 걱정한다.
@@ -33,7 +36,6 @@
 - [부정적 평가에 대한 두려움](../docs/fear-of-negative-evaluation.md) 사람이 다른 사람에게 부정적으로 평가받을 수 있는 상황에서 불안과 긴장을 느낀다.
   - [얼굴 붉어질까 두려워하기](../docs/fear-of-blushing.md)
 - [빈대 생긴 일 숨기기](../docs/hiding-bedbug-infestation.md) 집에 빈대가 생긴 사람이 창피하거나 불이익이 두려워 주변과 집주인에게 알리지 않고 숨긴다.
-- [사진 속 내 얼굴의 낯섦](../docs/own-face-in-photos.md) 자기가 찍힌 사진을 본 사람이 거울에서 보던 얼굴보다 사진 속 얼굴이 낯설거나 못나게 나왔다고 느낀다.
 - [사진 찍히기 피하기](../docs/avoiding-being-photographed.md) 사진을 찍는 자리에 있는 사람이 자기 모습이 사진에 남는 것을 꺼려 카메라를 피하거나 사진에서 빠진다.
 - [사투리 숨기기](../docs/hiding-regional-accent.md) 고향을 떠난 사람이 낯선 자리에서 자기 사투리나 지역 억양을 숨기거나 표준어로 고쳐 말한다.
 - [사회불안의 안전 행동](../docs/social-anxiety-safety-behaviors.md) 사회적 상황에서 불안한 사람이 남의 눈에 띄거나 부정적으로 보이지 않으려고 눈 맞춤을 피하거나 말수를 줄인다.
@@ -84,6 +86,5 @@
 - [허영심](../docs/vanity.md) 사람이 남에게 잘나 보이려고 자기 겉모습과 처지에 마음을 쓰고 그것을 꾸민다.
 - [허풍 떨기](../docs/exaggerating-own-stories.md) 자기가 겪은 일을 남에게 이야기하는 사람이 이야기를 재미있게 하거나 자기 경험을 내세우려고 실제보다 부풀려 말한다.
   - [이력서 부풀리기](../docs/resume-embellishment.md)
-- [화상 회의에서 자기 얼굴 보기의 불편함](../docs/video-call-self-view-discomfort.md) 화상 회의를 하는 사람이 화면에 비친 자기 모습을 보며 불편하거나 부정적인 감정을 느낀다.
 - [흰머리 뽑기](../docs/plucking-gray-hairs.md) 사람이 자기나 가까운 사람의 머리에서 흰머리를 보면 늙어 보이지 않게 하려고 뽑는다.
 - [흰머리 염색하기](../docs/dyeing-gray-hair.md) 사람이 흰머리가 나면 늙어 보이지 않게 하려고 머리를 검게 물들인다.

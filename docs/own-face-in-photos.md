@@ -26,7 +26,7 @@
 
 ## 상위
 
-없음.
+- [녹음되거나 찍힌 자기와 마주하는 불편](self-confrontation-discomfort.md)
 
 ## 하위
 
