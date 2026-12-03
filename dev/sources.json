@@ -41369,5 +41369,17 @@
     "last": "2026-12-03",
     "result": "VERIFIED",
     "lastVerified": "2026-12-03"
+  },
+  "https://www.cdc.gov/mmwr/volumes/67/wr/mm6701e1.htm": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
+  },
+  "https://bmcpediatr.biomedcentral.com/articles/10.1186/s12887-023-04051-9": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
   }
 }
