@@ -1108,6 +1108,7 @@
 - [촛불 켜 둔 채 자리 비우기](docs/leaving-candles-unattended.md) ([건강과 위험](groups/health-and-safety.md))
 - [추억이 담긴 물건 간직하기](docs/keeping-keepsakes.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [추운 아침 이불 속에 머물기](docs/lingering-in-bed-on-cold-mornings.md) ([시간과 하루 습관](groups/daily-time.md))
+- [추위와 연료비 때문에 늦게까지 잠자리에 머물기](docs/staying-in-bed-to-keep-warm.md) ([돈과 소비](groups/money.md))
 - [추위와 연료비 때문에 일찍 잠자리에 들기](docs/going-to-bed-early-to-keep-warm.md) ([돈과 소비](groups/money.md))
 - [축의금 액수 저울질](docs/weighing-gift-money.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [출국 직전 여권 만료 알아채기](docs/late-passport-expiry-check.md) ([시간과 하루 습관](groups/daily-time.md))
