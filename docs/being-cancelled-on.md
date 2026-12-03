@@ -20,6 +20,8 @@
 
 2023년 1월 미시간주립대 기사[^6]가 전한 같은 연구의 결과에서 약속을 취소당한 참가자들이 느낀 괴로움은 대체로 낮았다. 취소한 사람이 좋은 친구일 때는 달랐다.
 
+2026년 1월 기사[^7]는 상대가 약속을 취소한 뒤 처음 드는 감정이 실망이 아니라 안도라면 그 반응을 눈여겨볼 만하다고 적었다.
+
 # 관계
 
 ## 상위
@@ -40,7 +42,7 @@
 
 ## 대립
 
-없음.
+- [약속 취소 충동](urge-to-cancel-plans.md)[^7]
 
 #관계 #마음
 
@@ -50,3 +52,4 @@
 [^4]: [SNS] "출발도 했다고 하더니 갑자기 돌아가는건 뭔데? 취소하니^^ 가지가지하네" — 블라인드 게시글, 2021-06-11, https://www.teamblind.com/kr/post/약속-30분-전에-취소하는-개매너-xmW6pExw, 2026-11-10 접속
 [^5]: [학술] "Over 80% of the sample reported feeling annoyed when they found out that an excuse to cancel was a lie." (표본의 80% 넘게는 취소 핑계가 거짓말이었음을 알았을 때 짜증이 났다고 답했다.) — Sophia Caron, Jacqueline Thomas, Alaina Torres, Jeewon Oh, William Chopik, "How to Cancel Plans With Friends: A Mixed Methods Study of Strategy and Experience", Collabra: Psychology, 2023-01-19, https://api.crossref.org/works/10.1525/collabra.57549, 2026-11-10 접속
 [^6]: [매체] "Overall, people reported relatively low levels of distress when canceled on unless it was by a good friend." (전체적으로 사람들은 약속을 취소당했을 때 비교적 낮은 수준의 괴로움을 보고했다. 취소한 사람이 좋은 친구일 때는 예외였다.) — MSUToday, "Canceling plans with a friend? MSU research says don’t lie", 2023-01-24, https://msutoday.msu.edu/news/2023/01/cancelling-plans-research, 2026-11-10 접속
+[^7]: [매체] "If your first emotion after someone cancels is relief instead of disappointment, it's worth paying attention to that reaction." (누군가 약속을 취소한 뒤 처음 드는 감정이 실망이 아니라 안도라면 그 반응을 눈여겨볼 만하다.) — Harper Stanley, "If You Feel Relieved After Someone Cancels Plans Here's What It Says About You", Yahoo Lifestyle, 2026-01-20, https://www.yahoo.com/lifestyle/articles/feel-relieved-someone-cancels-plans-070051757.html, 2026-12-03 접속

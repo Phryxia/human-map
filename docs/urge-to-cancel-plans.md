@@ -18,7 +18,9 @@
 
 2025년 11월 한 공개 Q&A 사이트의 질문 글은 약속 전날 갑자기 나가기 싫어졌다고 적고 솔직하게 말하고 취소할지, 적당한 이유로 미룰지, 잠수를 탈지를 묻는다.[^5]
 
-2026년 BJPsych Open 학술대회 초록은 온라인 설문 응답자 92명 가운데 45%가 사회적 약속이 무산되면 안도를 느낀다고 보고했다고 적는다. 같은 설문에서 40%는 사회적 의무에서 제외되면 안도를 느꼈고 45%는 의무를 거절할 수 있으면 만족을 느꼈다.[^6]
+2026년 1월 기사[^6]는 상대가 약속을 취소한 뒤 처음 드는 감정이 실망이 아니라 안도라면 그 반응을 눈여겨볼 만하다고 적었다.
+
+2026년 BJPsych Open 학술대회 초록은 온라인 설문 응답자 92명 가운데 45%가 사회적 약속이 무산되면 안도를 느낀다고 보고했다고 적는다. 같은 설문에서 40%는 사회적 의무에서 제외되면 안도를 느꼈고 45%는 의무를 거절할 수 있으면 만족을 느꼈다.[^7]
 
 # 관계
 
@@ -40,7 +42,7 @@
 
 ## 대립
 
-없음.
+- [약속 취소당한 서운함](being-cancelled-on.md)[^6]
 
 #관계
 
@@ -49,4 +51,5 @@
 [^3]: [매체] "There’s a palpable relief that comes from canceling plans you’re no longer in the mood for." (더는 내키지 않는 약속을 취소할 때 오는 뚜렷한 안도가 있다.) — Gina Tomaine, Vice, 2020-09-22, https://www.vice.com/en/article/why-do-i-always-cancel-plans-with-friends, 2026-10-15 접속
 [^4]: [학술] "Individuals with SAD believe that safety behaviors are necessary because they momentarily increase their sense of security" — Kim, D., Kang, H.-Y., Ahn, J.-K., "The relationship between three subtypes of safety behaviors and social anxiety: Serial mediating effects of state and trait post-event processing", Frontiers in Psychology 13, 2022-11-02, https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.987426/full, 2026-10-15 접속
 [^5]: [SNS] "갑자기 나가기 싫어졌는데" — 아하 게시글, 2025-11-01, https://www.a-ha.io/questions/4f0585ec124e87a6893bf45a6216c81f, 2026-10-15 접속
-[^6]: [학술] "45% responders reported relief if social plans fail." — Nismen Lathif, Esha Lathif, "Survey on Attitudes of Social Engagement", BJPsych Open 12(S1), 2026-06-30, https://www.cambridge.org/core/journals/bjpsych-open/article/survey-on-attitudes-of-social-engagement/AC189B41701BDEE362CA1A342AD5FCDA, 2026-10-16 접속
+[^6]: [매체] "If your first emotion after someone cancels is relief instead of disappointment, it's worth paying attention to that reaction." (누군가 약속을 취소한 뒤 처음 드는 감정이 실망이 아니라 안도라면 그 반응을 눈여겨볼 만하다.) — Harper Stanley, "If You Feel Relieved After Someone Cancels Plans Here's What It Says About You", Yahoo Lifestyle, 2026-01-20, https://www.yahoo.com/lifestyle/articles/feel-relieved-someone-cancels-plans-070051757.html, 2026-12-03 접속
+[^7]: [학술] "45% responders reported relief if social plans fail." — Nismen Lathif, Esha Lathif, "Survey on Attitudes of Social Engagement", BJPsych Open 12(S1), 2026-06-30, https://www.cambridge.org/core/journals/bjpsych-open/article/survey-on-attitudes-of-social-engagement/AC189B41701BDEE362CA1A342AD5FCDA, 2026-10-16 접속
