@@ -99,18 +99,27 @@ async function fetchOnce(url, ua, {timeout, fetchImpl}) {
 
 // fetch 는 sec-fetch-mode, accept-language 같은 헤더를 덧붙여 Springer 가 UA 를 curl 로 바꿔도 Client Challenge 를 준다.
 // node:https 로 헤더를 그대로 보내는 fetch 꼴 함수. 프록시는 NODE_USE_ENV_PROXY=1 이면 https.get 도 따른다.
-export function httpsFetch(url, {headers = {}, signal} = {}, hops = 0) {
+// fadedpage.com 은 쿠키(세션) 없이 받은 글 경로를 책 소개 페이지로 돌려보내며 세션을 만든다(2026-12-03).
+// 그래서 홉마다 Set-Cookie 를 모아 다음 요청에 싣고, 끝이 원래 URL 과 다른 곳이고 쿠키를 받았으면 원래 URL 을 쿠키와 함께 한 번 더 받는다.
+export async function httpsFetch(url, {headers = {}, signal, get = https.get} = {}) {
+  const jar = new Map()
+  const first = await httpsHop(url, {headers, signal, get, jar})
+  return first.url !== url && jar.size ? httpsHop(url, {headers, signal, get, jar}) : first
+}
+function httpsHop(url, {headers, signal, get, jar}, hops = 0) {
   return new Promise((resolve, reject) => {
-    const req = https.get(url, {headers, signal}, res => {
+    const h = jar.size ? {...headers, cookie: [...jar].map(([k, v]) => `${k}=${v}`).join('; ')} : headers
+    const req = get(url, {headers: h, signal}, res => {
+      for (const c of [res.headers['set-cookie'] ?? []].flat()) { const m = /^([^=;\s]+)=([^;]*)/.exec(c); if (m) jar.set(m[1], m[2]) }
       const loc = res.headers.location
-      if (res.statusCode >= 300 && res.statusCode < 400 && loc && hops < 5) { res.resume(); return resolve(httpsFetch(new URL(loc, url).href, {headers, signal}, hops + 1)) }
+      if (res.statusCode >= 300 && res.statusCode < 400 && loc && hops < 5) { res.resume(); return resolve(httpsHop(new URL(loc, url).href, {headers, signal, get, jar}, hops + 1)) }
       const chunks = []
       res.on('data', c => chunks.push(c))
       res.on('error', reject)
       res.on('end', () => {
         const buf = Buffer.concat(chunks)
         const bytes = new Uint8Array(buf.buffer, buf.byteOffset, buf.length)
-        resolve({ok: res.statusCode >= 200 && res.statusCode < 300, status: res.statusCode, headers: new Map([['content-type', res.headers['content-type'] ?? '']]), arrayBuffer: async () => bytes.slice().buffer, text: async () => buf.toString('utf8')})
+        resolve({ok: res.statusCode >= 200 && res.statusCode < 300, status: res.statusCode, url, headers: new Map([['content-type', res.headers['content-type'] ?? '']]), arrayBuffer: async () => bytes.slice().buffer, text: async () => buf.toString('utf8')})
       })
     })
     req.on('error', reject)

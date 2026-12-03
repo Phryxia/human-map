@@ -1,6 +1,6 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
-import {normalize, extractText, quoteIn, judge, daysBetween, fetchText, hostBlocked, recheckText, isRateLimited, decodeBody} from './lib/source.mjs'
+import {normalize, extractText, quoteIn, judge, daysBetween, fetchText, hostBlocked, recheckText, isRateLimited, decodeBody, httpsFetch} from './lib/source.mjs'
 
 test('normalize: 따옴표, 대시, 공백 종류를 맞춘다', () => {
   assert.equal(normalize('“그는” 말했다 – 그리고  떠났다'), '"그는" 말했다 - 그리고 떠났다')
@@ -435,4 +435,23 @@ test('hostBlocked: Gutenberg 미러가 실패하고 같은 글의 www.gutenberg.
   assert.equal(await hostBlocked(url, '타임아웃', {fetchImpl: mk({'www.gutenberg.org/ebooks/963': 404})}), false)
   // Gutenberg 가 아닌 호스트에는 쓰지 않는다
   assert.equal(await hostBlocked('https://example.com/9/6/963/963-0.txt', '타임아웃', {fetchImpl: mk({'www.gutenberg.org/ebooks/963': 503})}), false)
+})
+test('httpsFetch: 쿠키를 들고 리다이렉트를 따르고, 다른 곳에 닿았으면 원래 URL 을 쿠키와 함께 한 번 더 받는다 (fadedpage)', async () => {
+  const {EventEmitter} = await import('node:events')
+  const seen = []
+  const get = (url, {headers}, cb) => {
+    seen.push([url, headers.cookie ?? ''])
+    const res = new EventEmitter()
+    const u = new URL(url), sess = (headers.cookie ?? '').includes('PHPSESSID=s1')
+    if (u.pathname === '/link.php' && !sess) Object.assign(res, {statusCode: 302, headers: {location: 'showbook.php?pid=1', 'set-cookie': ['PHPSESSID=s1; path=/']}})
+    else if (u.pathname === '/link.php') Object.assign(res, {statusCode: 302, headers: {location: '/books/1/html.php'}})
+    else if (u.pathname === '/books/1/html.php' && sess) Object.assign(res, {statusCode: 200, headers: {'content-type': 'text/html'}, body: '<p>say something about it</p>'})
+    else Object.assign(res, {statusCode: 200, headers: {'content-type': 'text/html'}, body: '<p>책 소개</p>'})
+    res.resume = () => {}
+    setImmediate(() => { cb(res); if (res.body) res.emit('data', Buffer.from(res.body)); res.emit('end') })
+    const req = new EventEmitter(); return req
+  }
+  const r = await httpsFetch('https://www.fadedpage.com/link.php?file=1.html', {headers: {'user-agent': 'curl/8.5.0'}, get})
+  assert.ok((await r.text()).includes('say something about it'))
+  assert.equal(seen[1][1], 'PHPSESSID=s1')
 })
