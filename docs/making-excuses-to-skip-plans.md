@@ -22,6 +22,8 @@
 
 2024년 9월 기사[^10]가 전한 설문에서 응답자 62%가 저녁 회식에 참석하기 싫어 거짓말로 핑계를 대고 빠진 적이 있다고 답했다.
 
+2026년 1월 기사[^11]에 실린 한 여성은 친구들을 따라갈 형편이 안 된다는 것을 인정하지 않으려고 집안일이 있다, 몸이 안 좋다, 회사 마감이 있다는 핑계를 대는 데 익숙해졌다고 말했다.
+
 # 관계
 
 ## 상위
@@ -34,6 +36,7 @@
 
 ## 원인
 
+- [가난 감추기](concealing-poverty.md)[^11]
 - [약속 취소 충동](urge-to-cancel-plans.md)[^8]
 - [회식 참석 부담](company-dinner-pressure.md)[^10]
 
@@ -57,3 +60,4 @@
 [^8]: [매체] "Apparently making plans is a good thing until the planned day arrives...then making excuses takes over..." (약속을 잡는 건 좋은 일인 모양이다. 약속한 날이 오기 전까지는. 그다음엔 핑계 대기가 시작된다.) — Joe Chille, 「Have You Faked An Excuse To Get Out Of Plans?」, The New 96.1, 2019-08-26, https://thenew961.com/have-you-faked-an-excuse-to-get-out-of-plans/, 2026-11-01 접속
 [^9]: [매체] "we're declining events not necessarily because we have, like, another commitment or we can't afford to go or whatever, but really we just don't want to go to it, right?" (우리가 모임을 거절하는 건 꼭 다른 약속이 있거나 갈 형편이 안 돼서가 아니라 사실은 그냥 가기 싫어서인 거죠.) — 「Why declining social invites is OK」, NPR, 2023-12-17, https://www.npr.org/transcripts/1219901418, 2026-10-30 접속
 [^10]: [매체] "이번 설문조사 결과에 따르면 저녁 회식에 참석하기 싫어 거짓말로 핑계를 대고 빠진 경험이 있다는 응답자가 62%(77명)나 됐다." — 김동희, 「[제약업계 소식] 9월 4일」, 의사신문, 2024-09-04, http://www.doctorstimes.com/news/articleView.html?idxno=228818, 2026-11-01 접속
+[^11]: [매체] "I’ve become an expert at making excuses. “I have a family thing.” “I’m not feeling well.” “I have a deadline at work.” Anything to avoid admitting that I literally cannot afford to keep up." (나는 핑계 대는 데 선수가 됐다. "집안일이 있어." "몸이 안 좋아." "회사 마감이 있어." 말 그대로 따라갈 형편이 안 된다는 걸 인정하지 않을 수만 있다면 뭐든.) — My Friends Think I’m Stingy, but I’m Just Broke: 4 Women on Not Being Able to Keep Up Financially, Zikoko, 2026-01-16, https://www.zikoko.com/her/my-friends-think-im-stingy-but-im-just-broke-4-women-on-not-being-able-to-keep-up-financially/, 2026-12-03 접속

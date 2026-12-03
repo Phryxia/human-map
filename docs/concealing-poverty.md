@@ -14,6 +14,8 @@
 
 2020년 글[^6]의 기사는 자존심과 사회에서 수치를 당할 두려움을 사람들이 궁핍을 숨기기로 한 주된 이유로 든다. 2025년 핀란드 적십자 설문 보도에서 한 응답은 서로를 다 아는 곳에서 가족들이 낙인을 피하려고 도움이 필요하다는 사실을 숨기기로 하는 일이 잦다고 적는다.[^7]
 
+2026년 1월 기사[^8]에 실린 한 여성은 친구들을 따라갈 형편이 안 된다는 것을 인정하지 않으려고 집안일이 있다, 몸이 안 좋다, 회사 마감이 있다는 핑계를 대는 데 익숙해졌다고 말했다.
+
 # 관계
 
 ## 상위
@@ -31,7 +33,7 @@
 
 ## 결과
 
-없음.
+- [지어낸 핑계로 약속 빠지기](making-excuses-to-skip-plans.md)[^8]
 
 ## 대립
 
@@ -46,3 +48,4 @@
 [^5]: [매체] "More than one in four people who receive social security benefits have hidden the fact because they are worried about what other people will think." (사회보장 급여를 받는 사람 네 명 가운데 한 명 이상이 남이 어떻게 생각할지 걱정해 그 사실을 숨긴 적이 있다.) — Poverty and Social Exclusion UK, "1 in 4 too ashamed to admit they receive benefits", 2013-10-08, https://www.poverty.ac.uk/node/1302, 2026-10-18 접속
 [^6]: [매체] "A sense of self-respect and a fear of being shamed by society are the main reasons why such people have chosen to hide their destitution." (자존심과 사회에서 수치를 당할 두려움이 그런 사람들이 궁핍을 숨기기로 한 주된 이유다.) — Junaid Nabi Bazaz, "I cannot ask for help because I have never done so", Kashmir Reader, 2020-05-30, https://kashmirreader.com/2020/05/30/i-cannot-ask-for-help-because-i-have-never-done-so/, 2026-10-18 접속
 [^7]: [매체] "‘Families often decide to hide their need for help because everyone knows each other and no one wants to be stigmatised.’" (모두가 서로를 알고 누구도 낙인찍히기를 원하지 않아 가족들은 도움이 필요하다는 사실을 숨기기로 하는 일이 잦다.) — Finnish Red Cross, "Survey on poverty among families with children: low income reflected in lack of food and clothing", 보도자료, 2025-11-11, https://www.redcross.fi/news/2025/survey-on-poverty-among-families-with-children-low-income-reflected-in-lack-of-food-and-clothing--good-holiday-spirit-campaign-helps-families-during-the-holidays/, 2026-10-17 접속
+[^8]: [매체] "I’ve become an expert at making excuses. “I have a family thing.” “I’m not feeling well.” “I have a deadline at work.” Anything to avoid admitting that I literally cannot afford to keep up." (나는 핑계 대는 데 선수가 됐다. "집안일이 있어." "몸이 안 좋아." "회사 마감이 있어." 말 그대로 따라갈 형편이 안 된다는 걸 인정하지 않을 수만 있다면 뭐든.) — My Friends Think I’m Stingy, but I’m Just Broke: 4 Women on Not Being Able to Keep Up Financially, Zikoko, 2026-01-16, https://www.zikoko.com/her/my-friends-think-im-stingy-but-im-just-broke-4-women-on-not-being-able-to-keep-up-financially/, 2026-12-03 접속
