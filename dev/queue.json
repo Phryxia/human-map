@@ -1,137 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-03T18:28:59.302Z",
-  "nextSeq": 7445,
-  "stops": 419,
+  "savedAt": "2026-12-03T21:33:20.347Z",
+  "nextSeq": 7474,
+  "stops": 420,
   "items": [
-    {
-      "id": "9507a412",
-      "title": "summit-fever 보강: 한국어 공공 파편, 목표 고착 관계",
-      "priority": 30,
-      "note": "2026-11-18 sunk-cost-persistence 원인 간선(businessinsider 2019-05-28) 더함. 남은 것: 한국어 공공 파편, 목표 고착 문서. advnture.com/features/what-is-summit-fever (2024-10-10) 'The cost of climbing big mountains makes the decision to turn back more difficult' 후보. 이전: korea.kr·인천소방·강원소방 일반 수칙뿐. 2026-11-25 국립공원공단 보도자료 검색도 일반 수칙뿐(m.korea.kr 148934902 가을 안전산행)",
-      "createdAt": "2026-11-25T15:15:17.451Z",
-      "seq": 6619
-    },
-    {
-      "id": "866a3b54",
-      "title": "hurt-at-being-left-out 관계: fear-of-missing-out 원인 간선",
-      "priority": 30,
-      "note": "2026-11-25 ONS 2018 공공 파편 추가함. 후보: refinery29.com/fomo-social-media-fear-of-missing-out 2018-06-26 'getting serious FOMO from looking at their photos'(제목 How To Deal When Your Friends Keep Hanging Out Without You). news.cornell.edu 2024/10 what-fuels-our-fear-missing-out 'witnessing friends connecting ... plants seeds of worry'. health.clevelandclinic.org/understanding-fomo 2023-08-23",
-      "createdAt": "2026-11-25T15:17:47.679Z",
-      "seq": 6620
-    },
-    {
-      "id": "3dc34811",
-      "title": "comfort-object 보강: 공공 파편, 1990년대 이전 파편, 관계",
-      "priority": 30,
-      "note": "2026-11-25 미사용 후보: link.springer.com/doi/10.1007/BF02353351 Triebenbacher 1997-06 부모 태도(학술), healthychildren.org Transitional-Objects 2021-11-22 AAP 'When your child is tired, it will help them sleep'(학회라 매체). 같은 Straight Dope 471066 의 13세 담요 댓글. Live Science 같은 글 어른의 애착 'adults regularly become attached to inanimate objects'. keeping-belongings-of-the-dead 관계 검토",
-      "createdAt": "2026-11-25T15:24:32.919Z",
-      "seq": 6624
-    },
-    {
-      "id": "f7063501",
-      "title": "long-distance-longing 보강: 공공 파편, 관계",
-      "priority": 30,
-      "note": "2026-11-25 미사용 후보: gqkorea 2024-08-01 롱디 팁 기사(조언 글). 같은 HN 37072127 앞 문장 'I was going through a long-distance relationship at that time' 별칭 근거. PMC6241008·PMC8320759 reCAPTCHA. 군인·이주노동자 부부 공공 자료 검토",
-      "createdAt": "2026-11-25T15:27:43.917Z",
-      "seq": 6626
-    },
-    {
-      "id": "8376c24a",
-      "title": "office-thermostat-conflict 보강: 원인 간선, 추위 체감의 성별 차이",
-      "priority": 30,
-      "note": "2026-11-19 재탐색. bchydro 첫 문장 냉방 사용이 원인이라 약함. 2026-11-25 achrnews 130364 (2015-08-17) 'The apparent differences in temperature preference between men and women also compounds the problem' 확인(성별 선호 차이, 추위 체감 문서와 바로 잇기 약함). nature s41598-021-03121-1 2021 겨울·여름 추위 불만 여성 다수, 온도 조절기 공유 집단 클수록 격차. ced.berkeley.edu overcooling 보도자료",
-      "createdAt": "2026-11-25T15:33:46.663Z",
-      "seq": 6628
-    },
-    {
-      "id": "30503e3b",
-      "title": "reviewing-after-extreme-experiences 보강: 2010년 이전 출처, 관계",
-      "priority": 30,
-      "note": "2026-11-19 SNS 파편 HN 19681153 (2019) 더함. 2010년 이전 후보: Hu·Zhang·Pavlou 2009 CACM Overcoming the J-shaped Distribution(cacmb4.acm.org 403, ink.library.smu.edu.sg/sis_research/780 212바이트 JS 확인 페이지, scholar.xjtu 편향 설명뿐), Anderson 1998 deepblue 2027.42/68654 는 2026-11-25 403 Just a moment. 관계 후보: non-complaining 과 대립",
-      "createdAt": "2026-11-25T15:34:17.804Z",
-      "seq": 6629
-    },
-    {
-      "id": "9fc29583",
-      "title": "deathbed-reconciliation 보강: 대립 간선",
-      "priority": 30,
-      "note": "2026-11-25 대립 후보 holding-a-grudge(원한 품기). 후보 출처: aafp.org/afp/2000/1201/p2543 죽어 가는 아버지의 화해 미루기를 pride, fear and hesitation 으로 설명(자존심 쪽 현상은 문서 없음). 코메디닷컴 2026-02-02 무연고 말기 환자가 염치 없다며 가족 찾기를 망설임",
-      "createdAt": "2026-11-25T21:36:30.558Z",
-      "seq": 6641
-    },
-    {
-      "id": "7cb592bd",
-      "title": "pawning-belongings 관계: borrowing-to-avoid-asking-family 또는 buying-on-credit-at-local-shops",
-      "priority": 30,
-      "note": "2026-11-19 Reuters 2016 (lincolndailynews 전재) '가족은 캐물으니 전당포가 끌린다' 추가. 부끄러움 원인 대목은 FinanceBuzz pawn shop myths 가 404. 쿠키뉴스 2023-06-10 v.daum.net/v/BpkLY57A3Y 신용점수에 막혀 전당포 대목. 한 문장 인과 파편 필요. 2026-11-26 상위로 보기 어려움(전당포가 늘 가족을 피하려는 것은 아님)",
-      "createdAt": "2026-11-26T00:16:58.447Z",
-      "seq": 6659
-    },
-    {
-      "id": "d32d26c3",
-      "title": "making-up-excuses-to-hide-poverty 관계: making-excuses-to-skip-plans",
-      "priority": 30,
-      "note": "2026-11-26 학술(PMC6561835)·SNS(MSE 2011) 추가로 보강 끝. MSE 댓글은 돈이 없어 아프다고 둘러대고 모임에서 빠짐. 간선 근거 파편 필요",
-      "createdAt": "2026-11-26T00:23:46.018Z",
-      "seq": 6660
-    },
-    {
-      "id": "3ba919cf",
-      "title": "fear-of-falling-activity-restriction 보강: 문학 파편, refusing-mobility-aids 관계",
-      "priority": 30,
-      "note": "2026-11-10 Euronews 2026-11-10 더함. Gutenberg 약 340권 grep 으로 노인이 넘어질까 외출을 피하는 장면 못 찾음(Austen, Dickens, Eliot, Cranford, Old Wives' Tale 등 제외). 대립 간선은 한 사람 안에서 반대로 민다는 파편 필요",
-      "createdAt": "2026-11-26T00:23:55.622Z",
-      "seq": 6661
-    },
-    {
-      "id": "ac9c7be2",
-      "title": "malicious-envy 보강: 1930년대 한국 문학 파편",
-      "priority": 30,
-      "note": "2026-11-01 이광수 「이차돈의 사」 위키문헌 판은 낱말 중간 줄바꿈으로 전사 불가. 2026-11-02, 2026-11-10 ko.wikisource API 가 요청 과다로 막힘(첫 검색 한 번 뒤 바로). 다른 판본이나 다른 작품, 검색은 웹 검색으로",
-      "createdAt": "2026-11-26T00:25:41.343Z",
-      "seq": 6663
-    },
-    {
-      "id": "e147be9e",
-      "title": "underestimating-own-survival 보강: 2000년 이전 파편, 연금 결과 간선",
-      "priority": 30,
-      "note": "2026-11-26 Ludwig 2013, Heimer 2019 추가. Hurd McGarry 1995, Gan 2003 은 생명표와 대체로 맞다고 보고해 반대 근거. NBER digest 202011 survival-pessimism 'survival pessimism can explain why annuities' 대목은 인과 후보, 상대 문서 연금 회피 신규 현상 후보",
-      "createdAt": "2026-11-26T03:25:41.928Z",
-      "seq": 6673
-    },
-    {
-      "id": "fad21e18",
-      "title": "dreams-as-omens 관계: dreams-of-the-deceased",
-      "priority": 30,
-      "note": "2026-11-26 클리앙 park/13629084 2019 추가. 후보: 클리앙 park/18364120 2023-10-14 돌아가신 부모가 큰돼지로 변한 꿈 뒤 로또 구입(제목), kin/18089629 2023-05-20 전세 계약 앞 뒤숭숭한 꿈",
-      "createdAt": "2026-11-26T03:34:55.560Z",
-      "seq": 6675
-    },
-    {
-      "id": "5f32da16",
-      "title": "feeling-of-being-stared-at 관계: minding-what-others-think, fear-of-walking-alone-at-night",
-      "priority": 30,
-      "note": "2026-11-26 재시도. minding-what-others-think 는 결정에서 남의 평가를 의식하는 것이라 상위로 보지 않음. 인과 원문 없음. Schulze 2013 Front Hum Neurosci PMC3863960 'a biased self-referential perception of gaze directions may underlie the fear of being the center of attention' 는 추정이고 대상 문서 없음. Walk Wheel Cycle Trust 2022 'I’ve had the feeling of being followed a number of times.' 는 인과 낱말 없음",
-      "createdAt": "2026-11-26T09:19:06.002Z",
-      "seq": 6690
-    },
-    {
-      "id": "93973f68",
-      "title": "contacting-an-ex 관계: 술과 충동, 이별",
-      "priority": 30,
-      "note": "2026-11-26 TheJournal.ie 2010-10-27 파편 추가. 같은 글이 술은 행동과 관계없다는 연구를 언급해 heavy-drinking 원인 근거로 쓰지 않음. breaking-up 문서 없음. PMC7709927 은 reCAPTCHA",
-      "createdAt": "2026-11-26T09:30:25.232Z",
-      "seq": 6692
-    },
-    {
-      "id": "0b710d5c",
-      "title": "tightwad-spending 와 retail-therapy 대립",
-      "priority": 30,
-      "note": "2026-11-26 확인되는 공공 파편 추가(chicagofed 2016). 대립 근거 원문 아직 없음. 후보 KDI 2025 analysisView?art_no=3669 는 고령층 소비성향 하락이라 다른 면",
-      "createdAt": "2026-11-26T15:11:54.641Z",
-      "seq": 6720
-    },
     {
       "id": "ebe31a1a",
       "title": "hiding-illiteracy 관계: pretending-to-understand, poverty-shame, 상위 후보",
@@ -931,6 +803,78 @@
       "note": "2026-12-03 Kellogg 2014 더함. 남은 후보: pon.harvard.edu making-the-first-move-2 (2009-12-21), boards.straightdope.com/t/salary-negotiations/163917 (2003, 연봉 숫자 말하기 두려움. 원문만으로는 약함). 관계 후보 avoiding-haggling, not-negotiating-salary",
       "createdAt": "2026-12-03T18:24:47.891Z",
       "seq": 7444
+    },
+    {
+      "id": "fa52b474",
+      "title": "summit-fever 관계: 목표 고착 문서",
+      "priority": 30,
+      "note": "2026-12-03 korea.kr 65067466 (2004) 엄홍길 기고 매체 파편 더함. 공공기관 글은 일반 수칙뿐(korea.kr 148609540 2006 국정넷포터 '산행에서의 욕심은 금물' 시민 기고, 148752449 2012 하이닥 재게재 '좀더 좀더'). 남은 것: 목표 고착(plan continuation bias, get-there-itis) 신규 문서와 상위·원인 간선",
+      "createdAt": "2026-12-03T21:10:59.550Z",
+      "seq": 7460
+    },
+    {
+      "id": "94558ffd",
+      "title": "comfort-object 보강: 공공 파편, 관계",
+      "priority": 30,
+      "note": "2026-12-03 1922 The Velveteen Rabbit 문학 파편 더함(1990년대 이전 채움). 남은 것: 공공 파편, keeping-belongings-of-the-dead 관계. 미사용 후보: healthychildren.org Transitional-Objects 2021-11-22, Live Science 같은 글 어른의 애착 문장",
+      "createdAt": "2026-12-03T21:16:58.210Z",
+      "seq": 7461
+    },
+    {
+      "id": "15c6344c",
+      "title": "long-distance-longing 관계",
+      "priority": 30,
+      "note": "2026-12-03 Military OneSource 2024-08-12 공공 파편 더함. 남은 것: 관계(loneliness 원인 등). 미사용 후보: militaryonesource self-care-support-while-your-partner-is-deployed 2026-04-24 'It’s normal to feel sad, lonely or angry when you’ve been separated from your spouse.'",
+      "createdAt": "2026-12-03T21:18:48.062Z",
+      "seq": 7462
+    },
+    {
+      "id": "7e8e0d28",
+      "title": "fear-of-falling-activity-restriction 보강: 문학 파편, refusing-mobility-aids 관계",
+      "priority": 30,
+      "note": "2026-11-10 Euronews 2026-11-10 더함. Gutenberg 약 340권 grep 으로 노인이 넘어질까 외출을 피하는 장면 못 찾음(Austen, Dickens, Eliot, Cranford, Old Wives' Tale 등 제외). 대립 간선은 한 사람 안에서 반대로 민다는 파편 필요",
+      "createdAt": "2026-12-03T21:26:13.620Z",
+      "seq": 7467
+    },
+    {
+      "id": "d58d3db4",
+      "title": "malicious-envy 보강: 1930년대 한국 문학 파편",
+      "priority": 30,
+      "note": "2026-11-01 이광수 「이차돈의 사」 위키문헌 판은 낱말 중간 줄바꿈으로 전사 불가. 2026-11-02, 2026-11-10 ko.wikisource API 가 요청 과다로 막힘(첫 검색 한 번 뒤 바로). 다른 판본이나 다른 작품, 검색은 웹 검색으로",
+      "createdAt": "2026-12-03T21:28:12.465Z",
+      "seq": 7469
+    },
+    {
+      "id": "6b320af3",
+      "title": "underestimating-own-survival 보강: 2000년 이전 파편",
+      "priority": 30,
+      "note": "2026-12-03 early-pension-claiming 결과 간선 그음(근거 NBER w9140 2002, early-pension-claiming 쪽 [^1]). 남은 것: 2000년 이전 파편. Hurd McGarry 1995, Gan 2003 은 생명표와 대체로 맞다고 보고해 반대 근거. 종신연금 회피 신규 현상 후보(NBER digest 202011 은 404)",
+      "createdAt": "2026-12-03T21:28:46.722Z",
+      "seq": 7470
+    },
+    {
+      "id": "540dcb4e",
+      "title": "feeling-of-being-stared-at 관계: minding-what-others-think, fear-of-walking-alone-at-night",
+      "priority": 30,
+      "note": "2026-11-26 재시도. minding-what-others-think 는 결정에서 남의 평가를 의식하는 것이라 상위로 보지 않음. 인과 원문 없음. Schulze 2013 Front Hum Neurosci PMC3863960 'a biased self-referential perception of gaze directions may underlie the fear of being the center of attention' 는 추정이고 대상 문서 없음. Walk Wheel Cycle Trust 2022 'I’ve had the feeling of being followed a number of times.' 는 인과 낱말 없음",
+      "createdAt": "2026-12-03T21:28:55.931Z",
+      "seq": 7471
+    },
+    {
+      "id": "c4214b7a",
+      "title": "contacting-an-ex 관계: 술과 충동, 이별",
+      "priority": 30,
+      "note": "2026-12-03 후보: psychologytoday.com/us/blog/adventures-in-dating/201402/why-do-people-drunk-dial-0 (2014-02-06, 저자 확인 필요) 'Alcohol lowers our inhibition levels, which may cause us to say things' 둘째 문장에 'call a former romantic partner'(원인 간선 상대는 heavy-drinking 보다 넓은 '음주' 문서가 맞음). segye.com/newsView/20221022504820 (2022-10-22) '술김에 전화를 건 것’(43.8%)', sidae.com/article/2015081816488022958 (2015-08-18) 56.5% '술 취해서 연락' 후회. drunken-confession 과 관계 검토",
+      "createdAt": "2026-12-03T21:29:55.623Z",
+      "seq": 7472
+    },
+    {
+      "id": "d762e1b4",
+      "title": "tightwad-spending 와 retail-therapy 대립",
+      "priority": 30,
+      "note": "2026-11-26 확인되는 공공 파편 추가(chicagofed 2016). 대립 근거 원문 아직 없음. 후보 KDI 2025 analysisView?art_no=3669 는 고령층 소비성향 하락이라 다른 면",
+      "createdAt": "2026-12-03T21:30:43.561Z",
+      "seq": 7473
     },
     {
       "id": "9634edf0",
@@ -1963,6 +1907,46 @@
       "note": "2026-12-02 kormedi 2866135 는 같은 출처라 못 씀. insight 577918, kormedi 1218797 에 없음. gqkorea 2024-05-09 는 떨어지는 꿈 해몽이라 움찔함과 다름. 한국어 게시판 회고글 필요",
       "createdAt": "2026-12-02T21:16:26.006Z",
       "seq": 7366
+    },
+    {
+      "id": "f4b60cb7",
+      "title": "office-thermostat-conflict 보강: 원인 간선, 추위 체감의 성별 차이",
+      "priority": 20,
+      "note": "2026-12-03 재탐색에서 한 문장 인과 없음. insight.co.kr/news/301220 (2020-08-28) 제목 '춥다며 에어컨 꺼버리는' 과 말다툼 일화(본문 A씨 표기 주의). car.withnews.kr/news/shared-ac-temperature 2026-06-26 '개인의 예민함으로 치부할 때 갈등의 골은 더욱 깊어지기'. fortune.com/2017/08/02/why-your-office-is-too-cold-too-hot 'Every summer, wars over air conditioning erupt'. 403: kukinews, cbc, qz, csmonitor, inc",
+      "createdAt": "2026-12-03T21:21:33.680Z",
+      "seq": 7463
+    },
+    {
+      "id": "d2799126",
+      "title": "reviewing-after-extreme-experiences 보강: 2010년 이전 출처, 관계",
+      "priority": 20,
+      "note": "2026-12-03 재탐색. WSJ 2009-10-05 Fowler·De Avila 'On the Internet, Everyone's a Critic' 의 Amazon 담당자 말 'If you inspire passion in somebody in a good way or a bad way, that is when they want to write a review' (wsj.com 403, starting-points.blogspot.com 전재본만 열림, 전재본은 쓰지 않음). arXiv math/0609228 초록에 없음. 관계 후보: non-complaining 과 대립",
+      "createdAt": "2026-12-03T21:24:08.261Z",
+      "seq": 7464
+    },
+    {
+      "id": "ab60b26e",
+      "title": "deathbed-reconciliation 보강: 대립 간선",
+      "priority": 20,
+      "note": "2026-12-03 aafp 2000 p2543 다시 읽음. 화해를 미루는 이유는 'pride, fear and hesitation' 뿐이고 원한(grudge, resent) 대목 없음. 자존심이나 미루기 쪽 문서가 생기면 대립 후보",
+      "createdAt": "2026-12-03T21:24:19.958Z",
+      "seq": 7465
+    },
+    {
+      "id": "7997f136",
+      "title": "pawning-belongings 관계: borrowing-to-avoid-asking-family 또는 buying-on-credit-at-local-shops",
+      "priority": 20,
+      "note": "2026-12-03 검토. [^6] Reuters 2016 '가족은 캐물으니 전당포가 끌린다' 는 borrowing-to-avoid-asking-family 의 사례에 가깝지만 전당포 일반이 가족에게 묻지 않으려는 것은 아니라 상위 간선 부적합. 원인 간선이면 '가족에게 손 벌리기 꺼림' 같은 별도 현상 문서가 필요",
+      "createdAt": "2026-12-03T21:26:08.936Z",
+      "seq": 7466
+    },
+    {
+      "id": "4ce1ab38",
+      "title": "dreams-as-omens 관계: dreams-of-the-deceased",
+      "priority": 20,
+      "note": "2026-12-03 클리앙 park/18364120 (2023-10-14) 본문 '아버지가 꿈에 나오실 때마다 금전적 이득을 취하는 좋은 꿈' 을 dreams-as-omens 파편으로 더함. 인과는 제목에만 있어(SNS 서지에 제목 못 씀) 간선 근거로 부족. 고인 꿈을 징조로 여긴다는 '때문에' 문장이 있는 출처 필요",
+      "createdAt": "2026-12-03T21:28:07.631Z",
+      "seq": 7468
     },
     {
       "id": "9c55db6a",
