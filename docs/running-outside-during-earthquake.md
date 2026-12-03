@@ -16,6 +16,8 @@
 
 2020년 기사[^4]가 전한 크라이스트처치 병원 CCTV 분석에서 이미 가구나 문 가까이에 있던 사람만 그 밑에 몸을 숨겼고 다른 사람들은 걷거나 뛰기 시작했다.
 
+2020년 미국 리지크레스트 지진 연구[^5]에서 몸을 낮추고 가리고 붙잡기, 문간으로 가기, 밖으로 뛰어나가기 가운데 응답자가 가장 적게 한 것은 몸을 낮추고 가리고 붙잡기였다.
+
 # 관계
 
 ## 상위
@@ -44,3 +46,4 @@
 [^2]: [매체] "경주 인근 지역의 경우 첫 지진이 발생한 뒤 많은 주민들이 앞다투어 건물 밖으로 뛰쳐나올 정도로 지진의 규모가 컸다." — 명희진, 이성원, 홍인기, 한찬규, "[경주 5.8 지진… 한국이 흔들렸다] 부산 80층 휘청 1000여명 뛰쳐나와… 포항선 다리 금 가…", 서울신문, 2016-09-13, https://seoul.co.kr/news/society/2016/09/13/20160913003015, 2026-12-03 접속
 [^3]: [학술] "the most common response during the shaking was to freeze in place (34%), followed by evacuate immediately (20%), duck, cover and hold on (12%)" (흔들림 중 가장 흔한 반응은 그 자리에 얼어붙는 것(34%)이었고 곧바로 대피하기(20%), 몸을 낮추고 가리고 붙잡기(12%)가 뒤를 이었다) — Michael K. Lindell, Carla S. Prater, Shih-Kai Huang 외, 「Behavioral Response in the Immediate Aftermath of Shaking: Earthquakes in Christchurch and Wellington, New Zealand, and Hitachi, Japan」, International Journal of Environmental Research and Public Health 13(11), 2016-11, https://www.mdpi.com/1660-4601/13/11/1137/htm, 2026-12-03 접속
 [^4]: [매체] "Only people who were already near a piece of furniture or a door took shelter there, while others began to walk or even run." (이미 가구나 문 가까이에 있던 사람만 그곳에 몸을 숨겼고 다른 사람들은 걷거나 심지어 뛰기 시작했다.) — Alison Ballance, 「What we do during an earthquake & why it matters」, RNZ, 2020-02-20, https://www.rnz.co.nz/news/ourchangingworld/547182/what-we-do-during-an-earthquake-and-why-it-matters, 2026-12-03 접속
+[^5]: [학술] "Among active responses including DCHO, going to a doorway, and running outside, DCHO was the least likely to be implemented." (몸을 낮추고 가리고 붙잡기(DCHO), 문간으로 가기, 밖으로 뛰어나가기를 포함한 능동적 반응 가운데 DCHO 가 가장 적게 실행되었다.) — Goltz, J.D., Park, H., Quitoriano, V., Wald, D.J., 「Human behavioral response in the Ridgecrest earthquakes: Assessing immediate actions based on data from “Did You Feel It?”」, Bulletin of the Seismological Society of America 110(4), 2020-07-07, https://pubs.usgs.gov/publication/70211037, 2026-12-03 접속
