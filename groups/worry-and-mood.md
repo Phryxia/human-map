@@ -19,6 +19,7 @@
 - [과도한 안심 구하기](../docs/excessive-reassurance-seeking.md) 불안한 사람이 걱정하는 일에 대해 가까운 사람에게 괜찮다는 확인을 거듭 구하고 확인을 받아도 다음에 불안해지면 또 구한다.
   - [건강 안심 구하기](../docs/health-reassurance-seeking.md)
   - [사랑을 확인하는 질문 되풀이하기](../docs/asking-if-still-loved.md)
+- [궂은 날씨 반기며 집에 들어앉기](../docs/welcoming-bad-weather-indoors.md) 사람이 눈, 비, 폭풍이 몰아치는 날을 반기고 그날 집 안에 들어앉아 지낸다.
 - [기분 회복 행동](../docs/mood-repair.md) 기분이 나쁜 사람이 그 기분을 낫게 하려고 먹기, 마시기, 사기, 자기 같은 행동을 한다.
   - [기분을 달래려고 먹기](../docs/emotional-eating.md)
     - [스트레스 받을 때 매운 음식 찾기](../docs/craving-spicy-food-under-stress.md)
