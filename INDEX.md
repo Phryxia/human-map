@@ -555,6 +555,7 @@
 - [사회적 상황 앞의 예기불안](docs/anticipatory-social-anxiety.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [사후 확신 편향](docs/hindsight-bias.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [산 채로 묻힐까 두려워하기](docs/fear-of-premature-burial.md) ([걱정과 기분](groups/worry-and-mood.md))
+- [산불 때 남아 집 지키기](docs/staying-to-defend-home-from-wildfire.md) ([건강과 위험](groups/health-and-safety.md))
 - [산재 신고 꺼리기](docs/not-reporting-workplace-injury.md) ([일터와 일자리](groups/work.md))
 - [살 수 없는 물건 구경만 하기](docs/looking-at-unaffordable-goods.md) ([돈과 소비](groups/money.md))
 - [살던 집에서 늙기](docs/aging-in-place.md) ([사는 곳과 옮겨 살기](groups/where-to-live.md))
