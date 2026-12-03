@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-02T21:30:12.853Z",
-  "nextSeq": 7374,
-  "stops": 412,
+  "savedAt": "2026-12-03T00:37:57.771Z",
+  "nextSeq": 7382,
+  "stops": 413,
   "items": [
     {
       "id": "d04fe82c",
@@ -27,6 +27,38 @@
       "note": "2026-12-02 파편 3개(SNS 2, 매체 1). 학술 후보 Morvinski & Shani OBHDP, daily.jstor.org when-you-know-that-loan-wont-be-repaid. PayPal AU avoid-the-awkward-tax 403",
       "createdAt": "2026-12-02T21:29:37.126Z",
       "seq": 7373
+    },
+    {
+      "id": "cc81456c",
+      "title": "removing-wasp-nests-oneself 보강: 학술·한국어 파편",
+      "priority": 50,
+      "note": "2026-12-03 파편 3개(SD 2001, PSU 2026, UKY 2026). 후보: 부산소방 119.busan.go.kr/119news/156045 (2012-07-23) '벌집을 스스로 제거하려다', 강릉소방서 yy119.gwd.go.kr articleSeq=10025197 (2009-09-03), 둘 다 이 환경에서 연결 끊김. Brownstoner forum giant-wasp-nest-removal 댓글. Pazos 2022 PMC9439987 은 방제 참여 설문이라 약함",
+      "createdAt": "2026-12-03T00:23:48.576Z",
+      "seq": 7378
+    },
+    {
+      "id": "060b72d1",
+      "title": "staying-to-defend-home-from-wildfire 와 delayed-evacuation 관계, 공공 파편",
+      "priority": 50,
+      "note": "2026-12-03 파편 5개(매체 2, 학술 3). 공공 후보: CSIRO 2017-12 fire-shelters 'SHOULD I stay or should I go?'. AJEM 2014-04 McLennan '24 per cent chose stay and defend'. 왕립위원회·CFA 는 PDF 뿐",
+      "createdAt": "2026-12-03T00:27:57.841Z",
+      "seq": 7379
+    },
+    {
+      "id": "45726f40",
+      "title": "running-outside-during-earthquake 보강: 공공·한국어 파편",
+      "priority": 50,
+      "note": "2026-12-03 파편 3개(학술 2, 매체 1). usgs.gov, cdc.gov 403, teara.govt.nz 봇 확인. 경주·포항 현장 기사(kbmaeil.com, seoul.co.kr 2016~2017) 미확인",
+      "createdAt": "2026-12-03T00:33:45.471Z",
+      "seq": 7380
+    },
+    {
+      "id": "bb62df27",
+      "title": "returning-to-dud-fireworks 보강: 학술 파편",
+      "priority": 50,
+      "note": "2026-12-03 파편 3개(공공 2, SNS 1). 학술 후보 McFarland 외 JAMA 1984 251(24) Washington State. canada.ca CHIRPP 타임아웃, CPSC 는 PDF 뿐",
+      "createdAt": "2026-12-03T00:37:46.087Z",
+      "seq": 7381
     },
     {
       "id": "b415144a",
