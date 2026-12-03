@@ -1,0 +1,43 @@
+# 먼저 값 부르기 꺼림
+
+별칭: 없음
+
+흥정이나 협상을 하는 사람이 손해를 볼까 걱정해 자기가 먼저 값이나 조건을 부르지 않고 상대가 부르기를 기다린다.
+
+묶음: [돈과 소비](../groups/money.md)
+
+# 서술
+
+1923년 소설[^1]에서 한 소년은 돈을 말하려다가 자기가 부른 돈보다 적게 줄까 걱정해 도리어 상대에게 얼마나 나가느냐고 물었다.
+
+2008년 칼럼[^2]은 협상가가 첫 제안을 내놓기를 꺼리는 일이 많고 자기 전략을 드러낼까 걱정한다고 적었다.
+
+2013년 연구[^3]의 두 번째 연구에서 첫 제안을 할 때의 불안은 상대에게 이용당할까 하는 걱정에서 나왔다.
+
+# 관계
+
+## 상위
+
+없음.
+
+## 하위
+
+없음.
+
+## 원인
+
+없음.
+
+## 결과
+
+없음.
+
+## 대립
+
+없음.
+
+#돈 #마음
+
+[^1]: [문학] "그는 겨우 안심을 하고서 돈 말하려다가 자기가 부르는 돈보다 적게 주면 어떻게 하나 하고서 도리어 그이더러, "얼마나 나가요?" 하고 물었다." — 나도향, 「행랑자식」, 개벽 40호, 위키문헌, 1923-10, https://ko.wikisource.org/wiki/행랑자식, 2026-12-03 접속
+[^2]: [매체] "Just as some boxers are reluctant to throw the first punch, negotiators are often reluctant to put the first offer on the table. They may be worried that they will telegraph their strategy" (몇몇 권투 선수가 먼저 주먹을 내기를 꺼리듯 협상가는 첫 제안을 테이블에 올리기를 꺼리는 일이 많다. 자기 전략을 드러낼까 걱정하기도 한다) — Noah Goldstein, "Who Should Throw the First Persuasive Punch?", Psychology Today, 2008-11-30, https://www.psychologytoday.com/us/blog/yes/200811/who-should-throw-the-first-persuasive-punch, 2026-12-03 접속
+[^3]: [학술] "Study 2 discerned that anxiety about making the first offer derived from self-perception concerns, represented as anxiety about being taken advantage of by the opposing party." (연구 2는 첫 제안을 할 때의 불안이 자기 인식에 관한 걱정, 곧 상대에게 이용당할까 하는 불안에서 나온다는 것을 가려냈다.) — Ashleigh Shelby Rosette, Shirli Kopelman, JeAnna Lanza Abbott, "Good Grief! Anxiety Sours the Economic Benefits of First Offers", Group Decision and Negotiation, 2013-04-23, https://link.springer.com/article/10.1007/s10726-013-9348-4, 2026-12-03 접속
