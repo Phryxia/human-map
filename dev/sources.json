@@ -41273,5 +41273,11 @@
     "last": "2026-12-03",
     "result": "VERIFIED",
     "lastVerified": "2026-12-03"
+  },
+  "https://gutenberg.pglaf.org/cache/epub/5343/pg5343.txt": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
   }
 }
