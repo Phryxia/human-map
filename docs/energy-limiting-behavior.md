@@ -26,7 +26,7 @@
 
 ## 하위
 
-없음.
+- [추위와 연료비 때문에 일찍 잠자리에 들기](going-to-bed-early-to-keep-warm.md)
 
 ## 원인
 

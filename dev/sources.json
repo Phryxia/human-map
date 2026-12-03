@@ -41501,5 +41501,23 @@
     "last": "2026-12-03",
     "result": "VERIFIED",
     "lastVerified": "2026-12-03"
+  },
+  "https://api.parliament.uk/historic-hansard/commons/1986/mar/06/plight-of-the-elderly": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
+  },
+  "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2019.00357/full": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
+  },
+  "https://www.rnz.co.nz/news/top/565774/pensioners-pinching-pennies-to-pay-for-power": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
   }
 }
