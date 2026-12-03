@@ -86,6 +86,7 @@
 - [고부 갈등](docs/mother-in-law-conflict.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [고스팅](docs/ghosting.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [고용 불안](docs/job-insecurity.md) ([일터와 일자리](groups/work.md))
+- [고인 이야기에 대한 주변 반응 살피기](docs/watching-reactions-to-mentioning-the-dead.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [고인과 이어 가는 유대](docs/continuing-bonds.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [고인에게 습관처럼 전화하려다 멈추기](docs/reaching-to-call-the-dead.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [고인의 물건 간직하기](docs/keeping-belongings-of-the-dead.md) ([돈과 소비](groups/money.md), [혼자 있음과 상실](groups/solitude-and-loss.md), [기억과 떠오르는 생각](groups/memory-and-thoughts.md))

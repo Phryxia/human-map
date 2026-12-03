@@ -41160,5 +41160,22 @@
     "last": "2026-12-03",
     "result": "VERIFIED",
     "lastVerified": "2026-12-03"
+  },
+  "https://www.fadedpage.com/link.php?file=20150436.html": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
+  },
+  "https://uk.finance.yahoo.com/news/nobody-wants-talk-baby-dies-130006911.html": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "UNREACHABLE"
+  },
+  "https://www.romper.com/parenting/maya-vander-selling-sunset-stillbirth": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
   }
 }

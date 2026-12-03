@@ -16,6 +16,7 @@
 - [결혼 전후 이름을 헷갈려 서명하기](../docs/signing-the-wrong-name-around-marriage.md) 결혼으로 성이 바뀌는 사람이 결혼 앞뒤로 서명할 때 옛 이름과 새 이름 가운데 그 자리에 맞지 않는 쪽을 쓴다.
 - [결혼하지 않기로 하기](../docs/choosing-not-to-marry.md) 결혼하지 않은 성인이 결혼하지 않기로 스스로 정하거나 결혼할 생각이 없다고 여긴다.
 - [고부 갈등](../docs/mother-in-law-conflict.md) 시어머니와 며느리가 서로에게 불만을 품고 미워하거나 다툰다.
+- [고인 이야기에 대한 주변 반응 살피기](../docs/watching-reactions-to-mentioning-the-dead.md) 가족을 잃은 사람이 주변 사람이 그 죽음을 입에 올릴지, 자기가 고인 이야기를 꺼내면 어떻게 여길지를 살핀다.
 - [고자질](../docs/tattling.md) 아이가 형제나 또래의 잘못을 부모나 교사 같은 어른에게 일러바친다.
 - [귀가 늦추기](../docs/delaying-going-home.md) 집에 있는 가족과 마주치거나 집안일을 맡기 싫은 사람이 일부러 집에 늦게 들어간다.
   - [나쁜 성적 뒤 집에 들어가기 미루기](../docs/delaying-going-home-after-bad-grades.md)
