@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-03T03:28:38.986Z",
-  "nextSeq": 7412,
-  "stops": 414,
+  "savedAt": "2026-12-03T06:33:41.008Z",
+  "nextSeq": 7418,
+  "stops": 415,
   "items": [
     {
       "id": "a0367e2e",
@@ -35,6 +35,14 @@
       "note": "2026-12-02 파편 3개(SNS 2, 매체 1). 2026-12-03 학술 후보: Morvinski & Shani 2022 OBHDP doi 10.1016/j.obhdp.2022.104117 (초록 열리는 판 못 찾음), Wherry 외 2019 Social Forces 98(2) 초록이 collaborate.princeton.edu 에서 curl 로 안 보임",
       "createdAt": "2026-12-03T03:13:56.137Z",
       "seq": 7402
+    },
+    {
+      "id": "d9b2a796",
+      "title": "psychological-reactance 보강: 나타나는 나이",
+      "priority": 50,
+      "note": "2026-12-03 후보: Brehm 1981 Sex Roles link.springer.com/doi/10.1007/BF00290976 초록(1·6학년, 남아만 예측대로. 쓸 문장에 연구자 실명이 들어 약함), Frank 외 1998 experts.umn.edu 초록(입원 청소년), 센다이시 육아 안내 int.sentia-sendai.jp age2-3(반발 용어 없음). Van Petegem 2015 PMID 25702962 는 봇 확인",
+      "createdAt": "2026-12-03T06:33:34.861Z",
+      "seq": 7417
     },
     {
       "id": "b415144a",
@@ -971,6 +979,14 @@
       "note": "2026-12-03 신설. Lewis [^1] 다음 문장 'Some funk it altogether. R. has been avoiding me for a week.' 은 같은 출처. 두 현상의 원인이나 대립을 말하는 파편 필요. [^2] uk.finance.yahoo.com 은 node fetch 에 429",
       "createdAt": "2026-12-03T03:26:18.487Z",
       "seq": 7411
+    },
+    {
+      "id": "6fcd2422",
+      "title": "forbidden-curiosity 와 psychological-reactance 관계",
+      "priority": 30,
+      "note": "2026-12-03 두 문서 모두 금지가 하고 싶음을 키우는 면. 원인 간선 근거 파편 필요",
+      "createdAt": "2026-12-03T06:21:48.207Z",
+      "seq": 7416
     },
     {
       "id": "9634edf0",
