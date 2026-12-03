@@ -1,64 +1,40 @@
 {
   "version": 1,
-  "savedAt": "2026-12-03T00:37:57.771Z",
-  "nextSeq": 7382,
-  "stops": 413,
+  "savedAt": "2026-12-03T03:28:38.986Z",
+  "nextSeq": 7412,
+  "stops": 414,
   "items": [
     {
-      "id": "d04fe82c",
-      "title": "nap-aversion 보강: 한국어 파편, 낮잠 뒤 두통",
+      "id": "a0367e2e",
+      "title": "removing-wasp-nests-oneself 보강: 학술 파편",
       "priority": 50,
-      "note": "2026-12-02 brunch @zero500/86 낮잠 두통 후보(계정 미사용 확인 필요). SD 999245 2024-03-24 'I hate naps' 는 인용 안 다른 글쓴이 말과 섞임",
-      "createdAt": "2026-12-02T21:23:39.261Z",
-      "seq": 7370
+      "note": "2026-12-03 파편 4개(SD 2001, 매일신문 2014, PSU 2026, UKY 2026). 학술 파편 없음. Pazos 2022 PMC9439987 은 방제 참여 설문이라 약함",
+      "createdAt": "2026-12-03T03:10:30.793Z",
+      "seq": 7399
     },
     {
-      "id": "2411d46d",
-      "title": "walking-tours 보강: SNS·학술 파편, 1900~2000 시기 파편",
+      "id": "ba192eb3",
+      "title": "running-outside-during-earthquake 보강: 공공 파편",
       "priority": 50,
-      "note": "2026-12-02 파편 3개(1818 Keats, 1881 Stevenson, 2021 fnnews). mcst.go.kr 보도자료는 이 환경에서 연결 실패",
-      "createdAt": "2026-12-02T21:25:54.185Z",
-      "seq": 7371
+      "note": "2026-12-03 파편 4개(학술 2, 매체 2). usgs.gov, cdc.gov 403, teara.govt.nz 봇 확인. 기상청 2016 지진연보 PDF 뿐",
+      "createdAt": "2026-12-03T03:13:00.343Z",
+      "seq": 7400
     },
     {
-      "id": "683091a7",
+      "id": "f423bc16",
+      "title": "walking-tours 보강: SNS·학술 파편",
+      "priority": 50,
+      "note": "2026-12-03 파편 4개(1818 Keats, 1881 Stevenson, 1913 Trevelyan, 2021 fnnews). backpackinglight.com why-i-walk 는 본문이 스크립트로 와 못 읽음, forum.alzheimers.org.uk post 1632571 403",
+      "createdAt": "2026-12-03T03:13:48.392Z",
+      "seq": 7401
+    },
+    {
+      "id": "d52a0101",
       "title": "writing-off-owed-money 보강: 한국어 파편, 학술 파편",
       "priority": 50,
-      "note": "2026-12-02 파편 3개(SNS 2, 매체 1). 학술 후보 Morvinski & Shani OBHDP, daily.jstor.org when-you-know-that-loan-wont-be-repaid. PayPal AU avoid-the-awkward-tax 403",
-      "createdAt": "2026-12-02T21:29:37.126Z",
-      "seq": 7373
-    },
-    {
-      "id": "cc81456c",
-      "title": "removing-wasp-nests-oneself 보강: 학술·한국어 파편",
-      "priority": 50,
-      "note": "2026-12-03 파편 3개(SD 2001, PSU 2026, UKY 2026). 후보: 부산소방 119.busan.go.kr/119news/156045 (2012-07-23) '벌집을 스스로 제거하려다', 강릉소방서 yy119.gwd.go.kr articleSeq=10025197 (2009-09-03), 둘 다 이 환경에서 연결 끊김. Brownstoner forum giant-wasp-nest-removal 댓글. Pazos 2022 PMC9439987 은 방제 참여 설문이라 약함",
-      "createdAt": "2026-12-03T00:23:48.576Z",
-      "seq": 7378
-    },
-    {
-      "id": "060b72d1",
-      "title": "staying-to-defend-home-from-wildfire 와 delayed-evacuation 관계, 공공 파편",
-      "priority": 50,
-      "note": "2026-12-03 파편 5개(매체 2, 학술 3). 공공 후보: CSIRO 2017-12 fire-shelters 'SHOULD I stay or should I go?'. AJEM 2014-04 McLennan '24 per cent chose stay and defend'. 왕립위원회·CFA 는 PDF 뿐",
-      "createdAt": "2026-12-03T00:27:57.841Z",
-      "seq": 7379
-    },
-    {
-      "id": "45726f40",
-      "title": "running-outside-during-earthquake 보강: 공공·한국어 파편",
-      "priority": 50,
-      "note": "2026-12-03 파편 3개(학술 2, 매체 1). usgs.gov, cdc.gov 403, teara.govt.nz 봇 확인. 경주·포항 현장 기사(kbmaeil.com, seoul.co.kr 2016~2017) 미확인",
-      "createdAt": "2026-12-03T00:33:45.471Z",
-      "seq": 7380
-    },
-    {
-      "id": "bb62df27",
-      "title": "returning-to-dud-fireworks 보강: 학술 파편",
-      "priority": 50,
-      "note": "2026-12-03 파편 3개(공공 2, SNS 1). 학술 후보 McFarland 외 JAMA 1984 251(24) Washington State. canada.ca CHIRPP 타임아웃, CPSC 는 PDF 뿐",
-      "createdAt": "2026-12-03T00:37:46.087Z",
-      "seq": 7381
+      "note": "2026-12-02 파편 3개(SNS 2, 매체 1). 2026-12-03 학술 후보: Morvinski & Shani 2022 OBHDP doi 10.1016/j.obhdp.2022.104117 (초록 열리는 판 못 찾음), Wherry 외 2019 Social Forces 98(2) 초록이 collaborate.princeton.edu 에서 curl 로 안 보임",
+      "createdAt": "2026-12-03T03:13:56.137Z",
+      "seq": 7402
     },
     {
       "id": "b415144a",
@@ -101,36 +77,12 @@
       "seq": 6549
     },
     {
-      "id": "453efafc",
-      "title": "clearing-throat-to-announce-presence 보강: 학술 파편",
-      "priority": 30,
-      "note": "2026-11-04 'ahem' 학술 검색은 사전 항목뿐. Wharton 2003 ResearchGate 403. Nicholas Nickleby pg967 문학 후보 / 2026-11-24 Trouvain·Truong 2012, Trouvain 2014 (coli.uni-saarland.de, 'ehem' 으로 I'm here now) 는 PDF 뿐. KCI·koreascience 는 의학 기침뿐",
-      "createdAt": "2026-11-24T21:27:58.712Z",
-      "seq": 6550
-    },
-    {
-      "id": "31398311",
-      "title": "isolation-after-driving-cessation 보강: delaying-driving-cessation 관계",
-      "priority": 30,
-      "note": "2026-11-18 인과 한 문장 못 찾음. delaying 에 원인 fear-of-losing-independence 그음 / 2026-11-24 ajc.com/wellness/2025/08/should-i-still-be-driving/ 'One of the barriers for older adults is the fear of isolation, having to request rides and transportation,' 는 고립의 두려움이라 실제 고립 문서와의 원인 간선 근거로 약함. 고립 두려움 문서를 따로 둘지 정할 것",
-      "createdAt": "2026-11-24T21:31:14.292Z",
-      "seq": 6551
-    },
-    {
       "id": "b408d6b9",
       "title": "working-through-heat 와 job-insecurity 관계 보강: 학술 근거",
       "priority": 30,
       "note": "2026-11-25 Lam 2013 PMC4015616(감독자 눈치·돈 벌려고 일을 끊지 않음) 더해 income-loss-worry 원인 근거로 씀. 남은 후보: segye 20240807518194 건설노조, PMC8562852 Pan 2021 은 반대 방향",
       "createdAt": "2026-11-25T03:21:29.960Z",
       "seq": 6575
-    },
-    {
-      "id": "07fcd604",
-      "title": "avoiding-unlucky-numbers 보강: 4 기피의 2000년 이전 파편, superstitious-rituals 관계",
-      "priority": 30,
-      "note": "2026-11-19 Popular Science Monthly 1895 추가. 4층·끝자리 4 기피의 1990년대 한국 기사 못 찾음. medicaltimes 2014 ID=1088559. 2026-11-25 aeaweb 2019 시애틀 중국계 구매자 할인 없음 논문은 PDF 뿐. folklore.usc.edu/chinese-number-four, journeys.dartmouth.edu/folklorearchive/?p=11033 민속 아카이브 미확인 후보",
-      "createdAt": "2026-11-25T03:22:03.448Z",
-      "seq": 6576
     },
     {
       "id": "dc3121e7",
@@ -179,14 +131,6 @@
       "note": "2026-11-25 ONS 2018 공공 파편 추가함. 후보: refinery29.com/fomo-social-media-fear-of-missing-out 2018-06-26 'getting serious FOMO from looking at their photos'(제목 How To Deal When Your Friends Keep Hanging Out Without You). news.cornell.edu 2024/10 what-fuels-our-fear-missing-out 'witnessing friends connecting ... plants seeds of worry'. health.clevelandclinic.org/understanding-fomo 2023-08-23",
       "createdAt": "2026-11-25T15:17:47.679Z",
       "seq": 6620
-    },
-    {
-      "id": "169ad0a1",
-      "title": "rebound-relationship 보강: 관계, 공공 파편",
-      "priority": 30,
-      "note": "2026-11-25 PMC12340182 2025 추가함. 미사용 후보: v.daum.net/v/NSgN16VPdB 2019-10 BBC 코리아(Brumbaugh). 같은 Straight Dope 272378 의 'still in love with the original guy and deeply hurt by the rebound'(같은 출처라 못 씀). holding-back-tears-at-breakup·reluctant-parting 관계 검토",
-      "createdAt": "2026-11-25T15:20:56.663Z",
-      "seq": 6621
     },
     {
       "id": "3dc34811",
@@ -261,28 +205,12 @@
       "seq": 6663
     },
     {
-      "id": "e5b0d882",
-      "title": "near-miss-effect 보강: 한국어 파편, loss-chasing 관계",
-      "priority": 30,
-      "note": "2026-11-26 Reid 1986, sciencenews 2009, GREO 2019 추가. 한국어 공공(kcgp 등)에 니어미스 대목 없음. 후보: gambleaware.nsw.gov.au poker-machines 'encourages you to keep playing'(발행일 미상), Griffiths 1991 europepmc 1880756",
-      "createdAt": "2026-11-26T03:21:00.796Z",
-      "seq": 6672
-    },
-    {
       "id": "e147be9e",
       "title": "underestimating-own-survival 보강: 2000년 이전 파편, 연금 결과 간선",
       "priority": 30,
       "note": "2026-11-26 Ludwig 2013, Heimer 2019 추가. Hurd McGarry 1995, Gan 2003 은 생명표와 대체로 맞다고 보고해 반대 근거. NBER digest 202011 survival-pessimism 'survival pessimism can explain why annuities' 대목은 인과 후보, 상대 문서 연금 회피 신규 현상 후보",
       "createdAt": "2026-11-26T03:25:41.928Z",
       "seq": 6673
-    },
-    {
-      "id": "a0ebbc18",
-      "title": "sensitive-tasks-on-public-wifi 보강: 한국어 파편",
-      "priority": 30,
-      "note": "2026-11-26 getcybersafe 2020 추가(수치 출처는 Norton 2017). KISA·과기정통부 실태조사 HTML 에 공용 와이파이 업무 비율 못 찾음. 매체 후보: researchco.ca 2025-12-18, comparethemarket 2026 britains-wifi-blind-spot",
-      "createdAt": "2026-11-26T03:30:01.475Z",
-      "seq": 6674
     },
     {
       "id": "fad21e18",
@@ -307,14 +235,6 @@
       "note": "2026-11-26 TheJournal.ie 2010-10-27 파편 추가. 같은 글이 술은 행동과 관계없다는 연구를 언급해 heavy-drinking 원인 근거로 쓰지 않음. breaking-up 문서 없음. PMC7709927 은 reCAPTCHA",
       "createdAt": "2026-11-26T09:30:25.232Z",
       "seq": 6692
-    },
-    {
-      "id": "888ed4d7",
-      "title": "keeping-locks-of-hair 보강: 시기 변화",
-      "priority": 30,
-      "note": "2026-11-20 Lutz 2010 Cambridge 초록 없음, Little Women 514 는 4개 문서 사용 중. 2026-11-26 startribune 260484021 전쟁 중 머리카락 글은 403, blog.nationalarchives.gov.uk/lock-love 는 405. 남은 후보: hardinmuseums.org art-of-hair-wreaths, rafmuseum.org.uk ?p=9705",
-      "createdAt": "2026-11-26T09:30:54.293Z",
-      "seq": 6693
     },
     {
       "id": "0b710d5c",
@@ -987,6 +907,70 @@
       "note": "2026-11-18 SNS talkofthevillages t-160344 더함. 2026-11-24 한국어 기사 검색 실패. 2026-12-02 번거로움에 맞는 원인 문서 없음. 후보: gransnet 1336103 ?pg=5, city-data austin 974182",
       "createdAt": "2026-12-02T21:16:33.059Z",
       "seq": 7367
+    },
+    {
+      "id": "fa4b7b84",
+      "title": "clearing-throat-to-announce-presence 보강: 학술 파편",
+      "priority": 30,
+      "note": "2026-11-04 'ahem' 학술 검색은 사전 항목뿐. Wharton 2003 ResearchGate 403 / 2026-11-24 Trouvain·Truong 2012, Trouvain 2014 (coli.uni-saarland.de) 는 PDF 뿐 / 2026-12-03 Europe PMC throat clearing+presence 검색은 틱·음성장애뿐",
+      "createdAt": "2026-12-03T03:14:19.214Z",
+      "seq": 7403
+    },
+    {
+      "id": "dfea3a76",
+      "title": "avoiding-unlucky-numbers 보강: 4 기피의 2000년 이전 파편",
+      "priority": 30,
+      "note": "2026-11-19 4층·끝자리 4 기피의 1990년대 한국 기사 못 찾음. folklore.usc.edu/chinese-number-four, journeys.dartmouth.edu/folklorearchive/?p=11033 민속 아카이브 미확인 후보. 2026-12-03 superstitious-rituals 상위 연결함",
+      "createdAt": "2026-12-03T03:14:43.044Z",
+      "seq": 7404
+    },
+    {
+      "id": "4d4e351b",
+      "title": "isolation-after-driving-cessation 보강: delaying-driving-cessation 관계",
+      "priority": 30,
+      "note": "2026-11-18 인과 한 문장 못 찾음 / 2026-11-24 ajc.com should-i-still-be-driving 'fear of isolation' 은 고립의 두려움이라 약함. 고립 두려움 문서를 따로 둘지 정할 것",
+      "createdAt": "2026-12-03T03:14:52.209Z",
+      "seq": 7405
+    },
+    {
+      "id": "85485034",
+      "title": "sensitive-tasks-on-public-wifi 보강: 한국어 파편",
+      "priority": 30,
+      "note": "2026-11-26 KISA·과기정통부 실태조사 HTML 에 비율 없음 / 2026-12-03 boannews 54100 403, 한국어 검색은 보안 가이드뿐. 매체 후보: researchco.ca 2025-12-18, comparethemarket 2026 britains-wifi-blind-spot",
+      "createdAt": "2026-12-03T03:15:23.175Z",
+      "seq": 7406
+    },
+    {
+      "id": "fd99acf4",
+      "title": "near-miss-effect 관계: loss-chasing",
+      "priority": 30,
+      "note": "2026-12-03 근거 원문 아직 없음. gambleaware.nsw.gov.au poker-machines 'encourages you to keep playing'(발행일 미상)",
+      "createdAt": "2026-12-03T03:17:04.615Z",
+      "seq": 7407
+    },
+    {
+      "id": "ed3cc3ba",
+      "title": "keeping-locks-of-hair 보강: 시기 변화",
+      "priority": 30,
+      "note": "2026-11-20 Lutz 2010 초록 없음, Little Women 514 는 4개 문서 사용 중. 2026-11-26 startribune 403, nationalarchives 405. 2026-12-03 rafmuseum ?p=9705 는 홈으로 감, hardinmuseums 404, Anne of Green Gables 45 는 4개 문서 사용 중, loc.gov 봇 확인. 필요: 1900~2000 파편",
+      "createdAt": "2026-12-03T03:20:00.926Z",
+      "seq": 7408
+    },
+    {
+      "id": "23b873a4",
+      "title": "rebound-relationship 보강: 관계, 공공 파편",
+      "priority": 30,
+      "note": "2026-12-03 BBC 코리아 2019 추가. holding-back-tears-at-breakup·reluctant-parting 관계 검토. 공공 파편 없음",
+      "createdAt": "2026-12-03T03:21:00.415Z",
+      "seq": 7409
+    },
+    {
+      "id": "0938ccb6",
+      "title": "watching-reactions-to-mentioning-the-dead 관계: avoiding-the-grieving-and-ill",
+      "priority": 30,
+      "note": "2026-12-03 신설. Lewis [^1] 다음 문장 'Some funk it altogether. R. has been avoiding me for a week.' 은 같은 출처. 두 현상의 원인이나 대립을 말하는 파편 필요. [^2] uk.finance.yahoo.com 은 node fetch 에 429",
+      "createdAt": "2026-12-03T03:26:18.487Z",
+      "seq": 7411
     },
     {
       "id": "9634edf0",
@@ -2165,14 +2149,6 @@
       "seq": 301
     },
     {
-      "id": "2580610d",
-      "title": "등교 거부 뒤 또래 관계 문제",
-      "priority": 10,
-      "note": "aafp.org 2003 p1555 'Short-term sequelae include ... problems with peer relationships'. school-refusal 의 결과 후보",
-      "createdAt": "2026-10-18T12:36:29.383Z",
-      "seq": 320
-    },
-    {
       "id": "cb03f0aa",
       "title": "학습된 무력감이 일반화된 뒤의 우울한 기분",
       "priority": 10,
@@ -2187,14 +2163,6 @@
       "note": "skipping-breakfast 와 no-time-to-exercise 모두 '시간이 없어서' 가 1순위 이유. 공통 상위를 말하는 파편을 찾아야 간선",
       "createdAt": "2026-10-19T06:37:55.055Z",
       "seq": 477
-    },
-    {
-      "id": "a0289254",
-      "title": "나이 들어 같은 기억을 거듭 꺼내기의 의미 찾기",
-      "priority": 10,
-      "note": "brunch.co.kr/@philanthr/14 (2026-04-08) '이미 여러 번 꺼낸 기억인데도 또 꺼냅니다.' 저자는 망각이 아니라 삶을 다시 이해하려는 데서 원인을 찾음. retelling-same-story 원인 후보, destination-memory-failure 와 대비. 이어지는 문장은 추출이 깨져 미확인",
-      "createdAt": "2026-10-19T08:51:09.088Z",
-      "seq": 491
     },
     {
       "id": "f704fd22",
@@ -2283,14 +2251,6 @@
       "note": "2026-10-28 Pride and Prejudice 12장 pg1342 'Miss Bingley was then sorry that she had proposed the delay'. ritual-refusal, lingering-goodbye 와 관계 후보",
       "createdAt": "2026-10-28T12:17:09.731Z",
       "seq": 2543
-    },
-    {
-      "id": "e2936c0b",
-      "title": "유족이 주변 사람이 그 일을 꺼낼지 신경 쓰기",
-      "priority": 10,
-      "note": "2026-10-29 avoiding-the-grieving-and-ill 보강 중. 후보: C. S. Lewis, A Grief Observed 1961, fadedpage 20150436 'trying to make up their minds whether they’ll ‘say something about it’ or not. I hate it if they do, and if they don’t.' (쿠키 리다이렉트로 source-check 확인 필요). avoiding-the-grieving-and-ill 의 상대 쪽",
-      "createdAt": "2026-10-29T06:14:25.067Z",
-      "seq": 2621
     },
     {
       "id": "4a3d72a5",
@@ -3763,6 +3723,14 @@
       "note": "2026-12-02 Pew 2016 [^1] 에서 후기를 가끔 읽는 사람 61% 가 진실성 판단이 어렵다고 답함. 한국어 후보: 서울경제 2025-07-25 daum 20250725203741120 은 플랫폼 정렬 얘기라 사람의 의심이 아님",
       "createdAt": "2026-12-02T21:27:08.273Z",
       "seq": 7372
+    },
+    {
+      "id": "526dad63",
+      "title": "유족이 주변 사람이 그 일을 꺼낼지 신경 쓰기",
+      "priority": 10,
+      "note": "2026-12-03 후보 id watching-reactions-to-mentioning-the-dead. Lewis A Grief Observed fadedpage 20150436 은 쿠키 리다이렉트로 source-check NOT_FOUND(dev 항목 있음). HuffPost 2021-10-25 Kate Suddes 'When I mention him now, I can imagine what everyone's thinking' 는 uk.finance.yahoo.com 판이 429. Macmillan 포럼 268303, csn.cancer.org/node/217316 은 본문이 스크립트. annemoss.com 은 다른 문서가 이미 씀. avoiding-the-grieving-and-ill 의 상대 쪽",
+      "createdAt": "2026-12-03T03:23:42.960Z",
+      "seq": 7410
     },
     {
       "id": "02b2f242",
