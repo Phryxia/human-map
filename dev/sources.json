@@ -40929,15 +40929,15 @@
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=8500187&rettype=abstract&retmode=text": {
     "first": "2026-12-02",
-    "last": "2026-12-02",
+    "last": "2026-12-03",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-02"
+    "lastVerified": "2026-12-03"
   },
   "https://boards.straightdope.com/t/do-you-feel-disoriented-and-feel-like-a-lot-of-time-has-passed-after-a-nap/695862": {
     "first": "2026-12-02",
-    "last": "2026-12-02",
+    "last": "2026-12-03",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-02"
+    "lastVerified": "2026-12-03"
   },
   "https://gutenberg.pglaf.org/cache/epub/35698/pg35698.txt": {
     "first": "2026-12-02",
@@ -41102,6 +41102,12 @@
     "lastVerified": "2026-12-03"
   },
   "https://www.dsb.no/en/Safe-everyday-life/Fireworks-and-explosives/why-you-should-never-try-to-light-a-firework-twice/": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
+  },
+  "https://brunch.co.kr/@zero500/86": {
     "first": "2026-12-03",
     "last": "2026-12-03",
     "result": "VERIFIED",
