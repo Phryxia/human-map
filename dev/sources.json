@@ -41321,5 +41321,11 @@
     "last": "2026-12-03",
     "result": "VERIFIED",
     "lastVerified": "2026-12-03"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7709934/fullTextXML": {
+    "first": "2026-12-03",
+    "last": "2026-12-03",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-03"
   }
 }
