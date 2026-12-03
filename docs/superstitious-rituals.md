@@ -32,6 +32,7 @@
 - [달과 별똥별에 소원 빌기](wishing-on-moon-and-stars.md)
 - [행운의 물건 지니기](carrying-lucky-charms.md)
 - [네잎클로버 찾기](four-leaf-clover-hunting.md)
+- [불길한 숫자 피하기](avoiding-unlucky-numbers.md)
 
 ## 원인
 
