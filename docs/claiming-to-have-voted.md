@@ -4,7 +4,7 @@
 
 투표하지 않은 사람이 설문이나 면접에서 투표했다고 답한다.
 
-묶음: [시민 참여와 공공의 일](../groups/civic-life.md)
+묶음: [남의 시선과 창피함](../groups/others-gaze.md)
 
 # 서술
 
@@ -16,7 +16,7 @@
 
 ## 상위
 
-없음.
+- [좋게 보이는 행동 부풀려 답하기](overreporting-desirable-behavior.md)
 
 ## 하위
 
