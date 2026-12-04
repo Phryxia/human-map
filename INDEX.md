@@ -772,6 +772,7 @@
 - [여행 기념품 사 오기](docs/buying-souvenirs-for-others.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [여행 중 실시간으로 올리기](docs/posting-travel-in-real-time.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [여행 짐 많이 싸기](docs/overpacking.md) ([걱정과 기분](groups/worry-and-mood.md))
+- [여행 짐에 빠뜨린 것이 있을까 걱정하기](docs/fear-of-forgetting-something-when-traveling.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [여행지에서 엽서 보내기](docs/sending-travel-postcards.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [연금 조기 수령](docs/early-pension-claiming.md) ([돈과 소비](groups/money.md))
 - [연락받는 사람의 감사 과소평가](docs/underestimating-reach-out-appreciation.md) ([판단과 어림의 치우침](groups/judgment-biases.md))

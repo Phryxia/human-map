@@ -102,6 +102,7 @@
   - [밤 소리를 침입자로 여기기](../docs/imagining-intruders-at-night.md)
   - [밤에 거울 보기 두려워하기](../docs/fear-of-mirrors-at-night.md)
   - [침대 밑에 누가 숨어 있을까 두려워하기](../docs/fear-of-something-under-the-bed.md)
+- [여행 짐에 빠뜨린 것이 있을까 걱정하기](../docs/fear-of-forgetting-something-when-traveling.md) 여행을 떠나는 사람이 챙겨야 할 물건 가운데 무언가를 빠뜨렸을까 걱정하며 짐 목록을 거듭 훑는다.
 - [연말의 허전함](../docs/year-end-emptiness.md) 한 해가 끝나 갈 무렵 사람이 지나간 해를 돌아보며 허전해하거나 울적해한다.
 - [울고 난 뒤 후련함](../docs/relief-after-crying.md) 한바탕 운 사람이 울고 난 뒤 마음이 가벼워졌다고 느낀다.
 - [위기 때 신에게 약속을 걸고 빌기](../docs/bargaining-prayer-in-crisis.md) 목숨이 걸린 위기에 놓인 사람이 신에게 살려 주면 무엇을 하겠다고 약속하며 빈다.
