@@ -41336,21 +41336,21 @@
   },
   "https://archive.cdc.gov/www_cdc_gov/media/releases/2013/p0516-pool-contamination.html": {
     "first": "2026-12-03",
-    "last": "2026-12-03",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-04"
   },
   "https://journals.bcit.ca/index.php/ehj/article/view/63": {
     "first": "2026-12-03",
-    "last": "2026-12-03",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-04"
   },
   "https://www.cbsnews.com/news/half-of-americans-use-swimming-pool-in-lieu-of-shower-study-finds": {
     "first": "2026-12-03",
-    "last": "2026-12-03",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-04"
   },
   "https://stacks.cdc.gov/view/cdc/64563": {
     "first": "2026-12-03",
@@ -42408,6 +42408,12 @@
     "lastVerified": "2026-12-04"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:8711058%20AND%20SRC:MED&resultType=core&format=xml": {
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-04"
+  },
+  "https://kormedi.com/1609338/": {
     "first": "2026-12-04",
     "last": "2026-12-04",
     "result": "VERIFIED",
