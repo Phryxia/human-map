@@ -39,6 +39,7 @@
 - [부정적 평가에 대한 두려움](../docs/fear-of-negative-evaluation.md) 사람이 다른 사람에게 부정적으로 평가받을 수 있는 상황에서 불안과 긴장을 느낀다.
   - [얼굴 붉어질까 두려워하기](../docs/fear-of-blushing.md)
 - [빈대 생긴 일 숨기기](../docs/hiding-bedbug-infestation.md) 집에 빈대가 생긴 사람이 창피하거나 불이익이 두려워 주변과 집주인에게 알리지 않고 숨긴다.
+- [사람들이 모인 방에 들어서기 꺼리기](../docs/hesitating-to-enter-a-full-room.md) 이미 사람들이 모여 앉은 방이나 강의실에 들어가야 하는 사람이 모두의 눈이 자기에게 쏠릴까 봐 들어서기를 머뭇거리거나 아예 들어가지 않는다.
 - [사진 찍히기 피하기](../docs/avoiding-being-photographed.md) 사진을 찍는 자리에 있는 사람이 자기 모습이 사진에 남는 것을 꺼려 카메라를 피하거나 사진에서 빠진다.
 - [사투리 숨기기](../docs/hiding-regional-accent.md) 고향을 떠난 사람이 낯선 자리에서 자기 사투리나 지역 억양을 숨기거나 표준어로 고쳐 말한다.
 - [사회불안의 안전 행동](../docs/social-anxiety-safety-behaviors.md) 사회적 상황에서 불안한 사람이 남의 눈에 띄거나 부정적으로 보이지 않으려고 눈 맞춤을 피하거나 말수를 줄인다.

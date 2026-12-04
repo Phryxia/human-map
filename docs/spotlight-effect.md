@@ -24,6 +24,8 @@
 
 2025년 칼럼[^8]은 새 옷을 입은 날, 머리를 엉뚱하게 자른 날, 넘어지거나 커피를 쏟은 날 주변 사람 모두가 나를 쳐다보는 것 같은 과도한 느낌을 받는다고 쓴다.
 
+2026년 대학생 잡지 글[^9]의 필자는 늦게 강의실에 들어가느니 아예 수업에 빠지는 결정의 큰 부분을 조명 효과로 설명했다.
+
 # 관계
 
 ## 상위
@@ -40,7 +42,7 @@
 
 ## 결과
 
-없음.
+- [사람들이 모인 방에 들어서기 꺼리기](hesitating-to-enter-a-full-room.md)[^9]
 
 ## 대립
 
@@ -56,3 +58,4 @@
 [^6]: [매체] "Using the concept of the “spotlight effect” − our tendency as humans to overestimate how much others are judging our appearance − this difficulty may lead to more anxiety" (다른 사람이 자기 겉모습을 얼마나 평가하는지 과대 추정하는 인간의 경향인 "조명 효과" 개념을 빌리면 이 어려움은 더 큰 불안으로 이어질 수 있다) — Emily Hemendinger, "Zoom Time May Be Linked to Discontent with One's Own Appearance", Scientific American, 2023-10-09, https://www.scientificamerican.com/article/zoom-time-may-be-linked-to-discontent-with-ones-own-appearance/, 2026-11-15 접속
 [^7]: [학술] "For instance, consider the spotlight effect which occurs when individuals overestimate the extent to which others notice and evaluate their actions and appearance (Gilovich et al., 2000)." (예를 들어 조명 효과는 다른 사람들이 자기 행동과 겉모습을 얼마나 알아차리고 평가하는지를 과대 추정할 때 일어난다.) — S. A. J. Birch 외, "Targeting cognitive biases to improve social cognition and social emotional health", Frontiers in Psychology, 2025-03-19, https://pmc.ncbi.nlm.nih.gov/articles/PMC11961986/, 2026-10-20 접속
 [^8]: [매체] "새 옷을 입었을 때, 머리를 엉뚱하게 자른 날, 가게에서 미끄러져 넘어졌던 일, 실수로 커피를 쏟았던 날, 마치 주변 모든 사람이 나를 쳐다보는 것 같고, 내가 한 실수나 상황이 커다란 이슈(issue)가 된 것처럼 과도한 느낌을 받게 된다." — 홍승표, 「'진짜 나'로 살아가는 용기: 스포트라이트 효과(Spotlight Effect)」, 충북일보, 2025-09-14, https://www.inews365.com/news/article.html?no=885468, 2026-10-20 접속
+[^9]: [매체] "A big part of this decision is something psychologists call the “spotlight effect,” or the tendency to overestimate how much other people notice us." (이 결정의 큰 부분은 심리학자들이 조명 효과라 부르는 것, 곧 다른 사람이 나를 얼마나 알아차리는지 과대 추정하는 경향이다.) — Eva Sanko, "Better Never Than Late: Why Does No One Want to Walk Into Class Late?", Her Campus, 2026-04-15, https://www.hercampus.com/school/fsu/campus-better-never-than-late-why-does-no-one-want-to-walk-into-class-late/, 2026-12-04 접속
