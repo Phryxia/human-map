@@ -37220,9 +37220,9 @@
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6770433/": {
     "first": "2026-11-27",
-    "last": "2026-11-27",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-27"
+    "lastVerified": "2026-12-04"
   },
   "https://simonwillison.net/2026/Sep/11/feeling-sad-about-ai/": {
     "first": "2026-11-27",
@@ -37232,15 +37232,15 @@
   },
   "https://www.discovermagazine.com/theres-more-to-technophobia-than-the-fear-of-technology-41912": {
     "first": "2026-11-27",
-    "last": "2026-11-27",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-27"
+    "lastVerified": "2026-12-04"
   },
   "https://my.clevelandclinic.org/health/diseases/22853-technophobia": {
     "first": "2026-11-27",
-    "last": "2026-11-27",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-27"
+    "lastVerified": "2026-12-04"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8684066/": {
     "first": "2026-11-27",
@@ -42402,6 +42402,12 @@
     "lastVerified": "2026-12-04"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:11115004%20AND%20SRC:MED&resultType=core&format=xml": {
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-04"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:8711058%20AND%20SRC:MED&resultType=core&format=xml": {
     "first": "2026-12-04",
     "last": "2026-12-04",
     "result": "VERIFIED",
