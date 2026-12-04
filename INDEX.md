@@ -878,6 +878,7 @@
 - [음악 듣다 돋는 소름](docs/music-chills.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [음주 후 운전](docs/drink-driving.md) ([길과 운전](groups/roads-and-driving.md))
 - [응원 팀의 승리를 내 것처럼 말하기](docs/basking-in-reflected-glory.md) ([스포츠와 놀이](groups/sports-and-games.md))
+- [응원 팀이 진 뒤 거리 두기](docs/cutting-off-reflected-failure.md) ([스포츠와 놀이](groups/sports-and-games.md))
 - [응원하는 팀이 진 뒤 기분 가라앉기](docs/mood-drop-after-teams-loss.md) ([스포츠와 놀이](groups/sports-and-games.md))
 - [의례적 사양](docs/ritual-refusal.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [의무 해제 뒤에도 마스크 쓰기](docs/keeping-mask-after-mandate.md) ([건강과 위험](groups/health-and-safety.md))
