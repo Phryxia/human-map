@@ -1,9 +1,25 @@
 {
   "version": 1,
-  "savedAt": "2026-12-04T15:39:35.224Z",
-  "nextSeq": 7563,
-  "stops": 426,
+  "savedAt": "2026-12-04T18:24:26.186Z",
+  "nextSeq": 7571,
+  "stops": 427,
   "items": [
+    {
+      "id": "1dbab8c4",
+      "title": "hesitating-to-enter-a-full-room 보강: 학술 파편, 늦게 도착한 사람",
+      "priority": 50,
+      "note": "2026-12-04 Mayo Clinic 사회불안 증상 목록 'Entering a room in which people are already seated' 후보(이 환경에서 열리지 않음). An Old-Fashioned Girl(2787) Polly 대목은 274자로 상한 넘음",
+      "createdAt": "2026-12-04T18:21:36.140Z",
+      "seq": 7569
+    },
+    {
+      "id": "d4c34f7e",
+      "title": "empty-nest-syndrome 와 after-visit-emptiness 관계, 시기 보강",
+      "priority": 50,
+      "note": "2026-12-04 파편이 2019, 2024, 미상뿐. APA Monitor 2003 apr03/pluses(빈 둥지 반대 결과), 2026-09 empty-nest-parents 후보. Udolpho(3268) vacant chair 대목 후보",
+      "createdAt": "2026-12-04T18:23:33.094Z",
+      "seq": 7570
+    },
     {
       "id": "ebe31a1a",
       "title": "hiding-illiteracy 관계: pretending-to-understand, poverty-shame, 상위 후보",
@@ -939,6 +955,14 @@
       "note": "2026-12-04 Woolf Night and Day [^1] 문학 넣음. Kafka The Trial 7장(pglaf 7849) 일 대신 책상 물건 옮기기는 한 문장 239자. Horton 2026 [^7] 준비 불안 원인 후보, 원인 쪽 문서 없음",
       "createdAt": "2026-12-04T15:39:25.310Z",
       "seq": 7562
+    },
+    {
+      "id": "4c2d4bda",
+      "title": "post-wedding-blues 관계: after-visit-emptiness 와 공통 상위(큰일 뒤 허탈감)",
+      "priority": 30,
+      "note": "2026-12-04 Anne of the Island(51) 'spoiled this long-expected day' 졸업식 뒤 씁쓸함 후보. 공통 상위 문서 없음",
+      "createdAt": "2026-12-04T18:19:52.780Z",
+      "seq": 7568
     },
     {
       "id": "9634edf0",
@@ -3803,6 +3827,14 @@
       "note": "2026-12-04 underreporting-undesirable-behavior [^3] 2007 AIDS 가 사회적 바람직성 때문에 민감한 행동을 적게 답한다고 말함. 문서가 생기면 원인 간선 근거",
       "createdAt": "2026-12-04T09:34:07.743Z",
       "seq": 7549
+    },
+    {
+      "id": "143a628e",
+      "title": "떠난 사람이 앉았던 빈자리 바라보기",
+      "priority": 10,
+      "note": "2026-12-04 Udolpho(3268) 'the first object, which struck her sight, was the vacant chair, where Valancourt had sat.' Rilla(3796) Jem 의 vacant chair 대목. after-visit-emptiness 와 관계 후보",
+      "createdAt": "2026-12-04T18:19:52.724Z",
+      "seq": 7567
     },
     {
       "id": "02b2f242",
