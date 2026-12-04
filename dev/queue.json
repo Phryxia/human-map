@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-04T03:38:32.347Z",
-  "nextSeq": 7524,
-  "stops": 422,
+  "savedAt": "2026-12-04T06:35:37.471Z",
+  "nextSeq": 7535,
+  "stops": 423,
   "items": [
     {
       "id": "476221d7",
@@ -59,6 +59,22 @@
       "note": "2026-12-04 학술은 Kreusslein 2025 추가함. surreynowleader Angus Reid '41 per cent of car stars find it embarrassing when they’re caught', VWFS 2021 56% 신호 대기 중 들킴 후보",
       "createdAt": "2026-12-04T03:38:04.857Z",
       "seq": 7523
+    },
+    {
+      "id": "287c254e",
+      "title": "underreporting-food-intake 보강: 단것과 체질량지수 조건",
+      "priority": 50,
+      "note": "2026-12-04 NCI Dietary Assessment Primer misreporting 페이지 'sweets/desserts are prone to more underreporting than are fruits and vegetables', 'most consistently with body mass index'(발행일 미상). Stice 2015 PMC4580962 남성과 높은 BMI. SNS 파편 없음",
+      "createdAt": "2026-12-04T06:31:26.577Z",
+      "seq": 7532
+    },
+    {
+      "id": "d0d47749",
+      "title": "underreporting-undesirable-behavior 보강: 원인 사회적 바람직성, 코티닌 검증, 다른 시기",
+      "priority": 50,
+      "note": "2026-12-04 PMC11610607 (2007 AIDS) 'sensitive and illegal behaviors may continue to be underreported by survey respondents because social desirability and impression management remain part of the interview process'. withholding-information-from-doctors 와 관계 검토",
+      "createdAt": "2026-12-04T06:35:22.707Z",
+      "seq": 7534
     },
     {
       "id": "ebe31a1a",
@@ -947,6 +963,14 @@
       "note": "2026-12-04 startsat60 2026 [^3] 은 어둠 속에 앉기와 일찍 잠자리 들기를 한 문장에 묶음. 공통 상위 문서 없음",
       "createdAt": "2026-12-04T00:12:30.913Z",
       "seq": 7499
+    },
+    {
+      "id": "ce5d47a4",
+      "title": "underreporting-food-intake 상위 검토: underreporting-undesirable-behavior",
+      "priority": 30,
+      "note": "2026-12-04 FoodNavigator 2018 'some change what they record knowing they are part of a survey'. 먹은 양 축소가 나쁘게 보이는 행동 축소의 특수한 경우인지 받칠 출처 필요. age-heaping, rounding-reported-weight 는 judgment-biases 묶음 roots 에 그대로",
+      "createdAt": "2026-12-04T06:35:22.627Z",
+      "seq": 7533
     },
     {
       "id": "9634edf0",
@@ -3787,6 +3811,14 @@
       "note": "2026-12-04 hercampus queens-u classic-winter-memories-your-childhood-0 (2018-01-18) 'pretending to hold an invisible cigarette, smoking from its tip and blowing out puffs of cold air'. pretend-smoking-in-childhood 의 하위 후보",
       "createdAt": "2026-12-04T03:17:42.938Z",
       "seq": 7521
+    },
+    {
+      "id": "33f494b0",
+      "title": "연금 자격을 얻으려 나이 부풀려 답하기",
+      "priority": 10,
+      "note": "2026-12-04 age-heaping 보강 중. Budd & Guinnane 1991 Population Studies(experts.umn.edu) 'The pension and the lack of civil registration of births before 1864 caused many Irish to exaggerate their ages in the Census of 1911.', Hansard 1908-12-09 irish-pension-claims 'a great many people understated their ages in the Census papers', timeline.ie 2013. understating-age 와 대립 또는 형제 후보",
+      "createdAt": "2026-12-04T06:28:03.186Z",
+      "seq": 7531
     },
     {
       "id": "02b2f242",
