@@ -1116,5 +1116,13 @@
       "low-self-esteem",
       "psychological-reactance"
     ]
+  },
+  {
+    "id": "sports-and-games",
+    "title": "스포츠와 놀이",
+    "summary": "사람이 경기를 보거나 놀이를 하며 느끼고 하는 일이다.",
+    "roots": [
+      "yelling-at-the-tv-during-sports"
+    ]
   }
 ]

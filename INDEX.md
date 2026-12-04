@@ -1043,6 +1043,7 @@
 - [죽음 이야기 피하기](docs/avoiding-death-talk.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [죽음을 서로 모르는 척하기](docs/mutual-pretense-about-dying.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [준사회적 관계](docs/parasocial-relationship.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [중계를 보며 TV에 대고 소리치기](docs/yelling-at-the-tv-during-sports.md) ([스포츠와 놀이](groups/sports-and-games.md))
 - [중고 직거래 상대를 만나는 부담](docs/wariness-meeting-secondhand-buyers.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [중요한 말을 추신에 적기](docs/saving-the-point-for-the-postscript.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [즐거운 일을 기다리는 즐거움](docs/pleasure-of-anticipation.md) ([걱정과 기분](groups/worry-and-mood.md))
