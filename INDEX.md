@@ -949,6 +949,7 @@
 - [자녀 사교육 불안](docs/private-tutoring-anxiety.md) ([돈과 소비](groups/money.md))
 - [자녀 사진을 소셜 미디어에 올리기](docs/sharenting.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [자녀 시험 날 시험장 밖에서 빌기](docs/praying-outside-exam-hall.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [자녀가 떠난 뒤의 허전함](docs/empty-nest-syndrome.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [자녀의 첫 휴대폰을 두고 망설이기](docs/first-phone-for-child-dilemma.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [자동차 정기검사 기한 넘기기](docs/missing-vehicle-inspection.md) ([길과 운전](groups/roads-and-driving.md))
 - [자리 양보 망설임](docs/hesitating-to-offer-seat.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))

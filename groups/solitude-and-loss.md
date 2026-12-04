@@ -49,6 +49,7 @@
   - [물건에 이름 붙이고 사람처럼 대하기](../docs/treating-objects-as-companions.md)
   - [식물에게 말 걸기](../docs/talking-to-plants.md)
 - [이삿날 빈집 둘러보기](../docs/last-look-at-empty-house.md) 이사를 떠나는 사람이 짐을 뺀 빈집을 마지막으로 둘러보며 낯섦과 아쉬움을 느낀다.
+- [자녀가 떠난 뒤의 허전함](../docs/empty-nest-syndrome.md) 자녀가 집을 떠난 뒤 부모가 자녀의 빈자리를 느끼며 허전해하거나 슬퍼한다.
 - [장례에서 눈물이 나지 않음](../docs/no-tears-at-funeral.md) 가까운 사람이 죽은 자리에서 눈물이 나지 않는 사람이 그것을 이상하게 여기거나 남들이 자기를 무정하게 볼까 신경 쓴다.
 - [적막해서 TV 켜 두기](../docs/leaving-tv-on-for-company.md) 집에 혼자 있는 사람이 보지 않으면서도 조용함을 피하려고 텔레비전을 켜 둔다.
 - [죽기 전에 간직한 편지와 기록 없애기](../docs/destroying-private-papers-before-death.md) 죽음을 앞둔 사람이 자기가 죽은 뒤 남의 손에 넘어가지 않도록 간직해 온 편지나 일기, 사진, 디지털 기록을 태우거나 지운다.
