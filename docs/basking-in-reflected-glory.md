@@ -1,0 +1,40 @@
+# 응원 팀의 승리를 내 것처럼 말하기
+
+별칭: 없음
+
+응원하는 팀이 이긴 뒤 팬이 우리가 이겼다고 말하거나 그 팀의 옷을 입어 팀과 자신을 묶는다.
+
+묶음: [스포츠와 놀이](../groups/sports-and-games.md)
+
+# 서술
+
+2022년 6월 Psychology Today 글[^1]은 Cialdini 의 연구에서 학생들이 학교 팀이 이긴 경기를 두고는 우리가 이겼다고 말하고 진 경기를 두고는 그들이 졌다고 말하는 경향이 있었다고 전했다.
+
+2025년 12월 텍사스 A&M 대학 보도자료[^2]는 팀과 자신을 강하게 동일시하는 팬의 말투와 옷차림이 팀의 승패에 따라 달라진다는 연구를 전했다.
+
+# 관계
+
+## 상위
+
+없음.
+
+## 하위
+
+없음.
+
+## 원인
+
+없음.
+
+## 결과
+
+없음.
+
+## 대립
+
+없음.
+
+#마음 #관계
+
+[^1]: [매체] "When asked about the outcome of a football game, students were also more likely to say “we” when the team was victorious, we won! When the team lost, students tended to say they lost." (미식축구 경기 결과를 물으면 학생들은 팀이 이겼을 때 '우리' 라고 말하는 경향도 더 컸다. 우리가 이겼다! 팀이 졌을 때 학생들은 그들이 졌다고 말하는 편이었다.) — Glenn Geher, "50 Years of Basking in Robert Cialdini’s Reflected Glory", Psychology Today, 2022-06-24, https://www.psychologytoday.com/au/blog/sex-murder-and-the-meaning-life/202206/50-years-basking-in-robert-cialdini-s-reflected-glory, 2026-12-04 접속
+[^2]: [공공] "both winning and losing can significantly influence how highly-identified fans act and think, shaping the language they use, the clothing they wear and more." (이기는 것과 지는 것 모두 팀과 자신을 강하게 동일시하는 팬의 행동과 생각에 크게 영향을 주어 그들이 쓰는 말과 입는 옷 등을 바꾼다.) — Texas A&M University, "How a sports team’s success impacts fan behavior beyond the stadium", 2025-12-16, https://stories.tamu.edu/news/2025/12/16/how-a-sports-teams-success-impacts-fan-behavior-beyond-the-stadium/, 2026-12-04 접속
