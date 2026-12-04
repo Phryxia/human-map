@@ -18115,9 +18115,9 @@
   },
   "https://www.gutenberg.org/cache/epub/3796/pg3796-images.html": {
     "first": "2026-11-03",
-    "last": "2026-11-05",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-05"
+    "lastVerified": "2026-12-04"
   },
   "https://newsroom.northumbria.ac.uk/pressreleases/one-more-sleep-before-christmas-1195394": {
     "first": "2026-11-03",
@@ -42282,6 +42282,18 @@
     "lastVerified": "2026-12-04"
   },
   "https://gutenberg.pglaf.org/cache/epub/1245/pg1245-images.html": {
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-04"
+  },
+  "https://scholars.uky.edu/en/publications/blue-brides-exploring-postnuptial-depressive-symptoms/": {
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-04"
+  },
+  "https://amp.cbc.ca/lite/story/1.4683010": {
     "first": "2026-12-04",
     "last": "2026-12-04",
     "result": "VERIFIED",
