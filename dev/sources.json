@@ -41372,15 +41372,15 @@
   },
   "https://www.cdc.gov/mmwr/volumes/67/wr/mm6701e1.htm": {
     "first": "2026-12-03",
-    "last": "2026-12-03",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-04"
   },
   "https://bmcpediatr.biomedcentral.com/articles/10.1186/s12887-023-04051-9": {
     "first": "2026-12-03",
-    "last": "2026-12-03",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-04"
   },
   "https://gutenberg.pglaf.org/cache/epub/1952/pg1952.txt": {
     "first": "2026-12-03",
@@ -42354,6 +42354,12 @@
     "lastVerified": "2026-12-04"
   },
   "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0002019110": {
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-04"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:11039823%20AND%20SRC:MED&resultType=core&format=xml": {
     "first": "2026-12-04",
     "last": "2026-12-04",
     "result": "VERIFIED",
