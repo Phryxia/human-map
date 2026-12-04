@@ -8,6 +8,8 @@
 - [거울 앞 표정 연습](../docs/practicing-expressions-in-the-mirror.md) 사람이 혼자 거울 앞에서 미소나 남에게서 본 표정을 지어 보며 자기 얼굴이 어떻게 보이는지 맞춰 본다.
 - [글 모르는 것 숨기기](../docs/hiding-illiteracy.md) 글을 읽지 못하거나 잘 읽지 못하는 사람이 그것을 부끄러워해 가족이나 주변 사람에게 알리지 않고 감춘다.
 - [긴장해서 웃기](../docs/nervous-laughter.md) 긴장하거나 당황한 사람이 우습지 않은 상황에서 웃는다.
+- [나쁘게 보이는 행동 줄여 답하기](../docs/underreporting-undesirable-behavior.md) 조사에 답하는 사람이 사회가 나쁘게 보는 자기 행동을 실제보다 적게 했다고 답한다.
+  - [자기 음주량을 적게 답하기](../docs/underreporting-own-drinking.md)
 - [나이 줄여 말하기](../docs/understating-age.md) 사람이 남에게 자기 나이를 실제보다 적게 말한다.
 - [남은 음식 포장 요청 부끄러워하기](../docs/embarrassment-asking-for-doggy-bag.md) 식당에서 음식을 남긴 손님이 남은 음식을 싸 달라고 하기를 부끄러워해 요청하지 않는다.
 - [남의 시선 의식하기](../docs/minding-what-others-think.md) 사람이 무엇을 할지 정할 때 다른 사람이 자기를 어떻게 볼지를 의식한다.

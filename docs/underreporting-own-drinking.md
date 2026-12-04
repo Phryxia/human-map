@@ -4,7 +4,7 @@
 
 설문이나 진료에서 자기가 마신 술의 양을 답하는 사람이 실제보다 적은 양을 댄다.
 
-묶음: [판단과 어림의 치우침](../groups/judgment-biases.md)
+묶음: [남의 시선과 창피함](../groups/others-gaze.md)
 
 # 서술
 
@@ -20,7 +20,7 @@
 
 ## 상위
 
-없음.
+- [나쁘게 보이는 행동 줄여 답하기](underreporting-undesirable-behavior.md)
 
 ## 하위
 

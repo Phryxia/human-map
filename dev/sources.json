@@ -42142,5 +42142,23 @@
     "last": "2026-12-04",
     "result": "VERIFIED",
     "lastVerified": "2026-12-04"
+  },
+  "https://www.ojp.gov/ncjrs/virtual-library/abstracts/validity-self-reports-drug-use-treatment-admission-and-followup": {
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-04"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3212804/": {
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-04"
+  },
+  "https://www.pewresearch.org/methods/2015/05/13/from-telephone-to-the-web-the-challenge-of-mode-of-interview-effects-in-public-opinion-polls/": {
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-04"
   }
 }
