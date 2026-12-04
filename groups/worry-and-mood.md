@@ -47,6 +47,7 @@
 - [꼼지락거리기](../docs/fidgeting.md) 초조하거나 주의가 흐트러진 사람이 무심코 다리를 떨거나 손가락으로 무언가를 두드리며 몸을 가만히 두지 못한다.
   - [머리카락 배배 꼬기](../docs/hair-twirling.md)
   - [무심코 얼굴 만지기](../docs/touching-own-face.md)
+  - [뽁뽁이 터뜨리기](../docs/popping-bubble-wrap.md)
   - [손가락 마디 꺾기](../docs/knuckle-cracking.md)
 - [꿈인지 확인하려고 자기 몸 꼬집기](../docs/pinching-oneself-to-check-dreaming.md) 믿기지 않는 일을 겪은 사람이 꿈이 아닌지 확인하려고 자기 몸을 꼬집는다.
 - [나쁜 소식 확인 미루기](../docs/delaying-bad-news.md) 나쁜 소식일 수 있는 정보를 확인할 시점이 다가오면 그 확인을 늦추거나 피하는 행동이다.
@@ -80,7 +81,6 @@
     - [입력 중 표시를 보며 애태우기](../docs/typing-indicator-anxiety.md)
 - [빗소리에 마음 놓이기](../docs/rain-sounds-comfort.md) 실내에 있는 사람이 지붕이나 창에 떨어지는 빗소리를 들으며 편안함을 느끼고 잠들 때 빗소리를 일부러 틀기도 한다.
 - [빗속 걷기](../docs/walking-in-the-rain.md) 비가 오는 날 어떤 사람은 우산을 쓰지 않거나 비를 피하지 않고 빗속을 걸으며 비 맞는 일을 즐긴다.
-- [뽁뽁이 터뜨리기](../docs/popping-bubble-wrap.md) 포장용 에어캡을 손에 쥔 사람이 공기 방울을 하나씩 눌러 터뜨린다.
 - [산 채로 묻힐까 두려워하기](../docs/fear-of-premature-burial.md) 어떤 사람은 죽었다는 판정을 잘못 받아 산 채로 묻힐까 두려워한다.
 - [새 공책 첫 장 쓰기 망설이기](../docs/hesitating-to-write-in-new-notebooks.md) 새 공책을 마련한 사람이 첫 장을 망칠까 봐 부담스러워하며 쓰기를 망설인다.
 - [새 물건 머리맡에 두고 자기](../docs/sleeping-with-new-things-by-the-pillow.md) 새 신발이나 장난감 같은 새 물건을 얻은 사람이 그것을 머리맡에 두거나 품에 안고 잔다.
