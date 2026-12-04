@@ -39551,15 +39551,15 @@
   },
   "https://www.sciencedaily.com/releases/1999/08/990830184718.htm": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-04"
   },
   "https://boards.straightdope.com/t/why-is-it-the-traffic-lane-you-just-moved-into-is-always-the-one-that-stops/327758": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-04"
   },
   "https://hangyo.com/mobile/article.html?no=42092": {
     "first": "2026-12-01",
@@ -39653,21 +39653,21 @@
   },
   "https://stanfordmag.org/contents/a-case-of-lane-envy": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-04"
   },
   "https://www.sciencenews.org/article/highway-relativity": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-04"
   },
   "https://www.mygoyang.com/news/articleView.html?idxno=84292": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-04"
   },
   "https://www.cbsnews.com/news/americans-ignore-mosquito-risks": {
     "first": "2026-12-01",
@@ -39923,9 +39923,9 @@
   },
   "https://www.e-nexco.co.jp/road_info/important_info/h29/lane_availability_leveling/": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-04"
   },
   "https://www.nber.org/papers/w4670": {
     "first": "2026-12-01",
@@ -42162,6 +42162,12 @@
     "lastVerified": "2026-12-04"
   },
   "https://centaur.reading.ac.uk/67019/": {
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-04"
+  },
+  "https://www.nature.com/articles/43360": {
     "first": "2026-12-04",
     "last": "2026-12-04",
     "result": "VERIFIED",
