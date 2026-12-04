@@ -219,6 +219,7 @@
 - [남의 집 약장 엿보기](docs/peeking-into-hosts-medicine-cabinet.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [남의 책장 훑어보기](docs/browsing-others-bookshelves.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [남의 화면이나 신문 넘겨다보기](docs/glancing-at-others-screens.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
+- [남이 데워 놓은 자리 꺼리기](docs/aversion-to-warm-seats.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [남이 버린 꽁초 주워 피우기](docs/picking-up-cigarette-butts.md) ([돈과 소비](groups/money.md))
 - [낮은 자존감](docs/low-self-esteem.md) ([성향과 기질](groups/traits.md))
 - [낮잠](docs/daytime-napping.md) ([시간과 하루 습관](groups/daily-time.md))
