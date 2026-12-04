@@ -117,6 +117,7 @@
   - [맛있는 것 아껴 두었다 나중에 먹기](../docs/saving-the-best-bite-for-later.md)
   - [좋은 물건 아껴 두기](../docs/saving-things-for-best.md)
     - [가장 좋은 옷을 일요일에만 입기](../docs/wearing-sunday-best.md)
+    - [새 공책 첫 장 쓰기 망설이기](../docs/hesitating-to-write-in-new-notebooks.md)
 - [주전자에 물 넘치게 채워 끓이기](../docs/overfilling-the-kettle.md) 차나 커피를 타려는 사람이 마실 양보다 많은 물을 전기주전자에 채워 끓인다.
 - [지인 대신 대출로 돈 구하기](../docs/borrowing-to-avoid-asking-family.md) 돈이 급한 사람이 가족이나 친구에게 부탁하는 대신 빚을 지거나 이자가 높은 대출을 받는다.
 - [책 사 두고 읽지 않기](../docs/buying-books-without-reading.md) 책을 사는 사람이 산 책을 읽지 않은 채 쌓아 두고 또 책을 산다.

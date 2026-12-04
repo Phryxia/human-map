@@ -24,6 +24,7 @@
 
 ## 하위
 
+- [새 공책 첫 장 쓰기 망설이기](hesitating-to-write-in-new-notebooks.md)
 - [가장 좋은 옷을 일요일에만 입기](wearing-sunday-best.md)
 
 ## 원인
