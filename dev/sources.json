@@ -42280,5 +42280,11 @@
     "last": "2026-12-04",
     "result": "VERIFIED",
     "lastVerified": "2026-12-04"
+  },
+  "https://gutenberg.pglaf.org/cache/epub/1245/pg1245-images.html": {
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-04"
   }
 }
