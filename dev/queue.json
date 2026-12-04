@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-04T12:05:13.103Z",
-  "nextSeq": 7550,
-  "stops": 424,
+  "savedAt": "2026-12-04T12:23:03.574Z",
+  "nextSeq": 7555,
+  "stops": 425,
   "items": [
     {
       "id": "2cb0f6c0",
@@ -27,6 +27,14 @@
       "note": "2026-12-04 Europe PMC 에서 전화와 대면의 목소리 높이를 비교한 초록 못 찾음. Pommée 2025(36192289)는 통신 채널 효과, López-Escobedo 2024 ARVMex(PPR820556)는 전화 조건 F0 가 평균에서 벗어난다지만 채널 탓과 구분 안 됨. bustle, archive.reading.ac.uk 2019 pr829090 후보",
       "createdAt": "2026-12-04T09:30:39.284Z",
       "seq": 7546
+    },
+    {
+      "id": "0f90ae95",
+      "title": "procrastination-cleaning 보강: 문학 파편과 원인 간선",
+      "priority": 50,
+      "note": "2026-12-04 학술 Jensen 2016, Horton 2026, 매체 넷으로 씀. 문학 후보: Great Expectations 34장(1400) 'Dinner over, we produced a bundle of pens' 는 빚 정리 앞 문구 늘어놓기라 청소 대신과 조금 다름. Middlemarch Caleb Garth 서류 옮기기는 한 문장 290자. Horton 2026 준비 불안이 원인 후보",
+      "createdAt": "2026-12-04T12:22:20.651Z",
+      "seq": 7553
     },
     {
       "id": "ebe31a1a",
@@ -91,14 +99,6 @@
       "note": "2026-11-26 hiding-mistakes-at-work 를 하위로 이음. hiding-bad-report-cards 는 나쁜 성적이 잘못이 아니라 잇지 않음. Talwar & Lee 2011 [^2] 'a punitive environment not only fosters increased dishonesty' 는 체벌 환경 원인 근거(원인 쪽 문서 없음). Silas Marner(550) Eppie 가위 대목, Godfrey 고백 계산 대목 후보",
       "createdAt": "2026-11-26T21:31:32.289Z",
       "seq": 6763
-    },
-    {
-      "id": "ffd69fb8",
-      "title": "feeling-overwhelmed-by-information 보강: [^4] PMC7418008 재확인, choice-overload 관계",
-      "priority": 30,
-      "note": "2026-11-26 PMC7418008 Sbaffi 2020 이 봇 확인 페이지로 (미확인). 대안 frontiersin fpsyg.2022.865246 'news consumers who experience overload as a result of too much news will suffer from tiredness'. choice-overload 와 공통 상위 또는 인과 근거 필요",
-      "createdAt": "2026-11-26T21:39:19.353Z",
-      "seq": 6764
     },
     {
       "id": "758fbd55",
@@ -931,6 +931,14 @@
       "note": "2026-12-04 2011 SNS 추가로 네 종류. NCI Dietary Assessment Primer misreporting 'sweets/desserts are prone to more underreporting', Stice 2015 PMC4580962 후보",
       "createdAt": "2026-12-04T09:32:46.326Z",
       "seq": 7548
+    },
+    {
+      "id": "7bec2061",
+      "title": "feeling-overwhelmed-by-information 와 choice-overload 관계",
+      "priority": 30,
+      "note": "2026-12-04 [^4] PMC7418008 VERIFIED 로 미확인 뗌. choice-overload 와 공통 상위 또는 인과 근거 필요. 대안 frontiersin fpsyg.2022.865246",
+      "createdAt": "2026-12-04T12:22:41.060Z",
+      "seq": 7554
     },
     {
       "id": "9634edf0",
