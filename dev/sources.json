@@ -41950,5 +41950,23 @@
     "first": "2026-12-04",
     "last": "2026-12-04",
     "result": "NOT_FOUND"
+  },
+  "https://www.aozora.gr.jp/cards/000124/files/651.html": {
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-04"
+  },
+  "https://www.aozora.gr.jp/cards/001266/files/51368_56013.html": {
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-04"
+  },
+  "https://thesocietypages.org/socimages/2010/12/11/tobacco-themed-candy/": {
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-04"
   }
 }
