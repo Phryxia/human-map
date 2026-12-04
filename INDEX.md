@@ -595,6 +595,7 @@
 - [서로 계산하겠다고 다투기](docs/fighting-over-the-bill.md) ([돈과 소비](groups/money.md))
 - [서머타임 전환 뒤의 피로](docs/tiredness-after-daylight-saving-shift.md) ([시간과 하루 습관](groups/daily-time.md))
 - [서비스 받는 동안 잡담 피하기](docs/avoiding-small-talk-during-service.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
+- [서점에서 사지 않고 읽기](docs/reading-in-bookstores-without-buying.md) ([돈과 소비](groups/money.md))
 - [선물 고르기 고민](docs/gift-choosing-anxiety.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [선물 미리 알아내려 하기](docs/present-peeking.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [선물 받을 사람이 기뻐할 모습 떠올리기](docs/imagining-recipients-delight.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
