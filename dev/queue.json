@@ -1,41 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-04T12:23:03.574Z",
-  "nextSeq": 7555,
-  "stops": 425,
+  "savedAt": "2026-12-04T15:39:35.224Z",
+  "nextSeq": 7563,
+  "stops": 426,
   "items": [
-    {
-      "id": "2cb0f6c0",
-      "title": "own-line-feels-slowest 보강: 학술 파편, switching-to-a-faster-looking-lane 공통 상위",
-      "priority": 50,
-      "note": "2026-12-04 계산대 줄을 다룬 학술 HTML 출처 못 찾음. Maister 1985, Zhou & Soman 2003, Redelmeier Chance 논문은 PDF 뿐. Mental Floss 57903 'your chance of picking the fastest one ... is just 25 percent' 후보",
-      "createdAt": "2026-12-04T09:21:48.599Z",
-      "seq": 7543
-    },
-    {
-      "id": "04a8ce37",
-      "title": "basking-in-reflected-glory 보강: 진 뒤 거리 두기(CORFing)",
-      "priority": 50,
-      "note": "2026-12-04 1998 Bernhardt 학술 추가. 패배 뒤 '그들이 졌다' 는 2022 Psychology Today 뿐. CORFing 신규 현상 또는 대립 후보, theconversation 27878 은 이미 사용",
-      "createdAt": "2026-12-04T09:25:16.007Z",
-      "seq": 7545
-    },
-    {
-      "id": "e5ea2869",
-      "title": "phone-voice 보강: 학술 파편과 조건",
-      "priority": 50,
-      "note": "2026-12-04 Europe PMC 에서 전화와 대면의 목소리 높이를 비교한 초록 못 찾음. Pommée 2025(36192289)는 통신 채널 효과, López-Escobedo 2024 ARVMex(PPR820556)는 전화 조건 F0 가 평균에서 벗어난다지만 채널 탓과 구분 안 됨. bustle, archive.reading.ac.uk 2019 pr829090 후보",
-      "createdAt": "2026-12-04T09:30:39.284Z",
-      "seq": 7546
-    },
-    {
-      "id": "0f90ae95",
-      "title": "procrastination-cleaning 보강: 문학 파편과 원인 간선",
-      "priority": 50,
-      "note": "2026-12-04 학술 Jensen 2016, Horton 2026, 매체 넷으로 씀. 문학 후보: Great Expectations 34장(1400) 'Dinner over, we produced a bundle of pens' 는 빚 정리 앞 문구 늘어놓기라 청소 대신과 조금 다름. Middlemarch Caleb Garth 서류 옮기기는 한 문장 290자. Horton 2026 준비 불안이 원인 후보",
-      "createdAt": "2026-12-04T12:22:20.651Z",
-      "seq": 7553
-    },
     {
       "id": "ebe31a1a",
       "title": "hiding-illiteracy 관계: pretending-to-understand, poverty-shame, 상위 후보",
@@ -939,6 +907,38 @@
       "note": "2026-12-04 [^4] PMC7418008 VERIFIED 로 미확인 뗌. choice-overload 와 공통 상위 또는 인과 근거 필요. 대안 frontiersin fpsyg.2022.865246",
       "createdAt": "2026-12-04T12:22:41.060Z",
       "seq": 7554
+    },
+    {
+      "id": "28027ee9",
+      "title": "own-line-feels-slowest 와 switching-to-a-faster-looking-lane 공통 상위",
+      "priority": 30,
+      "note": "2026-12-04 Maister 1985 [^1] 같은 문단에 'Erma Bombeck’s Law: The other line always moves faster' 별칭 후보(한 출처 한 파편이라 못 씀). 옆 줄·옆 차선이 빨라 보이는 공통 상위(다른 선택지가 나아 보임) 문서 없음",
+      "createdAt": "2026-12-04T15:11:29.762Z",
+      "seq": 7559
+    },
+    {
+      "id": "53ccced4",
+      "title": "cutting-off-reflected-failure 와 basking-in-reflected-glory 공통 상위 또는 관계",
+      "priority": 30,
+      "note": "2026-12-04 Takemura 2026 Frontiers 'CORFing is often seen as being in the same continuum with BIRGing'(같은 출처라 [^4] 와 따로 못 씀). 팀 동일시로 자존감 지키기 같은 상위 후보. mood-drop-after-teams-loss 원인 근거 없음",
+      "createdAt": "2026-12-04T15:15:14.013Z",
+      "seq": 7560
+    },
+    {
+      "id": "2d79dece",
+      "title": "phone-voice 보강: 낯선 사람에게만 바뀌는 조건",
+      "priority": 30,
+      "note": "2026-12-04 Bradshaw 2022 Interspeech [^4] 넣음. Farley 2013 J Nonverbal Behav(springer s10919-013-0151-3) 연인과 친구에게 거는 전화 목소리 차이 후보. Hirson 1995 전화와 대면 평균 F0 비교는 원문 못 엶",
+      "createdAt": "2026-12-04T15:18:22.046Z",
+      "seq": 7561
+    },
+    {
+      "id": "04f71468",
+      "title": "procrastination-cleaning 원인 간선: 준비 불안",
+      "priority": 30,
+      "note": "2026-12-04 Woolf Night and Day [^1] 문학 넣음. Kafka The Trial 7장(pglaf 7849) 일 대신 책상 물건 옮기기는 한 문장 239자. Horton 2026 [^7] 준비 불안 원인 후보, 원인 쪽 문서 없음",
+      "createdAt": "2026-12-04T15:39:25.310Z",
+      "seq": 7562
     },
     {
       "id": "9634edf0",
