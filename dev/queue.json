@@ -1,80 +1,32 @@
 {
   "version": 1,
-  "savedAt": "2026-12-04T06:35:47.801Z",
-  "nextSeq": 7535,
-  "stops": 423,
+  "savedAt": "2026-12-04T09:35:30.518Z",
+  "nextSeq": 7550,
+  "stops": 424,
   "items": [
     {
-      "id": "476221d7",
-      "title": "nose-picking-while-driving 보강: 학술 파편과 차 안이 사적 공간으로 느껴지는 조건",
-      "priority": 50,
-      "note": "2026-12-04 노팅엄 대학 2021-11-22 보도자료 'particularly when drivers travel alone in the privacy of their own vehicle' 문장이 225자라 못 씀. Jefferson & Thompson 1995(pubmed 7852253), Andrade & Srihari 2001(psychiatrist.com 봇 확인) 후보",
-      "createdAt": "2026-12-04T00:31:28.995Z",
-      "seq": 7510
-    },
-    {
-      "id": "d59ee5de",
+      "id": "2cb0f6c0",
       "title": "own-line-feels-slowest 보강: 학술 파편, switching-to-a-faster-looking-lane 공통 상위",
       "priority": 50,
-      "note": "2026-12-04 Mental Floss 57903 같은 글 'your chance of picking the fastest one ... is just 25 percent'. scientificamerican checkout-line 글, David Andrews 2015 책 'Why Does the Other Line Always Move Faster?' 후보",
-      "createdAt": "2026-12-04T00:35:10.239Z",
-      "seq": 7512
+      "note": "2026-12-04 계산대 줄을 다룬 학술 HTML 출처 못 찾음. Maister 1985, Zhou & Soman 2003, Redelmeier Chance 논문은 PDF 뿐. Mental Floss 57903 'your chance of picking the fastest one ... is just 25 percent' 후보",
+      "createdAt": "2026-12-04T09:21:48.599Z",
+      "seq": 7543
     },
     {
-      "id": "7433592c",
-      "title": "mood-drop-after-teams-loss 보강: 학술·SNS 파편, 다른 시기",
+      "id": "04a8ce37",
+      "title": "basking-in-reflected-glory 보강: 진 뒤 거리 두기(CORFing)",
       "priority": 50,
-      "note": "2026-12-04 확인됨 2개뿐. weforum 2018-07 UK 경제학자 연구(패배 뒤 슬픔 7.8점, 403), Psychological Science 2013 패배 다음 날 포화지방 섭취 16% 증가(결과 간선 후보, 감정적 먹기), futurity sports-teams-fans-emotions 후보",
-      "createdAt": "2026-12-04T00:38:11.911Z",
-      "seq": 7514
+      "note": "2026-12-04 1998 Bernhardt 학술 추가. 패배 뒤 '그들이 졌다' 는 2022 Psychology Today 뿐. CORFing 신규 현상 또는 대립 후보, theconversation 27878 은 이미 사용",
+      "createdAt": "2026-12-04T09:25:16.007Z",
+      "seq": 7545
     },
     {
-      "id": "13c62a1d",
-      "title": "basking-in-reflected-glory 보강: 별칭 BIRGing 근거, 학술 파편, 진 뒤 거리 두기(CORFing)",
-      "priority": 50,
-      "note": "2026-12-04 별칭 근거 파편 없음. stories.tamu.edu 2025-12-16 같은 글 'The opposite of CORFing is BIRGing, “or basking in reflected glory.' (같은 출처라 못 씀). theconversation 27878 2014 'BIRGing and CORFing aboard the World Cup emotional rollercoaster' 후보. Cialdini 1976 JPSP 원문 막힘",
-      "createdAt": "2026-12-04T00:39:40.182Z",
-      "seq": 7515
-    },
-    {
-      "id": "57e7c170",
-      "title": "searching-for-glasses-on-ones-head 보강: 학술 파편",
-      "priority": 50,
-      "note": "2026-12-04 2004·2011 SNS, 2019 매체로 확인됨 3개. readingglasses.com 'automatic response for some of us is to rest glasses on our heads' 후보. 습관 행동과 주의(change blindness) 학술 출처 필요",
-      "createdAt": "2026-12-04T00:40:15.603Z",
-      "seq": 7516
-    },
-    {
-      "id": "98620f32",
+      "id": "e5ea2869",
       "title": "phone-voice 보강: 학술 파편과 조건",
       "priority": 50,
-      "note": "2026-12-04 확인됨 2개뿐. bustle 'push their pitch up or down ... when speaking to strangers on the phone', archive.reading.ac.uk 2019 pr829090, BPS change-deafness 후보. Hirson, French, Howard 1995 전화와 대면 F0 비교(법음성학) 후보, Europe PMC 검색으로는 못 찾음",
-      "createdAt": "2026-12-04T03:36:30.026Z",
-      "seq": 7522
-    },
-    {
-      "id": "bd96b413",
-      "title": "singing-while-driving 보강: SNS 파편, 들켰을 때의 창피함",
-      "priority": 50,
-      "note": "2026-12-04 학술은 Kreusslein 2025 추가함. surreynowleader Angus Reid '41 per cent of car stars find it embarrassing when they’re caught', VWFS 2021 56% 신호 대기 중 들킴 후보",
-      "createdAt": "2026-12-04T03:38:04.857Z",
-      "seq": 7523
-    },
-    {
-      "id": "287c254e",
-      "title": "underreporting-food-intake 보강: 단것과 체질량지수 조건",
-      "priority": 50,
-      "note": "2026-12-04 NCI Dietary Assessment Primer misreporting 페이지 'sweets/desserts are prone to more underreporting than are fruits and vegetables', 'most consistently with body mass index'(발행일 미상). Stice 2015 PMC4580962 남성과 높은 BMI. SNS 파편 없음",
-      "createdAt": "2026-12-04T06:31:26.577Z",
-      "seq": 7532
-    },
-    {
-      "id": "d0d47749",
-      "title": "underreporting-undesirable-behavior 보강: 원인 사회적 바람직성, 코티닌 검증, 다른 시기",
-      "priority": 50,
-      "note": "2026-12-04 PMC11610607 (2007 AIDS) 'sensitive and illegal behaviors may continue to be underreported by survey respondents because social desirability and impression management remain part of the interview process'. withholding-information-from-doctors 와 관계 검토",
-      "createdAt": "2026-12-04T06:35:22.707Z",
-      "seq": 7534
+      "note": "2026-12-04 Europe PMC 에서 전화와 대면의 목소리 높이를 비교한 초록 못 찾음. Pommée 2025(36192289)는 통신 채널 효과, López-Escobedo 2024 ARVMex(PPR820556)는 전화 조건 F0 가 평균에서 벗어난다지만 채널 탓과 구분 안 됨. bustle, archive.reading.ac.uk 2019 pr829090 후보",
+      "createdAt": "2026-12-04T09:30:39.284Z",
+      "seq": 7546
     },
     {
       "id": "ebe31a1a",
@@ -131,14 +83,6 @@
       "note": "2026-11-20 네이트판 316174302 [^4] 더함. 같은 글에 '좀 급한성격' 언급. 원인 쪽 문서(할 말 잊을까 조급함, 들뜸) 없음. not-cutting-into-conversation 은 반대 행동이나 같은 사람 안 대립 근거 없음. 2026-11-26 feeling-rushed 는 시간 압박이라 [^6] 마음이 급해진 상태와 맞지 않음",
       "createdAt": "2026-11-26T21:26:55.141Z",
       "seq": 6761
-    },
-    {
-      "id": "dabdc79a",
-      "title": "being-cancelled-on 관계: urge-to-cancel-plans",
-      "priority": 30,
-      "note": "2026-11-26 Anne of Avonlea 1909 [^1] 더함. urge-to-cancel-plans 와 같은 사람 안 대립이나 인과 근거 파편 필요. Caron 2023 [^5] 취소 핑계 연구가 양쪽에 걸침",
-      "createdAt": "2026-11-26T21:30:58.767Z",
-      "seq": 6762
     },
     {
       "id": "223c79c8",
@@ -971,6 +915,22 @@
       "note": "2026-12-04 FoodNavigator 2018 'some change what they record knowing they are part of a survey'. 먹은 양 축소가 나쁘게 보이는 행동 축소의 특수한 경우인지 받칠 출처 필요. age-heaping, rounding-reported-weight 는 judgment-biases 묶음 roots 에 그대로",
       "createdAt": "2026-12-04T06:35:22.627Z",
       "seq": 7533
+    },
+    {
+      "id": "ef72c32f",
+      "title": "singing-while-driving 보강: 들켰을 때의 창피함",
+      "priority": 30,
+      "note": "2026-12-04 2006 SNS 추가. Straight Dope 8252 post 3 (1999) 'I guess I figured no one could see me' 는 nose-picking-while-driving 이 같은 글타래를 써서 못 씀. surreynowleader Angus Reid 41% 후보",
+      "createdAt": "2026-12-04T09:31:52.580Z",
+      "seq": 7547
+    },
+    {
+      "id": "1716d1b4",
+      "title": "underreporting-food-intake 보강: 단것과 체질량지수 조건",
+      "priority": 30,
+      "note": "2026-12-04 2011 SNS 추가로 네 종류. NCI Dietary Assessment Primer misreporting 'sweets/desserts are prone to more underreporting', Stice 2015 PMC4580962 후보",
+      "createdAt": "2026-12-04T09:32:46.326Z",
+      "seq": 7548
     },
     {
       "id": "9634edf0",
@@ -3819,6 +3779,22 @@
       "note": "2026-12-04 age-heaping 보강 중. Budd & Guinnane 1991 Population Studies(experts.umn.edu) 'The pension and the lack of civil registration of births before 1864 caused many Irish to exaggerate their ages in the Census of 1911.', Hansard 1908-12-09 irish-pension-claims 'a great many people understated their ages in the Census papers', timeline.ie 2013. understating-age 와 대립 또는 형제 후보",
       "createdAt": "2026-12-04T06:28:03.186Z",
       "seq": 7531
+    },
+    {
+      "id": "7213b5f6",
+      "title": "last-place aversion in queues",
+      "priority": 10,
+      "note": "2026-12-04 Buell 2017 HBS WP 18-053 ideas.repec.org/p/hbs/wpaper/18-053.html 식료품점 줄에서 맨 뒤 자리를 싫어해 줄을 바꾸거나 떠남. own-line-feels-slowest 이웃",
+      "createdAt": "2026-12-04T09:21:48.672Z",
+      "seq": 7544
+    },
+    {
+      "id": "d81f868a",
+      "title": "social desirability bias",
+      "priority": 10,
+      "note": "2026-12-04 underreporting-undesirable-behavior [^3] 2007 AIDS 가 사회적 바람직성 때문에 민감한 행동을 적게 답한다고 말함. 문서가 생기면 원인 간선 근거",
+      "createdAt": "2026-12-04T09:34:07.743Z",
+      "seq": 7549
     },
     {
       "id": "02b2f242",
