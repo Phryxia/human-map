@@ -34381,9 +34381,9 @@
   },
   "https://m.csmonitor.com/2004/1130/p01s01-ussc.html": {
     "first": "2026-11-22",
-    "last": "2026-11-23",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-23"
+    "lastVerified": "2026-12-04"
   },
   "https://www.ojp.gov/ncjrs/virtual-library/abstracts/witness-intimidation": {
     "first": "2026-11-22",
@@ -34447,15 +34447,15 @@
   },
   "https://www.ojp.gov/ncjrs/virtual-library/abstracts/stop-snitching-phenomenon-breaking-code-silence": {
     "first": "2026-11-22",
-    "last": "2026-11-22",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-22"
+    "lastVerified": "2026-12-04"
   },
   "https://www.cbsnews.com/news/stop-snitchin/": {
     "first": "2026-11-22",
-    "last": "2026-11-22",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-22"
+    "lastVerified": "2026-12-04"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3104828/": {
     "first": "2026-11-22",
@@ -42378,6 +42378,12 @@
     "lastVerified": "2026-12-04"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:21159761%20AND%20SRC:MED&resultType=core&format=xml": {
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-04"
+  },
+  "https://whyy.org/articles/years-of-surveys-reveal-underpinnings-of-phillys-no-snitching-mindset": {
     "first": "2026-12-04",
     "last": "2026-12-04",
     "result": "VERIFIED",
