@@ -362,6 +362,7 @@
 - [매몰비용 때문에 그만두지 못하기](docs/sunk-cost-persistence.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [머리가 마음에 들지 않아도 미용사에게 괜찮다고 답하기](docs/saying-haircut-is-fine.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [머리가 하얘짐](docs/mind-going-blank.md) ([남의 시선과 창피함](groups/others-gaze.md))
+- [머리에 얹은 안경 찾기](docs/searching-for-glasses-on-ones-head.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [머리카락 배배 꼬기](docs/hair-twirling.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [머리카락 한 타래 간직하기](docs/keeping-locks-of-hair.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [머릿속 말다툼](docs/imaginary-arguments.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
