@@ -41998,5 +41998,11 @@
     "last": "2026-12-04",
     "result": "VERIFIED",
     "lastVerified": "2026-12-04"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:8710455%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-04"
   }
 }
