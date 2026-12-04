@@ -542,6 +542,7 @@
 - [빗속 걷기](docs/walking-in-the-rain.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [빚 독촉 피하기](docs/avoiding-creditors.md) ([돈과 소비](groups/money.md))
 - [빨리 답해야 한다는 압박](docs/pressure-to-reply-quickly.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
+- [뽁뽁이 터뜨리기](docs/popping-bubble-wrap.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [삐짐](docs/sulking.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [사고 현장 구경하기](docs/rubbernecking.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [사과 거부 뒤의 자존감 상승](docs/self-esteem-after-refusing-apology.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
