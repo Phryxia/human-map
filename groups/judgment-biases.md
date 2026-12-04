@@ -8,6 +8,7 @@
 - [글씨로 성격 짐작하기](../docs/judging-character-from-handwriting.md) 남이 손으로 쓴 글씨의 모양을 보고 사람이 그 글쓴이의 성격과 됨됨이를 짐작한다.
 - [기준점 의존](../docs/reference-dependence.md) 결과를 받은 사람이 그 결과의 절대 크기보다 동료의 몫이나 자기 기대 같은 기준과 비교해 만족하거나 불만을 느낀다.
   - [손실 회피](../docs/loss-aversion.md)
+- [나이를 끝자리 0이나 5로 어림해 답하기](../docs/age-heaping.md) 인구조사나 설문에서 나이를 답하는 사람이 정확한 나이 대신 끝자리가 0이나 5인 수를 댄다.
 - [낙관 편향](../docs/unrealistic-optimism.md) 사람이 사고나 병 같은 나쁜 일이 남보다 자신에게 덜 일어난다고 믿는다.
 - [남 따라 하기](../docs/following-others.md) 어떻게 할지 확실하지 않은 사람이 주변 사람들이 하는 것을 보고 그대로 따라 한다.
   - [남 따라 박수 치기](../docs/following-applause.md)
