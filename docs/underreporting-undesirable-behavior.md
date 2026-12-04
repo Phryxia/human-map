@@ -12,7 +12,9 @@
 
 2001년 연구[^2]에서 응답자가 혼자 컴퓨터 음성 질문에 답하는 방식은 면접원이 묻는 방식이나 종이 설문보다 민감하고 불법인 행동을 더 빠짐없이 털어놓게 했다.
 
-2015년 5월 퓨 리서치 센터 글[^3]은 앞선 연구에서 응답자들이 약물과 음주 같은 활동은 줄여 말하고 기부나 남을 돕는 일은 부풀려 말했다고 적었다.
+2007년 연구[^3]의 저자들은 사회적 바람직성과 인상 관리가 면접 과정에 남아 있는 한 응답자가 민감하고 불법인 행동을 계속 적게 답할 수 있다고 적었다.
+
+2015년 5월 퓨 리서치 센터 글[^4]은 앞선 연구에서 응답자들이 약물과 음주 같은 활동은 줄여 말하고 기부나 남을 돕는 일은 부풀려 말했다고 적었다.
 
 # 관계
 
@@ -40,4 +42,5 @@
 
 [^1]: [공공] "At posttreatment followup, clients underreported both heroin and cocaine use." (치료 후 추적 조사에서 내담자들은 헤로인과 코카인 사용을 모두 과소 보고했다.) — Wish ED, Hoffman JA, Nemes S, "Validity of Self-Reports of Drug Use at Treatment Admission and at Followup: Comparisons With Urinalysis and Hair Assays", National Institute on Drug Abuse, NCJRS 초록, 1997, https://www.ojp.gov/ncjrs/virtual-library/abstracts/validity-self-reports-drug-use-treatment-admission-and-followup, 2026-12-04 접속
 [^2]: [학술] "audio-CASI elicits more complete reporting of sensitive and illegal behaviors than interviewer-administered or self-administered questionnaires" (음성 컴퓨터 자기면접은 면접원이 진행하거나 스스로 작성하는 설문보다 민감하고 불법인 행동을 더 완전하게 보고하게 한다) — Cooley PC, Rogers SM, Turner CF, et al., "Using Touch Screen Audio-CASI to Obtain Data on Sensitive Topics", Computers in Human Behavior 17(3), 2001-05, https://pmc.ncbi.nlm.nih.gov/articles/PMC3212804/, 2026-12-04 접속
-[^3]: [매체] "Previous research has shown that respondents understate such activities as drug and alcohol use and overstate activities like donating to charity or helping other people." (앞선 연구는 응답자들이 약물과 음주 같은 활동은 줄여 말하고 자선 기부나 남을 돕는 일 같은 활동은 부풀려 말한다는 것을 보여 주었다.) — Pew Research Center, "From Telephone to the Web: The Challenge of Mode of Interview Effects in Public Opinion Polls", 2015-05-13, https://www.pewresearch.org/methods/2015/05/13/from-telephone-to-the-web-the-challenge-of-mode-of-interview-effects-in-public-opinion-polls/, 2026-12-04 접속
+[^3]: [학술] "sensitive and illegal behaviors may continue to be underreported by survey respondents because social desirability and impression management remain part of the interview process" (사회적 바람직성과 인상 관리가 면접 과정의 일부로 남아 있기 때문에 민감하고 불법인 행동은 조사 응답자에게서 계속 과소 보고될 수 있다) — NIMH Collaborative HIV/STD Prevention Trial Group, "The feasibility of audio computer-assisted self-interviewing in international settings", AIDS, 2007-04, https://pmc.ncbi.nlm.nih.gov/articles/PMC11610607/, 2026-12-04 접속
+[^4]: [매체] "Previous research has shown that respondents understate such activities as drug and alcohol use and overstate activities like donating to charity or helping other people." (앞선 연구는 응답자들이 약물과 음주 같은 활동은 줄여 말하고 자선 기부나 남을 돕는 일 같은 활동은 부풀려 말한다는 것을 보여 주었다.) — Pew Research Center, "From Telephone to the Web: The Challenge of Mode of Interview Effects in Public Opinion Polls", 2015-05-13, https://www.pewresearch.org/methods/2015/05/13/from-telephone-to-the-web-the-challenge-of-mode-of-interview-effects-in-public-opinion-polls/, 2026-12-04 접속
