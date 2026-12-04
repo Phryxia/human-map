@@ -1,89 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-04T00:41:05.295Z",
-  "nextSeq": 7517,
-  "stops": 421,
+  "savedAt": "2026-12-04T03:38:32.347Z",
+  "nextSeq": 7524,
+  "stops": 422,
   "items": [
-    {
-      "id": "96bc2bc6",
-      "title": "reading-in-bookstores-without-buying 보강: 한국어 출처와 형편 조건",
-      "priority": 50,
-      "note": "2026-12-04 Lamb 1822 같은 글에 'not having wherewithal to buy or hire a book, filch a little learning at the open stalls'(같은 출처라 더 못 씀). looking-at-unaffordable-goods 와 관계 후보. 교보문고 바닥 독서 기사(koreajoongangdaily discovering-books 10315071) 후보",
-      "createdAt": "2026-12-04T00:14:24.672Z",
-      "seq": 7500
-    },
-    {
-      "id": "30af19e1",
-      "title": "aversion-to-warm-seats 보강: 일본 문학 파편",
-      "priority": 50,
-      "note": "2026-12-04 후보: 吉川英治 新・水滸伝(1958, aozora 56146_66716) 「いちどあいつが寝た蒲団だとおもうと、この温みやら匂いまでいやらしい」 루비 있음. 忘れ残りの記(1955, aozora 54155_69117) 이불의 生温い風에 얼굴 돌림. 山本周五郎 花も刀も(1955, aozora 57715_72477) 방석의 ぬくみ",
-      "createdAt": "2026-12-04T00:15:22.385Z",
-      "seq": 7501
-    },
-    {
-      "id": "fc8f4877",
-      "title": "pretend-smoking-in-childhood 보강: 문학, SNS 파편과 사탕 담배 결과 간선",
-      "priority": 50,
-      "note": "2026-12-04 학술 2, 매체 1. ABC 2008 [^2] 'Childhood puffs on candy cigarettes may lead to adult smoking habits' 는 흡연 시작 문서가 생기면 결과 간선 근거. 겨울 입김으로 담배 흉내(Straight Dope 717692 은 입김 고리만) 후보",
-      "createdAt": "2026-12-04T00:16:58.160Z",
-      "seq": 7502
-    },
-    {
-      "id": "bffd71c6",
-      "title": "fear-of-forgetting-something-when-traveling 보강: 학술·SNS 파편, overpacking 원인 간선",
-      "priority": 50,
-      "note": "2026-12-04 확인됨 2개뿐. globalrescue overpacking-avoidance-packing-tips 'Fear of forgetting something essential ... often lead travelers to pack more' 는 overpacking 원인 근거 후보(미확인). itij high-anxiety UK 31% 여권 잊기 걱정은 봇 확인 페이지. Three Men in a Boat(308) 칫솔 꿈 대목은 그 책이 이미 4문서",
-      "createdAt": "2026-12-04T00:18:23.014Z",
-      "seq": 7503
-    },
-    {
-      "id": "dd1bdc33",
-      "title": "popping-bubble-wrap 보강: 학술 Dillon 1992, fidgeting 관계",
-      "priority": 50,
-      "note": "2026-12-04 pubmed 1529063 Dillon 1992 'Popping sealed air-capsules to reduce stress' 요청 제한. FOX 5 2018 [^3] 같은 글 'Movements like finger tapping or foot jiggling — or bubble wrap popping! — release muscle tension' 은 fidgeting 상위 후보",
-      "createdAt": "2026-12-04T00:20:51.123Z",
-      "seq": 7504
-    },
-    {
-      "id": "a7f60bdc",
-      "title": "not-smelling-own-home 보강: 학술 Dalton & Wysocki 1996",
-      "priority": 50,
-      "note": "2026-12-04 doi 10.3758/BF03213109 'The nature and duration of adaptation following long-term odor exposure' 1996-07, Springer 봇 확인 페이지. 같은 Straight Dope 161963 #3 'when you live in a “stinky” house for awhile you stop noticing the smell'. hedonic-adaptation 과 공통 상위(익숙해져 못 느끼기) 후보",
-      "createdAt": "2026-12-04T00:22:33.702Z",
-      "seq": 7505
-    },
-    {
-      "id": "07828bde",
-      "title": "hesitating-to-write-in-new-notebooks 보강: 문학·학술 파편, saving-things-for-best 상위 후보",
-      "priority": 50,
-      "note": "2026-12-04 확인됨 2개뿐. r/notebooks 'Solution to the too nice to use problem'(2024-08-17, 원 reddit 주소 필요), littlecoffeefox 'How I Conquered the First Page of my Bullet Journal', etchrlab first-page-fear 후보. 좋은 물건 아껴 두기의 특수한 경우인지 파편 필요",
-      "createdAt": "2026-12-04T00:23:38.924Z",
-      "seq": 7506
-    },
-    {
-      "id": "70e8ef72",
-      "title": "forgetting-why-you-entered-a-room 보강: 학술 파편과 재현 실패 조건",
-      "priority": 50,
-      "note": "2026-12-04 Radvansky & Copeland 2006 Memory & Cognition(link.springer BF03193261) 봇 확인 페이지. BMC Psychology 2021 s40359-021-00536-3 은 문 효과가 유의하지 않았다는 재현 연구(나타나지 않는 조건). ScienceFocus 2026 같은 글: 같은 방끼리 잇는 문은 기억에 영향이 거의 없었음",
-      "createdAt": "2026-12-04T00:25:43.504Z",
-      "seq": 7507
-    },
-    {
-      "id": "99b9480e",
-      "title": "phone-voice 보강: 학술 파편과 조건",
-      "priority": 50,
-      "note": "2026-12-04 확인됨 2개뿐. bustle 'push their pitch up or down ... when speaking to strangers on the phone', archive.reading.ac.uk 2019 pr829090, BPS change-deafness 후보",
-      "createdAt": "2026-12-04T00:28:06.352Z",
-      "seq": 7508
-    },
-    {
-      "id": "604be65a",
-      "title": "singing-while-driving 보강: SNS·학술 파편, 들켰을 때의 창피함",
-      "priority": 50,
-      "note": "2026-12-04 확인됨 2개뿐. Fiat/OnePoll 2023 media.stellantis.com 78%, surreynowleader Angus Reid '41 per cent of car stars find it embarrassing when they’re caught', VWFS 2021 56% 신호 대기 중 들킴 후보",
-      "createdAt": "2026-12-04T00:29:08.697Z",
-      "seq": 7509
-    },
     {
       "id": "476221d7",
       "title": "nose-picking-while-driving 보강: 학술 파편과 차 안이 사적 공간으로 느껴지는 조건",
@@ -123,6 +43,22 @@
       "note": "2026-12-04 2004·2011 SNS, 2019 매체로 확인됨 3개. readingglasses.com 'automatic response for some of us is to rest glasses on our heads' 후보. 습관 행동과 주의(change blindness) 학술 출처 필요",
       "createdAt": "2026-12-04T00:40:15.603Z",
       "seq": 7516
+    },
+    {
+      "id": "98620f32",
+      "title": "phone-voice 보강: 학술 파편과 조건",
+      "priority": 50,
+      "note": "2026-12-04 확인됨 2개뿐. bustle 'push their pitch up or down ... when speaking to strangers on the phone', archive.reading.ac.uk 2019 pr829090, BPS change-deafness 후보. Hirson, French, Howard 1995 전화와 대면 F0 비교(법음성학) 후보, Europe PMC 검색으로는 못 찾음",
+      "createdAt": "2026-12-04T03:36:30.026Z",
+      "seq": 7522
+    },
+    {
+      "id": "bd96b413",
+      "title": "singing-while-driving 보강: SNS 파편, 들켰을 때의 창피함",
+      "priority": 50,
+      "note": "2026-12-04 학술은 Kreusslein 2025 추가함. surreynowleader Angus Reid '41 per cent of car stars find it embarrassing when they’re caught', VWFS 2021 56% 신호 대기 중 들킴 후보",
+      "createdAt": "2026-12-04T03:38:04.857Z",
+      "seq": 7523
     },
     {
       "id": "ebe31a1a",
@@ -3843,6 +3779,14 @@
       "note": "2026-12-04 sports-and-games 묶음 신설. murraystatenews 2011-10-20 Dan Wann 인터뷰에 미신(감정이 결과에 영향) 언급. chscourier 2016-01-07 'makes us feel like we have some sort of power' 후보",
       "createdAt": "2026-12-04T00:36:58.101Z",
       "seq": 7513
+    },
+    {
+      "id": "0478c98f",
+      "title": "추운 날 입김으로 담배 연기 흉내 내기",
+      "priority": 10,
+      "note": "2026-12-04 hercampus queens-u classic-winter-memories-your-childhood-0 (2018-01-18) 'pretending to hold an invisible cigarette, smoking from its tip and blowing out puffs of cold air'. pretend-smoking-in-childhood 의 하위 후보",
+      "createdAt": "2026-12-04T03:17:42.938Z",
+      "seq": 7521
     },
     {
       "id": "02b2f242",
