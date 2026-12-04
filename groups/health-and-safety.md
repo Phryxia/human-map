@@ -84,6 +84,7 @@
 - [심폐소생술 망설이기](../docs/hesitating-to-perform-cpr.md) 누군가 심정지로 쓰러진 자리에 있던 일반인이 두려움이나 걱정 때문에 심폐소생술을 하지 않거나 늦게 시작한다.
 - [쓰지 않는 약을 쓰레기통과 변기에 버리기](../docs/improper-medicine-disposal.md) 쓰지 않거나 유효기한이 지난 약을 가진 사람이 그 약을 수거함에 내지 않고 생활 쓰레기, 변기, 하수구에 버린다.
 - [아이 열에 대한 두려움](../docs/parental-fever-phobia.md) 아이에게 열이 나면 부모가 그 열이 아이에게 해를 끼칠까 크게 걱정한다.
+- [아이의 담배 피우는 흉내](../docs/pretend-smoking-in-childhood.md) 담배를 피우지 않는 아이가 사탕 담배를 들거나 어른 놀이를 하며 담배 피우는 몸짓을 흉내 낸다.
 - [안경을 쓰지 않고 지내기](../docs/not-wearing-glasses.md) 안경이 필요한 사람이 불편함이나 놀림, 겉모습을 이유로 안경을 쓰지 않고 지낸다.
 - [안전 장비 미착용](../docs/safety-gear-nonuse.md) 다칠 위험이 있는 자리에 있는 사람이 위험을 줄이는 보호 장비를 쓸 수 있는데도 착용하지 않는다.
   - [공사 현장 안전모와 안전대 미착용](../docs/construction-ppe-nonuse.md)

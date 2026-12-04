@@ -708,6 +708,7 @@
 - [아이 열에 대한 두려움](docs/parental-fever-phobia.md) ([건강과 위험](groups/health-and-safety.md))
 - [아이를 낳지 않기로 하기](docs/choosing-not-to-have-children.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [아이를 보육시설에 처음 맡기는 부모의 불안](docs/parental-separation-anxiety-at-childcare.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [아이의 담배 피우는 흉내](docs/pretend-smoking-in-childhood.md) ([건강과 위험](groups/health-and-safety.md))
 - [아이의 분리 불안](docs/child-separation-anxiety.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [아주 좋거나 아주 나쁠 때 후기 쓰기](docs/reviewing-after-extreme-experiences.md) ([돈과 소비](groups/money.md))
 - [아침 식사 거르기](docs/skipping-breakfast.md) ([시간과 하루 습관](groups/daily-time.md))
