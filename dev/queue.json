@@ -1,9 +1,129 @@
 {
   "version": 1,
-  "savedAt": "2026-12-03T21:33:20.347Z",
-  "nextSeq": 7474,
-  "stops": 420,
+  "savedAt": "2026-12-04T00:41:05.295Z",
+  "nextSeq": 7517,
+  "stops": 421,
   "items": [
+    {
+      "id": "96bc2bc6",
+      "title": "reading-in-bookstores-without-buying 보강: 한국어 출처와 형편 조건",
+      "priority": 50,
+      "note": "2026-12-04 Lamb 1822 같은 글에 'not having wherewithal to buy or hire a book, filch a little learning at the open stalls'(같은 출처라 더 못 씀). looking-at-unaffordable-goods 와 관계 후보. 교보문고 바닥 독서 기사(koreajoongangdaily discovering-books 10315071) 후보",
+      "createdAt": "2026-12-04T00:14:24.672Z",
+      "seq": 7500
+    },
+    {
+      "id": "30af19e1",
+      "title": "aversion-to-warm-seats 보강: 일본 문학 파편",
+      "priority": 50,
+      "note": "2026-12-04 후보: 吉川英治 新・水滸伝(1958, aozora 56146_66716) 「いちどあいつが寝た蒲団だとおもうと、この温みやら匂いまでいやらしい」 루비 있음. 忘れ残りの記(1955, aozora 54155_69117) 이불의 生温い風에 얼굴 돌림. 山本周五郎 花も刀も(1955, aozora 57715_72477) 방석의 ぬくみ",
+      "createdAt": "2026-12-04T00:15:22.385Z",
+      "seq": 7501
+    },
+    {
+      "id": "fc8f4877",
+      "title": "pretend-smoking-in-childhood 보강: 문학, SNS 파편과 사탕 담배 결과 간선",
+      "priority": 50,
+      "note": "2026-12-04 학술 2, 매체 1. ABC 2008 [^2] 'Childhood puffs on candy cigarettes may lead to adult smoking habits' 는 흡연 시작 문서가 생기면 결과 간선 근거. 겨울 입김으로 담배 흉내(Straight Dope 717692 은 입김 고리만) 후보",
+      "createdAt": "2026-12-04T00:16:58.160Z",
+      "seq": 7502
+    },
+    {
+      "id": "bffd71c6",
+      "title": "fear-of-forgetting-something-when-traveling 보강: 학술·SNS 파편, overpacking 원인 간선",
+      "priority": 50,
+      "note": "2026-12-04 확인됨 2개뿐. globalrescue overpacking-avoidance-packing-tips 'Fear of forgetting something essential ... often lead travelers to pack more' 는 overpacking 원인 근거 후보(미확인). itij high-anxiety UK 31% 여권 잊기 걱정은 봇 확인 페이지. Three Men in a Boat(308) 칫솔 꿈 대목은 그 책이 이미 4문서",
+      "createdAt": "2026-12-04T00:18:23.014Z",
+      "seq": 7503
+    },
+    {
+      "id": "dd1bdc33",
+      "title": "popping-bubble-wrap 보강: 학술 Dillon 1992, fidgeting 관계",
+      "priority": 50,
+      "note": "2026-12-04 pubmed 1529063 Dillon 1992 'Popping sealed air-capsules to reduce stress' 요청 제한. FOX 5 2018 [^3] 같은 글 'Movements like finger tapping or foot jiggling — or bubble wrap popping! — release muscle tension' 은 fidgeting 상위 후보",
+      "createdAt": "2026-12-04T00:20:51.123Z",
+      "seq": 7504
+    },
+    {
+      "id": "a7f60bdc",
+      "title": "not-smelling-own-home 보강: 학술 Dalton & Wysocki 1996",
+      "priority": 50,
+      "note": "2026-12-04 doi 10.3758/BF03213109 'The nature and duration of adaptation following long-term odor exposure' 1996-07, Springer 봇 확인 페이지. 같은 Straight Dope 161963 #3 'when you live in a “stinky” house for awhile you stop noticing the smell'. hedonic-adaptation 과 공통 상위(익숙해져 못 느끼기) 후보",
+      "createdAt": "2026-12-04T00:22:33.702Z",
+      "seq": 7505
+    },
+    {
+      "id": "07828bde",
+      "title": "hesitating-to-write-in-new-notebooks 보강: 문학·학술 파편, saving-things-for-best 상위 후보",
+      "priority": 50,
+      "note": "2026-12-04 확인됨 2개뿐. r/notebooks 'Solution to the too nice to use problem'(2024-08-17, 원 reddit 주소 필요), littlecoffeefox 'How I Conquered the First Page of my Bullet Journal', etchrlab first-page-fear 후보. 좋은 물건 아껴 두기의 특수한 경우인지 파편 필요",
+      "createdAt": "2026-12-04T00:23:38.924Z",
+      "seq": 7506
+    },
+    {
+      "id": "70e8ef72",
+      "title": "forgetting-why-you-entered-a-room 보강: 학술 파편과 재현 실패 조건",
+      "priority": 50,
+      "note": "2026-12-04 Radvansky & Copeland 2006 Memory & Cognition(link.springer BF03193261) 봇 확인 페이지. BMC Psychology 2021 s40359-021-00536-3 은 문 효과가 유의하지 않았다는 재현 연구(나타나지 않는 조건). ScienceFocus 2026 같은 글: 같은 방끼리 잇는 문은 기억에 영향이 거의 없었음",
+      "createdAt": "2026-12-04T00:25:43.504Z",
+      "seq": 7507
+    },
+    {
+      "id": "99b9480e",
+      "title": "phone-voice 보강: 학술 파편과 조건",
+      "priority": 50,
+      "note": "2026-12-04 확인됨 2개뿐. bustle 'push their pitch up or down ... when speaking to strangers on the phone', archive.reading.ac.uk 2019 pr829090, BPS change-deafness 후보",
+      "createdAt": "2026-12-04T00:28:06.352Z",
+      "seq": 7508
+    },
+    {
+      "id": "604be65a",
+      "title": "singing-while-driving 보강: SNS·학술 파편, 들켰을 때의 창피함",
+      "priority": 50,
+      "note": "2026-12-04 확인됨 2개뿐. Fiat/OnePoll 2023 media.stellantis.com 78%, surreynowleader Angus Reid '41 per cent of car stars find it embarrassing when they’re caught', VWFS 2021 56% 신호 대기 중 들킴 후보",
+      "createdAt": "2026-12-04T00:29:08.697Z",
+      "seq": 7509
+    },
+    {
+      "id": "476221d7",
+      "title": "nose-picking-while-driving 보강: 학술 파편과 차 안이 사적 공간으로 느껴지는 조건",
+      "priority": 50,
+      "note": "2026-12-04 노팅엄 대학 2021-11-22 보도자료 'particularly when drivers travel alone in the privacy of their own vehicle' 문장이 225자라 못 씀. Jefferson & Thompson 1995(pubmed 7852253), Andrade & Srihari 2001(psychiatrist.com 봇 확인) 후보",
+      "createdAt": "2026-12-04T00:31:28.995Z",
+      "seq": 7510
+    },
+    {
+      "id": "d59ee5de",
+      "title": "own-line-feels-slowest 보강: 학술 파편, switching-to-a-faster-looking-lane 공통 상위",
+      "priority": 50,
+      "note": "2026-12-04 Mental Floss 57903 같은 글 'your chance of picking the fastest one ... is just 25 percent'. scientificamerican checkout-line 글, David Andrews 2015 책 'Why Does the Other Line Always Move Faster?' 후보",
+      "createdAt": "2026-12-04T00:35:10.239Z",
+      "seq": 7512
+    },
+    {
+      "id": "7433592c",
+      "title": "mood-drop-after-teams-loss 보강: 학술·SNS 파편, 다른 시기",
+      "priority": 50,
+      "note": "2026-12-04 확인됨 2개뿐. weforum 2018-07 UK 경제학자 연구(패배 뒤 슬픔 7.8점, 403), Psychological Science 2013 패배 다음 날 포화지방 섭취 16% 증가(결과 간선 후보, 감정적 먹기), futurity sports-teams-fans-emotions 후보",
+      "createdAt": "2026-12-04T00:38:11.911Z",
+      "seq": 7514
+    },
+    {
+      "id": "13c62a1d",
+      "title": "basking-in-reflected-glory 보강: 별칭 BIRGing 근거, 학술 파편, 진 뒤 거리 두기(CORFing)",
+      "priority": 50,
+      "note": "2026-12-04 별칭 근거 파편 없음. stories.tamu.edu 2025-12-16 같은 글 'The opposite of CORFing is BIRGing, “or basking in reflected glory.' (같은 출처라 못 씀). theconversation 27878 2014 'BIRGing and CORFing aboard the World Cup emotional rollercoaster' 후보. Cialdini 1976 JPSP 원문 막힘",
+      "createdAt": "2026-12-04T00:39:40.182Z",
+      "seq": 7515
+    },
+    {
+      "id": "57e7c170",
+      "title": "searching-for-glasses-on-ones-head 보강: 학술 파편",
+      "priority": 50,
+      "note": "2026-12-04 2004·2011 SNS, 2019 매체로 확인됨 3개. readingglasses.com 'automatic response for some of us is to rest glasses on our heads' 후보. 습관 행동과 주의(change blindness) 학술 출처 필요",
+      "createdAt": "2026-12-04T00:40:15.603Z",
+      "seq": 7516
+    },
     {
       "id": "ebe31a1a",
       "title": "hiding-illiteracy 관계: pretending-to-understand, poverty-shame, 상위 후보",
@@ -875,6 +995,22 @@
       "note": "2026-11-26 확인되는 공공 파편 추가(chicagofed 2016). 대립 근거 원문 아직 없음. 후보 KDI 2025 analysisView?art_no=3669 는 고령층 소비성향 하락이라 다른 면",
       "createdAt": "2026-12-03T21:30:43.561Z",
       "seq": 7473
+    },
+    {
+      "id": "2d9c16a3",
+      "title": "aversion-to-warm-seats 관계: hovering-over-public-toilet-seats 와 공통 상위(남의 몸이 닿은 것 꺼리기)",
+      "priority": 30,
+      "note": "2026-12-04 Straight Dope 198257 2003 [^2] 은 따뜻한 변기 시트. 남은 체온과 세균 걱정을 잇는 인과 파편은 아직 없음",
+      "createdAt": "2026-12-04T00:10:42.097Z",
+      "seq": 7498
+    },
+    {
+      "id": "bfb6c37f",
+      "title": "sitting-in-the-dark-to-save-money 관계: energy-limiting-behavior, going-to-bed-early-to-keep-warm 와 공통 상위(에너지 비용 아끼려 참기)",
+      "priority": 30,
+      "note": "2026-12-04 startsat60 2026 [^3] 은 어둠 속에 앉기와 일찍 잠자리 들기를 한 문장에 묶음. 공통 상위 문서 없음",
+      "createdAt": "2026-12-04T00:12:30.913Z",
+      "seq": 7499
     },
     {
       "id": "9634edf0",
@@ -3683,6 +3819,30 @@
       "note": "2026-12-03 판단: 둘 다 한쪽만 아는 숨기기라 mutual-pretense-about-dying 하위가 아님. 한쪽의 숨기기가 다른 쪽의 숨기기를 부른다는 원인 근거가 있으면 원인 간선. 후보: revistas.ucm.es Psicooncología 2008 conspiracy of silence",
       "createdAt": "2026-12-03T15:27:46.158Z",
       "seq": 7437
+    },
+    {
+      "id": "997f37e6",
+      "title": "남이 입던 옷 입기 꺼리기",
+      "priority": 10,
+      "note": "2026-12-04 aversion-to-warm-seats [^3] BPS 2007 이 대인 혐오 예로 남의 온기 남은 자리와 함께 든 Hodson & Costello 2007(pubmed 17680940, 요청 제한) 초록 'not wanting to wear clean used clothes'. 남의 몸이 닿은 것 꺼리기 공통 상위 후보",
+      "createdAt": "2026-12-04T00:10:42.036Z",
+      "seq": 7497
+    },
+    {
+      "id": "15e8aabd",
+      "title": "시식하고 사야 할 것 같은 부담",
+      "priority": 10,
+      "note": "2026-12-04 consumerist 2014-10-02 Costco 시식 글은 410. Zlatev & Rogers(toddrogers.scholars.harvard.edu, PDF) 'offering free samples at the supermarket induces feelings of reciprocity'. sports.khan 200903012033436 시식 알바 후기 '안살 거면 그냥 조용히 가면 된다'. brunch bosok77/40 후보",
+      "createdAt": "2026-12-04T00:32:14.569Z",
+      "seq": 7511
+    },
+    {
+      "id": "037bafcf",
+      "title": "스포츠 팬 현상: 응원 팀 승패에 따른 기분, 징크스, 경기 결과 회피",
+      "priority": 10,
+      "note": "2026-12-04 sports-and-games 묶음 신설. murraystatenews 2011-10-20 Dan Wann 인터뷰에 미신(감정이 결과에 영향) 언급. chscourier 2016-01-07 'makes us feel like we have some sort of power' 후보",
+      "createdAt": "2026-12-04T00:36:58.101Z",
+      "seq": 7513
     },
     {
       "id": "02b2f242",
