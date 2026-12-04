@@ -4569,15 +4569,15 @@
   },
   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0065152": {
     "first": "2026-10-20",
-    "last": "2026-10-21",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-12-04"
   },
   "https://news.ycombinator.com/item?id=32358289": {
     "first": "2026-10-20",
-    "last": "2026-10-21",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-12-04"
   },
   "https://news.ycombinator.com/item?id=1706096": {
     "first": "2026-10-20",
@@ -4653,9 +4653,9 @@
   },
   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210095": {
     "first": "2026-10-20",
-    "last": "2026-10-21",
+    "last": "2026-12-04",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-12-04"
   },
   "https://news.ycombinator.com/item?id=32078718": {
     "first": "2026-10-20",
@@ -42372,6 +42372,12 @@
     "lastVerified": "2026-12-04"
   },
   "https://www.hankyung.com/article/202507240328g": {
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-04"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:21159761%20AND%20SRC:MED&resultType=core&format=xml": {
     "first": "2026-12-04",
     "last": "2026-12-04",
     "result": "VERIFIED",
