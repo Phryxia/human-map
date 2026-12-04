@@ -371,6 +371,7 @@
 - [먹고 마시라고 거듭 권하기](docs/pressing-hospitality.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [먹기 시작하면 도는 입맛](docs/appetite-comes-with-eating.md) ([시간과 하루 습관](groups/daily-time.md))
 - [먹기 전에 음식 사진 찍기](docs/photographing-food-before-eating.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
+- [먹은 양을 적게 적기](docs/underreporting-food-intake.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [먼저 값 부르기 꺼림](docs/reluctance-to-name-the-first-price.md) ([돈과 소비](groups/money.md))
 - [멀티탭에 기기 몰아 꽂기](docs/overloading-power-strips.md) ([건강과 위험](groups/health-and-safety.md))
 - [멈춰 준 운전자에게 인사하기](docs/thanking-drivers-at-crosswalks.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
