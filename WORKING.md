@@ -2,4 +2,4 @@
 
 편집 잠금(mutation-lock) 목록이다. 형식과 규칙은 CLAUDE.md 0.5절에 있다.
 
-- 2026-12-04T00:04 | 2026-12-04T00:30Z | nose-picking-while-driving 추가 | nose-picking-while-driving dev/groups.json
+없음.

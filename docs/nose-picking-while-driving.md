@@ -1,0 +1,40 @@
+# 운전하며 코 파기
+
+별칭: 없음
+
+차를 모는 사람이 운전하는 동안 손가락으로 코를 판다.
+
+묶음: [길과 운전](../groups/roads-and-driving.md)
+
+# 서술
+
+1999년 9월 Straight Dope 게시판 게시글[^1]의 글쓴이는 남편이 남들 앞에서는 코를 파지 않으면서 차 안에서는 괜찮다고 여긴다고 썼다.
+
+2020년 9월 carsales 기사[^2]는 한 조사에서 호주 운전자가 7년 동안 운전하며 코를 파는 횟수가 평균 655번이었다고 전했다.
+
+# 관계
+
+## 상위
+
+없음.
+
+## 하위
+
+없음.
+
+## 원인
+
+없음.
+
+## 결과
+
+없음.
+
+## 대립
+
+없음.
+
+#건강
+
+[^1]: [SNS] "He doesn’t do it anywhere else in public, but in the car he thinks it’s okay." (그는 다른 공공장소에서는 그러지 않는데 차 안에서는 괜찮다고 생각한다.) — Straight Dope Message Board 게시글, 1999-09-23, https://boards.straightdope.com/t/automotive-nose-picking-moving-violation/8252, 2026-12-04 접속
+[^2]: [매체] "According to a new survey, Aussie drivers pick their nose an average of 655 times over a seven-year period while driving." (새 조사에 따르면 호주 운전자는 7년 동안 운전하면서 평균 655번 코를 판다.) — Carsales Staff, "Survey reveals Aussie drivers admit to picking their noses – a lot", carsales.com.au, 2020-09-16, https://www.carsales.com.au/editorial/details/survey-reveals-aussie-drivers-admit-to-picking-their-noses-a-lot-126204, 2026-12-04 접속
