@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "savedAt": "2026-12-04T21:05:31.495Z",
-  "nextSeq": 7571,
-  "stops": 427,
+  "savedAt": "2026-12-04T21:37:59.354Z",
+  "nextSeq": 7578,
+  "stops": 428,
   "items": [
     {
-      "id": "1dbab8c4",
-      "title": "hesitating-to-enter-a-full-room 보강: 학술 파편, 늦게 도착한 사람",
+      "id": "873efe76",
+      "title": "yelling-at-the-tv-during-sports 보강: 다른 시기",
       "priority": 50,
-      "note": "2026-12-04 Mayo Clinic 사회불안 증상 목록 'Entering a room in which people are already seated' 후보(이 환경에서 열리지 않음). An Old-Fashioned Girl(2787) Polly 대목은 274자로 상한 넘음",
-      "createdAt": "2026-12-04T18:21:36.140Z",
-      "seq": 7569
+      "note": "2026-12-04 파편이 2011~2017 뿐. 한국어 2023+ 기사나 브런치 검색 무소득. 2006 이전 출처 필요",
+      "createdAt": "2026-12-04T21:37:48.210Z",
+      "seq": 7576
     },
     {
-      "id": "d4c34f7e",
-      "title": "empty-nest-syndrome 와 after-visit-emptiness 관계, 시기 보강",
+      "id": "8821bda5",
+      "title": "distrusting-online-reviews 보강: 다른 시기",
       "priority": 50,
-      "note": "2026-12-04 파편이 2019, 2024, 미상뿐. APA Monitor 2003 apr03/pluses(빈 둥지 반대 결과), 2026-09 empty-nest-parents 후보. Udolpho(3268) vacant chair 대목 후보",
-      "createdAt": "2026-12-04T18:23:33.094Z",
-      "seq": 7570
+      "note": "2026-12-04 파편 2016~2022. 후보: 이데일리 2025-10 v.daum.net/v/20251006090252569 아마존 이용자 49% 후기 가짜 의심(2025는 2016과 10년 미만). 2006 이전 또는 2026 출처 필요",
+      "createdAt": "2026-12-04T21:37:48.300Z",
+      "seq": 7577
     },
     {
       "id": "ebe31a1a",
@@ -963,6 +963,14 @@
       "note": "2026-12-04 Anne of the Island(51) 'spoiled this long-expected day' 졸업식 뒤 씁쓸함 후보. 공통 상위 문서 없음",
       "createdAt": "2026-12-04T18:19:52.780Z",
       "seq": 7568
+    },
+    {
+      "id": "4a7cc034",
+      "title": "empty-nest-syndrome 와 after-visit-emptiness 관계",
+      "priority": 30,
+      "note": "2026-12-04 2002년 Dennerstein 파편 더함(시기 보강 끝). 두 현상 공통 상위(떠난 사람의 빈자리 허전함) 또는 인과 근거 파편 필요. Udolpho(3268) vacant chair 후보",
+      "createdAt": "2026-12-04T21:13:50.135Z",
+      "seq": 7575
     },
     {
       "id": "9634edf0",
