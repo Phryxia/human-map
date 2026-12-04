@@ -41927,5 +41927,23 @@
     "last": "2026-12-04",
     "result": "VERIFIED",
     "lastVerified": "2026-12-04"
+  },
+  "https://news.sbs.co.kr/news/endPage.do?newsId=N1003740621": {
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-04"
+  },
+  "https://www.khan.co.kr/article/201809052038015/amp": {
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-04"
+  },
+  "https://bunshun.jp/bungeishunju/articles/h10527": {
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-04"
   }
 }
