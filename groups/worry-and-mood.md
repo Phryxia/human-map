@@ -82,6 +82,7 @@
 - [빗속 걷기](../docs/walking-in-the-rain.md) 비가 오는 날 어떤 사람은 우산을 쓰지 않거나 비를 피하지 않고 빗속을 걸으며 비 맞는 일을 즐긴다.
 - [뽁뽁이 터뜨리기](../docs/popping-bubble-wrap.md) 포장용 에어캡을 손에 쥔 사람이 공기 방울을 하나씩 눌러 터뜨린다.
 - [산 채로 묻힐까 두려워하기](../docs/fear-of-premature-burial.md) 어떤 사람은 죽었다는 판정을 잘못 받아 산 채로 묻힐까 두려워한다.
+- [새 공책 첫 장 쓰기 망설이기](../docs/hesitating-to-write-in-new-notebooks.md) 새 공책을 마련한 사람이 첫 장을 망칠까 봐 부담스러워하며 쓰기를 망설인다.
 - [새 물건 머리맡에 두고 자기](../docs/sleeping-with-new-things-by-the-pillow.md) 새 신발이나 장난감 같은 새 물건을 얻은 사람이 그것을 머리맡에 두거나 품에 안고 잔다.
 - [생각 때문에 잠 못 이루기](../docs/lying-awake-thinking.md) 잠자리에 누운 사람이 낮에 겪은 일이나 잠에 대한 걱정을 되풀이해 생각하느라 잠들지 못한다.
 - [생각하려고 걷기](../docs/walking-to-think.md) 사람이 생각을 정리하거나 마음을 가라앉히려고 밖으로 나가 걷는다.

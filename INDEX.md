@@ -576,6 +576,7 @@
 - [상상 속 연애](docs/imagined-romance.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [상습 지각](docs/chronic-lateness.md) ([시간과 하루 습관](groups/daily-time.md))
 - [상품권과 포인트 쓰지 않고 소멸시키기](docs/letting-gift-cards-and-points-expire.md) ([돈과 소비](groups/money.md))
+- [새 공책 첫 장 쓰기 망설이기](docs/hesitating-to-write-in-new-notebooks.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [새 머리 모양 후회](docs/regretting-a-new-haircut.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [새 머리를 알아봐 주지 않아 서운해하기](docs/hurt-when-new-look-goes-unnoticed.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [새 물건 머리맡에 두고 자기](docs/sleeping-with-new-things-by-the-pillow.md) ([걱정과 기분](groups/worry-and-mood.md))
