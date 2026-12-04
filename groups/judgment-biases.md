@@ -38,6 +38,7 @@
 - [적대적 귀인 편향](../docs/hostile-attribution-bias.md) 사람이 의도가 애매한 남의 행동을 자기를 해치려고 일부러 한 것으로 받아들인다.
 - [처분 효과](../docs/disposition-effect.md) 이익이 난 투자 자산은 일찍 팔고 손실이 난 투자 자산은 오래 쥐고 있는 투자자의 행동이다.
 - [첫인상으로 사람 판단하기](../docs/judging-by-first-impressions.md) 처음 만난 사람의 얼굴이나 짧은 첫 모습을 보고 그 사람의 성격과 됨됨이를 판단한다.
+- [체중을 끝자리 0이나 5로 어림해 답하기](../docs/rounding-reported-weight.md) 건강 설문이나 대화에서 자기 체중을 답하는 사람이 정확한 값 대신 끝자리가 0이나 5인 수를 댄다.
 - [통제 착각](../docs/illusion-of-control.md) 결과가 운에 달린 일을 앞둔 사람이 자기가 고르거나 손을 쓰면 결과를 좌우할 수 있다고 느낀다.
   - [효과 없는 버튼 누르기](../docs/pressing-placebo-buttons.md)
 - [평균 이상 효과](../docs/better-than-average-effect.md) 사람이 자기 능력과 성격을 같은 처지의 평균적인 사람보다 낫다고 평가한다.
