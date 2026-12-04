@@ -43,6 +43,7 @@
 - [재난 대비 미루기](not-preparing-for-disasters.md)
 - [글 막힘](writers-block.md)
 - [벼락치기](cramming.md)
+- [할 일 대신 청소하기](procrastination-cleaning.md)
 
 ## 원인
 

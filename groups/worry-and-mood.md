@@ -40,6 +40,7 @@
     - [재난 대비 미루기](../docs/not-preparing-for-disasters.md)
       - [재난 훈련 빠지기](../docs/skipping-emergency-drills.md)
       - [재해보험 들지 않기](../docs/not-buying-disaster-insurance.md)
+    - [할 일 대신 청소하기](../docs/procrastination-cleaning.md)
   - [시름을 술로 달래기](../docs/drinking-to-cope.md)
 - [기술 공포](../docs/technophobia.md) 사람이 컴퓨터, 휴대전화, 인공지능 같은 기술을 두려워한다.
   - [인공지능을 두고 느끼는 불안](../docs/ai-anxiety.md)

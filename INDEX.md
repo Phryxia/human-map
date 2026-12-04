@@ -1204,6 +1204,7 @@
 - [한숨 쉬기](docs/sighing.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [할 말 미리 연습하기](docs/rehearsing-what-to-say.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [할 말을 몰라 아픈 사람과 유족 피하기](docs/avoiding-the-grieving-and-ill.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [할 일 대신 청소하기](docs/procrastination-cleaning.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [할부로 사기](docs/buying-in-installments.md) ([돈과 소비](groups/money.md))
 - [함께 묻히기를 바라기](docs/wishing-to-be-buried-together.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [핫핸드 믿음](docs/hot-hand-belief.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
