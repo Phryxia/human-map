@@ -4,7 +4,7 @@
 
 설문에서 자기 신체활동을 답하는 사람이 기기로 잰 양보다 많은 활동을 했다고 댄다.
 
-묶음: [판단과 어림의 치우침](../groups/judgment-biases.md)
+묶음: [남의 시선과 창피함](../groups/others-gaze.md)
 
 # 서술
 
@@ -20,7 +20,7 @@
 
 ## 상위
 
-없음.
+- [좋게 보이는 행동 부풀려 답하기](overreporting-desirable-behavior.md)
 
 ## 하위
 
