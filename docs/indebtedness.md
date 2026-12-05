@@ -36,6 +36,7 @@
 - [도움받을 때의 자존감 위협](threat-in-receiving-help.md)
 - [감사 선물](thank-you-gift.md)[^8]
 - [여행 기념품 사 오기](buying-souvenirs-for-others.md)[^3]
+- [얹혀사는 대가로 집안일 거들기](doing-chores-while-staying.md)
 
 ## 대립
 

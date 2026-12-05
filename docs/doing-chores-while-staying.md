@@ -28,7 +28,8 @@
 
 ## 원인
 
-없음.
+- [고마움](gratitude.md)[^5]
+- [부채감](indebtedness.md)[^2]
 
 ## 결과
 
