@@ -31,6 +31,7 @@
 - [물수제비뜨기](../docs/stone-skipping.md) 물가에 선 사람이 납작한 돌을 수면 위로 튀기게 던지고 몇 번 튀는지 본다.
 - [물웅덩이 첨벙거리기](../docs/splashing-in-puddles.md) 비 온 뒤 길에 생긴 물웅덩이를 본 사람이 피해 가지 않고 일부러 그 안으로 뛰어들거나 지나가며 물을 튀긴다.
 - [받은 음식 남기기](../docs/leaving-food-on-the-plate.md) 급식이나 식당에서 음식을 받은 사람이 그 음식을 다 먹지 않고 남긴다.
+- [밤새우기](../docs/pulling-an-all-nighter.md) 시험이나 마감을 앞둔 사람이 잠을 자지 않고 밤을 새워 공부하거나 일한다.
 - [배달 음식 시켜 먹기](../docs/ordering-food-delivery.md) 집에 있는 사람이 요리하기 귀찮거나 지쳐서 음식을 배달시켜 먹는다.
 - [배불러도 계속 먹기](../docs/eating-past-fullness.md) 앞에 먹을 것이 있는 사람이 배가 찼는지와 상관없이 먹기를 멈추지 않는다.
   - [접시 비우기 압박](../docs/clean-plate-pressure.md)

@@ -39096,9 +39096,9 @@
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6048360/fullTextXML": {
     "first": "2026-11-30",
-    "last": "2026-11-30",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-30"
+    "lastVerified": "2026-12-05"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4803845/fullTextXML": {
     "first": "2026-11-30",
@@ -43074,6 +43074,12 @@
     "lastVerified": "2026-12-05"
   },
   "https://abdn.elsevierpure.com/en/publications/on-being-forgotten-memory-and-forgetting-serve-as-signals-of-inte/": {
+    "first": "2026-12-05",
+    "last": "2026-12-05",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-05"
+  },
+  "https://www.segye.com/newsView/20170430001600": {
     "first": "2026-12-05",
     "last": "2026-12-05",
     "result": "VERIFIED",
