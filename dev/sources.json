@@ -5690,9 +5690,9 @@
   },
   "https://www.gutenberg.org/cache/epub/5231/pg5231.txt": {
     "first": "2026-10-20",
-    "last": "2026-11-30",
-    "result": "UNREACHABLE",
-    "lastVerified": "2026-11-12"
+    "last": "2026-12-05",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-05"
   },
   "https://moneyadvicetrust.org/latest-news/4-7-million-starting-new-year-feeling-unable-to-cope-due-to-money-worries/": {
     "first": "2026-10-20",
@@ -31876,21 +31876,21 @@
   },
   "https://gutenberg.pglaf.org/3/1/7/3176/3176-h/3176-h.htm": {
     "first": "2026-11-19",
-    "last": "2026-11-19",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-19"
+    "lastVerified": "2026-12-05"
   },
   "https://www.irishtimes.com/life-and-style/people/sean-moncrieff-there-s-nothing-more-mortifying-than-tripping-in-public-1.4871646": {
     "first": "2026-11-19",
-    "last": "2026-11-19",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-19"
+    "lastVerified": "2026-12-05"
   },
   "https://www.clien.net/service/board/park/19264973": {
     "first": "2026-11-19",
-    "last": "2026-11-19",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-19"
+    "lastVerified": "2026-12-05"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC1697765/": {
     "first": "2026-11-19",
