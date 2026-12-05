@@ -32247,9 +32247,9 @@
   },
   "https://www.rcpe.ac.uk/heritage/rest-peace-mourning-rituals": {
     "first": "2026-11-20",
-    "last": "2026-11-29",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-29"
+    "lastVerified": "2026-12-05"
   },
   "https://outorah.org/p/36028": {
     "first": "2026-11-20",
@@ -36729,9 +36729,9 @@
   },
   "https://ahsoc.org/blog/stopping-the-clock-after-death": {
     "first": "2026-11-26",
-    "last": "2026-11-29",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-29"
+    "lastVerified": "2026-12-05"
   },
   "https://lady.khan.co.kr/health/article/201207221907371": {
     "first": "2026-11-26",
@@ -38361,9 +38361,9 @@
   },
   "https://hypnogoria.blogspot.com/2015/09/folklore-on-friday-even-stopped-clock.html": {
     "first": "2026-11-29",
-    "last": "2026-11-29",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-29"
+    "lastVerified": "2026-12-05"
   },
   "https://boards.straightdope.com/t/im-up-so-heres-the-new-mmp/921729/180": {
     "first": "2026-11-29",
@@ -42438,6 +42438,12 @@
     "lastVerified": "2026-12-05"
   },
   "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1177/02654075251375147?fields=title,abstract,url": {
+    "first": "2026-12-05",
+    "last": "2026-12-05",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-05"
+  },
+  "https://www.gutenberg.org/cache/epub/51722/pg51722-images.html": {
     "first": "2026-12-05",
     "last": "2026-12-05",
     "result": "VERIFIED",
