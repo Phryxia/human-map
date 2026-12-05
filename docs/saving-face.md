@@ -26,7 +26,7 @@
 
 ## 하위
 
-없음.
+- [얕보였다고 느낄 때 일부러 큰돈 쓰기](spending-big-after-being-snubbed.md)
 
 ## 원인
 

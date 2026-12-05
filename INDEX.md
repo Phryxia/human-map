@@ -760,7 +760,7 @@
 - [약속 취소당한 서운함](docs/being-cancelled-on.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [양 세기](docs/counting-sheep.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [양치하며 물 틀어 두기](docs/leaving-tap-running-while-brushing.md) ([시민 참여와 공공의 일](groups/civic-life.md))
-- [얕보였다고 느낄 때 일부러 큰돈 쓰기](docs/spending-big-after-being-snubbed.md) ([돈과 소비](groups/money.md))
+- [얕보였다고 느낄 때 일부러 큰돈 쓰기](docs/spending-big-after-being-snubbed.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [어깨 으쓱하기](docs/shrugging.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [어두운 데서 책 읽으면 눈이 나빠진다는 믿음](docs/reading-in-dim-light-belief.md) ([건강과 위험](groups/health-and-safety.md))
 - [어둠 공포](docs/fear-of-the-dark.md) ([걱정과 기분](groups/worry-and-mood.md))
