@@ -44,6 +44,7 @@
 - [거절하지 못하기](difficulty-saying-no.md)
 - [의사에게 증상과 습관 줄여 말하기](withholding-information-from-doctors.md)
 - [발표 불안](public-speaking-anxiety.md)[^3]
+- [집이 어수선하다고 손님에게 사과하기](apologizing-for-messy-home.md)
 
 ## 대립
 
