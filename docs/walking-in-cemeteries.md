@@ -1,6 +1,6 @@
 # 묘지 산책
 
-별칭: Cemetery walk[^4]
+별칭: Cemetery walk[^4], Taphophile[^6]
 
 산책이나 구경을 나온 사람이 모르는 이들이 묻힌 묘지를 거닐며 무덤과 묘비 글을 본다.
 
@@ -16,7 +16,9 @@
 
 2021년 3월 칼럼[^4]의 필자는 묘지 산책을 옹호한다고 썼다. 같은 해 7월 칼럼[^5]의 필자는 묘비 사이를 걸으며 비문을 읽으면 사람들의 삶의 이야기를 찾게 된다고 적었다.
 
-2023년 발표 논문[^6]은 코로나19 대유행 동안 열린 공간을 찾아 묘지로 몰려든 방문객이 앞서 간 이들 곁에서 위안을 얻었다고 적었다.
+2022년 기사[^6]는 묘지를 찾아다니는 사람들을 태포파일(taphophile)이라 부르고 이들에게 묘지가 가족이 묻힌 곳이나 공포 이야기의 무대에 그치지 않는다고 적었다.
+
+2023년 발표 논문[^7]은 코로나19 대유행 동안 열린 공간을 찾아 묘지로 몰려든 방문객이 앞서 간 이들 곁에서 위안을 얻었다고 적었다.
 
 # 관계
 
@@ -47,4 +49,5 @@
 [^3]: [매체] "유럽 내 다른 나라를 여행하던 중에 유명인의 묘지를 보기 위해 부러 특정 공원묘지 등을 찾았던 적은 있지만, 거주지 한 복판에 들어선 일반인들의 묘지로 만들어진 공원묘지를 산책하고 있자니 죽음이라는 무거운 화두가 너무나 편안하게 받아들여지는 기분이었다." — 박진영, "[베를린·나] 공원묘지를 산책하며 철학에 빠지다", 비즈한국, 2020-11-05, https://www.bizhankook.com/bk/article/20903, 2026-12-05 접속
 [^4]: [매체] "On behalf of graveyard trudgers nationwide, I must defend the cemetery walk." (전국의 묘지 터벅이들을 대신해 나는 묘지 산책을 옹호해야겠다.) — Emma Beddington, "After a year of great loss, walking in cemeteries can be strangely uplifting", The Guardian(Yahoo News 전재), 2021-03-01, https://uk.news.yahoo.com/great-loss-walking-cemeteries-strangely-144321758.html, 2026-12-05 접속
 [^5]: [매체] "But walk among the gravestones, read the inscriptions and you find the stories of people's lives." (하지만 묘비 사이를 걷고 비문을 읽으면 사람들의 삶의 이야기를 찾게 된다.) — Peter Crumpler, "In need of some peace? Try a walk in your local cemetery", Christian Today, 2021-07-08, https://www.christiantoday.com/news/in-need-of-some-peace-try-a-walk-in-your-local-cemetery, 2026-12-05 접속
-[^6]: [학술] "COVID visitors flocked to cemeteries to seek open space, but they also found solace in the presence of those who passed before them, setting the pandemic in existential perspective." (코로나 시기 방문객들은 열린 공간을 찾아 묘지로 몰려들었지만 앞서 간 이들의 곁에서 위안도 얻었고 대유행을 실존의 관점에 놓았다.) — Michael J. Crosbie, "From Heavenly Garden to COVID Haven: The Rural Cemetery as Bucolic Refuge", ACSF 2023 Symposium, 2023-05-09, https://acsforum.org/?p=920, 2026-12-05 접속
+[^6]: [매체] "For cemetery hoppers – or more properly, taphophiles – cemeteries are not simply resting places for loved ones or fertile ground for horror stories." (묘지 순례자, 더 정확히는 태포파일에게 묘지는 그저 사랑하는 이들의 안식처나 공포 이야기의 비옥한 땅이 아니다.) — Andrea Sachs, "Why we love a good cemetery", The Washington Post(The Spokesman-Review 전재), 2022-10-29, https://www.spokesman.com/stories/2022/oct/29/why-we-love-a-good-cemetery, 2026-12-05 접속
+[^7]: [학술] "COVID visitors flocked to cemeteries to seek open space, but they also found solace in the presence of those who passed before them, setting the pandemic in existential perspective." (코로나 시기 방문객들은 열린 공간을 찾아 묘지로 몰려들었지만 앞서 간 이들의 곁에서 위안도 얻었고 대유행을 실존의 관점에 놓았다.) — Michael J. Crosbie, "From Heavenly Garden to COVID Haven: The Rural Cemetery as Bucolic Refuge", ACSF 2023 Symposium, 2023-05-09, https://acsforum.org/?p=920, 2026-12-05 접속
