@@ -1139,6 +1139,7 @@
 - [체중을 끝자리 0이나 5로 어림해 답하기](docs/rounding-reported-weight.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [초상집 거울 가리기](docs/covering-mirrors-after-death.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [초상집 시계 멈추기](docs/stopping-clocks-after-death.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
+- [초상집 집안 의례](docs/death-house-customs.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [초인종 소리에 겁먹기](docs/startled-by-doorbell.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [촛불 켜 둔 채 자리 비우기](docs/leaving-candles-unattended.md) ([건강과 위험](groups/health-and-safety.md))
 - [추억이 담긴 물건 간직하기](docs/keeping-keepsakes.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))

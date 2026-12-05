@@ -55,8 +55,9 @@
 - [적막해서 TV 켜 두기](../docs/leaving-tv-on-for-company.md) 집에 혼자 있는 사람이 보지 않으면서도 조용함을 피하려고 텔레비전을 켜 둔다.
 - [죽기 전에 간직한 편지와 기록 없애기](../docs/destroying-private-papers-before-death.md) 죽음을 앞둔 사람이 자기가 죽은 뒤 남의 손에 넘어가지 않도록 간직해 온 편지나 일기, 사진, 디지털 기록을 태우거나 지운다.
 - [집에 없는 척하기](../docs/pretending-not-to-be-home.md) 집에 있는 사람이 초인종이나 노크를 듣고도 문을 열지 않고 집에 없는 척한다.
-- [초상집 거울 가리기](../docs/covering-mirrors-after-death.md) 사람이 집안에 죽은 이가 생기면 애도하는 동안 집 안의 거울을 덮어 둔다.
-- [초상집 시계 멈추기](../docs/stopping-clocks-after-death.md) 사람이 집안에 죽은 이가 생기면 집 안의 시계를 멈춰 둔다.
+- [초상집 집안 의례](../docs/death-house-customs.md) 사람이 집안에 죽은 이가 생기면 시계를 멈추거나 거울을 덮는 것처럼 집 안의 물건을 평소와 다르게 둔다.
+  - [초상집 거울 가리기](../docs/covering-mirrors-after-death.md)
+  - [초상집 시계 멈추기](../docs/stopping-clocks-after-death.md)
 - [향수](../docs/homesickness.md) 고향을 떠난 사람이 두고 온 집과 풍경과 가족을 그리워한다.
 - [혼자 먹는 식사의 감정](../docs/eating-alone-feelings.md) 혼자 식사하는 사람은 쓸쓸함이나 함께 먹는 자리에 대한 그리움을 느끼기도 하고 여유나 자유를 느끼기도 한다.
 - [혼자 생각만 하는 시간 꺼리기](../docs/avoiding-being-alone-with-thoughts.md) 할 일 없이 혼자 생각만 하며 있어야 하는 사람이 그 시간을 즐기지 않고 무엇이든 하려 한다.

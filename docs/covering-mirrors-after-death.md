@@ -22,7 +22,7 @@
 
 ## 상위
 
-없음.
+- [초상집 집안 의례](death-house-customs.md)
 
 ## 하위
 
