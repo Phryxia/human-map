@@ -31,8 +31,8 @@
     - [눈길과 빙판길에서 속도 줄이지 않기](../docs/not-slowing-on-icy-roads.md)
     - [단속 카메라 앞에서만 속도 줄이기](../docs/slowing-only-at-speed-cameras.md)
   - [운전 중 휴대전화 사용](../docs/phone-use-while-driving.md)
+  - [음주 후 운전](../docs/drink-driving.md)
   - [졸음운전](../docs/driving-while-drowsy.md)
-- [음주 후 운전](../docs/drink-driving.md) 술을 마신 사람이 이 정도는 괜찮다고 여겨 운전대를 잡는다.
 - [이어폰 끼고 길 걷기](../docs/walking-with-earphones.md) 길을 걷는 사람이 이어폰이나 헤드폰으로 음악을 들으며 다니다 다가오는 차나 열차의 소리를 듣지 못한다.
 - [인도로 자전거 타기](../docs/pavement-cycling.md) 자전거를 타는 사람이 차도가 무섭다는 이유 등으로 주행이 금지된 인도 위를 달린다.
 - [자동차 정기검사 기한 넘기기](../docs/missing-vehicle-inspection.md) 자동차를 가진 사람이 정기 자동차 검사의 기한을 잊거나 미루다가 기한을 넘기고 검사가 만료된 차를 몰거나 과태료를 받는다.
