@@ -27,6 +27,7 @@
 ## 원인
 
 - [사직 앞의 죄책감](guilt-about-resigning.md)[^3]
+- [상사를 무서워하기](fear-of-the-boss.md)[^3]
 
 ## 결과
 
