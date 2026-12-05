@@ -16598,33 +16598,33 @@
   },
   "https://ko.wikisource.org/wiki/%ED%83%9C%ED%8F%89%EC%B2%9C%ED%95%98/%EC%A0%9C5%EC%9E%A5": {
     "first": "2026-11-01",
-    "last": "2026-11-19",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-19"
+    "lastVerified": "2026-12-05"
   },
   "https://koreascience.kr/article/JAKO198811919387985.pub?lang=ko": {
     "first": "2026-11-01",
-    "last": "2026-11-19",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-19"
+    "lastVerified": "2026-12-05"
   },
   "https://www.seoul.co.kr/news/2002/07/31/20020731006003": {
     "first": "2026-11-01",
-    "last": "2026-11-19",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-19"
+    "lastVerified": "2026-12-05"
   },
   "https://www.imaeil.com/page/view/2013101207081995693": {
     "first": "2026-11-01",
-    "last": "2026-11-19",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-19"
+    "lastVerified": "2026-12-05"
   },
   "https://pann.nate.com/talk/340479801": {
     "first": "2026-11-01",
-    "last": "2026-11-19",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-19"
+    "lastVerified": "2026-12-05"
   },
   "https://www.gutenberg.org/cache/epub/6923/pg6923-images.html": {
     "first": "2026-11-01",
@@ -16712,9 +16712,9 @@
   },
   "https://www.nongmin.com/article/20090221076544": {
     "first": "2026-11-01",
-    "last": "2026-11-19",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-19"
+    "lastVerified": "2026-12-05"
   },
   "https://www.gutenberg.org/cache/epub/968/pg968-images.html": {
     "first": "2026-11-01",
@@ -17576,9 +17576,9 @@
   },
   "https://zh.wikisource.org/wiki/%E5%AD%94%E9%9B%80%E6%9D%B1%E5%8D%97%E9%A3%9B": {
     "first": "2026-11-02",
-    "last": "2026-11-19",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-19"
+    "lastVerified": "2026-12-05"
   },
   "https://api.parliament.uk/historic-hansard/written-answers/1976/apr/07/motorway-driving": {
     "first": "2026-11-02",
@@ -31570,8 +31570,8 @@
   },
   "https://www.lawtalk.co.kr/posts/125441": {
     "first": "2026-11-19",
-    "last": "2026-11-29",
-    "result": "VERIFIED",
+    "last": "2026-12-05",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-29"
   },
   "https://ohioline.osu.edu/factsheet/aede-0029": {
@@ -37519,33 +37519,33 @@
   },
   "https://weekly.khan.co.kr/article/201309171622421": {
     "first": "2026-11-28",
-    "last": "2026-11-28",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-28"
+    "lastVerified": "2026-12-05"
   },
   "https://www.washington.edu/news/2016/08/21/is-divorce-seasonal-uw-research-shows-biannual-spike-in-divorce-filings/": {
     "first": "2026-11-28",
-    "last": "2026-11-28",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-28"
+    "lastVerified": "2026-12-05"
   },
   "https://www.lawtimes.co.kr/news/121470": {
     "first": "2026-11-28",
-    "last": "2026-11-28",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-28"
+    "lastVerified": "2026-12-05"
   },
   "https://www.rnz.co.nz/news/national/379640/divorce-applications-rise-sharply-after-christmas": {
     "first": "2026-11-28",
-    "last": "2026-11-28",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-28"
+    "lastVerified": "2026-12-05"
   },
   "https://nocutnews.co.kr/news/5692435": {
     "first": "2026-11-28",
-    "last": "2026-11-28",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-28"
+    "lastVerified": "2026-12-05"
   },
   "https://www.eta.co.uk/news/drivers-missing-mot-renewal": {
     "first": "2026-11-28",
@@ -37656,9 +37656,9 @@
   },
   "https://news.mt.co.kr/mtview.php?no=2021091712145174264": {
     "first": "2026-11-28",
-    "last": "2026-11-28",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-28"
+    "lastVerified": "2026-12-05"
   },
   "https://www.kocca.kr/trend/vol35/sub/s11.html": {
     "first": "2026-11-28",
@@ -42636,6 +42636,12 @@
     "lastVerified": "2026-12-05"
   },
   "https://www.asiae.co.kr/article/2012050110380371875": {
+    "first": "2026-12-05",
+    "last": "2026-12-05",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-05"
+  },
+  "https://m.go.seoul.co.kr/news/2015/09/23/20150923011004": {
     "first": "2026-12-05",
     "last": "2026-12-05",
     "result": "VERIFIED",
