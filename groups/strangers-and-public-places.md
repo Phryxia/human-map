@@ -35,6 +35,7 @@
   - [못 들은 척하기](../docs/pretending-not-to-hear.md)
   - [아는 사람을 마주치고 못 본 척하기](../docs/pretending-not-to-see-acquaintance.md)
 - [불 켜진 남의 창 들여다보기](../docs/looking-into-lit-windows.md) 밤에 바깥을 지나는 사람이 불 켜진 남의 집 창 안을 들여다보며 그 안의 삶을 지어내 본다.
+- [붐비는 열차에서 배낭 메고 서 있기](../docs/wearing-backpack-on-crowded-train.md) 붐비는 지하철이나 열차에 선 사람이 배낭을 등에 멘 채로 있어 뒤쪽 공간을 차지한다.
 - [사람 구경하기](../docs/people-watching.md) 카페 창가 같은 자리에 앉은 사람이 지나가는 낯선 사람들의 차림, 걸음, 표정을 눈여겨본다.
   - [낯선 사람의 사연 지어내기](../docs/imagining-strangers-backstories.md)
 - [새치기를 보고도 말하지 않기](../docs/staying-silent-at-line-cutting.md) 줄을 선 사람이 다른 사람이 새치기하는 것을 보고도 따지지 않고 넘어간다.

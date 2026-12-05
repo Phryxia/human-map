@@ -541,6 +541,7 @@
 - [불이 나면 직접 끄려 하기](docs/fighting-fire-oneself.md) ([건강과 위험](groups/health-and-safety.md))
 - [불행한 결혼에 머물기](docs/staying-in-unhappy-marriage.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [불확실한 소식을 기다리는 불안](docs/awaiting-uncertain-news.md) ([걱정과 기분](groups/worry-and-mood.md))
+- [붐비는 열차에서 배낭 메고 서 있기](docs/wearing-backpack-on-crowded-train.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [뷔페 접시 넘치게 담기](docs/overfilling-buffet-plates.md) ([돈과 소비](groups/money.md))
 - [브라우저 탭 쌓아 두기](docs/keeping-browser-tabs-open.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [비 오는 날의 울적함](docs/rainy-day-gloom.md) ([걱정과 기분](groups/worry-and-mood.md))
