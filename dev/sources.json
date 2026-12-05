@@ -13536,9 +13536,9 @@
   },
   "https://www.gutenberg.org/cache/epub/6053/pg6053-images.html": {
     "first": "2026-10-30",
-    "last": "2026-10-30",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-30"
+    "lastVerified": "2026-12-05"
   },
   "https://www.gutenberg.org/cache/epub/4313/pg4313-images.html": {
     "first": "2026-10-30",
@@ -42424,5 +42424,23 @@
     "last": "2026-12-04",
     "result": "VERIFIED",
     "lastVerified": "2026-12-04"
+  },
+  "https://www.csmonitor.com/2001/0815/p11s2-lign.html": {
+    "first": "2026-12-05",
+    "last": "2026-12-05",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-05"
+  },
+  "https://webarchive.ucr.edu/news.ucr.edu/articles/2025/08/07/gossip-good-romance-study-finds.html": {
+    "first": "2026-12-05",
+    "last": "2026-12-05",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-05"
+  },
+  "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1177/02654075251375147?fields=title,abstract,url": {
+    "first": "2026-12-05",
+    "last": "2026-12-05",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-05"
   }
 }

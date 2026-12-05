@@ -395,6 +395,7 @@
 - [모은 돈 들여다보기](docs/gazing-at-saved-money.md) ([돈과 소비](groups/money.md))
 - [모음 채우기](docs/completing-a-collection.md) ([돈과 소비](groups/money.md))
 - [모인 자리에서 말하지 않기](docs/staying-quiet-in-groups.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [모임 뒤 참석자 품평하기](docs/post-party-debrief.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [목격자 진술 꺼림](docs/reluctant-witness.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [목이 메어 말을 잇지 못하기](docs/choking-up-mid-speech.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [몰아보기](docs/binge-watching.md) ([시간과 하루 습관](groups/daily-time.md))
