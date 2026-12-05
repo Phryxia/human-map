@@ -14,6 +14,7 @@
 - [길에 쓰레기 버리기](../docs/littering.md) 밖에서 쓰레기가 생긴 사람이 쓰레기통이 아닌 길이나 주변에 두고 간다.
   - [담배꽁초 길에 버리기](../docs/tossing-cigarette-butts.md)
   - [쓰레기 무단투기](../docs/fly-tipping.md)
+- [길에 침 뱉기](../docs/spitting-in-public.md) 길이나 역 같은 공공장소에 있는 사람이 바닥에 침이나 가래를 뱉는다.
 - [노력이 소용없다는 생각](../docs/feeling-ones-effort-makes-no-difference.md) 사람이 자기 한 사람의 행동이나 노력이 결과에 차이를 만들지 못한다고 생각한다.
   - [신고해도 소용없다는 믿음](../docs/believing-reporting-is-futile.md)
 - [노상방뇨](../docs/public-urination.md) 밖에 나온 사람이 화장실 대신 길가, 담벼락, 공원에 소변을 본다.
