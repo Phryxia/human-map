@@ -330,6 +330,7 @@
 - [뒤따르는 사람을 위해 문 잡아 주기](docs/holding-doors-for-others.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [뒷좌석 안전띠 미착용](docs/rear-seat-belt-nonuse.md) ([건강과 위험](groups/health-and-safety.md))
 - [들떠서 입맛 잃기](docs/too-excited-to-eat.md) ([걱정과 기분](groups/worry-and-mood.md))
+- [들뜸](docs/excitement.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [들어온 길로 대피하기](docs/exiting-the-way-you-came.md) ([건강과 위험](groups/health-and-safety.md))
 - [들킬까 두려워하기](docs/fear-of-being-found-out.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [등교 거부](docs/school-refusal.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))

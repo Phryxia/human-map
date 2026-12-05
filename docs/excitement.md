@@ -1,0 +1,40 @@
+# 들뜸
+
+별칭: 없음
+
+기대되거나 반가운 일을 앞두거나 겪는 사람이 마음이 달아올라 그 일을 자꾸 생각하고 말한다.
+
+묶음: [걱정과 기분](../groups/worry-and-mood.md)
+
+# 서술
+
+2007년 4월 교사의 글[^1]에서 소풍을 앞둔 1학년 아이들은 며칠 동안 옷을 사 입는다고 자랑하고 과자를 몇 개 사 올지 손으로 세며 날마다 소풍 이야기를 했다.
+
+2024년 논문[^2]은 들뜸과 열의를 높은 각성의 긍정 정서로 묶고 차분함 같은 낮은 각성의 긍정 정서와 나눈다.
+
+# 관계
+
+## 상위
+
+없음.
+
+## 하위
+
+없음.
+
+## 원인
+
+없음.
+
+## 결과
+
+- [말 끊기](interrupting-others.md)
+
+## 대립
+
+없음.
+
+#마음
+
+[^1]: [매체] "소풍을 간다고 옷을 사 입는다며 자랑하는 아이, 과자를 몇 개 사올 건지 손으로 세는 아이 등, 날마다 소풍 이야기랍니다." — 「봄 소풍 가는 날」, 한국교육신문, 2007-04-27, https://www.hangyo.com/mobile/article.html?no=54432, 2026-12-05 접속
+[^2]: [학술] "high-arousal positive affect (HAPA) which involves feelings such as excitement or enthusiasm, to the relative omission of low-arousal positive affect (LAPA)" (들뜸이나 열의 같은 감정을 포함하는 높은 각성의 긍정 정서(HAPA)에 치우치고 낮은 각성의 긍정 정서(LAPA)는 상대적으로 빠뜨렸다) — Maria D. McManus, Jeanne Nakamura, Jason T. Siegel, "Hiding in plain sight: The distinct importance of low-arousal positive affect", Motivation and Emotion, 2024-04-15, https://link.springer.com/article/10.1007/s11031-024-10062-5, 2026-12-05 접속
