@@ -24,6 +24,7 @@
 
 - [공사 현장 안전모와 안전대 미착용](construction-ppe-nonuse.md)
 - [구명조끼 미착용](life-jacket-nonuse.md)
+- [농약 살포 때 보호구 미착용](pesticide-ppe-nonuse.md)
 - [안전띠 미착용](seat-belt-nonuse.md)
 - [자전거 헬멧 미착용](bicycle-helmet-nonuse.md)
 - [청력 보호구 미착용](hearing-protection-nonuse.md)

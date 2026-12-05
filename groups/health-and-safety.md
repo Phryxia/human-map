@@ -89,6 +89,7 @@
 - [안전 장비 미착용](../docs/safety-gear-nonuse.md) 다칠 위험이 있는 자리에 있는 사람이 위험을 줄이는 보호 장비를 쓸 수 있는데도 착용하지 않는다.
   - [공사 현장 안전모와 안전대 미착용](../docs/construction-ppe-nonuse.md)
   - [구명조끼 미착용](../docs/life-jacket-nonuse.md)
+  - [농약 살포 때 보호구 미착용](../docs/pesticide-ppe-nonuse.md)
   - [안전띠 미착용](../docs/seat-belt-nonuse.md)
     - [뒷좌석 안전띠 미착용](../docs/rear-seat-belt-nonuse.md)
     - [카시트 없이 아이 태우기](../docs/child-car-seat-nonuse.md)
