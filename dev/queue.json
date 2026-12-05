@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-05T09:36:22.641Z",
-  "nextSeq": 7625,
-  "stops": 432,
+  "savedAt": "2026-12-05T12:36:33.283Z",
+  "nextSeq": 7643,
+  "stops": 433,
   "items": [
     {
       "id": "5e252ecd",
@@ -907,6 +907,78 @@
       "note": "2026-11-28 HN 22388697 SNS 더함. 2010년 이전 출처 못 찾음. 남은 SNS 후보 clien park/16265720(2021), park/19193453(2026)",
       "createdAt": "2026-12-05T09:36:21.778Z",
       "seq": 7624
+    },
+    {
+      "id": "65c3c757",
+      "title": "inducing-partner-jealousy 보강: 문학 파편",
+      "priority": 30,
+      "note": "2026-12-05 회차 432: 후보 Tom Sawyer pg74 'At recess Tom continued his flirtation with Amy' 와 Jane Eyre pg1260 'I feigned courtship of Miss Ingram' 은 둘 다 이미 4개 문서가 쓰는 출처라 5개 경고. 다른 작품 필요",
+      "createdAt": "2026-12-05T12:17:36.306Z",
+      "seq": 7634
+    },
+    {
+      "id": "838db46b",
+      "title": "poverty-peer-withdrawal 보강: 문학 파편",
+      "priority": 30,
+      "note": "2026-12-05 회차 432: An Old-Fashioned Girl pg2787 Polly 가 파티 초대를 사양하는 대목은 가난을 숨기지 않아 현상과 어긋남. Alice Adams pg980 는 어머니의 말. Born in Exile pg4526 짧은 대목 못 찾음",
+      "createdAt": "2026-12-05T12:17:36.360Z",
+      "seq": 7635
+    },
+    {
+      "id": "6c77fccc",
+      "title": "bedtime-procrastination 보강: 문학 파편",
+      "priority": 30,
+      "note": "2026-12-05 회차 432: 후보 War and Peace pg2600 'still too early to go to bed' 와 Voyage Out pg144 새벽까지 논쟁 은 현상과 어긋남. O Pioneers pg24 'sat up until a late hour reading' 은 미루는 마음이 안 드러남",
+      "createdAt": "2026-12-05T12:24:10.401Z",
+      "seq": 7636
+    },
+    {
+      "id": "26226cd7",
+      "title": "sunday-night-dread 보강: 문학 파편",
+      "priority": 30,
+      "note": "2026-12-05 회차 432: Penrod and Sam pg1158 'On Monday Penrod was virtually an agnostic' 는 월요일 아침 장면이라 일요일 밤과 다름. Beautiful and Damned pg9830 은 두려움 없음",
+      "createdAt": "2026-12-05T12:25:54.099Z",
+      "seq": 7637
+    },
+    {
+      "id": "c73bc6b9",
+      "title": "reluctance-to-delegate 보강: 문학 파편",
+      "priority": 30,
+      "note": "2026-12-05 회차 432: Gutenberg 정규식 탐색 실패. Dead Souls pg1081 Plushkin 장, Trollope·Gaskell·Bennett 의 상인 소설이 후보",
+      "createdAt": "2026-12-05T12:27:27.188Z",
+      "seq": 7638
+    },
+    {
+      "id": "4fbcee85",
+      "title": "fear-of-losing-independence 보강: 문학 파편",
+      "priority": 30,
+      "note": "2026-12-05 회차 432: Gutenberg 구빈원 대목 탐색 실패. Mary E. Wilkins Freeman 'A Mistaken Charity' 'Sister Liddy', Sarah Orne Jewett 'The Town Poor' 가 후보",
+      "createdAt": "2026-12-05T12:29:05.284Z",
+      "seq": 7639
+    },
+    {
+      "id": "f125dbc1",
+      "title": "secondary-eating 보강: 문학 파편",
+      "priority": 30,
+      "note": "2026-12-05 회차 432: Ulysses pg4300 'reading it slowly as he chewed' 와 Dubliners pg2814 'evening paper which he had propped against the water-carafe' 는 둘 다 이미 4개 문서가 쓰는 출처라 5개 경고. 다른 작품 필요",
+      "createdAt": "2026-12-05T12:31:52.476Z",
+      "seq": 7640
+    },
+    {
+      "id": "0aef8007",
+      "title": "first-paycheck-gift-to-parents 보강: 문학 파편",
+      "priority": 30,
+      "note": "2026-12-05 회차 432: Sons and Lovers pg217 'He put his eight shillings proudly on the table' 는 늘 하는 귀가 장면 안이라 첫 급료인지 대목에서 안 드러남. Martin Eden pg1056, The Jungle pg140 은 미확인",
+      "createdAt": "2026-12-05T12:32:41.124Z",
+      "seq": 7641
+    },
+    {
+      "id": "bb3eff44",
+      "title": "loneliness-after-losing-a-spouse 보강: 문학 파편",
+      "priority": 30,
+      "note": "2026-12-05 회차 432: Forsyte Saga pg2559 old Jolyon 외로움 대목(1225, 1465, 1723행 근처)이 아내의 죽음과 이어지는지 미확인",
+      "createdAt": "2026-12-05T12:34:01.243Z",
+      "seq": 7642
     },
     {
       "id": "9634edf0",
