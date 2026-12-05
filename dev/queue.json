@@ -1,105 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-05T00:33:29.757Z",
-  "nextSeq": 7582,
-  "stops": 429,
+  "savedAt": "2026-12-05T03:34:56.535Z",
+  "nextSeq": 7596,
+  "stops": 430,
   "items": [
-    {
-      "id": "873efe76",
-      "title": "yelling-at-the-tv-during-sports 보강: 다른 시기",
-      "priority": 50,
-      "note": "2026-12-04 파편이 2011~2017 뿐. 한국어 2023+ 기사나 브런치 검색 무소득. 2006 이전 출처 필요",
-      "createdAt": "2026-12-04T21:37:48.210Z",
-      "seq": 7576
-    },
-    {
-      "id": "8821bda5",
-      "title": "distrusting-online-reviews 보강: 다른 시기",
-      "priority": 50,
-      "note": "2026-12-04 파편 2016~2022. 후보: 이데일리 2025-10 v.daum.net/v/20251006090252569 아마존 이용자 49% 후기 가짜 의심(2025는 2016과 10년 미만). 2006 이전 또는 2026 출처 필요",
-      "createdAt": "2026-12-04T21:37:48.300Z",
-      "seq": 7577
-    },
-    {
-      "id": "9591cf3a",
-      "title": "post-party-debrief 보강: 한국어 출처와 원인 간선",
-      "priority": 50,
-      "note": "2026-12-05 winexmagazine.com/the-partys-over/ 'party postmortem' 별칭 후보(발행일 미상). UCR 2025 보도자료의 'Negatively gossiping ... on the way home' 대목은 225자. 한국어 집들이·결혼식 뒤 품평 글 못 찾음",
-      "createdAt": "2026-12-05T00:09:43.398Z",
-      "seq": 7580
-    },
-    {
-      "id": "ebe31a1a",
-      "title": "hiding-illiteracy 관계: pretending-to-understand, poverty-shame, 상위 후보",
-      "priority": 30,
-      "note": "2026-11-07 PMC7304585 와 PMC12840061 은 건강 문해력이라 글 모르는 것과 다르고 인과 표현 아님. 2013년 경북대 문해 수기 원문 여전히 필요. 2026-11-20 상위 후보 문서 없음: hiding-hearing-loss, concealing-failure 도 상위 없음. 부끄러운 사실 숨기기 같은 상위 신규 현상 후보",
-      "createdAt": "2026-11-26T15:25:24.922Z",
-      "seq": 6723
-    },
-    {
-      "id": "7e92cbea",
-      "title": "doing-chores-while-staying 와 shrinking-in-hosts-home·indebtedness 관계",
-      "priority": 30,
-      "note": "2026-11-08 신세감과 집안일이 한 대목에 든 출처 못 찾음. 근접: Catapult 에세이 'I reciprocate by doing dishes'(발행일 미상). 남은 길: 위키문헌 더부살이 단편, Gutenberg The Wide, Wide World",
-      "createdAt": "2026-11-26T15:25:33.252Z",
-      "seq": 6724
-    },
-    {
-      "id": "6f4d9dfb",
-      "title": "boasting-about-lineage 보강: 시기 변화",
-      "priority": 30,
-      "note": "2026-11-20 THE 411471 'A trace of greatness' 2010-05-06 은 학문 계보(가우스 조상) 위신이라 가문 자랑과 다른 현상(학문 계보 자랑 신규 후보). Martin Chuzzlewit 968 은 inheritance-disputes 가 사용 중, 200자 안 완결 문장 없음. 필요: 1950~2000년 매체나 한국어 SNS 족보 자랑",
-      "createdAt": "2026-11-26T15:25:40.821Z",
-      "seq": 6725
-    },
-    {
-      "id": "59a2a016",
-      "title": "taking-long-showers 관계: avoiding-being-alone-with-thoughts",
-      "priority": 30,
-      "note": "2026-11-20 MEL 2018 [^3] 은 샤워를 방해 없는 혼자 시간으로 씀. Straight Dope 949905 page=2 의 25번 글은 긴장이 풀릴 때까지 물을 맞는다고 함(같은 스레드라 이 문서엔 더 못 씀)",
-      "createdAt": "2026-11-26T15:32:26.822Z",
-      "seq": 6734
-    },
-    {
-      "id": "fea088d6",
-      "title": "running-water-until-it-warms 관계: taking-long-showers",
-      "priority": 30,
-      "note": "2026-11-20 Straight Dope 345236 page=2 (2006-02-20) 물 틀어 두고 옷 벗기, 207231 (2003-10-13) 데워지는 동안 비누 챙기기 후보. 두 현상 공통 상위(샤워 물 흘려보내기) 후보",
-      "createdAt": "2026-11-26T15:32:59.110Z",
-      "seq": 6736
-    },
-    {
-      "id": "21133010",
-      "title": "fear-of-something-under-the-bed 관계: imagining-intruders-at-night",
-      "priority": 30,
-      "note": "2026-11-12 fear-of-the-dark 상위는 그음. Cranford(394) 'especially since Miss Pole's house had been attacked' 는 습격 소문 원인 근거 후보이나 원인 쪽 문서 없음. 두 현상 공통 상위(밤에 집 안 위협 상상) 문서를 새로 써야 함",
-      "createdAt": "2026-11-26T15:33:04.289Z",
-      "seq": 6737
-    },
-    {
-      "id": "1be2a306",
-      "title": "interrupting-others 보강: 원인 간선",
-      "priority": 30,
-      "note": "2026-11-20 네이트판 316174302 [^4] 더함. 같은 글에 '좀 급한성격' 언급. 원인 쪽 문서(할 말 잊을까 조급함, 들뜸) 없음. not-cutting-into-conversation 은 반대 행동이나 같은 사람 안 대립 근거 없음. 2026-11-26 feeling-rushed 는 시간 압박이라 [^6] 마음이 급해진 상태와 맞지 않음",
-      "createdAt": "2026-11-26T21:26:55.141Z",
-      "seq": 6761
-    },
-    {
-      "id": "223c79c8",
-      "title": "concealing-wrongdoing 원인 간선: 처벌하는 환경",
-      "priority": 30,
-      "note": "2026-11-26 hiding-mistakes-at-work 를 하위로 이음. hiding-bad-report-cards 는 나쁜 성적이 잘못이 아니라 잇지 않음. Talwar & Lee 2011 [^2] 'a punitive environment not only fosters increased dishonesty' 는 체벌 환경 원인 근거(원인 쪽 문서 없음). Silas Marner(550) Eppie 가위 대목, Godfrey 고백 계산 대목 후보",
-      "createdAt": "2026-11-26T21:31:32.289Z",
-      "seq": 6763
-    },
-    {
-      "id": "758fbd55",
-      "title": "feeling-of-nothing-to-wear 관계: trying-on-outfits-before-going-out",
-      "priority": 30,
-      "note": "2026-11-20 impulse-buying 결과 간선은 그음(Ethos 2026 [^5]). 2026-11-13 trying-on-outfits 쪽 파편에 입을 게 없다 표현 없음. '입을 옷이 없어서 여러 번 갈아입' 검색 무소득(brunch lkhyun0807/17 은 느낌만). 2026-11-26 whowhatwear first-outfit-challenge 2018 에 인과 대목 없음. 영문 검색 결과 대부분 조언 글",
-      "createdAt": "2026-11-26T21:39:51.864Z",
-      "seq": 6765
-    },
     {
       "id": "b0f7e374",
       "title": "speeding 관계: 졸음운전·운전 중 휴대전화 사용과 공통 상위 '위험 운전'",
@@ -149,14 +53,6 @@
       "seq": 6817
     },
     {
-      "id": "7a4f5113",
-      "title": "동물에게 먹이 주기 공통 상위",
-      "priority": 30,
-      "note": "2026-11-27 feeding-wildlife 에 원인 pity 를 이음. feeding-stray-cats, feeding-pigeons, feeding-wildlife 공통 상위 후보. PMC4494361 Dubois & Fraser 2013, springer s10764-020-00148-5 2020-04-20",
-      "createdAt": "2026-11-27T15:29:02.476Z",
-      "seq": 6818
-    },
-    {
       "id": "54d786e9",
       "title": "heavy-drinking 보강: 회식 폭음 조건",
       "priority": 30,
@@ -179,14 +75,6 @@
       "note": "2026-11-28 mt.co.kr 2021091712145174264 를 [^6] 으로 더함('시집 스트레스로 이혼'). 같은 기사 변호사 말 '며느리에게만 부담시키고 ... 갈등' 은 부부 갈등이라 고부 갈등 간선 근거 아님. 공개 게시판 글 못 찾음",
       "createdAt": "2026-11-28T03:17:47.353Z",
       "seq": 6844
-    },
-    {
-      "id": "0f1583a0",
-      "title": "apologizing-for-messy-home 원인 간선: 평가받을 두려움",
-      "priority": 30,
-      "note": "2026-11-28 livingetc 2026-07-24 [^3] 'The fear of being judged is what causes most people to feel uncomfortable enough to say sorry'. 상대 문서(부정 평가 두려움) 있는지 find 로 확인",
-      "createdAt": "2026-11-28T03:34:44.080Z",
-      "seq": 6845
     },
     {
       "id": "2135914e",
@@ -987,6 +875,46 @@
       "note": "2026-12-05 Keller 1909 (Gutenberg 51722) 에서 한 인물이 시계 멈추기와 거울 덮기를 함께 함. 공통 상위(초상집 금기 의례) 후보. 같은 책 앞쪽 'verhängte den Spiegel ... und hielt die Uhr an' 대목도 있음",
       "createdAt": "2026-12-05T00:33:16.627Z",
       "seq": 7581
+    },
+    {
+      "id": "faf2a484",
+      "title": "doing-chores-while-staying 와 shrinking-in-hosts-home 관계",
+      "priority": 30,
+      "note": "2026-12-05 원인 간선 gratitude [^5], indebtedness [^2] 는 그음. shrinking-in-hosts-home 과 집안일을 한 대목에 잇는 출처 여전히 없음. 남은 길: 위키문헌 더부살이 단편, Gutenberg The Wide, Wide World",
+      "createdAt": "2026-12-05T03:20:45.172Z",
+      "seq": 7591
+    },
+    {
+      "id": "43fce8c0",
+      "title": "running-water-until-it-warms 관계: taking-long-showers",
+      "priority": 30,
+      "note": "2026-11-20 Straight Dope 345236 page=2 (2006-02-20) 물 틀어 두고 옷 벗기, 207231 (2003-10-13) 데워지는 동안 비누 챙기기 후보. 두 현상 공통 상위(샤워 물 흘려보내기) 후보. 2026-12-05 손대지 않고 되돌림",
+      "createdAt": "2026-12-05T03:25:55.375Z",
+      "seq": 7592
+    },
+    {
+      "id": "4747a1b6",
+      "title": "concealing-stigma 하위 후보: concealing-poverty",
+      "priority": 30,
+      "note": "2026-12-05 scam-victim-silence 는 이음. concealing-poverty 는 money 묶음 roots 라 하위로 옮기면 money 묶음에서 빠짐. hiding-illness-from-family 는 가족 걱정 덜기가 동기라 낙인 숨기기와 다름",
+      "createdAt": "2026-12-05T03:32:08.208Z",
+      "seq": 7593
+    },
+    {
+      "id": "b446b48d",
+      "title": "concealing-wrongdoing 원인 간선: 처벌하는 환경",
+      "priority": 30,
+      "note": "2026-11-26 hiding-mistakes-at-work 를 하위로 이음. Talwar & Lee 2011 [^2] 'a punitive environment not only fosters increased dishonesty' 는 체벌 환경 원인 근거. 2026-12-05 원인 쪽 문서 여전히 없음(find 처벌, 체벌, punish). Silas Marner(550) 후보",
+      "createdAt": "2026-12-05T03:34:39.848Z",
+      "seq": 7594
+    },
+    {
+      "id": "61eca614",
+      "title": "feeling-of-nothing-to-wear 관계: trying-on-outfits-before-going-out",
+      "priority": 30,
+      "note": "2026-11-20 impulse-buying 결과 간선은 그음(Ethos 2026 [^5]). trying-on-outfits 쪽 파편에 입을 게 없다 표현 없음. '입을 옷이 없어서 여러 번 갈아입' 검색 무소득. whowhatwear first-outfit-challenge 2018 인과 없음. 2026-12-05 손대지 않고 되돌림",
+      "createdAt": "2026-12-05T03:34:43.617Z",
+      "seq": 7595
     },
     {
       "id": "9634edf0",
