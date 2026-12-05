@@ -40510,33 +40510,33 @@
   },
   "https://www.seoul.co.kr/news/2007/12/05/20071205029032": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-05"
   },
   "https://weekly.khan.co.kr/article/18287": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-05"
   },
   "https://boards.straightdope.com/t/so-last-night-i-found-out-my-wife-had-an-affair/625856": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-05"
   },
   "https://www.mdpi.com/1660-4601/20/5/3904": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-05"
   },
   "https://kormedi.com/2703567/": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-05"
   },
   "https://ideas.repec.org/a/kap/jrisku/v1y1988i1p7-59.html": {
     "first": "2026-12-01",
@@ -42648,6 +42648,12 @@
     "lastVerified": "2026-12-05"
   },
   "https://www.gutenberg.org/cache/epub/4078/pg4078.txt": {
+    "first": "2026-12-05",
+    "last": "2026-12-05",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-05"
+  },
+  "https://www.gutenberg.org/cache/epub/2775/pg2775.txt": {
     "first": "2026-12-05",
     "last": "2026-12-05",
     "result": "VERIFIED",
