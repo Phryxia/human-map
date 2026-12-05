@@ -943,6 +943,7 @@
 - [임종을 지키지 못한 죄책감](docs/guilt-over-missing-a-death.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [입력 중 표시를 보며 애태우기](docs/typing-indicator-anxiety.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [입을 옷이 없다고 느끼기](docs/feeling-of-nothing-to-wear.md) ([돈과 소비](groups/money.md))
+- [잊혔을 때의 서운함](docs/hurt-at-being-forgotten.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [자거나 외출하며 세탁기와 건조기 돌려 두기](docs/leaving-appliances-running-unattended.md) ([건강과 위험](groups/health-and-safety.md))
 - [자기 농담에 자기가 웃기](docs/laughing-at-own-jokes.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [자기 몫의 기여 크게 여기기](docs/overclaiming-own-contribution.md) ([판단과 어림의 치우침](groups/judgment-biases.md))

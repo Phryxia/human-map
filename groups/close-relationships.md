@@ -137,6 +137,7 @@
 - [일기 숨기기](../docs/hiding-ones-diary.md) 일기나 사적인 글을 쓰는 사람이 가족이나 같이 사는 사람이 읽을까 봐 그것을 숨겨 두거나 치운다.
 - [일부러 져 주기](../docs/letting-others-win.md) 놀이나 시합에서 이길 수 있는 사람이 상대가 이기도록 일부러 힘을 빼거나 나쁜 수를 둔다.
   - [윗사람에게 일부러 져 주기](../docs/letting-superiors-win.md)
+- [잊혔을 때의 서운함](../docs/hurt-at-being-forgotten.md) 다른 사람이 자기 이름이나 자기에 관한 일을 잊었을 때 사람이 그 사람에게 자신이 덜 중요하다고 느끼며 서운해한다.
 - [자기 농담에 자기가 웃기](../docs/laughing-at-own-jokes.md) 농담이나 말장난을 한 사람이 그 말 끝에 스스로 웃는다.
 - [자기 침묵](../docs/self-silencing.md) 관계를 지키거나 갈등을 피하려는 사람이 자기 생각과 불만을 말하지 않고 누른다.
   - [거절하지 못하기](../docs/difficulty-saying-no.md)
