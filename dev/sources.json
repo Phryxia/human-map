@@ -24161,21 +24161,21 @@
   },
   "https://davidhume.org/texts/n/full": {
     "first": "2026-11-10",
-    "last": "2026-11-12",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-12"
+    "lastVerified": "2026-12-05"
   },
   "https://www.sciencedaily.com/releases/2010/02/100225140927.htm": {
     "first": "2026-11-10",
-    "last": "2026-12-01",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-05"
   },
   "https://www.chicagobooth.edu/review/are-you-looking-at-me": {
     "first": "2026-11-10",
-    "last": "2026-11-12",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-12"
+    "lastVerified": "2026-12-05"
   },
   "https://www.goodmorningamerica.com/news/story/elderly-ignore-heat-warnings-14082326": {
     "first": "2026-11-10",
@@ -25516,15 +25516,15 @@
   },
   "https://koreascience.or.kr/article/JAKO202022663815636.page": {
     "first": "2026-11-12",
-    "last": "2026-11-12",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-12"
+    "lastVerified": "2026-12-05"
   },
   "https://news.ycombinator.com/item?id=40832788": {
     "first": "2026-11-12",
-    "last": "2026-11-12",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-12"
+    "lastVerified": "2026-12-05"
   },
   "https://www.teamblind.com/kr/post/암말기환자-가족이-되고-난-이후-느낀-점-kb6V40SC": {
     "first": "2026-11-12",
@@ -42678,6 +42678,12 @@
     "lastVerified": "2026-12-05"
   },
   "https://www.gutenberg.org/cache/epub/2005/pg2005.txt": {
+    "first": "2026-12-05",
+    "last": "2026-12-05",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-05"
+  },
+  "https://www.gutenberg.org/cache/epub/146/pg146.txt": {
     "first": "2026-12-05",
     "last": "2026-12-05",
     "result": "VERIFIED",
