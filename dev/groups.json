@@ -293,9 +293,7 @@
       "not-yielding-to-emergency-vehicles",
       "drink-driving",
       "delaying-driving-cessation",
-      "driving-while-drowsy",
       "jaywalking",
-      "speeding",
       "driving-into-floodwater",
       "ignoring-vehicle-recalls",
       "phone-use-while-doing-other-things",
@@ -324,7 +322,8 @@
       "missing-vehicle-inspection",
       "singing-while-driving",
       "nose-picking-while-driving",
-      "pedestrians-overestimating-night-visibility"
+      "pedestrians-overestimating-night-visibility",
+      "risky-driving"
     ]
   },
   {

@@ -6,9 +6,6 @@
 
 - [계기판 경고등 무시하고 운전하기](../docs/ignoring-dashboard-warning-lights.md) 계기판 경고등이 켜진 차의 운전자가 정비를 미루고 그대로 차를 몬다.
 - [공유 킥보드 아무 데나 세워 두기](../docs/misparking-shared-scooters.md) 공유 전동킥보드나 공유 자전거를 다 탄 사람이 보도, 지하철역 출입구, 버스정류장, 점자블록 위처럼 정해지지 않은 자리에 기기를 세워 두고 떠난다.
-- [과속 운전](../docs/speeding.md) 운전자가 운전을 통제하고 있다고 믿거나 더 빨리 도착하려고 제한 속도보다 빠르게 달린다.
-  - [눈길과 빙판길에서 속도 줄이지 않기](../docs/not-slowing-on-icy-roads.md)
-  - [단속 카메라 앞에서만 속도 줄이기](../docs/slowing-only-at-speed-cameras.md)
 - [교차로 꼬리물기](../docs/blocking-the-intersection.md) 운전자가 앞이 막혀 교차로를 다 건너지 못할 상황에서도 다음 신호를 기다리지 않고 앞차를 따라 교차로에 들어선다.
 - [긴급차량에 길 비켜 주지 않기](../docs/not-yielding-to-emergency-vehicles.md) 사이렌을 울리는 소방차나 구급차가 다가올 때 운전자가 길을 비켜 주지 않거나 당황해 엉뚱한 쪽으로 움직인다.
 - [다른 일을 하며 휴대전화 보기](../docs/phone-use-while-doing-other-things.md) 사람들이 걷기, 운전, 자전거 타기, 식사처럼 다른 일을 하는 동안 휴대전화 화면을 보거나 조작한다.
@@ -29,6 +26,12 @@
 - [운전자의 신호 대기 조급함](../docs/driver-impatience-at-red-light.md) 교차로에서 빨간불을 오래 기다려야 하는 운전자가 기다림을 피하려고 신호를 서둘러 넘거나 빨간불에 지나간다.
 - [운전하며 소리 내어 노래하기](../docs/singing-while-driving.md) 차를 모는 사람이 운전하는 동안 틀어 둔 음악에 맞춰 소리 내어 노래한다.
 - [운전하며 코 파기](../docs/nose-picking-while-driving.md) 차를 모는 사람이 운전하는 동안 손가락으로 코를 판다.
+- [위험 운전](../docs/risky-driving.md) 운전자가 과속, 주의분산, 피로한 채 운전하기처럼 사고 위험을 높이는 행동을 여럿 겹쳐 한다.
+  - [과속 운전](../docs/speeding.md)
+    - [눈길과 빙판길에서 속도 줄이지 않기](../docs/not-slowing-on-icy-roads.md)
+    - [단속 카메라 앞에서만 속도 줄이기](../docs/slowing-only-at-speed-cameras.md)
+  - [운전 중 휴대전화 사용](../docs/phone-use-while-driving.md)
+  - [졸음운전](../docs/driving-while-drowsy.md)
 - [음주 후 운전](../docs/drink-driving.md) 술을 마신 사람이 이 정도는 괜찮다고 여겨 운전대를 잡는다.
 - [이어폰 끼고 길 걷기](../docs/walking-with-earphones.md) 길을 걷는 사람이 이어폰이나 헤드폰으로 음악을 들으며 다니다 다가오는 차나 열차의 소리를 듣지 못한다.
 - [인도로 자전거 타기](../docs/pavement-cycling.md) 자전거를 타는 사람이 차도가 무섭다는 이유 등으로 주행이 금지된 인도 위를 달린다.
@@ -36,7 +39,6 @@
 - [잠깐 세우는 불법 주정차](../docs/brief-illegal-parking.md) 운전자가 잠깐이면 된다고 여기고 횡단보도, 소화전 앞, 이중 주차 자리 같은 금지 구역에 차를 세운다.
 - [장애인 전용 주차구역 무단 주차](../docs/disabled-parking-misuse.md) 장애가 없는 운전자가 편의나 잠깐이라는 생각으로, 또는 가족 명의의 표지를 빌려 장애인 전용 주차구역에 차를 세운다.
 - [정차 중 공회전](../docs/engine-idling.md) 차를 세워 두고 기다리는 운전자가 엔진을 끄지 않고 공회전시킨다.
-- [졸음운전](../docs/driving-while-drowsy.md) 졸음을 느낀 운전자가 차를 세워 쉬지 않고 계속 운전한다.
 - [주차 자리 찾아 맴돌기](../docs/cruising-for-parking.md) 차를 몰고 목적지 근처에 온 운전자가 빈 주차 자리를 찾아 그 주변 길을 돌며 차를 몬다.
 - [주차 차량 파손 뒤 연락처 없이 떠나기](../docs/leaving-after-hitting-parked-car.md) 주차된 차를 들이받거나 긁은 운전자가 차 주인이 없는 것을 보고 연락처를 남기지 않은 채 그 자리를 떠난다.
 - [차 문 잠그지 않고 자리 비우기](../docs/leaving-car-unlocked.md) 운전자가 잠깐이라거나 도난당하지 않으리라 여기고 차 문을 잠그지 않거나 차 열쇠를 안에 둔 채 자리를 비운다.

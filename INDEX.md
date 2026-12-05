@@ -864,6 +864,7 @@
 - [위기 때 생필품 사재기](docs/panic-buying.md) ([돈과 소비](groups/money.md))
 - [위기 때 신에게 약속을 걸고 빌기](docs/bargaining-prayer-in-crisis.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [위조품인 줄 알고 사기](docs/buying-counterfeits-knowingly.md) ([돈과 소비](groups/money.md))
+- [위험 운전](docs/risky-driving.md) ([길과 운전](groups/roads-and-driving.md))
 - [위험한 곳에서 셀카 찍기](docs/risky-selfies.md) ([건강과 위험](groups/health-and-safety.md))
 - [윗사람에게 아첨하기](docs/flattering-superiors.md) ([일터와 일자리](groups/work.md))
 - [윗사람에게 일부러 져 주기](docs/letting-superiors-win.md) ([일터와 일자리](groups/work.md), [가까운 사이의 감정과 말](groups/close-relationships.md))
