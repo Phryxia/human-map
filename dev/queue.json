@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-04T21:38:04.541Z",
-  "nextSeq": 7578,
-  "stops": 428,
+  "savedAt": "2026-12-05T00:33:29.757Z",
+  "nextSeq": 7582,
+  "stops": 429,
   "items": [
     {
       "id": "873efe76",
@@ -19,6 +19,14 @@
       "note": "2026-12-04 파편 2016~2022. 후보: 이데일리 2025-10 v.daum.net/v/20251006090252569 아마존 이용자 49% 후기 가짜 의심(2025는 2016과 10년 미만). 2006 이전 또는 2026 출처 필요",
       "createdAt": "2026-12-04T21:37:48.300Z",
       "seq": 7577
+    },
+    {
+      "id": "9591cf3a",
+      "title": "post-party-debrief 보강: 한국어 출처와 원인 간선",
+      "priority": 50,
+      "note": "2026-12-05 winexmagazine.com/the-partys-over/ 'party postmortem' 별칭 후보(발행일 미상). UCR 2025 보도자료의 'Negatively gossiping ... on the way home' 대목은 225자. 한국어 집들이·결혼식 뒤 품평 글 못 찾음",
+      "createdAt": "2026-12-05T00:09:43.398Z",
+      "seq": 7580
     },
     {
       "id": "ebe31a1a",
@@ -971,6 +979,14 @@
       "note": "2026-12-04 2002년 Dennerstein 파편 더함(시기 보강 끝). 두 현상 공통 상위(떠난 사람의 빈자리 허전함) 또는 인과 근거 파편 필요. Udolpho(3268) vacant chair 후보",
       "createdAt": "2026-12-04T21:13:50.135Z",
       "seq": 7575
+    },
+    {
+      "id": "f0496c1a",
+      "title": "stopping-clocks-after-death 와 covering-mirrors-after-death 관계",
+      "priority": 30,
+      "note": "2026-12-05 Keller 1909 (Gutenberg 51722) 에서 한 인물이 시계 멈추기와 거울 덮기를 함께 함. 공통 상위(초상집 금기 의례) 후보. 같은 책 앞쪽 'verhängte den Spiegel ... und hielt die Uhr an' 대목도 있음",
+      "createdAt": "2026-12-05T00:33:16.627Z",
+      "seq": 7581
     },
     {
       "id": "9634edf0",
