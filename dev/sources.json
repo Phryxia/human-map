@@ -42658,5 +42658,11 @@
     "last": "2026-12-05",
     "result": "VERIFIED",
     "lastVerified": "2026-12-05"
+  },
+  "https://www.gutenberg.org/cache/epub/143/pg143.txt": {
+    "first": "2026-12-05",
+    "last": "2026-12-05",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-05"
   }
 }
