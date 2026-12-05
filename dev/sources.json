@@ -13643,9 +13643,9 @@
   },
   "https://www.clien.net/service/board/cm_tour/12397271": {
     "first": "2026-10-30",
-    "last": "2026-12-03",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-05"
   },
   "https://pubmed.ncbi.nlm.nih.gov/20718537/": {
     "first": "2026-10-30",
@@ -42534,6 +42534,12 @@
     "lastVerified": "2026-12-05"
   },
   "https://link.springer.com/article/10.1007/s11031-024-10062-5": {
+    "first": "2026-12-05",
+    "last": "2026-12-05",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-05"
+  },
+  "https://www.clien.net/service/board/cm_tour/17525582": {
     "first": "2026-12-05",
     "last": "2026-12-05",
     "result": "VERIFIED",
