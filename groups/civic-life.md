@@ -6,6 +6,7 @@
 
 - [경찰 긴급번호 비긴급 신고](../docs/nonurgent-police-calls.md) 긴급하지 않은 일을 겪은 사람이 경찰이 해결해 주리라 여기고 112나 999 같은 경찰 긴급번호에 전화한다.
 - [경찰 협조를 밀고로 여기기](../docs/seeing-police-cooperation-as-snitching.md) 동네 사람들이 경찰에 정보를 주거나 수사에 협조하는 일을 밀고로 여긴다.
+- [공공장소에서 꽃과 가지 꺾기](../docs/picking-flowers-in-public-places.md) 공원, 축제장, 산에 온 사람이 그곳의 꽃이나 꽃가지, 단풍 가지를 꺾거나 뽑는다.
 - [공용 우산 돌려주지 않기](../docs/not-returning-shared-umbrellas.md) 역이나 관공서에서 무료로 빌린 공용 우산을 빌린 사람이 제자리에 돌려놓지 않는다.
 - [기부 단체 불신](../docs/distrust-of-charities.md) 기부하지 않는 사람이 모금 단체를 믿지 못해 기부하지 않는다.
 - [기부하지 않기](../docs/not-donating.md) 기부를 요청받거나 기부를 떠올린 사람이 형편이 안 된다거나 단체를 믿을 수 없다는 이유로 돈을 내지 않거나 더 내지 않는다.
