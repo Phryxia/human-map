@@ -32,6 +32,7 @@
 
 ## 결과
 
+- [직장 문제를 윗사람에게 말하지 않기](employee-silence.md)[^4]
 - [퇴직 대행 맡기기](using-resignation-agency.md)[^5]
 
 ## 대립
