@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-05T15:38:03.036Z",
-  "nextSeq": 7651,
-  "stops": 434,
+  "savedAt": "2026-12-05T18:39:17.762Z",
+  "nextSeq": 7663,
+  "stops": 435,
   "items": [
     {
       "id": "f0f7631d",
@@ -3763,6 +3763,46 @@
       "note": "2026-12-04 Udolpho(3268) 'the first object, which struck her sight, was the vacant chair, where Valancourt had sat.' Rilla(3796) Jem 의 vacant chair 대목. after-visit-emptiness 와 관계 후보",
       "createdAt": "2026-12-04T18:19:52.724Z",
       "seq": 7567
+    },
+    {
+      "id": "7fb88182",
+      "title": "public-urination 와 littering 공통 상위 또는 원인 간선",
+      "priority": 10,
+      "note": "2026-12-05 Hackney 2020 [^4] 이 소변과 쓰레기 투기를 함께 단속. 세계일보 2023 은 화장실 부족을 까닭으로 듦. 쿠키뉴스 kuk202510100004 경찰청 적발 2021년 5,210건→2024년 1만621건 (Cloudflare 로 막힘)",
+      "createdAt": "2026-12-05T18:21:28.142Z",
+      "seq": 7658
+    },
+    {
+      "id": "82d38853",
+      "title": "pesticide-ppe-nonuse 원인 간선: 더위",
+      "priority": 10,
+      "note": "2026-12-05 Frontiers 2023 [^5] heat stress 를 피하려고 맨몸 살포. 원인 쪽 문서(더위 불편) 없음. FAO v8966e08 'In warm, humid tropical climates, wearing additional protective clothing may be uncomfortable.' 공공 후보",
+      "createdAt": "2026-12-05T18:21:28.220Z",
+      "seq": 7659
+    },
+    {
+      "id": "34956274",
+      "title": "길에 침 뱉기·노상방뇨·길에 쓰레기 버리기 공통 상위",
+      "priority": 10,
+      "note": "2026-12-05 서울신문 1991-03-10 19910310015001 이 방뇨·가래침·흡연을 기초생활질서 위반으로 함께 단속. Local Government Lawyer 2013 은 침 뱉기를 쓰레기 투기 권한으로 단속. 공통 상위(공공장소 기초질서 위반) 새 문서 후보",
+      "createdAt": "2026-12-05T18:24:12.905Z",
+      "seq": 7660
+    },
+    {
+      "id": "82daf2a1",
+      "title": "taking-hotel-items 와 taking-office-supplies 관계",
+      "priority": 10,
+      "note": "2026-12-05 Pratt 2022 [^4] 은 값을 치른 손님이 가져가도 되는 물건을 안다고 함. Gulf News 2019 [^3] 쓰라고 둔 것이라는 정당화. self-serving-justification 상위 근거 문장 필요. aadl 124980 'people will steal' 문장 후보",
+      "createdAt": "2026-12-05T18:27:09.922Z",
+      "seq": 7661
+    },
+    {
+      "id": "8c3864dd",
+      "title": "playing-phone-audio-aloud-on-transit 와 overheard-phone-calls 관계",
+      "priority": 10,
+      "note": "2026-12-05 ianvisits 2025 [^2] TfL 70% 가 스피커 음악과 통화를 성가시다 함. 결과 간선 근거로 쓸 '때문에' 문장 필요. libdems 2025-09-10 '38% ... prevented them from relaxing' 후보. Ofcom loudcasting 페이지(공공)는 403",
+      "createdAt": "2026-12-05T18:37:32.974Z",
+      "seq": 7662
     },
     {
       "id": "02b2f242",
