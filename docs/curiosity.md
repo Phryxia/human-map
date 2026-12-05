@@ -20,6 +20,8 @@
 
 2026년 Hacker News 댓글[^6]의 글쓴이는 한 프로그래밍 언어의 한계에 답답해하던 때 호기심을 이기지 못해 컴파일러를 깊이 공부했다고 썼다.
 
+2026년 5월 논문[^7]은 앎의 공백이 메워지면 사람들의 호기심이 사라진다고 적었다.
+
 # 관계
 
 ## 상위
@@ -52,3 +54,4 @@
 [^4]: [학술] "Thus, curiosity peaks when one has a small amount of knowledge but it diminishes when one knows too little or too much about the stimuli." (따라서 호기심은 조금 알 때 가장 크고 자극에 대해 너무 적게 알거나 너무 많이 알 때 줄어든다.) — Dubey, R. & Griffiths, T. L., "A rational analysis of curiosity", arXiv:1705.04351, 2017-05, https://ar5iv.arxiv.org/html/1705.04351, 2026-11-27 접속
 [^5]: [매체] "which the researchers claim is similar to “wanting to know whether we received a great job offer, even if we have no intention of taking it”" (연구진은 이것이 “받아들일 생각이 전혀 없어도 좋은 일자리 제안을 받았는지 알고 싶어 하는 것”과 비슷하다고 말한다) — The Jakarta Post, "Information triggers the pleasure centers in your brain", 2019-06-21, https://www.thejakartapost.com/life/2019/06/21/information-triggers-the-pleasure-centers-in-your-brain.html, 2026-11-14 접속
 [^6]: [SNS] "However, at one point in my career, I was frustrated with limitations in a language (Fortran II) and my curiosity got the better of me and I studied compilers thoroughly." (그런데 경력의 한 시점에 나는 한 언어(Fortran II)의 한계에 답답해했고 호기심을 이기지 못해 컴파일러를 깊이 공부했다.) — Hacker News 댓글, 2026-04-05, https://news.ycombinator.com/item?id=47649009, 2026-11-21 접속
+[^7]: [학술] "Once knowledge gaps are closed, people’s curiosity vanishes." (앎의 공백이 메워지면 사람들의 호기심은 사라진다.) — L. Frede, L. Bardach, Y. Strittmatter, E. Richter, M. Mueckstein, M. W. H. Spitzer, "Knowledge Gap Illustrations Spark Curiosity", Journal of Cognition 9, 2026-05, https://journalofcognition.org/articles/10.5334/joc.501, 2026-12-05 접속
