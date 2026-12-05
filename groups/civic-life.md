@@ -13,6 +13,7 @@
 - [기후 행동 하지 않기](../docs/climate-inaction.md) 기후변화를 아는 사람이 기후를 위해 생활을 바꾸거나 다른 사람과 함께 행동하지 않는다.
 - [긴급전화 장난 신고](../docs/prank-emergency-calls.md) 사람이 위급한 일이 없는데 장난으로 119나 999 같은 긴급전화에 걸어 도움을 청한다.
 - [길에 쓰레기 버리기](../docs/littering.md) 밖에서 쓰레기가 생긴 사람이 쓰레기통이 아닌 길이나 주변에 두고 간다.
+  - [길에 껌 뱉기](../docs/gum-littering.md)
   - [담배꽁초 길에 버리기](../docs/tossing-cigarette-butts.md)
   - [쓰레기 무단투기](../docs/fly-tipping.md)
 - [길에 침 뱉기](../docs/spitting-in-public.md) 길이나 역 같은 공공장소에 있는 사람이 바닥에 침이나 가래를 뱉는다.
