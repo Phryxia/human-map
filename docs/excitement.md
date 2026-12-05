@@ -29,6 +29,8 @@
 ## 결과
 
 - [말 끊기](interrupting-others.md)
+- [들떠서 입맛 잃기](too-excited-to-eat.md)
+- [설레는 날 전날 밤 잠 못 들기](sleepless-before-exciting-day.md)
 
 ## 대립
 

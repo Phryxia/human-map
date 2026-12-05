@@ -29,6 +29,7 @@
 ## 원인
 
 - [즐거운 일을 기다리는 즐거움](pleasure-of-anticipation.md)[^6]
+- [들뜸](excitement.md)[^6]
 
 ## 결과
 
