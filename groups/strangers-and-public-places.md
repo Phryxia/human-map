@@ -25,6 +25,7 @@
 - [다녀간 자리에 이름 새기기](../docs/carving-names-at-visited-places.md) 명소나 숲, 유적을 찾은 사람이 그 자리의 나무나 벽, 바위에 자기 이름이나 아는 사람의 이름을 새기거나 써서 남긴다.
 - [단골 가게 두기](../docs/being-a-regular.md) 사람이 식당, 카페, 동네 가게 가운데 한 곳을 정해 두고 되풀이해 찾아간다.
 - [닫히는 문으로 뛰어들어 타기](../docs/rushing-closing-doors.md) 승객이 열차나 지하철의 문이 닫히는 중에 뛰어들거나 팔을 넣어 타려 한다.
+- [대중교통에서 이어폰 없이 소리 내어 틀기](../docs/playing-phone-audio-aloud-on-transit.md) 지하철이나 버스에 탄 사람이 이어폰 없이 휴대전화 스피커로 영상, 음악, 통화 소리를 튼다.
 - [도서관 책 훼손](../docs/defacing-library-books.md) 도서관 책을 빌린 이용자가 책에 밑줄을 긋고 메모하거나 필요한 쪽을 찢어 간다.
 - [뒤따르는 사람을 위해 문 잡아 주기](../docs/holding-doors-for-others.md) 문을 지나는 사람이 뒤따라오는 사람이나 닫히는 지하철 문으로 달려오는 사람을 위해 문을 잡아 둔다.
 - [말을 섞지 않으려고 시늉하기](../docs/feigning-to-avoid-interaction.md) 남과 말을 나누고 싶지 않은 사람이 못 본 척, 바쁜 척, 자는 척 같은 시늉으로 대화나 응대를 피한다.
