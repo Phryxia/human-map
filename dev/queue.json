@@ -1,113 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-05T12:36:33.283Z",
-  "nextSeq": 7643,
-  "stops": 433,
+  "savedAt": "2026-12-05T15:38:03.036Z",
+  "nextSeq": 7651,
+  "stops": 434,
   "items": [
-    {
-      "id": "5e252ecd",
-      "title": "carrying-shoes-to-save-them 보강: SNS 파편",
-      "priority": 30,
-      "note": "2026-11-28 LOC wpalh-37130111 공공 더함. 다른 공공 후보 tile.loc.gov wpalh-17080615/17080605(학교, 1938-11-11). SNS 못 찾음(Reddit 403, HN 없음)",
-      "createdAt": "2026-11-28T09:30:16.882Z",
-      "seq": 6862
-    },
-    {
-      "id": "f1b97c8e",
-      "title": "delaying-address-update-after-moving 관계: 원인 간선",
-      "priority": 30,
-      "note": "2026-11-28 세이프홈즈 1293 [^5] 가족이 자취를 반대해 전입신고를 꺼린다는 이유 대목. 상대가 될 '가족에게 숨기기' 류 문서 find 필요. 한국 정보성 블로그는 출처 아님",
-      "createdAt": "2026-11-28T15:07:55.967Z",
-      "seq": 6897
-    },
-    {
-      "id": "f91a4d2e",
-      "title": "post-election-distress 보강: 한국 공공 파편",
-      "priority": 30,
-      "note": "2026-11-28 국가트라우마센터·국립정신건강센터·복지부 선거 뒤 정서 안내 검색 실패. 해외 후보: uc.edu news 2026/11 n21442970(매체), health.osu.edu coping-with-election-outcomes 2024-10-10 'you could be seriously disappointed' 확인(공공은 이미 UIC 2016 있음)",
-      "createdAt": "2026-11-28T15:15:41.010Z",
-      "seq": 6898
-    },
-    {
-      "id": "75da33a8",
-      "title": "driving-overconfidence 보강: 한국 공공 파편",
-      "priority": 30,
-      "note": "2026-11-28 쿠키뉴스 kuk202601210300(Cloudflare 차단)이 전한 도로교통공단 법규준수 교육 설문은 '익숙함에서 비롯된 방심' 이라 과신과 다름(방심·부주의 44.0%). 공단 원 보도자료 미발견. 이전: korea.kr 148928364·148958728, mediahub.seoul.go.kr 2012066·2014251·2004810 대목 없음",
-      "createdAt": "2026-11-28T15:16:12.753Z",
-      "seq": 6899
-    },
-    {
-      "id": "47d5eb93",
-      "title": "hesitating-to-take-leave 보강: 원인 간선",
-      "priority": 30,
-      "note": "2026-11-28 1981 csmonitor 072712 파편 추가. 같은 글 'My boss, before I took leave, hauled me into his office, called me weird, and told me to rethink my decision' (270자). 후보: mt.co.kr 2023032012541368585, Kossek 외 2026 EXT_ID:42474984, csmonitor 1994/0802/02182 'fathers tend to restrict their time off'",
-      "createdAt": "2026-11-28T15:28:00.718Z",
-      "seq": 6900
-    },
-    {
-      "id": "bbb7ed80",
-      "title": "wiping-glasses-to-buy-time 보강: 비문학 파편",
-      "priority": 30,
-      "note": "2026-11-28 'cleaning his glasses' 'buy time' 영문 검색은 면접 멈춤 조언(lutherwood 2022, upworthy)과 세척법만 나옴. 이전: abovethelaw where-theres-smoke 403, Les Miserables 135 표지 없음, 한국어 검색 세척법뿐",
-      "createdAt": "2026-11-28T15:28:12.163Z",
-      "seq": 6901
-    },
-    {
-      "id": "1e1c4237",
-      "title": "stopping-clocks-after-death 보강: 문학 파편",
-      "priority": 30,
-      "note": "2026-11-28 pglaf 미러로 Gutenberg 약 60권 grep(Gaskell 2153 4274 4276 4537 4275, Dickens 821 700 883 963 98 1023, Collins 583, Braddon 8954, Hardy 482 143 2662 등) 실패. 4274 'The clock had stopped, no one had remembered to wind it up' 는 의례 아님. J. J. Bell 1917 Till the Clock Stops 9873 은 유언 장치라 다름. wilkiecollinssociety.org stupid-clocks 글이 후보 작품 목록",
-      "createdAt": "2026-11-28T15:32:14.173Z",
-      "seq": 6903
-    },
-    {
-      "id": "cd2ae6d4",
-      "title": "worrying-about-damage-before-the-injured 보강: SNS 또는 학술 파편",
-      "priority": 30,
-      "note": "2026-11-28 '사고 났는데 차 걱정 먼저', '다쳤는지보다 깨진 그릇', 영문 'asked about the car before if I was okay' 검색 모두 맞는 원글 없음. 블라인드 사고 글은 다른 내용",
-      "createdAt": "2026-11-28T15:32:24.514Z",
-      "seq": 6904
-    },
-    {
-      "id": "42e5eaeb",
-      "title": "nonurgent-police-calls 보강: 2010년 이전 시기, nonurgent-ambulance-calls 와의 관계",
-      "priority": 30,
-      "note": "2026-11-21 회차 321: police.gi 905 (발행일 미상) 더함. 서울신문 2000-01-17 20000117026005 는 장난·욕설 전화 중심이라 쓰지 않음(읍소형 대목만 근접). 두 문서 사이 상위 간선 근거가 될 '긴급번호 오용' 일반 문서 필요. 2026-11-29 회차 381: Korean Security Journal 2014 초록을 [^2] 로 더함. 영국 지역지 기사는 2016년 이후뿐",
-      "createdAt": "2026-11-29T03:20:49.864Z",
-      "seq": 6959
-    },
-    {
-      "id": "fa8063d7",
-      "title": "stopping-clocks-after-death 보강: 발행일 있는 학술 또는 문학 파편, covering-mirrors 류 관계",
-      "priority": 30,
-      "note": "2026-11-29 회차 381: Hypnogoria 2015 블로그를 [^3] 로 더함. Papers Past MT19281011.2.12.11 'THE DEATH CLOCK'(1928) 은 Incapsula 로 막힘. 같은 블로그 'to prevent the Reaper making a second call to the household too soon'",
-      "createdAt": "2026-11-29T03:24:17.455Z",
-      "seq": 6962
-    },
-    {
-      "id": "fa65e946",
-      "title": "delaying-going-home-after-bad-grades 보강: 학술 또는 SNS 파편",
-      "priority": 30,
-      "note": "2026-11-29 회차 381: Europe PMC 'report card' 초록 검색과 한국어 게시글 검색에서 맞는 대목 없음",
-      "createdAt": "2026-11-29T03:36:19.128Z",
-      "seq": 6965
-    },
-    {
-      "id": "55014ba8",
-      "title": "asking-if-still-loved 관계: 원인 간선",
-      "priority": 30,
-      "note": "2026-11-29 회차 383: 결과 wearing-out-from-giving-reassurance 는 Psychology Today 2024 dbt-for-daily-life 'creates distance' 로 그음. 원인 후보는 attachment-anxiety(이미 상위), 연인의 표현 부족",
-      "createdAt": "2026-11-29T09:23:08.487Z",
-      "seq": 6997
-    },
-    {
-      "id": "c37d6b32",
-      "title": "not-inviting-guests-during-bedbugs 보강: SNS 또는 한국어 파편, hiding-bedbug-infestation 관계",
-      "priority": 30,
-      "note": "2026-11-29 회차 383: Zikoko 2023-10-09 를 [^3] 으로 더함. 같은 글 'Imagine a babe coming to spend the night, and she sees bedbug on your bed'. Brick Underground 2011-06-30 'Nor did I explain why her mail was hot' 은 숨기기와 겹침",
-      "createdAt": "2026-11-29T09:26:21.551Z",
-      "seq": 6999
-    },
     {
       "id": "f0f7631d",
       "title": "infatuated-excitement 관계: love-at-first-sight·unrequited-love",
@@ -475,14 +371,6 @@
       "note": "2026-11-04 'ahem' 학술 검색은 사전 항목뿐. Wharton 2003 ResearchGate 403 / 2026-11-24 Trouvain·Truong 2012, Trouvain 2014 (coli.uni-saarland.de) 는 PDF 뿐 / 2026-12-03 Europe PMC throat clearing+presence 검색은 틱·음성장애뿐",
       "createdAt": "2026-12-03T03:14:19.214Z",
       "seq": 7403
-    },
-    {
-      "id": "dfea3a76",
-      "title": "avoiding-unlucky-numbers 보강: 4 기피의 2000년 이전 파편",
-      "priority": 30,
-      "note": "2026-11-19 4층·끝자리 4 기피의 1990년대 한국 기사 못 찾음. folklore.usc.edu/chinese-number-four, journeys.dartmouth.edu/folklorearchive/?p=11033 민속 아카이브 미확인 후보. 2026-12-03 superstitious-rituals 상위 연결함",
-      "createdAt": "2026-12-03T03:14:43.044Z",
-      "seq": 7404
     },
     {
       "id": "4d4e351b",
@@ -981,6 +869,30 @@
       "seq": 7642
     },
     {
+      "id": "7fab5b32",
+      "title": "hesitating-to-take-leave 보강: 원인 간선",
+      "priority": 30,
+      "note": "2026-11-28 1981 csmonitor 072712 파편 추가. 같은 글 'My boss, before I took leave, hauled me into his office, called me weird, and told me to rethink my decision' (270자). 후보: mt.co.kr 2023032012541368585, Kossek 외 2026 EXT_ID:42474984, csmonitor 1994/0802/02182 'fathers tend to restrict their time off'",
+      "createdAt": "2026-12-05T15:09:40.721Z",
+      "seq": 7647
+    },
+    {
+      "id": "134399d7",
+      "title": "wiping-glasses-to-buy-time 보강: 비문학 파편",
+      "priority": 30,
+      "note": "2026-11-28 'cleaning his glasses' 'buy time' 영문 검색은 면접 멈춤 조언(lutherwood 2022, upworthy)과 세척법만 나옴. 이전: abovethelaw where-theres-smoke 403, Les Miserables 135 표지 없음, 한국어 검색 세척법뿐",
+      "createdAt": "2026-12-05T15:09:40.783Z",
+      "seq": 7648
+    },
+    {
+      "id": "d1f162a0",
+      "title": "not-inviting-guests-during-bedbugs 보강: SNS 또는 한국어 파편, hiding-bedbug-infestation 관계",
+      "priority": 30,
+      "note": "2026-12-05 회차 433: 후보 Mumsnet 5435579 2025-11-12 'the thought of sending hitchhikers home with friends and family makes me feel sick', 3415856 2018-11-06. Mumsnet 은 source-check 403. 한국어 커뮤니티(더쿠 403, 에펨 430, 82cook·클리앙 대목 없음)",
+      "createdAt": "2026-12-05T15:37:55.279Z",
+      "seq": 7650
+    },
+    {
       "id": "9634edf0",
       "title": "ignoring-voicemail 보강: 학술 파편, 한국어 파편, not-answering-unknown-numbers 관계",
       "priority": 25,
@@ -1019,14 +931,6 @@
       "note": "2026-11-02 privacy-paradox 요약이 '온라인에서는' 으로 좁아 하위로 둘 수 없음. 후보: Dynamic Business 2010-10-11 nidfaw-2074 85%, Irish Times 2008-10-07 82%, 인사이트 80934 (2018). 2026-11-07, 2026-11-10 한국 공공 조사 검색 실패. korea.kr 148933968 (2024-09-13 개인정보위) 은 당부뿐, segye 20191101508216 (2019) 운송장 붙은 상자 관찰은 매체",
       "createdAt": "2026-11-10T21:28:43.749Z",
       "seq": 4518
-    },
-    {
-      "id": "d907a6d4",
-      "title": "smoking-in-no-smoking-areas 보강: SNS 파편",
-      "priority": 25,
-      "note": "2026-11-02 서울신문 20160902008012 는 이미 [^3]. kgnews 908058 [^6]. 2026-11-07 단속 조건은 [^3] 이 이미 받침. 2026-11-10 한국어 검색에서 흡연자 본인 SNS 글 못 찾음(다모앙 글은 비흡연자 쪽). 매체 후보 dailymedi 932108 병원 입구 흡연자 '마땅한 흡연 장소가 없다'",
-      "createdAt": "2026-11-10T21:29:40.714Z",
-      "seq": 4519
     },
     {
       "id": "8830c562",
@@ -2051,6 +1955,14 @@
       "note": "2026-12-03 클리앙 park/18364120 (2023-10-14) 본문 '아버지가 꿈에 나오실 때마다 금전적 이득을 취하는 좋은 꿈' 을 dreams-as-omens 파편으로 더함. 인과는 제목에만 있어(SNS 서지에 제목 못 씀) 간선 근거로 부족. 고인 꿈을 징조로 여긴다는 '때문에' 문장이 있는 출처 필요",
       "createdAt": "2026-12-03T21:28:07.631Z",
       "seq": 7468
+    },
+    {
+      "id": "d5eab947",
+      "title": "nonurgent-police-calls 관계: nonurgent-ambulance-calls",
+      "priority": 20,
+      "note": "2026-12-05 회차 433: 1996 Baltimore Sun, 2002 popcenter 파편 더함. 두 문서의 공통 상위 '긴급번호 오용' 문서 필요",
+      "createdAt": "2026-12-05T15:25:52.914Z",
+      "seq": 7649
     },
     {
       "id": "9c55db6a",
