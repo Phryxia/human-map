@@ -31,6 +31,7 @@
 - [보는 눈이 있을 때 행동 바꾸기](../docs/behaving-better-when-watched.md) 누군가 지켜본다고 느끼는 사람이 혼자일 때와 달리 남이 좋게 볼 만한 쪽으로 행동한다.
 - [부끄러운 사실 숨기기](../docs/concealing-stigma.md) 남에게 알려지면 낙인찍히거나 창피를 당할 것이라 여기는 사람이 자기에 관한 그 사실을 남에게 알리지 않고 숨긴다.
   - [글 모르는 것 숨기기](../docs/hiding-illiteracy.md)
+  - [사기 피해를 부끄러워 숨기기](../docs/scam-victim-silence.md)
   - [실패 사실 숨기기](../docs/concealing-failure.md)
     - [나쁜 성적표 숨기기](../docs/hiding-bad-report-cards.md)
     - [실직 사실 숨기기](../docs/concealing-job-loss.md)

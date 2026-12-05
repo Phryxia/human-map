@@ -23,6 +23,7 @@
 - [글 모르는 것 숨기기](hiding-illiteracy.md)
 - [실패 사실 숨기기](concealing-failure.md)
 - [청력 손실 숨기기](hiding-hearing-loss.md)
+- [사기 피해를 부끄러워 숨기기](scam-victim-silence.md)
 
 ## 원인
 

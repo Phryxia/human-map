@@ -4,7 +4,7 @@
 
 사기를 당한 사람이 속았다는 부끄러움 때문에 경찰이나 가족에게 피해를 알리지 않는다.
 
-묶음: [시민 참여와 공공의 일](../groups/civic-life.md)
+묶음: [남의 시선과 창피함](../groups/others-gaze.md), [시민 참여와 공공의 일](../groups/civic-life.md)
 
 # 서술
 
@@ -19,6 +19,7 @@
 ## 상위
 
 - [범죄 피해 신고하지 않기](not-reporting-crime.md)
+- [부끄러운 사실 숨기기](concealing-stigma.md)
 
 ## 하위
 
