@@ -22152,27 +22152,27 @@
   },
   "https://www.gutenberg.org/cache/epub/69825/pg69825-images.html": {
     "first": "2026-11-08",
-    "last": "2026-11-08",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-08"
+    "lastVerified": "2026-12-05"
   },
   "https://knnews.co.kr/news/articleView.php?idxno=671739": {
     "first": "2026-11-08",
-    "last": "2026-11-08",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-08"
+    "lastVerified": "2026-12-05"
   },
   "https://news.ycombinator.com/item?id=7003790": {
     "first": "2026-11-08",
-    "last": "2026-11-08",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-08"
+    "lastVerified": "2026-12-05"
   },
   "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1252373/full": {
     "first": "2026-11-08",
-    "last": "2026-11-08",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-08"
+    "lastVerified": "2026-12-05"
   },
   "https://www.jibs.co.kr/news/articles/articlesDetail/35528": {
     "first": "2026-11-08",
@@ -22182,9 +22182,9 @@
   },
   "https://kormedi.com/1535836/": {
     "first": "2026-11-08",
-    "last": "2026-11-08",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-08"
+    "lastVerified": "2026-12-05"
   },
   "https://ko.wikisource.org/wiki/%EB%B0%94%EB%9E%8C%EC%9D%80_%EA%B7%B8%EB%83%A5_%EB%B6%88%EA%B3%A0": {
     "first": "2026-11-08",
@@ -42666,6 +42666,12 @@
     "lastVerified": "2026-12-05"
   },
   "https://www.gutenberg.org/cache/epub/4200/pg4200.txt": {
+    "first": "2026-12-05",
+    "last": "2026-12-05",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-05"
+  },
+  "https://www.gutenberg.org/cache/epub/2087/pg2087.txt": {
     "first": "2026-12-05",
     "last": "2026-12-05",
     "result": "VERIFIED",
