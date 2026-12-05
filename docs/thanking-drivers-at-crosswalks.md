@@ -36,7 +36,7 @@
 
 ## 결과
 
-없음.
+- [인사받은 운전자의 흐뭇함](driver-pleased-by-pedestrian-thanks.md)[^1]
 
 ## 대립
 

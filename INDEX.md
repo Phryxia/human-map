@@ -921,6 +921,7 @@
 - [인도로 자전거 타기](docs/pavement-cycling.md) ([길과 운전](groups/roads-and-driving.md))
 - [인사 안 받는 이웃에게 아는 체 그만두기](docs/stopping-greeting-unresponsive-neighbor.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [인사 없이 모임 자리 뜨기](docs/irish-goodbye.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
+- [인사받은 운전자의 흐뭇함](docs/driver-pleased-by-pedestrian-thanks.md) ([길과 운전](groups/roads-and-driving.md))
 - [인색함](docs/miserliness.md) ([돈과 소비](groups/money.md))
 - [인플루언서 추천 보고 사기](docs/buying-on-influencer-recommendation.md) ([돈과 소비](groups/money.md))
 - [일 맡기지 못하기](docs/reluctance-to-delegate.md) ([일터와 일자리](groups/work.md))

@@ -39905,9 +39905,9 @@
   },
   "https://www.pref.wakayama.lg.jp/prefg/031300/d00210751.html": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-05",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-05"
   },
   "https://www.nzherald.co.nz/nz/the-great-new-zealand-road-trip-are-fewer-new-zealand-motorists-flashing-their-lights-to-warn-of-about-police-patrols-speed-cameras/5QC5UT5TQ5C43HYJKQFPKCKST4/": {
     "first": "2026-12-01",
@@ -43050,6 +43050,18 @@
     "lastVerified": "2026-12-05"
   },
   "https://www.hankyung.com/article/2025110430297": {
+    "first": "2026-12-05",
+    "last": "2026-12-05",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-05"
+  },
+  "https://www.insight.co.kr/news/108401": {
+    "first": "2026-12-05",
+    "last": "2026-12-05",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-05"
+  },
+  "https://www.kobe-np.co.jp/news/sougou/202203/0015177150.shtml": {
     "first": "2026-12-05",
     "last": "2026-12-05",
     "result": "VERIFIED",

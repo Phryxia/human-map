@@ -35,6 +35,7 @@
   - [졸음운전](../docs/driving-while-drowsy.md)
 - [이어폰 끼고 길 걷기](../docs/walking-with-earphones.md) 길을 걷는 사람이 이어폰이나 헤드폰으로 음악을 들으며 다니다 다가오는 차나 열차의 소리를 듣지 못한다.
 - [인도로 자전거 타기](../docs/pavement-cycling.md) 자전거를 타는 사람이 차도가 무섭다는 이유 등으로 주행이 금지된 인도 위를 달린다.
+- [인사받은 운전자의 흐뭇함](../docs/driver-pleased-by-pedestrian-thanks.md) 길을 건너도록 멈춰 준 운전자가 보행자에게 고맙다는 인사를 받고 흐뭇해한다.
 - [자동차 정기검사 기한 넘기기](../docs/missing-vehicle-inspection.md) 자동차를 가진 사람이 정기 자동차 검사의 기한을 잊거나 미루다가 기한을 넘기고 검사가 만료된 차를 몰거나 과태료를 받는다.
 - [잠깐 세우는 불법 주정차](../docs/brief-illegal-parking.md) 운전자가 잠깐이면 된다고 여기고 횡단보도, 소화전 앞, 이중 주차 자리 같은 금지 구역에 차를 세운다.
 - [장애인 전용 주차구역 무단 주차](../docs/disabled-parking-misuse.md) 장애가 없는 운전자가 편의나 잠깐이라는 생각으로, 또는 가족 명의의 표지를 빌려 장애인 전용 주차구역에 차를 세운다.
