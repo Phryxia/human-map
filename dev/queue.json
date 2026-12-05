@@ -1,9 +1,25 @@
 {
   "version": 1,
-  "savedAt": "2026-12-05T03:34:56.535Z",
-  "nextSeq": 7596,
-  "stops": 430,
+  "savedAt": "2026-12-05T06:30:10.193Z",
+  "nextSeq": 7603,
+  "stops": 431,
   "items": [
+    {
+      "id": "a16f644f",
+      "title": "walking-in-cemeteries 보강: taphophile 별칭, 묘지 관광",
+      "priority": 50,
+      "note": "2026-12-05 euronews 2025-10-12 'tombstone tourism ... taphophiles' 기사는 406. hrcak.srce.hr/en/217238 Dancausa Millán 2019 묘지 관광 참가자 특성 후보. 공공 파편 없음",
+      "createdAt": "2026-12-05T06:13:04.154Z",
+      "seq": 7600
+    },
+    {
+      "id": "1ac27253",
+      "title": "feigning-nonchalance-after-embarrassment 보강: 문학 파편",
+      "priority": 50,
+      "note": "2026-12-05 Gutenberg 약 40권(Wodehouse 9권, Lewis, Bennett, Jerome) 정규식 탐색 실패. 다음 후보 Saki, Leacock, Tarkington Seventeen·Penrod",
+      "createdAt": "2026-12-05T06:27:43.786Z",
+      "seq": 7602
+    },
     {
       "id": "b0f7e374",
       "title": "speeding 관계: 졸음운전·운전 중 휴대전화 사용과 공통 상위 '위험 운전'",
@@ -915,6 +931,14 @@
       "note": "2026-11-20 impulse-buying 결과 간선은 그음(Ethos 2026 [^5]). trying-on-outfits 쪽 파편에 입을 게 없다 표현 없음. '입을 옷이 없어서 여러 번 갈아입' 검색 무소득. whowhatwear first-outfit-challenge 2018 인과 없음. 2026-12-05 손대지 않고 되돌림",
       "createdAt": "2026-12-05T03:34:43.617Z",
       "seq": 7595
+    },
+    {
+      "id": "54132a14",
+      "title": "pedestrians-overestimating-night-visibility 관계: 원인, 결과 간선",
+      "priority": 30,
+      "note": "2026-12-05 Tyrrell 2004 Human Factors 초록 '이 때문에 모르는 채 위험한 행동'(결과 후보, 상대 문서 없음). APS 2015 같은 글 운전자도 보행자 발견 정확도 과대평가. 쿠키뉴스 2023-11-30 교통안전공단 흰옷·검은옷 시험 보도는 막힘",
+      "createdAt": "2026-12-05T06:23:30.481Z",
+      "seq": 7601
     },
     {
       "id": "9634edf0",
