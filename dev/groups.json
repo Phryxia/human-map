@@ -528,7 +528,6 @@
       "anticipatory-social-anxiety",
       "hiding-bedbug-infestation",
       "blushing",
-      "concealing-failure",
       "covering-up-embarrassment",
       "feigning-nonchalance-after-embarrassment",
       "fear-of-negative-evaluation",
@@ -543,7 +542,6 @@
       "social-anxiety-safety-behaviors",
       "spotlight-effect",
       "feigning-knowledge",
-      "hiding-hearing-loss",
       "laughing-at-solemn-occasions",
       "behaving-better-when-watched",
       "embarrassed-by-parents",
@@ -561,7 +559,6 @@
       "plucking-gray-hairs",
       "dyeing-gray-hair",
       "wearing-painful-shoes",
-      "hiding-illiteracy",
       "looking-for-oneself-first",
       "mind-going-blank",
       "glancing-at-own-reflection-in-windows",
@@ -588,7 +585,8 @@
       "self-consciousness-after-appearance-remark",
       "self-confrontation-discomfort",
       "nervous-laughter",
-      "hesitating-to-enter-a-full-room"
+      "hesitating-to-enter-a-full-room",
+      "concealing-stigma"
     ]
   },
   {

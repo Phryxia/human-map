@@ -6,7 +6,6 @@
 
 - [가문 자랑](../docs/boasting-about-lineage.md) 사람이 자기 조상이나 집안 내력이 이름 높다고 내세우며 자랑한다.
 - [거울 앞 표정 연습](../docs/practicing-expressions-in-the-mirror.md) 사람이 혼자 거울 앞에서 미소나 남에게서 본 표정을 지어 보며 자기 얼굴이 어떻게 보이는지 맞춰 본다.
-- [글 모르는 것 숨기기](../docs/hiding-illiteracy.md) 글을 읽지 못하거나 잘 읽지 못하는 사람이 그것을 부끄러워해 가족이나 주변 사람에게 알리지 않고 감춘다.
 - [긴장해서 웃기](../docs/nervous-laughter.md) 긴장하거나 당황한 사람이 우습지 않은 상황에서 웃는다.
 - [나쁘게 보이는 행동 줄여 답하기](../docs/underreporting-undesirable-behavior.md) 조사에 답하는 사람이 사회가 나쁘게 보는 자기 행동을 실제보다 적게 했다고 답한다.
   - [자기 음주량을 적게 답하기](../docs/underreporting-own-drinking.md)
@@ -30,6 +29,13 @@
 - [몸 확인 행동](../docs/body-checking.md) 자기 몸의 생김새나 크기를 신경 쓰는 사람이 거울을 보거나 몸을 만지고 재며 몸을 되풀이해 확인한다.
 - [발표 불안](../docs/public-speaking-anxiety.md) 여러 사람 앞에서 말하거나 무대에 서야 하는 사람이 그 자리를 앞두고 또는 그 자리에서 두려움을 느끼고 몸이 떨리거나 말이 막힌다.
 - [보는 눈이 있을 때 행동 바꾸기](../docs/behaving-better-when-watched.md) 누군가 지켜본다고 느끼는 사람이 혼자일 때와 달리 남이 좋게 볼 만한 쪽으로 행동한다.
+- [부끄러운 사실 숨기기](../docs/concealing-stigma.md) 남에게 알려지면 낙인찍히거나 창피를 당할 것이라 여기는 사람이 자기에 관한 그 사실을 남에게 알리지 않고 숨긴다.
+  - [글 모르는 것 숨기기](../docs/hiding-illiteracy.md)
+  - [실패 사실 숨기기](../docs/concealing-failure.md)
+    - [나쁜 성적표 숨기기](../docs/hiding-bad-report-cards.md)
+    - [실직 사실 숨기기](../docs/concealing-job-loss.md)
+    - [업무 실수 숨기기](../docs/hiding-mistakes-at-work.md)
+  - [청력 손실 숨기기](../docs/hiding-hearing-loss.md)
 - [부끄러워 사람 피하기](../docs/avoiding-people-out-of-shame.md) 부끄러운 처지나 일이 있는 사람이 그 일을 아는 사람이나 사람이 모인 자리를 피한다.
   - [부끄러워 귀향 피하기](../docs/skipping-homecoming-out-of-shame.md)
   - [실직 뒤 사람 만남 피하기](../docs/withdrawing-after-job-loss.md)
@@ -52,10 +58,6 @@
 - [수줍은 방광](../docs/shy-bladder.md) 공중화장실에서 다른 사람이 가까이 있는 사람이 소변을 시작하지 못하거나 화장실 쓰기를 두려워한다.
 - [시험 부정행위](../docs/exam-cheating.md) 학생이 시험이나 과제에서 허락되지 않은 방법으로 점수를 얻으려 한다.
 - [신조어 몰라 뒤처졌다고 느끼기](../docs/feeling-behind-on-slang.md) 남들이 쓰는 신조어나 밈을 모르는 사람이 유행에 뒤처졌다고 느낀다.
-- [실패 사실 숨기기](../docs/concealing-failure.md) 시험이나 일에서 실패한 사람이 창피해서 그 사실을 가족이나 주변 사람에게 말하지 않거나 숨긴다.
-  - [나쁜 성적표 숨기기](../docs/hiding-bad-report-cards.md)
-  - [실직 사실 숨기기](../docs/concealing-job-loss.md)
-  - [업무 실수 숨기기](../docs/hiding-mistakes-at-work.md)
 - [아픈 신발 참고 신기](../docs/wearing-painful-shoes.md) 굽 높은 구두나 꽉 끼는 신발이 발을 아프게 하는 줄 아는 사람이 보기 좋다는 이유로 그 신발을 계속 신는다.
 - [억양 편견](../docs/accent-prejudice.md) 말을 듣는 사람이 말하는 사람의 지역 억양이나 계층 억양을 듣고 그 사람의 지위나 능력을 낮게 여긴다.
 - [얼굴 붉어짐](../docs/blushing.md) 사람이 남의 시선이나 칭찬이나 창피한 일 앞에서 얼굴이 붉어진다.
@@ -81,7 +83,6 @@
 - [참으려고 입술 깨물기](../docs/biting-lips-to-hold-back.md) 웃음, 눈물, 화를 남 앞에서 참으려는 사람이 입술을 깨문다.
 - [창피한 순간에 아무렇지 않은 척하기](../docs/feigning-nonchalance-after-embarrassment.md) 남 앞에서 넘어지거나 실수한 사람이 당황한 것을 감추려고 아무 일 없었다는 듯이 행동한다.
 - [창피한 일을 꾸며 둘러대기](../docs/covering-up-embarrassment.md) 창피한 일을 겪은 사람이 그 일을 사실대로 말하지 않고 다른 이야기로 꾸며 남에게 둘러댄다.
-- [청력 손실 숨기기](../docs/hiding-hearing-loss.md) 청력이 떨어진 사람이 남에게 그 사실을 알리지 않거나 보청기를 보이지 않게 감춘다.
 - [체면 지키기](../docs/saving-face.md) 남 앞에서 위신을 잃지 않으려는 사람이 손해를 보더라도 사회 규범과 겉으로 보이는 모양새를 지킨다.
 - [카페에 오래 앉은 손님의 눈치](../docs/lingering-in-cafe-guilt.md) 카페에 오래 머무는 손님이 직원의 시선을 의식해 음료를 더 시키거나 자기가 거슬리는 손님인지 걱정한다.
 - [키오스크 주문 포기](../docs/kiosk-order-abandonment.md) 무인 주문기 앞에 선 사람이 메뉴를 찾지 못하거나 뒤에 선 사람의 눈치를 보다가 주문을 그만두거나 아예 쓰지 않는다.
