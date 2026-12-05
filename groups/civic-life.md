@@ -11,7 +11,6 @@
 - [기부하지 않기](../docs/not-donating.md) 기부를 요청받거나 기부를 떠올린 사람이 형편이 안 된다거나 단체를 믿을 수 없다는 이유로 돈을 내지 않거나 더 내지 않는다.
 - [기후 행동 하지 않기](../docs/climate-inaction.md) 기후변화를 아는 사람이 기후를 위해 생활을 바꾸거나 다른 사람과 함께 행동하지 않는다.
 - [긴급전화 장난 신고](../docs/prank-emergency-calls.md) 사람이 위급한 일이 없는데 장난으로 119나 999 같은 긴급전화에 걸어 도움을 청한다.
-- [길고양이에게 밥 주기](../docs/feeding-stray-cats.md) 동네의 주인 없는 고양이에게 사람이 사료나 물을 꾸준히 챙겨 준다.
 - [길에 쓰레기 버리기](../docs/littering.md) 밖에서 쓰레기가 생긴 사람이 쓰레기통이 아닌 길이나 주변에 두고 간다.
   - [담배꽁초 길에 버리기](../docs/tossing-cigarette-butts.md)
   - [쓰레기 무단투기](../docs/fly-tipping.md)
@@ -20,6 +19,10 @@
 - [다원적 무지](../docs/pluralistic-ignorance.md) 집단 안의 사람이 속으로는 이해하지 못하거나 동의하지 않으면서 다른 사람들은 이해하거나 동의한다고 믿고 겉으로 따른다.
   - [또래 음주량 과대 추정](../docs/overestimating-peer-drinking.md)
 - [대중교통 무임승차](../docs/fare-evasion.md) 대중교통 승객이 단속에 걸리지 않으리라 여기거나 돈을 아끼려고 요금을 내지 않거나 덜 내고 탄다.
+- [동물에게 먹이 주기](../docs/feeding-animals.md) 사람이 길고양이, 비둘기, 야생동물처럼 자기가 기르지 않는 동물에게 먹이를 준다.
+  - [길고양이에게 밥 주기](../docs/feeding-stray-cats.md)
+  - [야생동물에게 먹이 주기](../docs/feeding-wildlife.md)
+    - [비둘기에게 먹이 주기](../docs/feeding-pigeons.md)
 - [모금 요청 방식에 대한 거부감](../docs/disliking-fundraising-solicitation.md) 기부를 요청받는 사람이 거리나 집 앞에서 기부를 권하는 것 같은 모금 방식을 싫어한다.
 - [목격자 진술 꺼림](../docs/reluctant-witness.md) 범죄를 본 사람이 경찰 진술이나 법정 증언을 하지 않으려 한다.
   - [보복이 두려워 증언하지 않기](../docs/witness-fearing-retaliation.md)
@@ -34,8 +37,6 @@
 - [새끼 야생동물 데려오기](../docs/taking-home-young-wildlife.md) 혼자 있는 새끼 야생동물을 본 사람이 어미에게 버려졌다고 여겨 그 새끼를 데려온다.
 - [세금 공제를 노린 기부](../docs/tax-motivated-giving.md) 사람이 세금 공제를 받으려고 기부하거나 공제에 맞춰 기부의 시점과 금액을 정한다.
 - [쇼핑카트 반납하지 않기](../docs/not-returning-shopping-carts.md) 마트에서 쇼핑카트를 다 쓴 사람이 카트를 반납 장소에 돌려놓지 않고 주차장에 두거나 집까지 끌고 가 둔다.
-- [야생동물에게 먹이 주기](../docs/feeding-wildlife.md) 공원이나 관광지를 찾은 사람이 그곳에 사는 야생동물에게 먹이를 준다.
-  - [비둘기에게 먹이 주기](../docs/feeding-pigeons.md)
 - [양치하며 물 틀어 두기](../docs/leaving-tap-running-while-brushing.md) 이를 닦거나 설거지를 하는 사람이 그동안 수도꼭지를 잠그지 않고 물을 계속 틀어 둔다.
 - [연말 기부 몰림](../docs/year-end-giving.md) 사람들이 한 해의 기부를 12월과 연말 무렵에 몰아서 한다.
 - [요리 기름 싱크대에 붓기](../docs/pouring-cooking-oil-down-the-sink.md) 요리하고 남은 기름을 버리는 사람이 기름을 쓰레기통 대신 부엌 싱크대에 부어 흘려보낸다.
