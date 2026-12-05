@@ -1,104 +1,16 @@
 {
   "version": 1,
-  "savedAt": "2026-12-05T21:05:17.561Z",
-  "nextSeq": 7663,
-  "stops": 435,
+  "savedAt": "2026-12-05T21:30:35.784Z",
+  "nextSeq": 7692,
+  "stops": 436,
   "items": [
     {
-      "id": "f0f7631d",
-      "title": "infatuated-excitement 관계: love-at-first-sight·unrequited-love",
-      "priority": 30,
-      "note": "회차 381·383 후보는 인과 약함(pann 321999999, 블라인드 찰나의-순간이었다). 회차 385: Steam 601900196106887972 심박 75→120 은 제목에 기댐, boston.com love-letters met-him-in-italy 는 두 문장이 떨어져 있음. 인과 문장 없으면 버릴 것",
-      "createdAt": "2026-11-29T15:20:12.027Z",
-      "seq": 7009
-    },
-    {
-      "id": "60f7e783",
-      "title": "hedonic-adaptation 관계: relationship-boredom 원인 근거",
-      "priority": 30,
-      "note": "2026-11-29 회차 385: 새 문서. 오래된 관계의 설렘이 익숙함 때문에 준다는 인과 파편을 찾을 것. 후보 Smith 1759 marxists part3b 는 prosperity·adversity 양쪽",
-      "createdAt": "2026-11-29T15:22:46.288Z",
-      "seq": 7010
-    },
-    {
-      "id": "4f67f49b",
-      "title": "keeping-camera-off-in-video-calls 관계: video-call-self-view-discomfort, spotlight-effect",
-      "priority": 30,
-      "note": "회차 321: 2021 연구 [^2] 가 겉모습 걱정을 까닭으로 듦. 회차 385: 셀프뷰가 싫어 카메라를 끈다는 인과 문장 못 찾음. cornellsun 2021-05-03 은 같은 연구, techcommunity 'Not wanting to see myself on Teams' 는 카메라 끄기 말 없음. 남은 후보 Ratan 외 2022 초록 HTML 판",
-      "createdAt": "2026-11-29T15:25:06.044Z",
-      "seq": 7011
-    },
-    {
-      "id": "36cfdf35",
-      "title": "prying-into-personal-matters 관계: unsolicited-advice·nagging",
-      "priority": 30,
-      "note": "2026-11-29 회차 381: 상위 curiosity 는 Iezzoni 외 2015. 회차 383~391: 서울신문 20240915500021, Above the Law 2016-11-23, 영어 명절 질문 기사 모두 한 문장 인과 없음. 회차 395: 시간 부족으로 손대지 않고 되돌림, priority 30. laughing-off-holiday-nagging 원인 후보는 '질문 때문에 웃어넘긴다' 문장 필요",
-      "createdAt": "2026-11-30T21:27:56.357Z",
-      "seq": 7122
-    },
-    {
-      "id": "a654e721",
-      "title": "birthday-blues 관계: hiding-hurt-over-forgotten-birthday",
-      "priority": 30,
-      "note": "2026-11-30 회차 390~391: 인과 문장 못 찾음. 회차 395: 두 문서 사이 간선 종류가 맞지 않음. hiding-hurt 의 [^3] 은 잊힌 생일이 무가치함을 느끼게 한다는 말이라 '생일을 잊힘' 이라는 별도 현상이 생기면 그것이 birthday-blues 의 원인 후보. priority 30",
-      "createdAt": "2026-11-30T21:30:18.273Z",
-      "seq": 7124
-    },
-    {
-      "id": "d33297fe",
-      "title": "year-end-emptiness 관계: birthday-blues",
-      "priority": 30,
-      "note": "2026-11-30 회차 393: 생일 우울과 연말 우울을 함께 다룬 학술 HTML 없음. 회차 395: EMBO Reports 2024-11-11 PMC11624255 의 'suddenly is left alone while everyone else is celebrating' 은 혼자 남음이 홀리데이 우울을 키운다는 말이라 loneliness 원인 간선으로는 약함(외로움이 아니라 혼자 있음). 두 문서 사이 간선 종류 정하기 어려워 priority 30",
-      "createdAt": "2026-11-30T21:32:54.390Z",
-      "seq": 7126
-    },
-    {
-      "id": "6621d0af",
-      "title": "four-leaf-clover-hunting 보강: 2010년대 학술 파편",
-      "priority": 30,
-      "note": "2026-12-01 회차 398: 학술 1888, 문학 1891, 공공 1997, SNS 2000, 매체 2005, 매체 2026 브런치. 남은 후보: news.uga.edu/four-leaf-clover-spotting 2022-03-11, New England Magazine 1893 시 Luck(wikisource)",
-      "createdAt": "2026-12-01T06:37:13.862Z",
-      "seq": 7181
-    },
-    {
-      "id": "f60277b7",
-      "title": "thanking-drivers-at-crosswalks 관계: 인사받은 운전자의 기분",
-      "priority": 30,
-      "note": "2026-12-01 회차 399: 와카야마현 공공 파편을 [^1] 로 더함. 남은 후보 神戸新聞 2022-03-30 0015177150 운전자 기분 대목, NZ Herald 2010-07-24 손을 안 들면 무례해 보여 든다는 대목. 관계 상대 문서 없음",
-      "createdAt": "2026-12-01T09:07:10.572Z",
-      "seq": 7204
-    },
-    {
-      "id": "4347bb29",
-      "title": "sleeping-with-new-things-by-the-pillow 관계: new-clothes-excitement",
-      "priority": 30,
-      "note": "2026-11-30 회차 395: 새 물건이 설레서 머리맡에 둔다는 인과 문장 필요. 2026-12-01 회차 399: 영문 so excited new shoes slept with them, 한글 새 신발 머리맡·설레서 새 옷 머리맡 검색 실패. 확인한 곳 maily.so/soil, brunch gomtaengii/177, mood25/29, clien 18887811, churchofjesuschrist friend 1985-04 new-shoes 에 해당 대목 없음",
-      "createdAt": "2026-12-01T09:07:53.999Z",
-      "seq": 7205
-    },
-    {
-      "id": "6c959550",
-      "title": "flashing-headlights-to-warn-of-speed-traps 보강: 공공 파편",
-      "priority": 30,
-      "note": "2026-12-01 회차 399: NZ Herald 2024-11-29 를 [^6] 로 더함. 공공 후보 dorset.police.uk FOI warning-of-a-speed-trap 은 Cloudflare 403. kokkai.ndl.go.jp 검색 パッシング 取締り 결과 없음",
-      "createdAt": "2026-12-01T09:09:08.362Z",
-      "seq": 7206
-    },
-    {
-      "id": "e33f1973",
-      "title": "hiding-hurt-over-forgotten-birthday 보강: 학술 파편",
-      "priority": 30,
-      "note": "2026-12-01 회차 399: Ray 외 2019 JPSP On being forgotten(PMID 30113192) 초록은 잊혀짐 일반의 영향뿐, 내색하지 않음은 없음. 본문 abdn.elsevierpure.com/files/119264330 은 PDF. 잊혀서 서운함 새 현상 후보로도 쓸 수 있음",
-      "createdAt": "2026-12-01T09:09:33.629Z",
-      "seq": 7207
-    },
-    {
-      "id": "e786a6c1",
-      "title": "hearing-ones-name-called 관계: sensing-presence-of-the-dead",
-      "priority": 30,
-      "note": "2026-11-30 회차 393: Waters 외 2018 을 [^7] 에 더함. 인과 파편 필요. 2026-12-01 회차 399: 사별 뒤 고인이 이름을 부르는 소리 검색, understandingvoices.com bereavement·cruse.org.uk·PMC8388006·tcd.ie 에 이름 부름 대목 없음. 수면 부족 문서가 생기면 Waters 2018 로 원인 간선 가능",
-      "createdAt": "2026-12-01T09:10:27.910Z",
-      "seq": 7208
+      "id": "41fe2832",
+      "title": "pulling-an-all-nighter 보강: SNS·문학 파편, caffeine-to-stay-awake 관계",
+      "priority": 50,
+      "note": "회차 435: 매체 2017 세계일보, 학술 2018 Waters, 매체 2020 Liberty Champion. Liberty 의 커피 대목은 같은 출처라 못 씀. Verdant Green(Gutenberg 4644, 40338)에 밤샘 장면 없음, HN algolia 'pulled an all-nighter' exam 무소득. 시험 전날 밤샘 한국어 게시글, 1980년 이전 문학 대목 필요",
+      "createdAt": "2026-12-05T21:30:34.975Z",
+      "seq": 7691
     },
     {
       "id": "21cd1eca",
@@ -893,6 +805,46 @@
       "seq": 7650
     },
     {
+      "id": "6b7a427e",
+      "title": "prying-into-personal-matters 관계: unsolicited-advice·nagging",
+      "priority": 30,
+      "note": "2026-11-29 회차 381: 상위 curiosity 는 Iezzoni 외 2015. 회차 383~391: 서울신문 20240915500021, Above the Law 2016-11-23, 영어 명절 질문 기사 모두 한 문장 인과 없음. 회차 395·435: 손대지 않고 되돌림. laughing-off-holiday-nagging 원인 후보는 '질문 때문에 웃어넘긴다' 문장 필요",
+      "createdAt": "2026-12-05T21:06:57.427Z",
+      "seq": 7680
+    },
+    {
+      "id": "87f55d0c",
+      "title": "birthday-blues 관계: hiding-hurt-over-forgotten-birthday",
+      "priority": 30,
+      "note": "회차 390~395: 인과 문장 못 찾음. 회차 435: 잊힘 일반의 서운함은 hurt-at-being-forgotten 으로 새로 씀. 생일이 잊혀 우울하다는 인과 문장이 있으면 hurt-at-being-forgotten 이나 birthday-blues 원인 간선 후보",
+      "createdAt": "2026-12-05T21:12:34.271Z",
+      "seq": 7681
+    },
+    {
+      "id": "6377952e",
+      "title": "hurt-at-being-forgotten 관계: hiding-hurt-over-forgotten-birthday, forgetting-acquaintances-names",
+      "priority": 30,
+      "note": "회차 435 새 문서. 후보: abdn.ac.uk news 12245 2018-09-17 'Being forgotten affects the closeness of relationships because the forgotten person infers that they are less important to the forgetter.', Ray 외 2019 JPSP 초록 abdn.elsevierpure.com. 엘르 에세이 1910642 은 이름을 잊는 쪽 이야기(서운함은 가정)",
+      "createdAt": "2026-12-05T21:12:34.339Z",
+      "seq": 7682
+    },
+    {
+      "id": "9a2065e5",
+      "title": "hiding-hurt-over-forgotten-birthday 보강: 학술 파편",
+      "priority": 30,
+      "note": "회차 399: Ray 외 2019 초록은 잊혀짐 일반의 영향뿐. 회차 435: Ray 2019, 애버딘 대학 소식 2018-09-17 은 hurt-at-being-forgotten 에 씀. 서운함을 내색하지 않는다는 학술 대목 필요",
+      "createdAt": "2026-12-05T21:26:18.536Z",
+      "seq": 7689
+    },
+    {
+      "id": "c5dec75d",
+      "title": "hearing-ones-name-called 관계: sensing-presence-of-the-dead, pulling-an-all-nighter",
+      "priority": 30,
+      "note": "회차 393~399: 사별 뒤 이름 부름 인과 대목 없음. 회차 435: pulling-an-all-nighter 새 문서(Waters 2018 [^2] 하룻밤 뒤 증상). Waters 는 평균 72~92시간 깨어 있기 연구라 밤새우기 → 이름 부르는 소리 결과 간선은 하룻밤 밤샘 뒤 환청을 말하는 파편이 있어야 그음",
+      "createdAt": "2026-12-05T21:27:48.948Z",
+      "seq": 7690
+    },
+    {
       "id": "9634edf0",
       "title": "ignoring-voicemail 보강: 학술 파편, 한국어 파편, not-answering-unknown-numbers 관계",
       "priority": 25,
@@ -1541,14 +1493,6 @@
       "seq": 6418
     },
     {
-      "id": "b0fbb6ab",
-      "title": "using-resignation-agency 관계: 상사 괴롭힘과의 원인 간선",
-      "priority": 20,
-      "note": "2026-11-24 상대 문서 없어 보류. persol 2025 칼럼(이미 [^4]) '退職代行サービスの利用理由として、上司のハラスメントが最も多い'. 먼저 '직장 상사 괴롭힘 당하기' 문서 필요",
-      "createdAt": "2026-11-24T03:20:09.737Z",
-      "seq": 6460
-    },
-    {
       "id": "a078039c",
       "title": "leaving-lights-on-in-empty-rooms 관계: 잊기 현상",
       "priority": 20,
@@ -1965,6 +1909,38 @@
       "seq": 7649
     },
     {
+      "id": "84618be3",
+      "title": "keeping-camera-off-in-video-calls 관계: video-call-self-view-discomfort, spotlight-effect",
+      "priority": 20,
+      "note": "회차 385: 셀프뷰가 싫어 카메라를 끈다는 인과 문장 못 찾음. 회차 435: Ratan 2022 초록은 거울 불안과 피로만, SHRM 2022-05-11 camera-shy 기사는 불편함의 까닭이 자기 얼굴 보기라 하나 카메라 끄기와 다른 문장. 한 번 더 못 찾으면 버릴 것",
+      "createdAt": "2026-12-05T21:06:49.399Z",
+      "seq": 7679
+    },
+    {
+      "id": "36aa53a6",
+      "title": "year-end-emptiness 관계: birthday-blues",
+      "priority": 20,
+      "note": "회차 393~395: 두 문서 사이 간선 종류 정하기 어려움. 회차 435: 공통 상위(생일, 새해 같은 시간의 마디에 드는 울적함) 후보. 2024 psychologytoday open-gently/202406 birthday-blues, wondermind birthday-blues 는 생일만. 생일과 새해를 함께 말하는 파편 없음",
+      "createdAt": "2026-12-05T21:13:00.372Z",
+      "seq": 7683
+    },
+    {
+      "id": "fa5b1bd1",
+      "title": "four-leaf-clover-hunting 보강: 2010년대 학술 파편",
+      "priority": 20,
+      "note": "회차 398: 학술 1888, 문학 1891, 공공 1997, SNS 2000, 매체 2005, 매체 2026 브런치. 회차 435: 5,076분의 1 수치는 Share the Luck 웹사이트 2017 조사라 학술 아님. 찾는 사람 쪽 학술 없음. 남은 후보: news.uga.edu/four-leaf-clover-spotting 2022-03-11(매체), New England Magazine 1893 시 Luck(wikisource)",
+      "createdAt": "2026-12-05T21:19:11.421Z",
+      "seq": 7684
+    },
+    {
+      "id": "3f90b157",
+      "title": "flashing-headlights-to-warn-of-speed-traps 보강: 공공 파편",
+      "priority": 20,
+      "note": "회차 399: dorset.police.uk FOI 는 Cloudflare 403, kokkai 검색 결과 없음. 회차 435: Elli v. City of Ellisville 2014 판결(E.D. Mo. 4:13-cv-711)은 govinfo PDF 뿐이고 courtlistener HTML 못 찾음. 판결문 HTML 판(casetext, law.justia)이나 RACQ·NSW 공공 안내 후보",
+      "createdAt": "2026-12-05T21:25:02.310Z",
+      "seq": 7687
+    },
+    {
       "id": "9c55db6a",
       "title": "nonurgent-emergency-room-visits 와 medical-care-avoidance 관계",
       "priority": 15,
@@ -2293,14 +2269,6 @@
       "seq": 3164
     },
     {
-      "id": "34d20b49",
-      "title": "buyers-remorse 와 상품 반품 관계",
-      "priority": 10,
-      "note": "2026-11-02 newsis 2017 더함. 반품하기 문서 없음. 후회가 반품으로 이어진다는 파편(Frontiers fcomm.2025.1547639 'high return rates driven by post-purchase regret', retailbrew 2026-05-04)으로 새 현상 후 결과 간선. Little Women 은 Gutenberg 514 가 이미 4문서라 못 씀",
-      "createdAt": "2026-11-02T03:07:00.257Z",
-      "seq": 3214
-    },
-    {
       "id": "56dcfd10",
       "title": "나쁘게 보이는 행동 줄여 답하기",
       "priority": 10,
@@ -2355,14 +2323,6 @@
       "note": "2026-11-04 Little Women(gutenberg 514) 은 이미 4개 문서가 써서 다섯째로 쓰면 validate 경고. 다른 문학이나 SNS 출처 필요. 나도향 물레방아(위키문헌) 후보. apology-reluctance 하위 후보",
       "createdAt": "2026-11-04T21:20:04.733Z",
       "seq": 3790
-    },
-    {
-      "id": "7be2bbb1",
-      "title": "문자로 도착 알리기",
-      "priority": 10,
-      "note": "2026-11-04 확인된 매체 후보: uswitch.com/media-centre/2026/06/im-outside-one-in-three-gen-z-have-ditched-the-doorbell/ (Gen Z 33% 문자나 전화, 39% 덜 끼어드는 느낌), thebuzzmagazines.com/articles/2019/06/doorbell-debate-here-text-out-replace-doorbells (어색한 만남을 피하려고 here 문자), yougov.com/en-us/daily-results/20170829-8d3ae-2 (WSJ 기사 소개). 매체뿐이라 학술이나 SNS 파편 필요. hesitating-at-the-door 와 관계 후보",
-      "createdAt": "2026-11-04T21:33:45.658Z",
-      "seq": 3799
     },
     {
       "id": "dc052d9b",
@@ -3803,6 +3763,30 @@
       "note": "2026-12-05 ianvisits 2025 [^2] TfL 70% 가 스피커 음악과 통화를 성가시다 함. 결과 간선 근거로 쓸 '때문에' 문장 필요. libdems 2025-09-10 '38% ... prevented them from relaxing' 후보. Ofcom loudcasting 페이지(공공)는 403",
       "createdAt": "2026-12-05T18:37:32.974Z",
       "seq": 7662
+    },
+    {
+      "id": "f1d68d36",
+      "title": "returning-purchases 관계: abandoning-returns",
+      "priority": 10,
+      "note": "회차 435 새 문서. 반품 포기는 반품하려다 그만두는 쪽. 같은 사람 안에서 반품하려는 마음과 번거로움이 반대로 민다는 파편이면 대립. 1901 Phillips Gutenberg 31073 '사유 조사' 대목 사용 중",
+      "createdAt": "2026-12-05T21:22:58.762Z",
+      "seq": 7685
+    },
+    {
+      "id": "96d29f73",
+      "title": "sleeping-with-new-things-by-the-pillow 관계: new-clothes-excitement",
+      "priority": 10,
+      "note": "회차 395·399·435 인과 문장 못 찾음. 확인한 곳 maily.so/soil, brunch gomtaengii/177, mood25/29, morihwaflower/31, clien 18887811, churchofjesuschrist friend 1985-04 new-shoes. 다음에도 못 찾으면 버릴 것",
+      "createdAt": "2026-12-05T21:24:32.213Z",
+      "seq": 7686
+    },
+    {
+      "id": "dabc79f1",
+      "title": "문자로 도착 알리기",
+      "priority": 10,
+      "note": "2026-11-04 매체 후보: uswitch.com/media-centre/2026/06/im-outside-one-in-three-gen-z-have-ditched-the-doorbell/, thebuzzmagazines 2019-06 doorbell-debate, yougov 20170829-8d3ae-2. 회차 435 매체 후보 더: honoluluadvertiser.com/article/2010/Jan/26/il/hawaii1260305.html AP 'Knocking on doors is so last century' 2010-01-26 'The answer, of course, was that texts had been silently exchanged, rendering obsolete the ridiculously old-fashioned routine of ringing a bell, knocking,'(대시 글자 깨짐 주의). 학술이나 SNS 필요(HN algolia 검색 무소득). hesitating-at-the-door 관계 후보",
+      "createdAt": "2026-12-05T21:25:42.198Z",
+      "seq": 7688
     },
     {
       "id": "02b2f242",
