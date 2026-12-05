@@ -21,6 +21,7 @@
 - [방향지시등 켜지 않기](../docs/not-using-turn-signals.md) 운전자가 차로를 바꾸거나 방향을 틀 때 방향지시등을 켜지 않는다.
 - [스톱앤고 기능 끄기](../docs/disabling-auto-stop-start.md) 정차하면 시동이 꺼지는 기능이 달린 차의 운전자가 그 작동이 거슬려 기능을 끈다.
 - [신호 대기 중의 답답함](../docs/impatience-at-red-light.md) 횡단보도에서 빨간불이 바뀌기를 기다리는 보행자가 기다림을 답답해하고 오래 기다릴수록 기다림을 끝내려 한다.
+- [야간 보행자의 자기 가시성 과대평가](../docs/pedestrians-overestimating-night-visibility.md) 밤에 길을 걷는 보행자가 다가오는 운전자에게 자기가 실제보다 먼 거리에서 보인다고 여긴다.
 - [옆 차선이 더 빨라 보여 차선 바꾸기](../docs/switching-to-a-faster-looking-lane.md) 막힌 도로의 운전자가 옆 차선이 더 빨리 간다고 느껴 차선을 바꾼다.
 - [운전 그만두기 미루기](../docs/delaying-driving-cessation.md) 고령 운전자가 운전에 부담을 느끼면서도 운전을 그만두거나 운전면허를 반납하는 일을 미룬다.
 - [운전 중 분노](../docs/road-rage.md) 운전자가 다른 차가 끼어들거나 경적을 울릴 때 화가 나서 경적을 울리거나 욕을 하거나 바짝 따라붙는다.

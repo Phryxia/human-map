@@ -42574,5 +42574,35 @@
     "last": "2026-12-05",
     "result": "VERIFIED",
     "lastVerified": "2026-12-05"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:15151163%20AND%20SRC:MED&format=json&resultType=core": {
+    "first": "2026-12-05",
+    "last": "2026-12-05",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-05"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24237867%20AND%20SRC:MED&format=json&resultType=core": {
+    "first": "2026-12-05",
+    "last": "2026-12-05",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-05"
+  },
+  "https://news.seoul.go.kr/traffic/?p=19601": {
+    "first": "2026-12-05",
+    "last": "2026-12-05",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-05"
+  },
+  "https://psychologicalscience.org/?p=116122": {
+    "first": "2026-12-05",
+    "last": "2026-12-05",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-05"
+  },
+  "https://police.public.lu/en/prevention/securite-routiere/conseils-securite-usagers-de-la-route/pietons.html": {
+    "first": "2026-12-05",
+    "last": "2026-12-05",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-05"
   }
 }

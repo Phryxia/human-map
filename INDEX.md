@@ -748,6 +748,7 @@
 - [애착 물건](docs/comfort-object.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [애착 불안](docs/attachment-anxiety.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [애착 회피](docs/attachment-avoidance.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [야간 보행자의 자기 가시성 과대평가](docs/pedestrians-overestimating-night-visibility.md) ([길과 운전](groups/roads-and-driving.md))
 - [야반도주](docs/moonlight-flit.md) ([돈과 소비](groups/money.md))
 - [야생 먹거리 채취](docs/foraging-wild-food.md) ([건강과 위험](groups/health-and-safety.md))
 - [야생 버섯 따 먹기](docs/eating-foraged-wild-mushrooms.md) ([건강과 위험](groups/health-and-safety.md))
