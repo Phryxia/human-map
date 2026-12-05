@@ -16,6 +16,7 @@
   - [쓰레기 무단투기](../docs/fly-tipping.md)
 - [노력이 소용없다는 생각](../docs/feeling-ones-effort-makes-no-difference.md) 사람이 자기 한 사람의 행동이나 노력이 결과에 차이를 만들지 못한다고 생각한다.
   - [신고해도 소용없다는 믿음](../docs/believing-reporting-is-futile.md)
+- [노상방뇨](../docs/public-urination.md) 밖에 나온 사람이 화장실 대신 길가, 담벼락, 공원에 소변을 본다.
 - [다원적 무지](../docs/pluralistic-ignorance.md) 집단 안의 사람이 속으로는 이해하지 못하거나 동의하지 않으면서 다른 사람들은 이해하거나 동의한다고 믿고 겉으로 따른다.
   - [또래 음주량 과대 추정](../docs/overestimating-peer-drinking.md)
 - [대중교통 무임승차](../docs/fare-evasion.md) 대중교통 승객이 단속에 걸리지 않으리라 여기거나 돈을 아끼려고 요금을 내지 않거나 덜 내고 탄다.
