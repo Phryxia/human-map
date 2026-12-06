@@ -1,73 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-06T18:37:17.156Z",
-  "nextSeq": 7780,
-  "stops": 443,
+  "savedAt": "2026-12-06T21:35:07.886Z",
+  "nextSeq": 7791,
+  "stops": 444,
   "items": [
-    {
-      "id": "cefbb2f1",
-      "title": "운전자 사이 신호 오해 보강: 학술 파편",
-      "priority": 50,
-      "note": "2026-12-06 회차 441: MDPI Sustainability 16(11) 4833 (2024) 남아공 운전자 상향등 감사/경고 오해, curl 403. whiterose 162333 Lee 2021 확인됨, 오해 자체는 아님",
-      "createdAt": "2026-12-06T15:31:23.088Z",
-      "seq": 7761
-    },
-    {
-      "id": "950d9428",
-      "title": "apologizing-for-late-replies 보강: 원인 관계",
-      "priority": 50,
-      "note": "2026-12-06 회차 442: 오픈애즈 2026 더함. pressure-to-reply-quickly 원인 후보(Yahoo 2019 빠른 답장 압박 대목은 때문에 근거 아님). ploum 2026 저자는 메신저 습관 탓으로 추측. zerobounce work-email-apologies 160만 통 빈도(발행일 미상)",
-      "createdAt": "2026-12-06T18:23:51.230Z",
-      "seq": 7774
-    },
-    {
-      "id": "d06602c1",
-      "title": "returning-christmas-cards 보강: 문학, 다른 시기, 상위",
-      "priority": 50,
-      "note": "2026-12-06 회차 442 신규, 파편 모두 2012 이후. 문학 답례 장면 못 찾음. Diary of a Nobody pg1026(1892) 친구가 늘어 카드를 두 다스 보내야 한다는 대목은 답례 아님. Meier 2016 초록 재현 답례율 2%. Hill & Dunbar 2003 s12110-003-1016-y 카드 교환 연결망. thank-you-gift 상위 후보",
-      "createdAt": "2026-12-06T18:30:01.218Z",
-      "seq": 7775
-    },
-    {
-      "id": "5ddaee09",
-      "title": "simplifying-holiday-ancestral-rites 보강: 원인 관계, 2000년대 이전 출처",
-      "priority": 50,
-      "note": "2026-12-06 회차 442: 클리앙 19145451 더함. 원인 상대 문서(명절 상차림 노동 부담) 없음. 매일신문 2013 주부 명절 스트레스 대목. 정책브리핑 148743438(1992) 간소 권고는 curl 연결 리셋. 서지 1990년대 기사 못 찾음",
-      "createdAt": "2026-12-06T18:34:07.126Z",
-      "seq": 7777
-    },
-    {
-      "id": "2f46b516",
-      "title": "masturbation-guilt 보강: 관계, 학술 다른 시기",
-      "priority": 30,
-      "note": "2026-12-01 회차 403 신규. 종교성과 죄책감 인과 후보 straightdope 22718. postcoital-dysphoria 관계 후보(kormedi 1726485 자위 후 우울). smsna masturbation-and-guilt 발행일 미상 8%. huffingtonpost.kr 82015 2019 첫 자위 뒤 순결 서약(화자 이름이 바로 뒤). Ellis 13610 은 이미 4문서 사용. PMC12013116 은 봇 확인이라 BMC 판으로 씀",
-      "createdAt": "2026-12-01T21:22:48.242Z",
-      "seq": 7258
-    },
-    {
-      "id": "1ff01e02",
-      "title": "never-returning-a-dish-empty 보강: 문학 파편, 받는 쪽의 부담",
-      "priority": 30,
-      "note": "2026-12-02 회차 404: 1891 Bacon 일본 답례 상자 더함. pglaf 미러 영어 소설 약 1,700권 정규식 검색에서 문학 장면 못 찾음. Alice Brown Country Neighbors pg24540 은 주는 쪽이 빈 그릇 회수하는 장면이라 다름. 받는 쪽 부담 파편 아직 없음",
-      "createdAt": "2026-12-02T00:37:18.460Z",
-      "seq": 7267
-    },
-    {
-      "id": "d5a5f91e",
-      "title": "following-others 보강: 자기 답을 알면서 따르기, 하위 후보",
-      "priority": 30,
-      "note": "2026-12-02 회차 405: NatGeo 2012 시선 따라 보기 27% 더함. 남은 일: 하위 후보 laughing-at-the-bosss-jokes, PMC12372704 (2024-07-18)",
-      "createdAt": "2026-12-02T03:17:24.437Z",
-      "seq": 7301
-    },
-    {
-      "id": "c31e7a7e",
-      "title": "return-migration 보강: returning-home-feels-strange 관계",
-      "priority": 30,
-      "note": "2026-12-02 회차 405: 공공 CSO 2020 더함. 남은 일: returning-home-feels-strange 와의 인과 문장. CSO 2025 featurearticles migrationandireland 후보",
-      "createdAt": "2026-12-02T03:23:00.590Z",
-      "seq": 7307
-    },
     {
       "id": "d814112d",
       "title": "first-time-sex-anxiety 보강: fear-of-sexual-rejection 관계",
@@ -891,6 +827,30 @@
       "note": "2026-12-06 회차 442: Age UK 2023, 주간경향 2006 더함. hankyung 2020101158851 봇 확인. avoiding-self-checkout, computer-anxiety 관계 후보(서울신문 2019 이유 대목은 모바일뱅킹 미사용 이유)",
       "createdAt": "2026-12-06T18:35:57.387Z",
       "seq": 7779
+    },
+    {
+      "id": "ae1b5579",
+      "title": "simplifying-holiday-ancestral-rites 보강: 원인 관계",
+      "priority": 30,
+      "note": "2026-12-06 회차 443: 서울신문 2000-09-04 더함. 서울신문 2000-02-01 20000201018001 '현대화와실용주의에 의해 대폭 간소화' 대목. 서울신문 1992-09-21 북한 식량난 때문에 제물 따로 안 차림(강제된 축소). 원인 상대 문서(상차림 노동 부담) 없음",
+      "createdAt": "2026-12-06T21:22:43.219Z",
+      "seq": 7787
+    },
+    {
+      "id": "452d6b00",
+      "title": "masturbation-guilt 보강: 관계",
+      "priority": 30,
+      "note": "2026-12-06 회차 443: Mosher 1979, Choi 2000 더함. Clarke 1976 Europe PMC 952635 'Anxiety arising from masturbatory guilt plays a major role in the production of frigidity and impotence' 결과 간선 후보(상대 문서 없음). postcoital-dysphoria 관계 후보 kormedi 1726485. Davidson 2004 PMID 15228970 종교성과 죄책감 문장은 200자 넘음",
+      "createdAt": "2026-12-06T21:28:44.238Z",
+      "seq": 7788
+    },
+    {
+      "id": "1d9ec1d8",
+      "title": "return-migration 보강: returning-home-feels-strange 관계",
+      "priority": 30,
+      "note": "2026-12-02 회차 405, 2026-12-06 회차 443: 인과 문장 아직 없음. 후보는 시간 관계만 말함: cyprus-mail 2025-05-26 the-shock-of-moving-back-to-cyprus 'many of us experience the same thing on our return. Reverse Culture Shock.', egyptianstreets 2015-01-24 'when you return to Egypt you become a stranger'(유학 귀국자). CSO 2025 featurearticles migrationandireland 후보",
+      "createdAt": "2026-12-06T21:34:57.272Z",
+      "seq": 7790
     },
     {
       "id": "9634edf0",
@@ -3851,6 +3811,14 @@
       "note": "2026-12-06 회차 441: Straight Dope 207633 (2003-10-15) 'Given the nature of this communication I thought it prudent to destroy the letter'. asking-to-burn-letters 와 관계 후보",
       "createdAt": "2026-12-06T15:23:06.485Z",
       "seq": 7759
+    },
+    {
+      "id": "1fdaf914",
+      "title": "그릇 돌려주기 부담",
+      "priority": 10,
+      "note": "2026-12-06 회차 443: 파이낸셜뉴스 2026-09-03 다음 v.daum.net/v/20260903182730755 '그릇을 씻어 돌려줘야 한다는 부담', 반납이 늦어질수록 미안함. never-returning-a-dish-empty 관계 후보",
+      "createdAt": "2026-12-06T21:31:00.568Z",
+      "seq": 7789
     },
     {
       "id": "02b2f242",
