@@ -2721,21 +2721,21 @@
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2836296/": {
     "first": "2026-10-18",
-    "last": "2026-10-21",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-12-06"
   },
   "https://ideas.repec.org/a/igg/jcbpl0/v7y2017i4p1-11.html": {
     "first": "2026-10-18",
-    "last": "2026-10-21",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-12-06"
   },
   "https://www.gqkorea.co.kr/2023/03/18/%ec%97%b0%ec%95%a0-%ea%b3%a0%ec%88%98%eb%93%a4%ec%9d%b4-%ec%95%8c%eb%a0%a4%ec%a3%bc%eb%8a%94-%eb%b0%80%eb%8b%b9-%ec%9e%98%ed%95%98%eb%8a%94-%eb%b2%95-8/": {
     "first": "2026-10-18",
-    "last": "2026-10-21",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-12-06"
   },
   "https://news.un.org/en/story/2003/07/73022": {
     "first": "2026-10-18",
@@ -2859,9 +2859,9 @@
   },
   "https://yalealumnimagazine.org/blog_posts/1295-me-and-my-e-mail-apr-1994": {
     "first": "2026-10-18",
-    "last": "2026-10-21",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-12-06"
   },
   "https://kin.naver.com/qna/detail.naver?dirId=1130&docId=488565138": {
     "first": "2026-10-18",
@@ -43668,6 +43668,12 @@
     "lastVerified": "2026-12-06"
   },
   "https://www.jstage.jst.go.jp/article/journalip1984/18/0/18_0_581/_article/-char/ja": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.caveday.org/blog/sorry": {
     "first": "2026-12-06",
     "last": "2026-12-06",
     "result": "VERIFIED",
