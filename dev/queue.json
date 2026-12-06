@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-05T21:30:35.784Z",
-  "nextSeq": 7692,
-  "stops": 436,
+  "savedAt": "2026-12-06T00:36:11.922Z",
+  "nextSeq": 7701,
+  "stops": 437,
   "items": [
     {
       "id": "41fe2832",
@@ -13,20 +13,28 @@
       "seq": 7691
     },
     {
+      "id": "a87de662",
+      "title": "driving-without-headlights 보강: 학술 파편",
+      "priority": 50,
+      "note": "회차 436: 매체 2013 NZ Herald, 공공 2016 Canada Gazette, 매체 2023 ABC 33/40, 매체 2024 경기일보. 학술 후보 Queensland 'Driving at dusk and the conspicuity role of vehicle lights'(TRID 503). Transport Canada 2018-03-21 phantom vehicles 보도자료는 이 환경 curl 무응답",
+      "createdAt": "2026-12-06T00:10:15.425Z",
+      "seq": 7697
+    },
+    {
+      "id": "037a8a08",
+      "title": "underreporting-own-smoking 보강: 공공 파편",
+      "priority": 50,
+      "note": "회차 436: 학술 1997 Wild, 2014 Lee, 2014 Park, 매체 2023 세계일보. 질병관리청 코티닌 흡연율 보도자료 m.korea.kr newsId=156495347 은 curl 본문 빈 응답",
+      "createdAt": "2026-12-06T00:31:32.037Z",
+      "seq": 7700
+    },
+    {
       "id": "21cd1eca",
       "title": "splashing-in-puddles 보강: 학술 파편",
       "priority": 30,
       "note": "2026-12-01 회차 399: HN 40202409 SNS 파편 추가. 학술 없음",
       "createdAt": "2026-12-01T09:11:04.075Z",
       "seq": 7209
-    },
-    {
-      "id": "1147a28d",
-      "title": "switching-to-a-faster-looking-lane 보강: 학술 파편",
-      "priority": 30,
-      "note": "2026-12-01 회차 399: NEXCO 동일본 공공 파편 추가. 학술 후보 Redelmeier & Tibshirani 1999 PubMed 10485701 껍데기만 옴. magazine.utoronto.ca perceptions-of-speed-study 1999-12-27 매체 후보",
-      "createdAt": "2026-12-01T09:12:00.140Z",
-      "seq": 7210
     },
     {
       "id": "2b960b4c",
@@ -843,6 +851,22 @@
       "note": "회차 393~399: 사별 뒤 이름 부름 인과 대목 없음. 회차 435: pulling-an-all-nighter 새 문서(Waters 2018 [^2] 하룻밤 뒤 증상). Waters 는 평균 72~92시간 깨어 있기 연구라 밤새우기 → 이름 부르는 소리 결과 간선은 하룻밤 밤샘 뒤 환청을 말하는 파편이 있어야 그음",
       "createdAt": "2026-12-05T21:27:48.948Z",
       "seq": 7690
+    },
+    {
+      "id": "b616bfe6",
+      "title": "following-gps-into-trouble 관계: not-asking-for-directions",
+      "priority": 30,
+      "note": "회차 436: GMA 2011-05-20 'fail to crosscheck with maps or ask directions' 는 두 현상이 함께 나오나 인과 문장 아님. 길 묻기 대신 내비에 기댄다는 인과 대목 필요. SNS 파편도 없음",
+      "createdAt": "2026-12-06T00:13:52.553Z",
+      "seq": 7698
+    },
+    {
+      "id": "7155bdb6",
+      "title": "hiding-vote-choice-from-pollsters 관계: overreporting-desirable-behavior, claiming-to-have-voted",
+      "priority": 30,
+      "note": "회차 436: 공공 Hansard 1994, 매체 THE 1997 Crewe(spiral of silence), 매체 주간경향 2020-04-17, 학술 arXiv 2007.04183. 상위 후보 사회적 바람직성 응답. Camatarri 외 2023 digitalcommons.chapman.edu polisci_articles/50 보수 성향 응답자 무응답 조건. Coppock 2017 ideas.repec.org 은 정치인 이름",
+      "createdAt": "2026-12-06T00:29:15.158Z",
+      "seq": 7699
     },
     {
       "id": "9634edf0",
