@@ -18,6 +18,8 @@
 
 2026년 블로그 글[^5]의 필자가 받는 이메일 대부분에는 사과가 들어 있었다. 대수롭지 않은 이메일에 다섯 시간 만에 답한 사람도 사과했다.[^5]
 
+2026년 10월 칼럼[^6]의 필자는 답장이 며칠 밀린 메일을 열면 손이 먼저 늦어서 정말 죄송하다는 문장을 쓴다고 적었다.
+
 # 관계
 
 ## 상위
@@ -47,3 +49,4 @@
 [^3]: [매체] "To cope, I became obsessed with rapid correspondence—and when I didn't measure up, I tapped out a phrase familiar to millions of conscientious strivers around the world: "So sorry for the delay."" (버티려고 나는 빠른 답장에 매달렸고, 그만큼 빠르지 못할 때면 세계 곳곳의 성실한 사람 수백만이 아는 문구를 쳤다. "늦어서 정말 죄송합니다.") — Ludmila Leiva, I Stopped Writing 'Sorry for the Delay' in Emails, and It Changed Everything, Yahoo Lifestyle, 2019-08-06, https://www.yahoo.com/lifestyle/stopped-writing-sorry-delay-emails-130000069.html, 2026-12-06 접속
 [^4]: [SNS] "I am starting to receive emails from different clients and counterparties where they apologize for responding late to me." (여러 고객과 거래 상대에게서 내게 늦게 답해 미안하다고 사과하는 이메일을 받기 시작했다.) — Power Moves 게시글, 2023-06-14, https://thepowermoves.com/forum/topic/justifying-late-replies-by-mentioning-one-was-busy-or-forgot/, 2026-12-06 접속
 [^5]: [매체] "Most of the emails I receive these days contain some sort of apology. I received an apology from someone who took five hours to reply to what was a cold and unimportant email." (요즘 내가 받는 이메일 대부분에 어떤 식으로든 사과가 들어 있다. 대수롭지 않은 콜드 메일에 다섯 시간 걸려 답한 사람에게서도 사과를 받았다.) — Ploum, Do not apologize for replying late to my email, ploum.net, 2026-02-11, https://ploum.net/2026-02-11-do_not_apologize_for_replying_to_my_email.html, 2026-12-06 접속
+[^6]: [매체] ""늦어서 정말 죄송합니다." 답장이 며칠 밀린 메일을 열면 손이 먼저 이 문장을 씁니다." — dkkim, 「답장이 늦어진 메일, 사과보다 먼저 써야 할 한 줄」, 오픈애즈, 2026-10-22, https://www.openads.co.kr/content/contentDetail?contsId=20840, 2026-12-06 접속
