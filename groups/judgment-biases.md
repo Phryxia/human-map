@@ -20,6 +20,7 @@
 - [도덕적 위선](../docs/moral-hypocrisy.md) 사람이 남에게는 엄하게 탓하거나 금하는 일을 자기가 할 때는 너그럽게 보거나 몰래 한다.
 - [도박사의 오류](../docs/gamblers-fallacy.md) 같은 결과가 이어지는 것을 본 사람이 다음에는 다른 결과가 나올 차례라고 믿는다.
   - [복권에서 안 나온 번호에 걸기](../docs/betting-on-overdue-lottery-numbers.md)
+- [동조](../docs/conformity.md) 자기 판단으로는 답을 아는 사람이 다수가 다른 답을 말하면 그 답에 맞춰 말한다.
 - [매몰비용 때문에 그만두지 못하기](../docs/sunk-cost-persistence.md) 시간이나 돈, 노력을 이미 들인 사람이 더 얻을 것이 적은데도 들인 것이 아까워 그 일을 그만두지 못하고 계속한다.
 - [먹은 양을 적게 적기](../docs/underreporting-food-intake.md) 식사 조사나 식사 기록에서 자기가 먹은 음식을 적는 사람이 실제로 먹은 것보다 적은 양을 적는다.
 - [미어캣 효과](../docs/meerkat-effect.md) 주식 투자자가 시장이 오르거나 내린 뒤 자기 계좌를 더 자주 확인한다.
