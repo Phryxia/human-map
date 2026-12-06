@@ -32,7 +32,7 @@ Ford Madox Ford 의 1915년 소설[^1]의 화자는 남편과 Florence 의 관�
 
 ## 결과
 
-없음.
+- [연애 질투](romantic-jealousy.md)[^5]
 
 ## 대립
 
