@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-06T15:32:49.936Z",
-  "nextSeq": 7763,
-  "stops": 442,
+  "savedAt": "2026-12-06T18:37:17.156Z",
+  "nextSeq": 7780,
+  "stops": 443,
   "items": [
     {
       "id": "cefbb2f1",
@@ -11,6 +11,30 @@
       "note": "2026-12-06 회차 441: MDPI Sustainability 16(11) 4833 (2024) 남아공 운전자 상향등 감사/경고 오해, curl 403. whiterose 162333 Lee 2021 확인됨, 오해 자체는 아님",
       "createdAt": "2026-12-06T15:31:23.088Z",
       "seq": 7761
+    },
+    {
+      "id": "950d9428",
+      "title": "apologizing-for-late-replies 보강: 원인 관계",
+      "priority": 50,
+      "note": "2026-12-06 회차 442: 오픈애즈 2026 더함. pressure-to-reply-quickly 원인 후보(Yahoo 2019 빠른 답장 압박 대목은 때문에 근거 아님). ploum 2026 저자는 메신저 습관 탓으로 추측. zerobounce work-email-apologies 160만 통 빈도(발행일 미상)",
+      "createdAt": "2026-12-06T18:23:51.230Z",
+      "seq": 7774
+    },
+    {
+      "id": "d06602c1",
+      "title": "returning-christmas-cards 보강: 문학, 다른 시기, 상위",
+      "priority": 50,
+      "note": "2026-12-06 회차 442 신규, 파편 모두 2012 이후. 문학 답례 장면 못 찾음. Diary of a Nobody pg1026(1892) 친구가 늘어 카드를 두 다스 보내야 한다는 대목은 답례 아님. Meier 2016 초록 재현 답례율 2%. Hill & Dunbar 2003 s12110-003-1016-y 카드 교환 연결망. thank-you-gift 상위 후보",
+      "createdAt": "2026-12-06T18:30:01.218Z",
+      "seq": 7775
+    },
+    {
+      "id": "5ddaee09",
+      "title": "simplifying-holiday-ancestral-rites 보강: 원인 관계, 2000년대 이전 출처",
+      "priority": 50,
+      "note": "2026-12-06 회차 442: 클리앙 19145451 더함. 원인 상대 문서(명절 상차림 노동 부담) 없음. 매일신문 2013 주부 명절 스트레스 대목. 정책브리핑 148743438(1992) 간소 권고는 curl 연결 리셋. 서지 1990년대 기사 못 찾음",
+      "createdAt": "2026-12-06T18:34:07.126Z",
+      "seq": 7777
     },
     {
       "id": "2f46b516",
@@ -67,14 +91,6 @@
       "note": "2026-12-02 회차 405: sick-while-living-alone 을 하위로 둠. 남은 일: help-seeking-avoidance 와의 인과 문장",
       "createdAt": "2026-12-02T03:26:45.927Z",
       "seq": 7315
-    },
-    {
-      "id": "66b0d0a4",
-      "title": "hurt-when-new-look-goes-unnoticed 보강: 학술 파편, spotlight-effect·sulking 관계",
-      "priority": 30,
-      "note": "2026-12-02 회차 405: Psychology Today 1998-09 Bad Hair Day 대목 더함. 학술 후보 Gilovich·Kruger·Medvec 2002 JESP spotlight effect revisited(Bad Hair Day 원 논문). spotlight-effect 와의 인과 문장은 아직 없음",
-      "createdAt": "2026-12-02T03:28:38.274Z",
-      "seq": 7316
     },
     {
       "id": "9636353f",
@@ -851,6 +867,30 @@
       "note": "2026-12-06 회차 441: 인과 직접 대목 없음. embracesexualwellness 2024-06-27 'may be wary of becoming involved with an allosexual due to the mismatch in sexual needs'. mic.com 2021-06-29 mismatched sex drives. MDPI 2827474 403. scientificamerican 2009-10-29 celibate 구별",
       "createdAt": "2026-12-06T15:32:28.721Z",
       "seq": 7762
+    },
+    {
+      "id": "a254f0e0",
+      "title": "hurt-when-new-look-goes-unnoticed 보강: 학술 파편, spotlight-effect·sulking 관계",
+      "priority": 30,
+      "note": "2026-12-02 회차 405: Psychology Today 1998-09 Bad Hair Day 대목 더함. 학술 후보 Gilovich·Kruger·Medvec 2002 JESP spotlight effect revisited(Bad Hair Day 원 논문). spotlight-effect 와의 인과 문장은 아직 없음. 2026-12-06 회차 442: kellogg 상세 페이지 404, scinapse 2084569750 reCAPTCHA. ScienceDirect 초록 페이지 미시도",
+      "createdAt": "2026-12-06T18:31:19.112Z",
+      "seq": 7776
+    },
+    {
+      "id": "30026ffc",
+      "title": "early-voting 보강: 학술, 관계",
+      "priority": 30,
+      "note": "2026-12-06 회차 442: 뉴데일리 2013 더함. Pew 2008 section-4 와 2012 early-voting-increased-in-2008 은 403. 주간경향 201405201628431(2014) 후보이나 가명 인터뷰 대목. last-minute-vote-decision 대립 후보",
+      "createdAt": "2026-12-06T18:34:52.460Z",
+      "seq": 7778
+    },
+    {
+      "id": "e4b1f9ff",
+      "title": "visiting-bank-tellers-instead-of-apps 보강: SNS, 관계",
+      "priority": 30,
+      "note": "2026-12-06 회차 442: Age UK 2023, 주간경향 2006 더함. hankyung 2020101158851 봇 확인. avoiding-self-checkout, computer-anxiety 관계 후보(서울신문 2019 이유 대목은 모바일뱅킹 미사용 이유)",
+      "createdAt": "2026-12-06T18:35:57.387Z",
+      "seq": 7779
     },
     {
       "id": "9634edf0",
