@@ -39797,27 +39797,27 @@
   },
   "https://gutenberg.pglaf.org/cache/epub/498/pg498-images.html": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-06"
   },
   "https://www.csmonitor.com/1997/0514/051497.home.home.2.html": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-06"
   },
   "https://newsroom.unl.edu/announce/lancasterextension/18300/100162": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-06"
   },
   "https://brunch.co.kr/@writingcoach7/131": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-06"
   },
   "https://csmonitor.com/2001/0201/p18s1.html": {
     "first": "2026-12-01",
@@ -39917,9 +39917,9 @@
   },
   "https://news.ycombinator.com/item?id=40202409": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-06"
   },
   "https://www.e-nexco.co.jp/road_info/important_info/h29/lane_availability_leveling/": {
     "first": "2026-12-01",
@@ -43296,6 +43296,12 @@
     "lastVerified": "2026-12-06"
   },
   "https://www.gov.scot/publications/scottish-health-survey-2017-volume-1-main-report/pages/62/": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12702715/fullTextXML": {
     "first": "2026-12-06",
     "last": "2026-12-06",
     "result": "VERIFIED",
