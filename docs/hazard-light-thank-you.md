@@ -10,7 +10,7 @@
 
 1995년 연구[^1]의 1994년 조사에서 관동 지역 운전자의 약 55%가 다른 운전자에게 고마움을 표하려고 비상등을 깜빡였고 약 30%는 인사로 비상등을 깜빡였다.
 
-1997년 일본 참의원 지방행정위원회 회의록[^2]에서 한 의원은 길을 양보받았을 때 고맙다는 뜻으로 비상등을 점멸한다고 말했다.
+1997년 일본 참의원 지방행정위원회 회의록[^2]에서 한 의원은 끼어들게 해 준 뒤차에 비상등으로 답례하는 일이 널리 퍼졌다고 말했다. 그는 이 신호가 때로 운전자 사이의 오해를 불러 큰 사고로 이어진다는 지적도 있다고 덧붙였다.
 
 2008년 오마이뉴스 기고[^3]의 글쓴이가 끼어들려는 차에 양보하면 그냥 가 버리는 운전자도 있었고 고맙다는 뜻으로 비상등을 깜빡이는 운전자도 있었다. 글쓴이는 그런 운전자를 보면 기분이 좋아진다고 적었다.
 
@@ -40,7 +40,7 @@
 
 ## 결과
 
-없음.
+- [운전자 사이 신호 오해](driver-signal-misreading.md)[^2]
 
 ## 대립
 
@@ -49,7 +49,7 @@
 #공공 #관계
 
 [^1]: [학술] "about 55 percent of the Kanto drivers blink hazard lamps to express their gratitude to other drivers and about 30 percent of them use hazard lamp blinking as a greeting to others." (관동 운전자의 약 55%가 다른 운전자에게 고마움을 표하려고 비상등을 깜빡이고 약 30%는 다른 운전자에게 인사로 비상등을 깜빡이는 것으로 나타났다.) — 丹治哲雄, 濱田高義, "Hazard Lamp Blinking as a Greeting Exchanged by Automobile Drivers Residing in Kanto and Shikoku Areas in 1994", 人間科学研究 17, 文教大学, 1995-12-01, https://bunkyo.repo.nii.ac.jp/records/975, 2026-11-30 접속
-[^2]: [공공] "例えば、道を譲ってもらったときにありがとうございますという意味でハザードランプを私たちも点滅するわけです。" (예컨대 길을 양보받았을 때 고맙다는 뜻으로 우리도 비상등을 점멸합니다.) — 参議院 地方行政委員会 第3号 会議録, 国会会議録検索システム, 1997-12-04, https://kokkai.ndl.go.jp/api/speech?issueID=114114720X00319971204&speechNumber=103&recordPacking=json, 2026-12-01 접속
+[^2]: [공공] "ハザードランプで後ろの車に合図をして無理を言って入れてもらったお礼とか、いろいろございます。これはもう本当に浸透しているんです。ところが、ある交通安全の研究会の中で、このパッシングやハザードランプによる合図が時にはドライバー間の誤解を呼んで大変大きな事故につながっているという指摘もございます。" (비상등으로 뒤차에 신호해 억지로 끼어들게 해 준 데 대한 답례 같은 것이 여러 가지 있습니다. 이것은 정말 널리 퍼져 있습니다. 그런데 어느 교통안전 연구회에서는 이 패싱이나 비상등 신호가 때로 운전자 사이의 오해를 불러 매우 큰 사고로 이어진다는 지적도 있습니다.) — 参議院 地方行政委員会 第3号 会議録, 国会会議録検索システム, 1997-12-04, https://kokkai.ndl.go.jp/api/speech?issueID=114114720X00319971204&speechNumber=103&recordPacking=json, 2026-12-06 접속
 [^3]: [매체] "이런 경우 한 번씩 양보해 드릴 때가 있습니다. 그러면 어떤 분은 그냥 가버리기도 하지만 고맙다는 의미로 비상등을 깜빡이는 분들도 있지요. 이런 분들을 뵈면 기분이 좋아집니다." — "운전 중 흐뭇한 마음이 들게 하는 분들", 오마이뉴스, 2008-12-09, https://m.ohmynews.com/NWS_Web/Mobile/at_pg.aspx?CNTN_CD=A0001028102, 2026-11-30 접속
 [^4]: [SNS] "I see the flashing of hazard lights occasionally. I think the trend is on the rise slowly." (비상등을 깜빡이는 걸 가끔 봐요. 그 경향이 천천히 늘고 있는 것 같아요.) — OzBargain 댓글, 2017-10-10, https://www.ozbargain.com.au/node/334691, 2026-11-30 접속
 [^5]: [매체] "But the most common way drivers in Japan communicate is through what’s called the “thank you hazard” (サンキューハザード or sankyuu hazaado)." (그러나 일본 운전자들이 소통하는 가장 흔한 방법은 이른바 “땡큐 해저드”다.) — Brian Ashcraft, "One Way Japanese Drivers Are Polite", Kotaku, 2018-02-16, https://kotaku.com/one-way-japanese-drivers-are-polite-1823063203, 2026-11-30 접속
