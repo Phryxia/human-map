@@ -1,49 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-06T00:36:11.922Z",
-  "nextSeq": 7701,
-  "stops": 437,
+  "savedAt": "2026-12-06T03:32:41.609Z",
+  "nextSeq": 7713,
+  "stops": 438,
   "items": [
-    {
-      "id": "41fe2832",
-      "title": "pulling-an-all-nighter 보강: SNS·문학 파편, caffeine-to-stay-awake 관계",
-      "priority": 50,
-      "note": "회차 435: 매체 2017 세계일보, 학술 2018 Waters, 매체 2020 Liberty Champion. Liberty 의 커피 대목은 같은 출처라 못 씀. Verdant Green(Gutenberg 4644, 40338)에 밤샘 장면 없음, HN algolia 'pulled an all-nighter' exam 무소득. 시험 전날 밤샘 한국어 게시글, 1980년 이전 문학 대목 필요",
-      "createdAt": "2026-12-05T21:30:34.975Z",
-      "seq": 7691
-    },
-    {
-      "id": "a87de662",
-      "title": "driving-without-headlights 보강: 학술 파편",
-      "priority": 50,
-      "note": "회차 436: 매체 2013 NZ Herald, 공공 2016 Canada Gazette, 매체 2023 ABC 33/40, 매체 2024 경기일보. 학술 후보 Queensland 'Driving at dusk and the conspicuity role of vehicle lights'(TRID 503). Transport Canada 2018-03-21 phantom vehicles 보도자료는 이 환경 curl 무응답",
-      "createdAt": "2026-12-06T00:10:15.425Z",
-      "seq": 7697
-    },
-    {
-      "id": "037a8a08",
-      "title": "underreporting-own-smoking 보강: 공공 파편",
-      "priority": 50,
-      "note": "회차 436: 학술 1997 Wild, 2014 Lee, 2014 Park, 매체 2023 세계일보. 질병관리청 코티닌 흡연율 보도자료 m.korea.kr newsId=156495347 은 curl 본문 빈 응답",
-      "createdAt": "2026-12-06T00:31:32.037Z",
-      "seq": 7700
-    },
-    {
-      "id": "21cd1eca",
-      "title": "splashing-in-puddles 보강: 학술 파편",
-      "priority": 30,
-      "note": "2026-12-01 회차 399: HN 40202409 SNS 파편 추가. 학술 없음",
-      "createdAt": "2026-12-01T09:11:04.075Z",
-      "seq": 7209
-    },
-    {
-      "id": "2b960b4c",
-      "title": "teachers-buying-classroom-supplies 관계: 원인 간선",
-      "priority": 30,
-      "note": "2026-12-01 회차 399: 상위 buying-work-tools-with-own-money 그음. NEA Today 2023-08-31 neatoday.org why-are-educators-still-buying 의 districts aren’t supplying everything 대목 후보, 원인 상대 문서 필요",
-      "createdAt": "2026-12-01T09:14:01.484Z",
-      "seq": 7211
-    },
     {
       "id": "3c0b359e",
       "title": "copying-out-favorite-passages 관계: writing-in-book-margins 와 공통 상위",
@@ -59,14 +19,6 @@
       "note": "2026-12-01 회차 398 note: 설레는 날 전날 옷을 꺼내 두는 인과 문장 필요. 회차 399: educationpost.org first-day-jitters-teachers-get-them-too 에 'I've picked out my first-day outfit' 와 'I can't sleep' 이 같은 글에 있으나 Cloudflare 차단. 인과 아님",
       "createdAt": "2026-12-01T09:19:54.459Z",
       "seq": 7216
-    },
-    {
-      "id": "f610c215",
-      "title": "building-snowmen 보강: 학술 파편, 관계",
-      "priority": 30,
-      "note": "2026-12-01 회차 399: 서울시 내 손안에 서울 2024-01-08 공공 파편 추가. 학술 없음. 같은 글에 눈 발자국도 그리며 대목, 관계 후보 first-footprints-in-fresh-snow",
-      "createdAt": "2026-12-01T09:20:46.542Z",
-      "seq": 7217
     },
     {
       "id": "e66f8fcd",
@@ -91,30 +43,6 @@
       "note": "2026-12-01 회차 401: 상위 gratitude 넣음. 결과 간선 상대가 될 '운전자 신호 오해' 문서 없음. 근거 후보 1997-12-04 참의원 지방행정위 회의록 パッシングやハザードランプによる合図が時にはドライバー間の誤解を呼んで大変大きな事故につながっている",
       "createdAt": "2026-12-01T15:17:31.216Z",
       "seq": 7234
-    },
-    {
-      "id": "194c7fbe",
-      "title": "avoiding-aids-that-look-old 보강: 2000년 이전 파편",
-      "priority": 30,
-      "note": "2026-12-01 회차 401: brunch healtip 2026 더함. 후보 Collingwood Adventures in Silence 1923 gutenberg 61918(점검 중이라 못 읽음), TIME 1939-11-06 time.com/archive/6762098 'badge of disgrace' curl 406. beckerexhibits.wustl.edu Deafness in Disguise 연결 안 됨",
-      "createdAt": "2026-12-01T15:24:35.252Z",
-      "seq": 7236
-    },
-    {
-      "id": "d0c6766b",
-      "title": "excessive-reassurance-seeking 보강: 문학 파편",
-      "priority": 30,
-      "note": "2026-12-01 회차 401: Swann·Bosson 1999 더함. 문학 후보 Anna Karenina gutenberg.pglaf.org 1399-0.txt 'he wanted her to reassure him herself', Sense and Sensibility 161-0.txt 'Are you quite sure of it?' (상대가 하인)",
-      "createdAt": "2026-12-01T15:29:54.632Z",
-      "seq": 7237
-    },
-    {
-      "id": "1875e47c",
-      "title": "eating-alone-feelings 보강: 2000년 이전 파편",
-      "priority": 30,
-      "note": "2026-12-01 회차 401: 파편 발행일 2018~2025. 문학 후보 Madame Bovary gutenberg.pglaf.org 2413-0.txt 'The new delight of independence soon made his loneliness bearable. He could now change his meal-times' (혼자 먹는다는 말 없음), A Christmas Carol 46 'melancholy dinner' (혼자라는 말 없음)",
-      "createdAt": "2026-12-01T15:37:19.532Z",
-      "seq": 7238
     },
     {
       "id": "61a3cb2d",
@@ -235,14 +163,6 @@
       "note": "2026-12-02 회차 405: 결과 deciding-to-quit-job(MPA 2017-07-24 BambooHR 17%) 걸었다. 나머지 두 관계 근거 아직 없음. Digital Engineering 247 2005-02 미확인 후보",
       "createdAt": "2026-12-02T03:30:27.686Z",
       "seq": 7317
-    },
-    {
-      "id": "f3778de3",
-      "title": "kibitzing 보강: 학술 파편",
-      "priority": 30,
-      "note": "2026-12-02 회차 405: 전북일보 2007 바둑·장기 훈수 칼럼 더함. 학술 Charlton·Starkey 2020 AAP 403. 같은 칼럼의 소외감 대목은 원인 간선 후보(소외 불안 문서 필요)",
-      "createdAt": "2026-12-02T03:31:24.132Z",
-      "seq": 7318
     },
     {
       "id": "06bf453c",
@@ -867,6 +787,54 @@
       "note": "회차 436: 공공 Hansard 1994, 매체 THE 1997 Crewe(spiral of silence), 매체 주간경향 2020-04-17, 학술 arXiv 2007.04183. 상위 후보 사회적 바람직성 응답. Camatarri 외 2023 digitalcommons.chapman.edu polisci_articles/50 보수 성향 응답자 무응답 조건. Coppock 2017 ideas.repec.org 은 정치인 이름",
       "createdAt": "2026-12-06T00:29:15.158Z",
       "seq": 7699
+    },
+    {
+      "id": "37c49025",
+      "title": "pulling-an-all-nighter 관계: caffeine-to-stay-awake 결과 간선",
+      "priority": 30,
+      "note": "회차 437: Plastic Age 1924 문학, 링커리어 2024 SNS 더함. 커피와 밤샘이 한 문장에 있으나 인과 아님. 후보 linkareer jayuu/3498743 시험 기간 졸릴 때 커피(같은 사이트, 다른 글), This Side of Paradise 805 sustained by dark and powerful coffee(공연 리허설). 밤샘하려고 카페인을 마신다는 인과 문장 필요",
+      "createdAt": "2026-12-06T03:11:25.972Z",
+      "seq": 7707
+    },
+    {
+      "id": "039a6c6d",
+      "title": "building-snowmen 관계: first-footprints-in-fresh-snow",
+      "priority": 30,
+      "note": "회차 437: 학술 2026 Borglund 더함. 서울시 mediahub 2009922 에 눈사람과 눈 발자국이 같은 글에 있음. 관계 근거 문장 필요",
+      "createdAt": "2026-12-06T03:27:10.383Z",
+      "seq": 7708
+    },
+    {
+      "id": "7048796b",
+      "title": "teachers-buying-classroom-supplies 관계: 원인 간선",
+      "priority": 30,
+      "note": "2026-12-01 회차 399: 상위 buying-work-tools-with-own-money 그음. NEA Today 2023-08-31 neatoday.org why-are-educators-still-buying 의 districts aren’t supplying everything 대목 후보, 원인 상대 문서 필요",
+      "createdAt": "2026-12-06T03:27:15.785Z",
+      "seq": 7709
+    },
+    {
+      "id": "b46ac9c2",
+      "title": "excessive-reassurance-seeking 보강: 문학 파편",
+      "priority": 30,
+      "note": "2026-12-01 회차 401: Swann·Bosson 1999 더함. Anna Karenina 1399 는 이미 4개 문서가 써서 못 씀. 회차 437: Jane Eyre, P&P, Emma, Middlemarch, Little Women, Wuthering Heights, Tale of Two Cities, War and Peace, Great Expectations, Age of Innocence 에서 reassur/love me still 검색 무소득",
+      "createdAt": "2026-12-06T03:27:39.031Z",
+      "seq": 7710
+    },
+    {
+      "id": "ea612c41",
+      "title": "eating-alone-feelings 보강: 2000년 이전 파편",
+      "priority": 30,
+      "note": "회차 401 note: Madame Bovary 2413, Christmas Carol 46 은 혼자 먹는다는 말 없음. 회차 437: War and Peace 2600 'dined alone' 일기 대목 있으나 이미 4개 문서가 씀. Emma 158 'will not dine alone for her' 는 남의 말",
+      "createdAt": "2026-12-06T03:27:58.292Z",
+      "seq": 7711
+    },
+    {
+      "id": "12e3f48c",
+      "title": "avoiding-aids-that-look-old 보강: 2000년 이전 파편",
+      "priority": 30,
+      "note": "회차 437: Collingwood Adventures in Silence 1923 gutenberg 61918 열림. 귀먹음을 숨긴다는 대목(refusing to admit our condition)만 있고 보조기구가 늙어 보인다는 대목 없음. TIME 1939 time.com/archive/6762098 'badge of disgrace' 미확인",
+      "createdAt": "2026-12-06T03:28:18.278Z",
+      "seq": 7712
     },
     {
       "id": "9634edf0",
