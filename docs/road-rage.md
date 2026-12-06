@@ -1,6 +1,6 @@
 # 운전 중 분노
 
-별칭: Road rage[^2], 보복운전[^10]
+별칭: Road rage[^2], 보복운전[^11]
 
 운전자가 다른 차가 끼어들거나 경적을 울릴 때 화가 나서 경적을 울리거나 욕을 하거나 바짝 따라붙는다.
 
@@ -18,9 +18,11 @@
 
 2015년 8월 영국 의회 청원[^8]의 청원인은 차로가 닫히기 시작할 때까지 모든 차로를 쓰는 운전자가 이미 계속 흐를 차로에 들어선 운전자들의 분노를 흔히 산다고 적었다. 2016년 AAA 보도자료에서 짜증이나 분노를 드러내려고 경적을 울린 운전자는 45%였다.[^9]
 
-2026년 경찰청 카드뉴스는 보복운전의 예로 뒤에 바짝 따라붙어 경음기를 누르고 전조등을 깜박이고 차 옆으로 다가와 욕하는 행위를 들었다.[^10]
+2021년 논문[^10]의 저자는 일본에서 주목받는 아오리 운전의 원인 가운데 하나로 차와 차 사이 소통의 어긋남을 든다.
 
-2026년 10월 블로그 글[^11]의 필자는 깜빡이 없이 끼어든 차를 보고 일부러 그랬다고 짐작하는 순간 운전자가 그 차를 쫓아가 앞을 막고 급정거로 갚아 주고 싶어진다고 적었다.
+2026년 경찰청 카드뉴스는 보복운전의 예로 뒤에 바짝 따라붙어 경음기를 누르고 전조등을 깜박이고 차 옆으로 다가와 욕하는 행위를 들었다.[^11]
+
+2026년 10월 블로그 글[^12]의 필자는 깜빡이 없이 끼어든 차를 보고 일부러 그랬다고 짐작하는 순간 운전자가 그 차를 쫓아가 앞을 막고 급정거로 갚아 주고 싶어진다고 적었다.
 
 # 관계
 
@@ -34,9 +36,10 @@
 
 ## 원인
 
+- [운전자 사이 신호 오해](driver-signal-misreading.md)[^10]
 - [분노 억누르기](anger-suppression.md)[^4]
 - [참아 온 불만의 폭발](suppressed-anger-outburst.md)[^5]
-- [적대적 귀인 편향](hostile-attribution-bias.md)[^11]
+- [적대적 귀인 편향](hostile-attribution-bias.md)[^12]
 - [차로 끝까지 와서 합류하는 차를 새치기로 여기기](resenting-late-mergers.md)[^8]
 
 ## 결과
@@ -58,5 +61,6 @@
 [^7]: [SNS] "저도 운전하면서 가끔 끼어들고 신호 넣지도 않고 차선에 들어오는 차량들 보면 화가 날때가 많았습니다." — 오토뷰 게시판 게시글, 2015-08-07, https://www.autoview.co.kr/ko-kr/boards/1/61528, 2026-10-31 접속
 [^8]: [공공] "Additionally, those drivers who DO use all lanes until closures begin are often the object of "road rage" of those drivers already in the lane(s) to continue to flow." (게다가 차로가 닫히기 시작할 때까지 모든 차로를 쓰는 운전자는 흔히 계속 흐를 차로에 이미 들어서 있는 운전자들의 '도로 위 분노' 의 대상이 된다.) — UK Government and Parliament, "Legislate that road traffic signs which close a lane MUST state "merge in turn".", Petition 105931, 2015-08-11, https://petition.parliament.uk/archived/petitions/105931, 2026-11-17 접속
 [^9]: [매체] "Honking to show annoyance or anger: 45 percent (91 million drivers)" (짜증이나 분노를 드러내려고 경적 울리기: 45%(운전자 9천1백만 명)) — AAA, "Nearly 80 Percent of Drivers Express Significant Anger, Aggression or Road Rage", AAA NewsRoom, 2016-07-14, https://newsroom.aaa.com/2016/07/nearly-80-percent-of-drivers-express-significant-anger-aggression-or-road-rage/, 2026-10-31 접속
-[^10]: [공공] "뒤에 바짝 따라붙어 경음기를 누르고 라이트를 깜박거리고 차량 옆으로 다가와 욕설하는 행위" — 경찰청, "매년 늘어나는 '보복운전', 이렇게 대응하세요!", 대한민국 정책브리핑, 2026-01-07, https://www.korea.kr/news/policyNewsView.do?newsId=148957606, 2026-10-31 접속
-[^11]: [매체] "깜빡이도 켜지 않고 끼어든 차를 보고 '일부러 그랬다'고 짐작하는 순간, 운전자는 그 차를 쫓아가 앞을 가로막고 급정거로 갚아 주고 싶어진다." — 좌충우돌 메그레즈의 팀장 노트, 「빈 배에 사람을 태우는 순간」, 브런치, 2026-10-18, https://brunch.co.kr/@ihmin/857, 2026-11-17 접속
+[^10]: [학술] "近年我が国では「あおり運転」が注目されており，あおり運転の原因の一つに，カーコミュニケーションの齟齬が考えられる．" (최근 일본에서는 '아오리 운전'이 주목받고 있으며, 아오리 운전의 원인 가운데 하나로 차와 차 사이 소통의 어긋남을 생각할 수 있다.) — 中井宏, 「あおり運転に関する研究の概観と抑止策の提案」, 交通科学 52(1), 2021, https://www.jstage.jst.go.jp/article/kokaken/52/1/52_02/_article/-char/ja, 2026-12-06 접속
+[^11]: [공공] "뒤에 바짝 따라붙어 경음기를 누르고 라이트를 깜박거리고 차량 옆으로 다가와 욕설하는 행위" — 경찰청, "매년 늘어나는 '보복운전', 이렇게 대응하세요!", 대한민국 정책브리핑, 2026-01-07, https://www.korea.kr/news/policyNewsView.do?newsId=148957606, 2026-10-31 접속
+[^12]: [매체] "깜빡이도 켜지 않고 끼어든 차를 보고 '일부러 그랬다'고 짐작하는 순간, 운전자는 그 차를 쫓아가 앞을 가로막고 급정거로 갚아 주고 싶어진다." — 좌충우돌 메그레즈의 팀장 노트, 「빈 배에 사람을 태우는 순간」, 브런치, 2026-10-18, https://brunch.co.kr/@ihmin/857, 2026-11-17 접속
