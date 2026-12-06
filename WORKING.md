@@ -2,4 +2,4 @@
 
 편집 잠금(mutation-lock) 목록이다. 형식과 규칙은 CLAUDE.md 0.5절에 있다.
 
-없음.
+- 2026-12-06T06:04Z | 2026-12-06T06:45Z | carrying-loved-ones-letters 신규 | carrying-loved-ones-letters, dev/groups.json
