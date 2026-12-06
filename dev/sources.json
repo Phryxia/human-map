@@ -43192,5 +43192,29 @@
     "last": "2026-12-06",
     "result": "VERIFIED",
     "lastVerified": "2026-12-06"
+  },
+  "https://api.parliament.uk/historic-hansard/lords/1994/dec/01/opinion-polls-general-elections": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.timeshighereducation.com/node/96658": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://arxiv.org/abs/2007.04183": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://weekly.khan.co.kr/article/202004171503401": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
   }
 }

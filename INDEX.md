@@ -798,6 +798,7 @@
 - [에어컨이 있어도 켜지 않기](docs/not-using-air-conditioner.md) ([건강과 위험](groups/health-and-safety.md))
 - [엘리베이터 안의 침묵](docs/elevator-silence.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [여러 병원 전전하기](docs/doctor-shopping.md) ([걱정과 기분](groups/worry-and-mood.md))
+- [여론조사에서 지지 후보 숨기기](docs/hiding-vote-choice-from-pollsters.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [여행 기념품 사 오기](docs/buying-souvenirs-for-others.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [여행 중 실시간으로 올리기](docs/posting-travel-in-real-time.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [여행 짐 많이 싸기](docs/overpacking.md) ([걱정과 기분](groups/worry-and-mood.md))
