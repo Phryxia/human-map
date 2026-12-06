@@ -43678,5 +43678,17 @@
     "last": "2026-12-06",
     "result": "VERIFIED",
     "lastVerified": "2026-12-06"
+  },
+  "https://www.gutenberg.org/cache/epub/46826/pg46826-images.html": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.gutenberg.org/cache/epub/78352/pg78352-images.html": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
   }
 }
