@@ -39096,9 +39096,9 @@
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6048360/fullTextXML": {
     "first": "2026-11-30",
-    "last": "2026-12-05",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-05"
+    "lastVerified": "2026-12-06"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4803845/fullTextXML": {
     "first": "2026-11-30",
@@ -43081,15 +43081,15 @@
   },
   "https://www.segye.com/newsView/20170430001600": {
     "first": "2026-12-05",
-    "last": "2026-12-05",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-05"
+    "lastVerified": "2026-12-06"
   },
   "https://www.liberty.edu/champion/2020/02/17/liberty-students-and-experts-evaluate-the-pros-and-cons-of-pulling-consistent-all-nighters": {
     "first": "2026-12-05",
-    "last": "2026-12-05",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-05"
+    "lastVerified": "2026-12-06"
   },
   "https://www.nzherald.co.nz/bay-of-plenty-times/news/driving-hazard-as-lights-off-poll/DXCMMW2AGB7Z5BVY2LVRH364QI/": {
     "first": "2026-12-06",
@@ -43272,6 +43272,18 @@
     "lastVerified": "2026-12-06"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9716516/": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.gutenberg.org/cache/epub/16532/pg16532.txt": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://community.linkareer.com/jayuu/3501992": {
     "first": "2026-12-06",
     "last": "2026-12-06",
     "result": "VERIFIED",
