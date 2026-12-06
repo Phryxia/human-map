@@ -25444,9 +25444,9 @@
   },
   "https://www.gutenberg.org/cache/epub/98/pg98-images.html": {
     "first": "2026-11-12",
-    "last": "2026-11-21",
-    "result": "UNREACHABLE",
-    "lastVerified": "2026-11-12"
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
   },
   "https://www.gutenberg.org/cache/epub/65434/pg65434-images.html": {
     "first": "2026-11-12",
@@ -32666,9 +32666,9 @@
   },
   "https://blogs.loc.gov/folklife/2015/02/moments-with-you-correspondence-in-vhp-collections/": {
     "first": "2026-11-20",
-    "last": "2026-11-27",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-27"
+    "lastVerified": "2026-12-06"
   },
   "https://whatsyourgrief.com/photos-of-deceased/": {
     "first": "2026-11-20",
@@ -43362,6 +43362,18 @@
     "lastVerified": "2026-12-06"
   },
   "https://www.gutenberg.org/cache/epub/7265/pg7265-images.html": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.marshallfoundation.org/?p=5294": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://scoop.upworthy.com/mans-wallet-was-stolen-along-with-his-dads-final-letter-to-him-then-an-unexpected-email-arrived": {
     "first": "2026-12-06",
     "last": "2026-12-06",
     "result": "VERIFIED",
