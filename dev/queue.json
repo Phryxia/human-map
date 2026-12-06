@@ -1,48 +1,24 @@
 {
   "version": 1,
-  "savedAt": "2026-12-06T06:33:51.762Z",
-  "nextSeq": 7723,
-  "stops": 439,
+  "savedAt": "2026-12-06T09:34:33.970Z",
+  "nextSeq": 7745,
+  "stops": 440,
   "items": [
     {
-      "id": "b7b5759f",
-      "title": "practicing-ones-signature 보강: 좋아하는 사람의 성 붙여 써 보기, 학술 파편",
+      "id": "0b21e721",
+      "title": "reading-notes 보강: 2010년대 이후 한국어 파편, 학술 다른 시기",
       "priority": 50,
-      "note": "2026-12-06 회차 438 신규. thebolditalic how-we-lost-the-art-of-the-signature 2020 'put a “Mrs.” before the name of my objet d’affection' (이미 같은 출처 씀). baltimorefishbowl toward-graphic-maturity 2015-02-18 11살 연습지 20~50번. shoorayner.com 2019-11-19 'practice a possible married name'. papier.com 수학 시간 서명 채우기(발행일 미상). 학술·공공 못 찾음",
-      "createdAt": "2026-12-06T06:17:48.790Z",
-      "seq": 7719
+      "note": "2026-12-06 회차 439: 서울신문 2005-07-28 더함. 후보 gqkorea ?p=248141 2023-09-01 '손으로 사각사각 책 속 글귀를 써놓은 노트는 나중에 훑어보는 재미도'(안내 기사, 독서 기록 앱). Burrows 2001-10 asu.elsevierpure 원문 200자 넘음",
+      "createdAt": "2026-12-06T09:26:25.114Z",
+      "seq": 7738
     },
     {
-      "id": "7906d6fc",
-      "title": "asking-to-burn-letters 보강: 실제로 읽고 태운 장면, SNS 파편",
+      "id": "6852380c",
+      "title": "asking-to-burn-letters 보강: SNS 파편, 부탁대로 태운 장면",
       "priority": 50,
-      "note": "2026-12-06 회차 438 신규. Great Expectations 1400 'Burn this as soon as read' 와 'put it in the fire—but not before we had both got it by heart'(1400 은 이미 4문서). Hound 2852 'ashes of a burned letter in the back of the grate'. JSTOR Daily 2019-01-10 Ladylike Language of Letters 는 실명 대목. destroying-private-papers-before-death 와 관계 후보",
-      "createdAt": "2026-12-06T06:27:33.787Z",
-      "seq": 7721
-    },
-    {
-      "id": "3c0b359e",
-      "title": "copying-out-favorite-passages 관계: writing-in-book-margins 와 공통 상위",
-      "priority": 30,
-      "note": "2026-12-01 회차 397 note 그대로: 공통 상위 후보 '읽은 글을 기록으로 남기기'. Gutenberg 60637 Hackett 1919 My Commonplace Book 문학 후보(미러만 열림). 회차 399: HN keep a reading log 검색 결과 없음",
-      "createdAt": "2026-12-01T09:14:59.992Z",
-      "seq": 7212
-    },
-    {
-      "id": "69050d83",
-      "title": "laying-out-clothes-the-night-before 관계: sleepless-before-exciting-day",
-      "priority": 30,
-      "note": "2026-12-01 회차 398 note: 설레는 날 전날 옷을 꺼내 두는 인과 문장 필요. 회차 399: educationpost.org first-day-jitters-teachers-get-them-too 에 'I've picked out my first-day outfit' 와 'I can't sleep' 이 같은 글에 있으나 Cloudflare 차단. 인과 아님",
-      "createdAt": "2026-12-01T09:19:54.459Z",
-      "seq": 7216
-    },
-    {
-      "id": "ce0be90d",
-      "title": "waving-back-at-a-wave-meant-for-someone-else 보강: 2000년대 파편, 학술 파편",
-      "priority": 30,
-      "note": "2026-12-01 회차 401: CBS 2013, Yahoo!知恵袋 q11179469606 2017 더함. 2000년대 글 못 찾음(straightdope t=446396 없음). 학술 후보 Kadambi 외 2020 AP&P doi 10.3758/s13414-019-01948-5 Springer 로그인 리다이렉트, par.nsf.gov PDF. psychonomic.org 2020-07-22 해설. 한국어 후보 hkn24 111702·etoday 657720 (2012-11-23) 은 하이파이브 장면",
-      "createdAt": "2026-12-01T15:12:20.849Z",
-      "seq": 7233
+      "note": "2026-12-06 회차 439: greatwhatsit 715 2006 더함. SNS 1인칭 못 찾음(metafilter 403, HN algolia, Gutenberg 약 60권 grep 결과 없음. Cranford 394 는 집안 옛 편지를 스스로 태움). nybooks 1974-01-24 Auden's Letters 는 실존 개인의 부탁이라 뺌. startribune ask-amy saving-old-letters 572923681(429)",
+      "createdAt": "2026-12-06T09:29:37.326Z",
+      "seq": 7741
     },
     {
       "id": "47b1e437",
@@ -51,14 +27,6 @@
       "note": "2026-12-01 회차 401: 상위 gratitude 넣음. 결과 간선 상대가 될 '운전자 신호 오해' 문서 없음. 근거 후보 1997-12-04 참의원 지방행정위 회의록 パッシングやハザードランプによる合図が時にはドライバー間の誤解を呼んで大変大きな事故につながっている",
       "createdAt": "2026-12-01T15:17:31.216Z",
       "seq": 7234
-    },
-    {
-      "id": "61a3cb2d",
-      "title": "thank-you-gift 관계: never-returning-a-dish-empty 와의 관계",
-      "priority": 30,
-      "note": "Upworthy 2026-10-07 surcie 는 쪽지 없이 고맙다고 말하는 것과 같다. 상위 후보",
-      "createdAt": "2026-12-01T18:22:17.002Z",
-      "seq": 7247
     },
     {
       "id": "e010bac2",
@@ -91,14 +59,6 @@
       "note": "2026-12-01 회차 403 신규. 종교성과 죄책감 인과 후보 straightdope 22718. postcoital-dysphoria 관계 후보(kormedi 1726485 자위 후 우울). smsna masturbation-and-guilt 발행일 미상 8%. huffingtonpost.kr 82015 2019 첫 자위 뒤 순결 서약(화자 이름이 바로 뒤). Ellis 13610 은 이미 4문서 사용. PMC12013116 은 봇 확인이라 BMC 판으로 씀",
       "createdAt": "2026-12-01T21:22:48.242Z",
       "seq": 7258
-    },
-    {
-      "id": "f8520df6",
-      "title": "discovering-partner-infidelity 관계: romantic-jealousy, 의심하고 확인하기",
-      "priority": 30,
-      "note": "2026-12-01 회차 403 신규. kormedi 2703567 '탐정처럼 상대방을 의심하고 추적할 수도'. mdpi 1660-4601/20/5/3904 intrusive images, rumination. Madame Bovary #2413 편지 발견 뒤 집을 뒤짐(이미 3문서 사용)",
-      "createdAt": "2026-12-01T21:31:03.951Z",
-      "seq": 7259
     },
     {
       "id": "3b1762d5",
@@ -867,6 +827,54 @@
       "note": "2026-12-01 회차 398 후보 1000awesomethings.com 589(발행일 둘). 회차 399: HN algolia 검색 결과 없음. 회차 438: Gutenberg 약 40권(몽고메리, 올컷, 소로, 디킨스, 브론테 등)과 위키문헌 '밟지 않은 눈','첫 발자국' 에서 처음 밟는 장면 없음. 다음 후보: Mitford Our Village, 19세기 겨울 서정시 선집, 위키문헌 '숫눈'",
       "createdAt": "2026-12-06T06:32:49.543Z",
       "seq": 7722
+    },
+    {
+      "id": "8c61312a",
+      "title": "practicing-ones-signature 관계: writing-a-crushs-name 과 공통 상위",
+      "priority": 30,
+      "note": "2026-12-06 회차 439: straightdope 246357/3 2004 married name signatures 는 두 문서에 걸치는 장면. 후보 출처 melmagazine no-one-cares-if-your-signature-is-garbage 2018-07-07, papier.com express-yourself-the-writing-styles-of-school 2019-08-19",
+      "createdAt": "2026-12-06T09:15:08.219Z",
+      "seq": 7737
+    },
+    {
+      "id": "9ef6fba7",
+      "title": "laying-out-clothes-the-night-before 관계: sleepless-before-exciting-day",
+      "priority": 30,
+      "note": "2026-12-01 회차 398 note: 설레는 날 전날 옷을 꺼내 두는 인과 문장 필요. 회차 399: educationpost.org first-day-jitters-teachers-get-them-too 에 'I've picked out my first-day outfit' 와 'I can't sleep' 이 같은 글에 있으나 Cloudflare 차단. 인과 아님",
+      "createdAt": "2026-12-06T09:26:25.211Z",
+      "seq": 7739
+    },
+    {
+      "id": "9c29ad22",
+      "title": "waving-back-at-a-wave-meant-for-someone-else 보강: 2000년대 파편, 학술 파편",
+      "priority": 30,
+      "note": "2026-12-01 회차 401: CBS 2013, Yahoo!知恵袋 q11179469606 2017 더함. 회차 439: Springer s13414-019-01948-5 본문은 악수·하이파이브 어색함이라 이 장면 아님. csmonitor 2004/0924/p18s03-hfes 는 상대가 사람을 잘못 알아본 장면이라 다름(관계 후보). straightdope The guilty hand 2004-12-19 없음",
+      "createdAt": "2026-12-06T09:27:35.833Z",
+      "seq": 7740
+    },
+    {
+      "id": "fb79446a",
+      "title": "status-quo-bias 관계: exiting-the-way-you-came 하위 후보",
+      "priority": 30,
+      "note": "2026-12-06 회차 439: 원인 loss-aversion 넣음(ohmynews A0002756604 '현상유지 편견은 손실혐오와 소유효과의 합작이다'). 남은 일 exiting-the-way-you-came 하위 여부, 소유효과(endowment) 문서 있으면 원인 간선. gsb.stanford.edu power-doing-nothing 2018 default effect",
+      "createdAt": "2026-12-06T09:31:20.281Z",
+      "seq": 7742
+    },
+    {
+      "id": "80116968",
+      "title": "body-doubling 관계: procrastination",
+      "priority": 30,
+      "note": "2026-12-01 회차 403 note: thelinknewspaper 2021 'With no one but myself to keep me accountable academically, I got into the habit of ignoring schoolwork' 는 혼자일 때 미루기. HN 8893203 (2015-01-15). 회차 439: 상위 behaving-better-when-watched 넣음",
+      "createdAt": "2026-12-06T09:31:43.827Z",
+      "seq": 7743
+    },
+    {
+      "id": "fe1dfb17",
+      "title": "discovering-partner-infidelity 관계: 의심하고 확인하기",
+      "priority": 30,
+      "note": "2026-12-01 회차 403 note: kormedi 2703567 '탐정처럼 상대방을 의심하고 추적할 수도'. 회차 439: 결과 romantic-jealousy 넣음(mdpi 1660-4601/20/5/3904). 남은 일 snooping-on-partners-phone 과의 관계",
+      "createdAt": "2026-12-06T09:33:12.743Z",
+      "seq": 7744
     },
     {
       "id": "9634edf0",
