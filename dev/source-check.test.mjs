@@ -455,3 +455,11 @@ test('httpsFetch: 쿠키를 들고 리다이렉트를 따르고, 다른 곳에 �
   assert.ok((await r.text()).includes('say something about it'))
   assert.equal(seen[1][1], 'PHPSESSID=s1')
 })
+
+test('extractText: 여는 태그와 닫는 태그의 대소문자가 다른 script 뒤의 본문도 뽑는다', () => {
+  // cdc.gov/pcd/issues/2009/oct/08_0229.htm: '<SCRIPT LANGUAGE="JavaScript">' 를 '</script>' 로 닫아 그 뒤 본문 7만 바이트가 빠졌다(2026-12-06)
+  const t = extractText('<html><body><p>앞</p><SCRIPT LANGUAGE="JavaScript">\n<!-- Begin\nvar x="가짜"\n//  End -->\n</script>E-mail<p>Overreporting of height</p><Style>p{}</STYLE><p>끝</p></body></html>', 'text/html')
+  assert.ok(quoteIn(t, '앞 E-mail Overreporting of height'))
+  assert.ok(quoteIn(t, '끝'))
+  assert.ok(!t.includes('가짜') && !t.includes('p{}'))
+})
