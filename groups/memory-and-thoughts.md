@@ -20,12 +20,14 @@
   - [가난했던 시절 그리워하기](../docs/missing-leaner-times.md)
 - [높은 곳에서 뛰어내리고 싶은 충동](../docs/urge-to-jump-from-heights.md) 높은 곳의 가장자리에 선 사람이 뛰어내리고 싶은 충동을 순간 느낀다.
 - [누구에게 말했는지 잊기](../docs/destination-memory-failure.md) 이야기나 정보를 남에게 전한 사람이 그것을 누구에게 이미 말했는지 잊는다.
+- [독서 기록 남기기](../docs/reading-notes.md) 책을 읽는 사람이 읽은 구절이나 그에 대한 생각을 공책이나 일지에 적어 남긴다.
+  - [마음에 드는 글귀 손으로 옮겨 적기](../docs/copying-out-favorite-passages.md)
+  - [책 여백에 메모하기](../docs/writing-in-book-margins.md)
 - [뒤늦게 떠오른 대답](../docs/staircase-wit.md) 대화나 말다툼이 끝난 뒤에야 사람이 그 자리에서 했어야 할 대답을 떠올린다.
 - [딴생각](../docs/mind-wandering.md) 하던 일을 하는 사람의 생각이 그 일과 상관없는 데로 흘러간다.
   - [비밀에 대한 생각에 사로잡히기](../docs/thinking-about-secrets.md)
   - [읽어도 머리에 들어오지 않는 글](../docs/reading-without-taking-in.md)
   - [창밖 바라보기](../docs/gazing-out-the-window.md)
-- [마음에 드는 글귀 손으로 옮겨 적기](../docs/copying-out-favorite-passages.md) 읽는 사람이 마음에 드는 글귀나 시를 공책이나 원고지에 손으로 옮겨 적어 모은다.
 - [머리에 얹은 안경 찾기](../docs/searching-for-glasses-on-ones-head.md) 안경을 머리 위에 올려 둔 사람이 그것을 잊고 안경을 찾거나 다른 안경을 꺼내 쓴다.
 - [머릿속 말다툼](../docs/imaginary-arguments.md) 그 자리에 없는 상대와 다투는 장면을 사람이 머릿속으로 꾸며 상대의 말과 자기 반박을 주고받는다.
 - [무늬에서 얼굴과 모양 보기](../docs/seeing-shapes-in-clouds.md) 사람이 구름, 바위, 음식처럼 무작위로 생긴 무늬에서 얼굴이나 동물, 사물의 모양을 본다.
@@ -51,7 +53,6 @@
 - [좋아하는 책 다시 읽기](../docs/rereading-favorite-books.md) 이미 읽은 책을 좋아하는 사람이 내용과 결말을 알면서도 그 책을 되풀이해 읽는다.
 - [지난 창피한 일 떠올리며 몸서리치기](../docs/cringing-at-past-embarrassment.md) 지난날 자기가 한 창피한 말이나 행동이 떠오른 사람이 그때의 부끄러움을 다시 느낀다.
 - [책 냄새 맡기](../docs/smelling-books.md) 책을 손에 든 사람이 책장에 코를 가까이 대고 종이 냄새를 맡으며 그 냄새를 좋아한다.
-- [책 여백에 메모하기](../docs/writing-in-book-margins.md) 책을 읽는 사람이 책의 여백에 떠오른 생각이나 의견을 적고 문장에 밑줄을 긋는다.
 - [책을 아무 데나 펼쳐 답 구하기](../docs/bibliomancy.md) 사람이 경전이나 책을 아무 데나 펼쳐 처음 눈에 든 구절을 자기 처지에 내린 답으로 받아들인다.
 - [책장 모서리 접기](../docs/dog-earing-pages.md) 사람이 읽던 자리를 표시하려고 책장 모서리를 접는다.
 - [추억이 담긴 물건 간직하기](../docs/keeping-keepsakes.md) 사람이 쓸모와 상관없이 추억이 담긴 물건을 버리지 않고 간직한다.
