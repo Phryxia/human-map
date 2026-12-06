@@ -17318,9 +17318,9 @@
   },
   "https://web.mit.edu/gtmarx/OldFiles/www/eavesdropping.html": {
     "first": "2026-11-02",
-    "last": "2026-11-02",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-02"
+    "lastVerified": "2026-12-06"
   },
   "https://kyeonggi.com/article/202203143675454": {
     "first": "2026-11-02",
@@ -18613,9 +18613,9 @@
   },
   "https://www.gutenberg.org/cache/epub/700/pg700-images.html": {
     "first": "2026-11-04",
-    "last": "2026-12-05",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-05"
+    "lastVerified": "2026-12-06"
   },
   "https://www.gutenberg.org/cache/epub/5348/pg5348-images.html": {
     "first": "2026-11-04",
@@ -43314,6 +43314,24 @@
     "lastVerified": "2026-12-06"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13167974/fullTextXML": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.gutenberg.org/cache/epub/6124/pg6124-images.html": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.gutenberg.org/cache/epub/1661/pg1661-images.html": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.govexec.com/management/2017/08/eavesdropping-actually-makes-us-better-people/140462/": {
     "first": "2026-12-06",
     "last": "2026-12-06",
     "result": "VERIFIED",
