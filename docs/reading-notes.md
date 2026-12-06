@@ -16,6 +16,8 @@
 
 2014년 기사[^4]의 필자는 읽은 책을 다시 넘기며 발췌문을 손으로 베껴 인용 공책에 넣는다고 적었다.
 
+2023년 잡지 기사[^5]는 책 속 글귀를 손으로 써 둔 노트를 나중에 훑어보는 재미를 적었다.
+
 # 관계
 
 ## 상위
@@ -45,3 +47,4 @@
 [^2]: [매체] "다 보는 데 몇주일씩 걸리는 긴 책을 읽을 때 그날 읽은 쪽수를 기록하고, 생소한 단어나 잘 이해되지 않는 문장, 교과과정과 연계할 수 있는 배경지식 등을 메모해 두는 것이다." — 이효용, 「독후감 쓰기 독서노트→편지→감상문 단계별로」, 서울신문, 2005-07-28, https://www.seoul.co.kr/news/2005/07/28/20050728014003, 2026-12-06 접속
 [^3]: [SNS] "I write down any quote or passage that really awes me or shows why the book is important. I often read through these writings from time to time, and its like enjoying the books all over again." (나는 정말 감탄스럽거나 그 책이 왜 중요한지 보여 주는 인용구나 구절을 모두 적어 둔다. 이따금 그 기록을 훑어 읽는데 책을 처음부터 다시 즐기는 것 같다.) — Goodreads 게시글, 2012-06-21, https://www.goodreads.com/topic/show/916409-making-notes-while-reading, 2026-12-06 접속
 [^4]: [매체] "I go through the book and copy out excerpts by hand, and put them into my repository or common place book." (나는 책을 다시 훑으며 발췌문을 손으로 베껴 내 저장소, 곧 인용 공책에 넣는다.) — Shane Parrish, "The best way to take notes while reading", The Week, 2014-04-29, https://theweek.com/articles/448549/best-way-take-notes-reading, 2026-12-06 접속
+[^5]: [매체] "손으로 사각사각 책 속 글귀를 써놓은 노트는 나중에 훑어보는 재미도 있다." — 조서형, 「마음에 드는 책 속 글귀 간직하는 법」, GQ Korea, 2023-09-01, https://www.gqkorea.co.kr/?p=248141, 2026-12-06 접속
