@@ -1026,6 +1026,7 @@
 - [전날 밤 다음 날 입을 옷 꺼내 두기](docs/laying-out-clothes-the-night-before.md) ([시간과 하루 습관](groups/daily-time.md))
 - [전당포에 물건 맡기기](docs/pawning-belongings.md) ([돈과 소비](groups/money.md))
 - [전자제품 상자 버리지 않고 두기](docs/keeping-electronics-boxes.md) ([돈과 소비](groups/money.md))
+- [전조등 켜지 않고 밤길 운전하기](docs/driving-without-headlights.md) ([길과 운전](groups/roads-and-driving.md))
 - [전화 받을 때 달라지는 목소리](docs/phone-voice.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [전화 통화 두려움](docs/phone-call-fear.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [젊은 사람 부러워하기](docs/youth-envy.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
