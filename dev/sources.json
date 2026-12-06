@@ -39845,27 +39845,27 @@
   },
   "https://gutenberg.pglaf.org/cache/epub/30376/pg30376-images.html": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-06"
   },
   "https://boards.straightdope.com/t/whats-your-favorite-thing-about-a-snow-day/567284": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-06"
   },
   "https://www.pbs.org/wgbh/americanexperience/features/finding-frosty": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-06"
   },
   "https://www.csmonitor.com/Arts-Culture/2025/1218/snowmen-history-frosty": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-06"
   },
   "https://brunch.co.kr/@miokforest/124": {
     "first": "2026-12-01",
@@ -39881,9 +39881,9 @@
   },
   "https://gutenberg.pglaf.org/cache/epub/32572/pg32572-images.html": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-06"
   },
   "https://kyeonggi.com/article/20220405580001": {
     "first": "2026-12-01",
@@ -39983,9 +39983,9 @@
   },
   "https://mediahub.seoul.go.kr/archives/2009922": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-06"
   },
   "https://gutenberg.pglaf.org/cache/epub/135/pg135.txt": {
     "first": "2026-12-01",
@@ -43302,6 +43302,12 @@
     "lastVerified": "2026-12-06"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12702715/fullTextXML": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12924250/fullTextXML": {
     "first": "2026-12-06",
     "last": "2026-12-06",
     "result": "VERIFIED",
