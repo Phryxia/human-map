@@ -42049,9 +42049,9 @@
   },
   "https://agris.fao.org/search/en/records/65de55d70f3e94b9e5cdac6e": {
     "first": "2026-12-04",
-    "last": "2026-12-04",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-04"
+    "lastVerified": "2026-12-06"
   },
   "https://forums.anandtech.com/threads/how-tall-are-u.363799/post-251596": {
     "first": "2026-12-04",
@@ -43140,6 +43140,29 @@
     "lastVerified": "2026-12-06"
   },
   "https://www.ytn.co.kr/_ln/0103_202409191019551205": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.cdc.gov/pcd/issues/2009/oct/08_0229.htm": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "NOT_FOUND"
+  },
+  "https://www.npr.org/transcripts/131650294": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.abs.gov.au/articles/self-reported-height-and-weight": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9117107/": {
     "first": "2026-12-06",
     "last": "2026-12-06",
     "result": "VERIFIED",
