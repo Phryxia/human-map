@@ -43148,7 +43148,8 @@
   "https://www.cdc.gov/pcd/issues/2009/oct/08_0229.htm": {
     "first": "2026-12-06",
     "last": "2026-12-06",
-    "result": "NOT_FOUND"
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
   },
   "https://www.npr.org/transcripts/131650294": {
     "first": "2026-12-06",
