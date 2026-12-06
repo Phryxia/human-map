@@ -40445,21 +40445,21 @@
   },
   "https://boards.straightdope.com/t/taboo-subject/22718": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-06"
   },
   "https://boards.scarleteen.com/viewtopic.php?p=66632": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-06"
   },
   "https://kormedi.com/1726485/": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-06"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12013116/": {
     "first": "2026-12-01",
@@ -40468,9 +40468,9 @@
   },
   "https://bacandrology.biomedcentral.com/articles/10.1186/s12610-025-00261-6": {
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-06",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-06"
   },
   "https://gutenberg.pglaf.org/cache/epub/76911/pg76911.txt": {
     "first": "2026-12-01",
@@ -43698,6 +43698,18 @@
     "lastVerified": "2026-12-06"
   },
   "https://www.jstage.jst.go.jp/article/kokaken/52/1/52_02/_article/-char/ja": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:529297%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:10817020%20AND%20SRC:MED&resultType=core&format=json": {
     "first": "2026-12-06",
     "last": "2026-12-06",
     "result": "VERIFIED",
