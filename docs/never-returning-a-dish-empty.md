@@ -1,6 +1,6 @@
 # 빈 그릇으로 돌려주지 않기
 
-별칭: Never return a dish empty[^5], Southern happy[^9], surcie[^9]
+별칭: Never return a dish empty[^5], Southern happy[^10], surcie[^10]
 
 이웃이나 지인에게서 음식을 담아 받은 사람이 그 그릇을 비운 채 돌려주지 않고 음식이나 물건을 담아 돌려보낸다.
 
@@ -18,9 +18,11 @@
 
 2008년 게시판 댓글[^7]의 글쓴이는 음식을 건넨 쪽으로서 받는 사람이 답례에 신경 쓰지 않기를 바라며 그릇을 깨끗하게 돌려받는 것으로 충분하다고 적었다.
 
-2020년 Heirloom Food Project 글[^8]의 필자는 가득 담아 받았으면 가득 담아 돌려준다고 썼다.
+2019년 일본 커뮤니티 댓글[^8]의 글쓴이는 손님이 밀폐용기에 담아 준 음식을 받으면 안에 과자를 넣어 돌려준다고 적었다. 주고받기가 번거롭다는 것을 아는 손님은 일회용 용기에 담아 준다고 글쓴이는 적었다.
 
-2026년 Upworthy 기사[^9]는 미국 남부에서 돌려주는 그릇에 쿠키 같은 먹을거리를 담는 일을 Southern happy 또는 surcie 라 부르고 이를 쪽지 없이 고맙다고 말하는 것에 견주었다.
+2020년 Heirloom Food Project 글[^9]의 필자는 가득 담아 받았으면 가득 담아 돌려준다고 썼다.
+
+2026년 Upworthy 기사[^10]는 미국 남부에서 돌려주는 그릇에 쿠키 같은 먹을거리를 담는 일을 Southern happy 또는 surcie 라 부르고 이를 쪽지 없이 고맙다고 말하는 것에 견주었다.
 
 # 관계
 
@@ -53,5 +55,6 @@
 [^5]: [매체] "She said it's bad manners to give someone an empty dish. Receiving an empty dish is bad luck - it signals a bare table and hungry stomachs." (그녀는 남에게 빈 그릇을 주는 것은 무례하다고 말했다. 빈 그릇을 받는 것은 불운이고 빈 식탁과 굶주린 배를 뜻한다.) — What's With That?, "Never Return A Dish Empty", 2006-05-14, https://whatswiththat.blogspot.com/2006/05/never-return-dish-empty.html, 2026-12-01 접속
 [^6]: [SNS] "I cannot really even conceive of returning a dish empty. I think it might be more of a superstition than a custom but I'm not sure." (빈 그릇을 돌려주는 일은 상상조차 못 하겠다. 관습이라기보다 미신일지도 모르지만 잘 모르겠다.) — able2know 게시글, 2007-11-23, https://able2know.org/topic/107461-1, 2026-12-01 접속
 [^7]: [SNS] "I do NOT want the recipient to fuss about giving me something in return. Just getting the dish back clean is enough." (받는 사람이 내게 답례할 것을 두고 애쓰지 않았으면 한다. 그릇을 깨끗하게 돌려받는 것으로 충분하다.) — DISboards 댓글, 2008-07-24, https://www.disboards.com/threads/were-you-taught-to-never-return-an-empty-dish.1896219/, 2026-12-01 접속
-[^8]: [매체] "If you get it full, you give it back full." (가득 담아 받았으면 가득 담아 돌려준다.) — Gina Lorubbio, Heirloom Food Project, "Never Return a Container Empty", 2020-04-22, https://heirloomfoodproject.com/food-stories/2020/22/04/never-return-a-container-empty, 2026-12-01 접속
-[^9]: [매체] "Known as a “Southern happy” or “surcie,” according to Southern Living, filling it with cookies or another edible treat is like saying “thank you” without the note." (Southern Living 에 따르면 "Southern happy" 나 "surcie" 라 불리는 것으로, 그릇에 쿠키나 다른 먹을거리를 채우는 것은 쪽지 없이 "고맙다" 고 말하는 것과 같다.) — Emily Shiffer, Upworthy, "8 old-fashioned Southern etiquette rules are still relevant today", 2026-10-07, https://www.upworthy.com/8-old-fashioned-southern-etiquette-rules-are-still-relevant-today, 2026-12-01 접속
+[^8]: [SNS] "八百屋のパート先のお客さんが色々作ったものを味見でくれるんだけど、やり取りが面倒だとわかってる人は使い捨て容器に入れてくれる。 なにも考えず、ただお裾分けしてくれる人はタッパーに入れてくれる。 使い捨ての人は次来た時にフルーツなり好きな物選んでもらってお返しして、タッパーの人は中にお菓子入れて返してる。" (채소가게 아르바이트하는 곳의 손님들이 이것저것 만든 것을 맛보라고 주는데 주고받기가 번거롭다는 걸 아는 사람은 일회용 용기에 담아 준다. 아무 생각 없이 그냥 나눠 주는 사람은 밀폐용기에 담아 준다. 일회용인 사람에게는 다음에 왔을 때 과일이든 좋아하는 걸 골라 가게 해 답례하고 밀폐용기인 사람에게는 안에 과자를 넣어 돌려준다.) — ママスタコミュニティ 댓글, 2019-06-24, https://mamastar.jp/bbs/topic/3352492, 2026-12-06 접속
+[^9]: [매체] "If you get it full, you give it back full." (가득 담아 받았으면 가득 담아 돌려준다.) — Gina Lorubbio, Heirloom Food Project, "Never Return a Container Empty", 2020-04-22, https://heirloomfoodproject.com/food-stories/2020/22/04/never-return-a-container-empty, 2026-12-01 접속
+[^10]: [매체] "Known as a “Southern happy” or “surcie,” according to Southern Living, filling it with cookies or another edible treat is like saying “thank you” without the note." (Southern Living 에 따르면 "Southern happy" 나 "surcie" 라 불리는 것으로, 그릇에 쿠키나 다른 먹을거리를 채우는 것은 쪽지 없이 "고맙다" 고 말하는 것과 같다.) — Emily Shiffer, Upworthy, "8 old-fashioned Southern etiquette rules are still relevant today", 2026-10-07, https://www.upworthy.com/8-old-fashioned-southern-etiquette-rules-are-still-relevant-today, 2026-12-01 접속
