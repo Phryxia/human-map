@@ -1,9 +1,25 @@
 {
   "version": 1,
-  "savedAt": "2026-12-06T03:32:41.609Z",
-  "nextSeq": 7713,
-  "stops": 438,
+  "savedAt": "2026-12-06T06:33:51.762Z",
+  "nextSeq": 7723,
+  "stops": 439,
   "items": [
+    {
+      "id": "b7b5759f",
+      "title": "practicing-ones-signature 보강: 좋아하는 사람의 성 붙여 써 보기, 학술 파편",
+      "priority": 50,
+      "note": "2026-12-06 회차 438 신규. thebolditalic how-we-lost-the-art-of-the-signature 2020 'put a “Mrs.” before the name of my objet d’affection' (이미 같은 출처 씀). baltimorefishbowl toward-graphic-maturity 2015-02-18 11살 연습지 20~50번. shoorayner.com 2019-11-19 'practice a possible married name'. papier.com 수학 시간 서명 채우기(발행일 미상). 학술·공공 못 찾음",
+      "createdAt": "2026-12-06T06:17:48.790Z",
+      "seq": 7719
+    },
+    {
+      "id": "7906d6fc",
+      "title": "asking-to-burn-letters 보강: 실제로 읽고 태운 장면, SNS 파편",
+      "priority": 50,
+      "note": "2026-12-06 회차 438 신규. Great Expectations 1400 'Burn this as soon as read' 와 'put it in the fire—but not before we had both got it by heart'(1400 은 이미 4문서). Hound 2852 'ashes of a burned letter in the back of the grate'. JSTOR Daily 2019-01-10 Ladylike Language of Letters 는 실명 대목. destroying-private-papers-before-death 와 관계 후보",
+      "createdAt": "2026-12-06T06:27:33.787Z",
+      "seq": 7721
+    },
     {
       "id": "3c0b359e",
       "title": "copying-out-favorite-passages 관계: writing-in-book-margins 와 공통 상위",
@@ -19,14 +35,6 @@
       "note": "2026-12-01 회차 398 note: 설레는 날 전날 옷을 꺼내 두는 인과 문장 필요. 회차 399: educationpost.org first-day-jitters-teachers-get-them-too 에 'I've picked out my first-day outfit' 와 'I can't sleep' 이 같은 글에 있으나 Cloudflare 차단. 인과 아님",
       "createdAt": "2026-12-01T09:19:54.459Z",
       "seq": 7216
-    },
-    {
-      "id": "e66f8fcd",
-      "title": "first-footprints-in-fresh-snow 보강: 문학·SNS 파편",
-      "priority": 30,
-      "note": "2026-12-01 회차 398 후보 1000awesomethings.com 589(발행일 둘). 회차 399: HN algolia first to walk on fresh snow, untouched snow footprints 검색 결과 없음. 서울시 mediahub 2009922 '눈 발자국도 그리며' 공공 대목(building-snowmen 에 씀)",
-      "createdAt": "2026-12-01T09:21:03.417Z",
-      "seq": 7218
     },
     {
       "id": "ce0be90d",
@@ -835,6 +843,30 @@
       "note": "회차 437: Collingwood Adventures in Silence 1923 gutenberg 61918 열림. 귀먹음을 숨긴다는 대목(refusing to admit our condition)만 있고 보조기구가 늙어 보인다는 대목 없음. TIME 1939 time.com/archive/6762098 'badge of disgrace' 미확인",
       "createdAt": "2026-12-06T03:28:18.278Z",
       "seq": 7712
+    },
+    {
+      "id": "4ecd5754",
+      "title": "peeping-through-keyholes 관계: 엿듣기 문서들과의 상위 후보",
+      "priority": 30,
+      "note": "2026-12-06 회차 438 신규. eavesdropping-on-strangers, overhearing-talk-about-oneself 와 공통 상위 '남의 말과 모습 몰래 보고 듣기' 후보. Ellison Occasion v11 shc.stanford.edu privacy-and 'Pry’s keyhole peeping' 학술 후보, salon 2013-11-17 18세기 재판 기록 열쇠구멍 엿보기",
+      "createdAt": "2026-12-06T06:10:52.583Z",
+      "seq": 7718
+    },
+    {
+      "id": "9f2e1b60",
+      "title": "carrying-loved-ones-letters 관계: kissing-absent-loved-ones-letters, keeping-belongings-of-the-dead",
+      "priority": 30,
+      "note": "2026-12-06 회차 438 신규. 공통 상위 '곁에 없는 사람의 물건으로 그 사람 가까이 있기' 후보. David Copperfield 766 'placed it tenderly in his breast again'(766 은 이미 4문서). 한국어 파편 미발견",
+      "createdAt": "2026-12-06T06:25:10.119Z",
+      "seq": 7720
+    },
+    {
+      "id": "fa066946",
+      "title": "first-footprints-in-fresh-snow 보강: 문학·SNS 파편",
+      "priority": 30,
+      "note": "2026-12-01 회차 398 후보 1000awesomethings.com 589(발행일 둘). 회차 399: HN algolia 검색 결과 없음. 회차 438: Gutenberg 약 40권(몽고메리, 올컷, 소로, 디킨스, 브론테 등)과 위키문헌 '밟지 않은 눈','첫 발자국' 에서 처음 밟는 장면 없음. 다음 후보: Mitford Our Village, 19세기 겨울 서정시 선집, 위키문헌 '숫눈'",
+      "createdAt": "2026-12-06T06:32:49.543Z",
+      "seq": 7722
     },
     {
       "id": "9634edf0",
