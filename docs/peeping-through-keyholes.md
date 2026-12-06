@@ -16,7 +16,7 @@
 
 2011년 서평[^4]의 저자는 초인종 끈, 음식 운반용 승강기, 열쇠구멍을 덮는 회전식 가리개가 형편 나은 사람들의 대화를 하인들의 캐묻는 귀와 눈에서 지키려고 생겼다고 썼다.
 
-2017년 기사[^5]에서 엿듣기를 연구한 학자는 열쇠구멍에 귀를 댄 사람을 그린 그림까지 남아 있다며 이것을 아주 강한 동기라고 말했다.
+2013년 기사[^5]의 필자는 18세기 재판 기록으로 미루어 열쇠구멍과 벽 틈으로 들여다보는 일이 오랜 역사를 지닌 소일거리였다고 추측했다. 2017년 기사[^6]에서 엿듣기를 연구한 학자는 열쇠구멍에 귀를 댄 사람을 그린 그림까지 남아 있다며 이것을 아주 강한 동기라고 말했다.
 
 # 관계
 
@@ -46,4 +46,5 @@
 [^2]: [문학] "‘It’s so very dull, down-stairs, Please don’t you tell upon me, please don’t.’ ‘Tell upon you!’ said Dick. ‘Do you mean to say you were looking through the keyhole for company?’" ("아래층은 너무 따분해요. 제발 일러바치지 마세요, 제발요." "일러바치다니!" 딕이 말했다. "그러니까 말동무가 그리워서 열쇠구멍으로 들여다보고 있었다는 거냐?") — Charles Dickens, 「The Old Curiosity Shop」, 1841, https://www.gutenberg.org/cache/epub/700/pg700-images.html, 2026-12-06 접속
 [^3]: [문학] "With a boy’s curiosity I have peeped through the keyhole, but I was never able to see more than such a collection of old trunks and bundles as would be expected in such a room." (소년의 호기심으로 나는 열쇠구멍으로 엿본 적이 있지만 그런 방에 있을 법한 낡은 트렁크와 꾸러미 더미 말고는 아무것도 보지 못했다.) — Arthur Conan Doyle, 「The Five Orange Pips」, The Adventures of Sherlock Holmes, 1891, https://www.gutenberg.org/cache/epub/1661/pg1661-images.html, 2026-12-06 접속
 [^4]: [학술] "The development of bell ropes, dumb waiters and the swinging covers over key holes were intended to keep the conversations of the more privileged from the inquiring ears and eyes of the servants." (초인종 끈, 음식 운반용 승강기, 열쇠구멍 위의 회전식 가리개가 생긴 것은 형편 나은 사람들의 대화를 하인들의 캐묻는 귀와 눈으로부터 지키려는 것이었다.) — Gary T. Marx, 「'Cough a Little upon Entering': Some Reflections on the History of Surreptitious Spectatorship」, Surveillance and Society 9(1/2), 2011, https://web.mit.edu/gtmarx/OldFiles/www/eavesdropping.html, 2026-12-06 접속
-[^5]: [매체] "even recorded art depicting people with an ear to the keyhole. It’s an extraordinarily strong motive." (열쇠구멍에 귀를 댄 사람들을 그린 그림까지 기록으로 남아 있다. 이것은 대단히 강한 동기다.) — Audrey McDermott, "Eavesdropping Actually Makes Us Better People", Government Executive, 2017-08-23, https://www.govexec.com/management/2017/08/eavesdropping-actually-makes-us-better-people/140462/, 2026-12-06 접속
+[^5]: [매체] "Peering through keyholes and gaps in walls seems to have be a pastime with a long history, if eighteenth-century bestiality and lesbianism trial reports are anything to go by." (18세기의 수간과 여성 동성애 재판 기록으로 미루어 보면 열쇠구멍과 벽 틈으로 들여다보는 일은 오랜 역사를 지닌 소일거리였던 듯하다.) — Julie Peakman, "A brief history of watching sex (and being watched)", Salon, 2013-11-17, https://www.salon.com/2013/11/17/a_brief_history_of_watching_sex_and_being_watched/, 2026-12-06 접속
+[^6]: [매체] "even recorded art depicting people with an ear to the keyhole. It’s an extraordinarily strong motive." (열쇠구멍에 귀를 댄 사람들을 그린 그림까지 기록으로 남아 있다. 이것은 대단히 강한 동기다.) — Audrey McDermott, "Eavesdropping Actually Makes Us Better People", Government Executive, 2017-08-23, https://www.govexec.com/management/2017/08/eavesdropping-actually-makes-us-better-people/140462/, 2026-12-06 접속
