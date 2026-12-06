@@ -1,0 +1,43 @@
+# 앱 대신 은행 창구 찾기
+
+별칭: 없음
+
+은행 고객이 모바일뱅킹이나 인터넷뱅킹 대신 지점에 찾아가 창구 직원과 얼굴을 맞대고 업무를 본다.
+
+묶음: [돈과 소비](../groups/money.md)
+
+# 서술
+
+미국 연방예금보험공사의 2021년 가계 조사 페이지[^1]에서 은행 거래가 충분한 가구의 14.9%와 그렇지 않은 가구의 15.0%가 계좌를 쓰는 주된 방법으로 창구 직원을 이용했다.
+
+2017년 칼럼[^2]의 필자는 노인 고객들이 믿을 수 있는 은행에 직접 찾아가 창구 직원과 얼굴을 맞대고 업무를 보고 싶어 한다고 썼다.
+
+2019년 기사[^3]에서 노년층은 모바일뱅킹을 쓰지 않는 이유로 절차가 복잡하다는 점, 인터넷 사용이 서툴다는 점, 개인정보 유출 우려, 안전장치에 대한 불신을 꼽았다.
+
+# 관계
+
+## 상위
+
+없음.
+
+## 하위
+
+없음.
+
+## 원인
+
+없음.
+
+## 결과
+
+없음.
+
+## 대립
+
+없음.
+
+#돈
+
+[^1]: [공공] "Similar proportions of underbanked households (15.0 percent) and fully banked households (14.9 percent) used a bank teller as the primary method of account access." (은행 거래가 충분하지 않은 가구(15.0%)와 충분한 가구(14.9%)가 비슷한 비율로 계좌를 쓰는 주된 방법으로 은행 창구 직원을 이용했다.) — Federal Deposit Insurance Corporation, 2021 FDIC National Survey of Unbanked and Underbanked Households, 발행일 미상, https://www.fdic.gov/household-survey/2021-fdic-national-survey-unbanked-and-underbanked-households, 2026-12-06 접속
+[^2]: [매체] "그래서 믿을 수 있는 은행에 직접 찾아가서 은행에서 보증하는 창구 직원과 면대면 방식으로 업무를 하고 싶어 한다." — 조왕래, 「은행에 직접 나와야 안심하는 사람들」, 브라보마이라이프, 2017-12-26, https://bravo.etoday.co.kr/view/atc_view/8134, 2026-12-06 접속
+[^3]: [매체] "노년층은 모바일뱅킹을 사용하지 않는 이유로 ▲구매 절차 복잡 ▲인터넷 사용 미숙 ▲개인정보 유출 우려 ▲안전장치에 대한 불신 등을 꼽았다." — 최선을, 「'손안의 은행' 문턱 못 넘는 노년층…금융비용 더 내고 덜 받는다」, 서울신문, 2019-01-31, https://m.seoul.co.kr/news/2019/02/01/20190201008010, 2026-12-06 접속

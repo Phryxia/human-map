@@ -768,6 +768,7 @@
 - [애착 물건](docs/comfort-object.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [애착 불안](docs/attachment-anxiety.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [애착 회피](docs/attachment-avoidance.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [앱 대신 은행 창구 찾기](docs/visiting-bank-tellers-instead-of-apps.md) ([돈과 소비](groups/money.md))
 - [야간 보행자의 자기 가시성 과대평가](docs/pedestrians-overestimating-night-visibility.md) ([길과 운전](groups/roads-and-driving.md))
 - [야반도주](docs/moonlight-flit.md) ([돈과 소비](groups/money.md))
 - [야생 먹거리 채취](docs/foraging-wild-food.md) ([건강과 위험](groups/health-and-safety.md))
