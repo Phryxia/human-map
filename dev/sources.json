@@ -43168,5 +43168,29 @@
     "last": "2026-12-06",
     "result": "VERIFIED",
     "lastVerified": "2026-12-06"
+  },
+  "https://www.census.gov/library/working-papers/2003/demo/hudmemo8a.html": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.nber.org/papers/w16527": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.census.gov/library/working-papers/2015/adrm/ces-wp-15-35.html": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.kihasa.re.kr/news/press/view?seq=2232": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
   }
 }
