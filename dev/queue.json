@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "savedAt": "2026-12-06T09:34:33.970Z",
-  "nextSeq": 7745,
-  "stops": 440,
+  "savedAt": "2026-12-06T12:25:09.701Z",
+  "nextSeq": 7751,
+  "stops": 441,
   "items": [
     {
-      "id": "0b21e721",
-      "title": "reading-notes 보강: 2010년대 이후 한국어 파편, 학술 다른 시기",
+      "id": "91bc1a5c",
+      "title": "reading-notes 보강: 학술 다른 시기",
       "priority": 50,
-      "note": "2026-12-06 회차 439: 서울신문 2005-07-28 더함. 후보 gqkorea ?p=248141 2023-09-01 '손으로 사각사각 책 속 글귀를 써놓은 노트는 나중에 훑어보는 재미도'(안내 기사, 독서 기록 앱). Burrows 2001-10 asu.elsevierpure 원문 200자 넘음",
-      "createdAt": "2026-12-06T09:26:25.114Z",
-      "seq": 7738
+      "note": "2026-12-06 회차 440: GQ Korea 2023-09-01 더함. Burrows 2001-10 asu.elsevierpure 원문 200자 넘음. 학술은 2005 하나뿐",
+      "createdAt": "2026-12-06T12:16:12.976Z",
+      "seq": 7749
     },
     {
-      "id": "6852380c",
+      "id": "da729897",
       "title": "asking-to-burn-letters 보강: SNS 파편, 부탁대로 태운 장면",
       "priority": 50,
-      "note": "2026-12-06 회차 439: greatwhatsit 715 2006 더함. SNS 1인칭 못 찾음(metafilter 403, HN algolia, Gutenberg 약 60권 grep 결과 없음. Cranford 394 는 집안 옛 편지를 스스로 태움). nybooks 1974-01-24 Auden's Letters 는 실존 개인의 부탁이라 뺌. startribune ask-amy saving-old-letters 572923681(429)",
-      "createdAt": "2026-12-06T09:29:37.326Z",
-      "seq": 7741
+      "note": "2026-12-06 회차 440: SNS 1인칭 다시 못 찾음. reddit 은 old.reddit 302 로그인, www 는 본문 없음. Straight Dope search.json 'burn this letter' 등 결과 실존인물·가사뿐. 다음엔 Straight Dope 'old love letters' burn, 한국어 '편지 다 태웠다' 첫사랑. damoang 403",
+      "createdAt": "2026-12-06T12:24:41.873Z",
+      "seq": 7750
     },
     {
       "id": "47b1e437",
@@ -875,6 +875,14 @@
       "note": "2026-12-01 회차 403 note: kormedi 2703567 '탐정처럼 상대방을 의심하고 추적할 수도'. 회차 439: 결과 romantic-jealousy 넣음(mdpi 1660-4601/20/5/3904). 남은 일 snooping-on-partners-phone 과의 관계",
       "createdAt": "2026-12-06T09:33:12.743Z",
       "seq": 7744
+    },
+    {
+      "id": "0fd15a5d",
+      "title": "keeping-meals-warm-for-latecomers 관계: waiting-up-for-family, 보온밥솥 이후 시기",
+      "priority": 30,
+      "note": "2026-12-06 회차 440 신규. brunch @baei/36 뒤쪽에 보온밥솥이 들어온 뒤 늦는 식구 공기를 밥솥 안에 넣어 두었다는 대목. aol stay-home-mom-refuses-change 2025-11-10 'Having a plate of warm food for him after he gets home'. 학술 파편 없음, Devine 2006 PMC1694441 reCAPTCHA",
+      "createdAt": "2026-12-06T12:15:23.317Z",
+      "seq": 7748
     },
     {
       "id": "9634edf0",
