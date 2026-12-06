@@ -53,6 +53,7 @@
 - [사투리 숨기기](../docs/hiding-regional-accent.md) 고향을 떠난 사람이 낯선 자리에서 자기 사투리나 지역 억양을 숨기거나 표준어로 고쳐 말한다.
 - [사회불안의 안전 행동](../docs/social-anxiety-safety-behaviors.md) 사회적 상황에서 불안한 사람이 남의 눈에 띄거나 부정적으로 보이지 않으려고 눈 맞춤을 피하거나 말수를 줄인다.
   - [되풀이 사과](../docs/over-apologizing.md)
+    - [늦은 답장 사과하기](../docs/apologizing-for-late-replies.md)
 - [사회적 상황 앞의 예기불안](../docs/anticipatory-social-anxiety.md) 다가올 발표나 회의 같은 사회적 상황을 앞둔 사람이 그 장면을 미리 떠올리며 불안해한다.
 - [새 머리 모양 후회](../docs/regretting-a-new-haircut.md) 머리를 자르거나 모양을 바꾼 사람이 그 결과를 마음에 들어 하지 않고 후회한다.
 - [새 옷 입는 설렘](../docs/new-clothes-excitement.md) 새 옷을 산 사람이 그 옷을 입어 보거나 입고 나서며 들뜨고 기뻐한다.

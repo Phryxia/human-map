@@ -281,6 +281,7 @@
 - [늦게 오는 가족의 밥 따뜻하게 남겨 두기](docs/keeping-meals-warm-for-latecomers.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [늦는 사람을 기다리며 서성이기](docs/waiting-for-someone-late.md) ([시간과 하루 습관](groups/daily-time.md))
 - [늦은 귀가를 들키지 않으려고 몰래 들어가기](docs/sneaking-in-late.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [늦은 답장 사과하기](docs/apologizing-for-late-replies.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [늦은 밤 전화와 전보를 나쁜 소식으로 여기기](docs/dreading-late-night-calls-and-telegrams.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [늦잠에 대한 불안](docs/oversleeping-anxiety.md) ([시간과 하루 습관](groups/daily-time.md))
 - [니어미스 효과](docs/near-miss-effect.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
