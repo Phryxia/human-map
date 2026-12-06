@@ -24,6 +24,7 @@
   - [술을 거듭 권하기](../docs/pressing-drinks-on-others.md)
   - [음식을 거듭 권하기](../docs/pressing-food-on-others.md)
 - [받은 선물 다시 선물하기](../docs/regifting.md) 받은 선물을 쓰지 않은 사람이 그것을 다른 사람에게 다시 선물로 준다.
+- [받은 크리스마스 카드에 답장 카드 보내기](../docs/returning-christmas-cards.md) 크리스마스 카드를 받은 사람이 보낸 사람에게 답례로 카드를 보낸다.
 - [부채감](../docs/indebtedness.md) 남에게 호의나 도움을 받은 사람이 그것을 갚아야 한다는 의무감과 불편함을 느낀다.
   - [가까운 사람이 받은 도움에 대신 빚진 느낌](../docs/vicarious-indebtedness.md)
 - [빈말 약속](../docs/empty-invitations.md) 헤어지거나 오랜만에 만난 사람에게 날짜를 정하지 않은 만남이나 식사를 지킬 생각 없이 인사로 약속한다.

@@ -459,6 +459,7 @@
 - [반품 포기](docs/abandoning-returns.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [받은 선물 다시 선물하기](docs/regifting.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [받은 음식 남기기](docs/leaving-food-on-the-plate.md) ([시간과 하루 습관](groups/daily-time.md))
+- [받은 크리스마스 카드에 답장 카드 보내기](docs/returning-christmas-cards.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [받은 편지와 메시지 되풀이해 읽기](docs/rereading-received-messages.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [받을 돈 찾아가지 않기](docs/unclaimed-money.md) ([돈과 소비](groups/money.md))
 - [받을 돈 포기하기](docs/writing-off-owed-money.md) ([돈과 소비](groups/money.md))

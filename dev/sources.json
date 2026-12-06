@@ -43612,5 +43612,23 @@
     "last": "2026-12-06",
     "result": "VERIFIED",
     "lastVerified": "2026-12-06"
+  },
+  "https://www.npr.org/transcripts/165570502": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.discovermagazine.com/mind/only-2-of-people-will-return-a-christmas-card-from-a-stranger": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:26666577%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
   }
 }
