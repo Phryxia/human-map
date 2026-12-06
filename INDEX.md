@@ -241,6 +241,7 @@
 - [낱개 담배 사 피우기](docs/buying-single-cigarettes.md) ([돈과 소비](groups/money.md))
 - [내가 선 줄이 가장 느리다고 느끼기](docs/own-line-feels-slowest.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [내가 죽으면 다들 미안해하리라는 상상](docs/imagining-others-sorry-at-own-death.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [내비게이션 안내만 따라가다 길 잘못 들기](docs/following-gps-into-trouble.md) ([길과 운전](groups/roads-and-driving.md))
 - [내키지 않는 초대에 응하기](docs/accepting-unwanted-invitations.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [냄새가 불러낸 옛 기억](docs/smell-evoked-memory.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [냄새가 불러낸 외상 기억](docs/trauma-smell-flashback.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))

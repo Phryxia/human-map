@@ -8,6 +8,7 @@
 - [공유 킥보드 아무 데나 세워 두기](../docs/misparking-shared-scooters.md) 공유 전동킥보드나 공유 자전거를 다 탄 사람이 보도, 지하철역 출입구, 버스정류장, 점자블록 위처럼 정해지지 않은 자리에 기기를 세워 두고 떠난다.
 - [교차로 꼬리물기](../docs/blocking-the-intersection.md) 운전자가 앞이 막혀 교차로를 다 건너지 못할 상황에서도 다음 신호를 기다리지 않고 앞차를 따라 교차로에 들어선다.
 - [긴급차량에 길 비켜 주지 않기](../docs/not-yielding-to-emergency-vehicles.md) 사이렌을 울리는 소방차나 구급차가 다가올 때 운전자가 길을 비켜 주지 않거나 당황해 엉뚱한 쪽으로 움직인다.
+- [내비게이션 안내만 따라가다 길 잘못 들기](../docs/following-gps-into-trouble.md) 운전자가 지도나 표지판과 맞춰 보지 않고 내비게이션이 가리키는 대로 따라가다 막다른 길이나 다닐 수 없는 길로 들어선다.
 - [다른 일을 하며 휴대전화 보기](../docs/phone-use-while-doing-other-things.md) 사람들이 걷기, 운전, 자전거 타기, 식사처럼 다른 일을 하는 동안 휴대전화 화면을 보거나 조작한다.
   - [걸으며 휴대전화 보기](../docs/walking-while-using-phone.md)
   - [운전 중 휴대전화 사용](../docs/phone-use-while-driving.md)
