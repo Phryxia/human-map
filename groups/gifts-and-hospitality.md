@@ -6,6 +6,7 @@
 
 - [가족이 받은 칭찬을 대신 낮추기](../docs/downplaying-praise-of-family.md) 남이 자기 자녀나 배우자를 칭찬하면 그 가족이 칭찬받은 사람을 대신해 칭찬을 부정하거나 그 사람의 다른 결점을 꺼낸다.
 - [감사 선물](../docs/thank-you-gift.md) 도움이나 선물을 받은 사람이 그 사람에게 답례로 선물을 준다.
+  - [빈 그릇으로 돌려주지 않기](../docs/never-returning-a-dish-empty.md)
 - [격식 차린 자리에서 예절 실수 걱정하기](../docs/worrying-about-etiquette-mistakes.md) 익숙하지 않은 격식 차린 식사 자리에 가게 된 사람이 예절을 틀려 남 앞에서 드러날까 봐 미리 걱정하고 위축된다.
 - [고마움](../docs/gratitude.md) 남에게서 도움이나 친절을 받은 사람이 고맙다고 느끼고 그것을 드러내거나 갚으려 한다.
   - [멈춰 준 운전자에게 인사하기](../docs/thanking-drivers-at-crosswalks.md)
@@ -25,7 +26,6 @@
 - [받은 선물 다시 선물하기](../docs/regifting.md) 받은 선물을 쓰지 않은 사람이 그것을 다른 사람에게 다시 선물로 준다.
 - [부채감](../docs/indebtedness.md) 남에게 호의나 도움을 받은 사람이 그것을 갚아야 한다는 의무감과 불편함을 느낀다.
   - [가까운 사람이 받은 도움에 대신 빚진 느낌](../docs/vicarious-indebtedness.md)
-- [빈 그릇으로 돌려주지 않기](../docs/never-returning-a-dish-empty.md) 이웃이나 지인에게서 음식을 담아 받은 사람이 그 그릇을 비운 채 돌려주지 않고 음식이나 물건을 담아 돌려보낸다.
 - [빈말 약속](../docs/empty-invitations.md) 헤어지거나 오랜만에 만난 사람에게 날짜를 정하지 않은 만남이나 식사를 지킬 생각 없이 인사로 약속한다.
 - [생색내기](../docs/making-a-show-of-favors.md) 남에게 도움이나 물건을 준 사람이 그 일을 드러내 말하며 알아주기를 바란다.
 - [선물 고르기 고민](../docs/gift-choosing-anxiety.md) 가까운 사람에게 선물을 하려는 사람이 상대에게 맞는 물건을 찾느라 오래 망설이고 스트레스를 느낀다.
