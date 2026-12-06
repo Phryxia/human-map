@@ -831,6 +831,7 @@
 - [옆 사람 통화에 신경 쓰이기](docs/overheard-phone-calls.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [옆 차선이 더 빨라 보여 차선 바꾸기](docs/switching-to-a-faster-looking-lane.md) ([길과 운전](groups/roads-and-driving.md))
 - [예기 애도](docs/anticipatory-grief.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
+- [예배 참석을 많게 답하기](docs/overreporting-religious-attendance.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [예비적 저축](docs/precautionary-saving.md) ([돈과 소비](groups/money.md))
 - [예약 부도](docs/reservation-no-show.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [옛 사진 들여다보기](docs/looking-at-old-photos.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))

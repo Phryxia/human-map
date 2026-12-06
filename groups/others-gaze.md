@@ -81,6 +81,7 @@
 - [조명 효과](../docs/spotlight-effect.md) 사람이 자기 행동이나 겉모습을 다른 사람들이 실제보다 더 많이 알아차린다고 믿는다.
   - [남의 웃음을 비웃음으로 여기기](../docs/assuming-laughter-is-at-oneself.md)
 - [좋게 보이는 행동 부풀려 답하기](../docs/overreporting-desirable-behavior.md) 조사에 답하는 사람이 사회가 좋게 보는 행동을 실제보다 많이 한다고 답한다.
+  - [예배 참석을 많게 답하기](../docs/overreporting-religious-attendance.md)
   - [자기 운동량을 많게 답하기](../docs/overreporting-own-exercise.md)
   - [투표했다고 거짓으로 답하기](../docs/claiming-to-have-voted.md)
 - [지체 높은 지인 내세우기](../docs/name-dropping.md) 사람이 남에게 좋게 보이려고 이름난 사람이나 지위 높은 사람과 아는 사이라는 말을 대화에 끼워 넣는다.
