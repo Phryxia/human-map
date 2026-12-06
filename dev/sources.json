@@ -43630,5 +43630,23 @@
     "last": "2026-12-06",
     "result": "VERIFIED",
     "lastVerified": "2026-12-06"
+  },
+  "https://today.yougov.com/politics/articles/32651-why-are-americans-voting-early": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.census.gov/library/stories/2021/04/record-high-turnout-in-2020-general-election.html": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
+  },
+  "https://www.newsis.com/view/NISX20250529_0003194561": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-06"
   }
 }

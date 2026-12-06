@@ -586,6 +586,7 @@
 - [사무실 온도 다툼](docs/office-thermostat-conflict.md) ([일터와 일자리](groups/work.md))
 - [사별 뒤 후회](docs/bereavement-regret.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [사용설명서 읽지 않기](docs/not-reading-instruction-manuals.md) ([건강과 위험](groups/health-and-safety.md))
+- [사전투표](docs/early-voting.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [사직 앞의 죄책감](docs/guilt-about-resigning.md) ([일터와 일자리](groups/work.md))
 - [사진 속 내 얼굴의 낯섦](docs/own-face-in-photos.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [사진 찍히기 피하기](docs/avoiding-being-photographed.md) ([남의 시선과 창피함](groups/others-gaze.md))

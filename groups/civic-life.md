@@ -38,6 +38,7 @@
   - [사기 피해를 부끄러워 숨기기](../docs/scam-victim-silence.md)
 - [분리배출 하지 않기](../docs/not-sorting-recyclables.md) 가정에서 재활용할 수 있는 쓰레기를 사람이 분리하지 않고 일반 쓰레기와 함께 버린다.
   - [폐건전지 일반 쓰레기로 버리기](../docs/throwing-batteries-in-trash.md)
+- [사전투표](../docs/early-voting.md) 유권자가 선거일 당일 대신 사전투표 기간에 미리 투표한다.
 - [새끼 야생동물 데려오기](../docs/taking-home-young-wildlife.md) 혼자 있는 새끼 야생동물을 본 사람이 어미에게 버려졌다고 여겨 그 새끼를 데려온다.
 - [세금 공제를 노린 기부](../docs/tax-motivated-giving.md) 사람이 세금 공제를 받으려고 기부하거나 공제에 맞춰 기부의 시점과 금액을 정한다.
 - [쇼핑카트 반납하지 않기](../docs/not-returning-shopping-carts.md) 마트에서 쇼핑카트를 다 쓴 사람이 카트를 반납 장소에 돌려놓지 않고 주차장에 두거나 집까지 끌고 가 둔다.
