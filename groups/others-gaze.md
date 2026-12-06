@@ -30,6 +30,7 @@
 - [몸 확인 행동](../docs/body-checking.md) 자기 몸의 생김새나 크기를 신경 쓰는 사람이 거울을 보거나 몸을 만지고 재며 몸을 되풀이해 확인한다.
 - [발표 불안](../docs/public-speaking-anxiety.md) 여러 사람 앞에서 말하거나 무대에 서야 하는 사람이 그 자리를 앞두고 또는 그 자리에서 두려움을 느끼고 몸이 떨리거나 말이 막힌다.
 - [보는 눈이 있을 때 행동 바꾸기](../docs/behaving-better-when-watched.md) 누군가 지켜본다고 느끼는 사람이 혼자일 때와 달리 남이 좋게 볼 만한 쪽으로 행동한다.
+  - [바디 더블링](../docs/body-doubling.md)
 - [부끄러운 사실 숨기기](../docs/concealing-stigma.md) 남에게 알려지면 낙인찍히거나 창피를 당할 것이라 여기는 사람이 자기에 관한 그 사실을 남에게 알리지 않고 숨긴다.
   - [글 모르는 것 숨기기](../docs/hiding-illiteracy.md)
   - [사기 피해를 부끄러워 숨기기](../docs/scam-victim-silence.md)
