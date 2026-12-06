@@ -64,6 +64,7 @@
   - [부끄러워 귀향 피하기](../docs/skipping-homecoming-out-of-shame.md)
 - [명절 뒤 이혼 신청](../docs/post-holiday-divorce-filing.md) 명절이나 크리스마스 연휴를 함께 보낸 부부 가운데 일부가 연휴 동안이나 그 뒤에 다투고 연휴가 끝나면 이혼을 신청한다.
 - [명절 잔소리를 웃음으로 넘기기](../docs/laughing-off-holiday-nagging.md) 명절에 친척에게 취업이나 결혼에 관한 잔소리를 들은 사람이 맞서지 않고 웃거나 적당히 대답해 넘긴다.
+- [명절 차례 줄이기](../docs/simplifying-holiday-ancestral-rites.md) 명절을 맞은 가족이 차례상 음식을 줄이거나 차례를 지내지 않기로 한다.
 - [명절 친지 모임 피하기](../docs/skipping-holiday-gatherings.md) 명절을 맞은 사람이 친척의 질문과 잔소리를 부담스러워하며 친지 모임에 가지 않고 혼자 또는 따로 지낸다.
 - [목이 메어 말을 잇지 못하기](../docs/choking-up-mid-speech.md) 감정이 북받친 사람이 말을 하다가 목이 메어 목소리가 갈라지거나 말을 잇지 못한다.
 - [못하는 척 일 떠넘기기](../docs/weaponized-incompetence.md) 하기 싫은 일을 맡게 된 사람이 그 일을 할 줄 모르거나 못하는 척해 다른 사람이 대신 하게 만든다.

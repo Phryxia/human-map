@@ -399,6 +399,7 @@
 - [명절 귀성 포기](docs/skipping-holiday-homecoming.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [명절 뒤 이혼 신청](docs/post-holiday-divorce-filing.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [명절 잔소리를 웃음으로 넘기기](docs/laughing-off-holiday-nagging.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [명절 차례 줄이기](docs/simplifying-holiday-ancestral-rites.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [명절 친지 모임 피하기](docs/skipping-holiday-gatherings.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [모금 요청 방식에 대한 거부감](docs/disliking-fundraising-solicitation.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [모기 기피제 바르지 않기](docs/skipping-mosquito-repellent.md) ([건강과 위험](groups/health-and-safety.md))
