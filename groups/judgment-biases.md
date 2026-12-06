@@ -36,6 +36,7 @@
 - [자기 이익을 위한 정당화](../docs/self-serving-justification.md) 사람이 자기에게 이로운 쪽으로 행동하면서 그 행동이 옳거나 의무를 다한 것이라는 이유를 스스로 만들어 낸다.
   - [회사 비품 가져가기](../docs/taking-office-supplies.md)
 - [자기 지식 과대평가](../docs/knowledge-overestimation.md) 사람이 어떤 분야나 사물에 대해 자기가 아는 정도를 실제보다 높게 여긴다.
+- [자기 체중을 적게 답하기](../docs/underreporting-own-weight.md) 설문에 자기 체중을 적는 사람이 실제로 잰 체중보다 작은 값을 댄다.
 - [자기 키를 크게 답하기](../docs/overreporting-own-height.md) 설문이나 프로필에 자기 키를 적는 사람이 실제로 잰 키보다 큰 값을 댄다.
 - [적대적 귀인 편향](../docs/hostile-attribution-bias.md) 사람이 의도가 애매한 남의 행동을 자기를 해치려고 일부러 한 것으로 받아들인다.
 - [처분 효과](../docs/disposition-effect.md) 이익이 난 투자 자산은 일찍 팔고 손실이 난 투자 자산은 오래 쥐고 있는 투자자의 행동이다.
