@@ -1,56 +1,16 @@
 {
   "version": 1,
-  "savedAt": "2026-12-06T12:25:09.701Z",
-  "nextSeq": 7751,
-  "stops": 441,
+  "savedAt": "2026-12-06T15:32:49.936Z",
+  "nextSeq": 7763,
+  "stops": 442,
   "items": [
     {
-      "id": "91bc1a5c",
-      "title": "reading-notes 보강: 학술 다른 시기",
+      "id": "cefbb2f1",
+      "title": "운전자 사이 신호 오해 보강: 학술 파편",
       "priority": 50,
-      "note": "2026-12-06 회차 440: GQ Korea 2023-09-01 더함. Burrows 2001-10 asu.elsevierpure 원문 200자 넘음. 학술은 2005 하나뿐",
-      "createdAt": "2026-12-06T12:16:12.976Z",
-      "seq": 7749
-    },
-    {
-      "id": "da729897",
-      "title": "asking-to-burn-letters 보강: SNS 파편, 부탁대로 태운 장면",
-      "priority": 50,
-      "note": "2026-12-06 회차 440: SNS 1인칭 다시 못 찾음. reddit 은 old.reddit 302 로그인, www 는 본문 없음. Straight Dope search.json 'burn this letter' 등 결과 실존인물·가사뿐. 다음엔 Straight Dope 'old love letters' burn, 한국어 '편지 다 태웠다' 첫사랑. damoang 403",
-      "createdAt": "2026-12-06T12:24:41.873Z",
-      "seq": 7750
-    },
-    {
-      "id": "47b1e437",
-      "title": "hazard-light-thank-you 관계: 비상등 오해와 사고",
-      "priority": 30,
-      "note": "2026-12-01 회차 401: 상위 gratitude 넣음. 결과 간선 상대가 될 '운전자 신호 오해' 문서 없음. 근거 후보 1997-12-04 참의원 지방행정위 회의록 パッシングやハザードランプによる合図が時にはドライバー間の誤解を呼んで大変大きな事故につながっている",
-      "createdAt": "2026-12-01T15:17:31.216Z",
-      "seq": 7234
-    },
-    {
-      "id": "e010bac2",
-      "title": "body-doubling 관계: behaving-better-when-watched, procrastination",
-      "priority": 30,
-      "note": "2026-12-01 회차 403 신규. thelinknewspaper 2021 원문 A 'With no one but myself to keep me accountable academically, I got into the habit of ignoring schoolwork' 는 혼자일 때 미루기. HN 8893203 (2015-01-15) 아무도 화면을 못 보면 고양이 영상, 카페에선 집중. 블라인드 2021-10-06 스카 같이 공부할 사람. 내일신문 646015 2021 온라인 독서실, 캠스터디",
-      "createdAt": "2026-12-01T21:09:35.523Z",
-      "seq": 7255
-    },
-    {
-      "id": "44d2407f",
-      "title": "changing-tastes-for-a-partner 보강: 한국어 SNS 파편, 관계",
-      "priority": 30,
-      "note": "2026-12-01 회차 403 신규. greatergood how_your_relationship_can_expand_your_sense_of_self 2022 'take on each other’s characteristics, quirks, interests'. bustle 2021-09-23 relationship-chameleon. frontiersin fpsyg.2020.00938 자기 개념 통합. 한국어 SNS 미발견",
-      "createdAt": "2026-12-01T21:15:07.458Z",
-      "seq": 7256
-    },
-    {
-      "id": "ef99c8c4",
-      "title": "asexuality 관계: sexual-desire-discrepancy, 금욕과의 구별",
-      "priority": 30,
-      "note": "2026-12-01 회차 403 신규. scientificamerican bering-in-mind 2009-10-29 'aren’t simply celibate, which is a lifestyle choice'. khan 201408271703235 성욕저하와 구분(고통 없음), 고등학생 게시글 1인칭",
-      "createdAt": "2026-12-01T21:18:19.415Z",
-      "seq": 7257
+      "note": "2026-12-06 회차 441: MDPI Sustainability 16(11) 4833 (2024) 남아공 운전자 상향등 감사/경고 오해, curl 403. whiterose 162333 Lee 2021 확인됨, 오해 자체는 아님",
+      "createdAt": "2026-12-06T15:31:23.088Z",
+      "seq": 7761
     },
     {
       "id": "2f46b516",
@@ -59,14 +19,6 @@
       "note": "2026-12-01 회차 403 신규. 종교성과 죄책감 인과 후보 straightdope 22718. postcoital-dysphoria 관계 후보(kormedi 1726485 자위 후 우울). smsna masturbation-and-guilt 발행일 미상 8%. huffingtonpost.kr 82015 2019 첫 자위 뒤 순결 서약(화자 이름이 바로 뒤). Ellis 13610 은 이미 4문서 사용. PMC12013116 은 봇 확인이라 BMC 판으로 씀",
       "createdAt": "2026-12-01T21:22:48.242Z",
       "seq": 7258
-    },
-    {
-      "id": "3b1762d5",
-      "title": "status-quo-bias 관계: loss-aversion 원인, exiting-the-way-you-came 하위 후보",
-      "priority": 30,
-      "note": "2026-12-01 회차 403 신규. sas.upenn.edu/~baron/journal/06002 Gal 2006 'status quo bias ... is similarly attributed to loss aversion'(저자는 반대). ohmynews A0002756604 대안이 많을수록 현상유지 심리 강해짐(조건). economist ecn201709100010 '고집의 오류'. gsb.stanford.edu power-doing-nothing 2018 default effect",
-      "createdAt": "2026-12-01T21:34:16.291Z",
-      "seq": 7260
     },
     {
       "id": "1ff01e02",
@@ -883,6 +835,22 @@
       "note": "2026-12-06 회차 440 신규. brunch @baei/36 뒤쪽에 보온밥솥이 들어온 뒤 늦는 식구 공기를 밥솥 안에 넣어 두었다는 대목. aol stay-home-mom-refuses-change 2025-11-10 'Having a plate of warm food for him after he gets home'. 학술 파편 없음, Devine 2006 PMC1694441 reCAPTCHA",
       "createdAt": "2026-12-06T12:15:23.317Z",
       "seq": 7748
+    },
+    {
+      "id": "b7668299",
+      "title": "changing-tastes-for-a-partner 관계",
+      "priority": 30,
+      "note": "2026-12-06 회차 441: 한국어 SNS 네이트판 368231711 더함. 관계 후보 greatergood 2022 자기 확장, bustle 2021-09-23 relationship-chameleon. 네이트판 341312438 (2018-03-09) 전남친 영향으로 옷 입는 법 바뀜",
+      "createdAt": "2026-12-06T15:31:11.908Z",
+      "seq": 7760
+    },
+    {
+      "id": "5b9d2cc9",
+      "title": "asexuality 관계: sexual-desire-discrepancy",
+      "priority": 30,
+      "note": "2026-12-06 회차 441: 인과 직접 대목 없음. embracesexualwellness 2024-06-27 'may be wary of becoming involved with an allosexual due to the mismatch in sexual needs'. mic.com 2021-06-29 mismatched sex drives. MDPI 2827474 403. scientificamerican 2009-10-29 celibate 구별",
+      "createdAt": "2026-12-06T15:32:28.721Z",
+      "seq": 7762
     },
     {
       "id": "9634edf0",
@@ -3827,6 +3795,22 @@
       "note": "2026-11-04 매체 후보: uswitch.com/media-centre/2026/06/im-outside-one-in-three-gen-z-have-ditched-the-doorbell/, thebuzzmagazines 2019-06 doorbell-debate, yougov 20170829-8d3ae-2. 회차 435 매체 후보 더: honoluluadvertiser.com/article/2010/Jan/26/il/hawaii1260305.html AP 'Knocking on doors is so last century' 2010-01-26 'The answer, of course, was that texts had been silently exchanged, rendering obsolete the ridiculously old-fashioned routine of ringing a bell, knocking,'(대시 글자 깨짐 주의). 학술이나 SNS 필요(HN algolia 검색 무소득). hesitating-at-the-door 관계 후보",
       "createdAt": "2026-12-05T21:25:42.198Z",
       "seq": 7688
+    },
+    {
+      "id": "5ffb0b16",
+      "title": "body-doubling 하위 후보: 스터디위드미, 캠스터디",
+      "priority": 10,
+      "note": "2026-12-06 회차 441: thelinknewspaper 2021 친구와 영상통화로 같이 공부. 내일신문 646015 2021 온라인 독서실, 캠스터디",
+      "createdAt": "2026-12-06T15:09:24.987Z",
+      "seq": 7758
+    },
+    {
+      "id": "a64b7d00",
+      "title": "들킬까 봐 받은 편지 없애기",
+      "priority": 10,
+      "note": "2026-12-06 회차 441: Straight Dope 207633 (2003-10-15) 'Given the nature of this communication I thought it prudent to destroy the letter'. asking-to-burn-letters 와 관계 후보",
+      "createdAt": "2026-12-06T15:23:06.485Z",
+      "seq": 7759
     },
     {
       "id": "02b2f242",
