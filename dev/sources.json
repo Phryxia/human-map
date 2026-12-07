@@ -44037,5 +44037,23 @@
     "first": "2026-12-07",
     "last": "2026-12-07",
     "result": "UNREACHABLE"
+  },
+  "https://news.ycombinator.com/item?id=33513726": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
+  },
+  "https://www.ddaily.co.kr/page/view/2025090811170755550": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
+  },
+  "https://www.atlantis-press.com/article/126024378": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
   }
 }

@@ -511,6 +511,7 @@
 - [병적 호기심](docs/morbid-curiosity.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [보내기 전 메시지 다시 읽기](docs/rereading-messages-before-sending.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [보내지 않는 편지 쓰기](docs/unsent-letters.md) ([메시지와 휴대전화](groups/messages-and-phones.md), [가까운 사이의 감정과 말](groups/close-relationships.md))
+- [보낸 메시지 지우기](docs/unsending-messages.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [보낸 메시지 후회](docs/senders-remorse.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [보는 눈이 있을 때 행동 바꾸기](docs/behaving-better-when-watched.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [보도블록 금 밟지 않기](docs/avoiding-pavement-cracks.md) ([걱정과 기분](groups/worry-and-mood.md))
