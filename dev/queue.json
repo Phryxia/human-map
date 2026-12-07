@@ -1,113 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-07T18:29:05.553Z",
-  "nextSeq": 7898,
-  "stops": 451,
+  "savedAt": "2026-12-07T21:34:22.453Z",
+  "nextSeq": 7930,
+  "stops": 452,
   "items": [
-    {
-      "id": "a841737c",
-      "title": "inscribing-gift-books 보강: 받은 사람이 몇 해 뒤 글귀를 다시 읽는 면",
-      "priority": 50,
-      "note": "2026-12-07 한국어 출처는 brunch 뿐. 82cook 연결 안 됨. 서울신문 2018-01-08 윤성근 칼럼은 독자 메모 이야기",
-      "createdAt": "2026-12-07T15:24:15.085Z",
-      "seq": 7879
-    },
-    {
-      "id": "550c28ee",
-      "title": "wishing-on-birthday-candles 보강: 문학 파편",
-      "priority": 50,
-      "note": "2026-12-07 Gutenberg 17145, 21901, 43569, 24697, 27391, 73659 에 촛불 소원 장면 없음. 1922 Macon Beacon sn83016943 1922-10-06 5면 후보 있음",
-      "createdAt": "2026-12-07T15:35:59.827Z",
-      "seq": 7880
-    },
-    {
-      "id": "373eae86",
-      "title": "toasting-with-drinks 보강: 건배 때 눈 맞춤",
-      "priority": 50,
-      "note": "2026-12-07 학술 출처 못 찾음. Dunbar 외 2016 s40750-016-0058-4 는 함께 마시기와 결속 대목",
-      "createdAt": "2026-12-07T15:37:57.846Z",
-      "seq": 7881
-    },
-    {
-      "id": "778c4092",
-      "title": "opening-gifts-in-front-of-giver 보강: 문학 파편",
-      "priority": 50,
-      "note": "2026-12-07 Anne of Green Gables 25장 매슈의 선물 장면은 Gutenberg 45 가 이미 4개 문서 사용이라 못 씀",
-      "createdAt": "2026-12-07T15:42:39.917Z",
-      "seq": 7882
-    },
-    {
-      "id": "9a48cd2f",
-      "title": "bringing-back-food-undeclared 보강: 학술·SNS 파편",
-      "priority": 50,
-      "note": "회차 450: 공공 Defra 2014, 매체 세계일보 2024. 후보 arXiv 1702.04044 Lane 외 2017(이유 말하지 않음), NZ Herald 2019 MPI 'unintentionally failed to declare'(개인 사례 기사)",
-      "createdAt": "2026-12-07T18:24:02.753Z",
-      "seq": 7895
-    },
-    {
-      "id": "a0baba94",
-      "title": "crossing-while-barrier-lowering 보강: SNS 파편",
-      "priority": 50,
-      "note": "회차 450: 학술 Liang 외 2017 HAL, 공공 Network Rail 2018, 매체 경향 2026. driving-around-road-barricades 와 공통 상위 후보",
-      "createdAt": "2026-12-07T18:24:55.235Z",
-      "seq": 7896
-    },
-    {
-      "id": "d12b86d7",
-      "title": "cleaning-ears-with-cotton-swabs 보강: 2000년 이전 파편",
-      "priority": 50,
-      "note": "회차 450: 학술 BJGP 2011, 공공 질병청 2025, 매체 머니투데이 2026. Hobson·Lavy 2005 PMC1181836 은 PMC reCAPTCHA",
-      "createdAt": "2026-12-07T18:25:59.025Z",
-      "seq": 7897
-    },
-    {
-      "id": "fa4b7b84",
-      "title": "clearing-throat-to-announce-presence 보강: 학술 파편",
-      "priority": 30,
-      "note": "2026-11-04 'ahem' 학술 검색은 사전 항목뿐. Wharton 2003 ResearchGate 403 / 2026-11-24 Trouvain·Truong 2012, Trouvain 2014 (coli.uni-saarland.de) 는 PDF 뿐 / 2026-12-03 Europe PMC throat clearing+presence 검색은 틱·음성장애뿐",
-      "createdAt": "2026-12-03T03:14:19.214Z",
-      "seq": 7403
-    },
-    {
-      "id": "4d4e351b",
-      "title": "isolation-after-driving-cessation 보강: delaying-driving-cessation 관계",
-      "priority": 30,
-      "note": "2026-11-18 인과 한 문장 못 찾음 / 2026-11-24 ajc.com should-i-still-be-driving 'fear of isolation' 은 고립의 두려움이라 약함. 고립 두려움 문서를 따로 둘지 정할 것",
-      "createdAt": "2026-12-03T03:14:52.209Z",
-      "seq": 7405
-    },
-    {
-      "id": "85485034",
-      "title": "sensitive-tasks-on-public-wifi 보강: 한국어 파편",
-      "priority": 30,
-      "note": "2026-11-26 KISA·과기정통부 실태조사 HTML 에 비율 없음 / 2026-12-03 boannews 54100 403, 한국어 검색은 보안 가이드뿐. 매체 후보: researchco.ca 2025-12-18, comparethemarket 2026 britains-wifi-blind-spot",
-      "createdAt": "2026-12-03T03:15:23.175Z",
-      "seq": 7406
-    },
-    {
-      "id": "fd99acf4",
-      "title": "near-miss-effect 관계: loss-chasing",
-      "priority": 30,
-      "note": "2026-12-03 근거 원문 아직 없음. gambleaware.nsw.gov.au poker-machines 'encourages you to keep playing'(발행일 미상)",
-      "createdAt": "2026-12-03T03:17:04.615Z",
-      "seq": 7407
-    },
-    {
-      "id": "ed3cc3ba",
-      "title": "keeping-locks-of-hair 보강: 시기 변화",
-      "priority": 30,
-      "note": "2026-11-20 Lutz 2010 초록 없음, Little Women 514 는 4개 문서 사용 중. 2026-11-26 startribune 403, nationalarchives 405. 2026-12-03 rafmuseum ?p=9705 는 홈으로 감, hardinmuseums 404, Anne of Green Gables 45 는 4개 문서 사용 중, loc.gov 봇 확인. 필요: 1900~2000 파편",
-      "createdAt": "2026-12-03T03:20:00.926Z",
-      "seq": 7408
-    },
-    {
-      "id": "23b873a4",
-      "title": "rebound-relationship 보강: 관계, 공공 파편",
-      "priority": 30,
-      "note": "2026-12-03 BBC 코리아 2019 추가. holding-back-tears-at-breakup·reluctant-parting 관계 검토. 공공 파편 없음",
-      "createdAt": "2026-12-03T03:21:00.415Z",
-      "seq": 7409
-    },
     {
       "id": "0938ccb6",
       "title": "watching-reactions-to-mentioning-the-dead 관계: avoiding-the-grieving-and-ill",
@@ -259,14 +155,6 @@
       "note": "2026-12-04 startsat60 2026 [^3] 은 어둠 속에 앉기와 일찍 잠자리 들기를 한 문장에 묶음. 공통 상위 문서 없음",
       "createdAt": "2026-12-04T00:12:30.913Z",
       "seq": 7499
-    },
-    {
-      "id": "ce5d47a4",
-      "title": "underreporting-food-intake 상위 검토: underreporting-undesirable-behavior",
-      "priority": 30,
-      "note": "2026-12-04 FoodNavigator 2018 'some change what they record knowing they are part of a survey'. 먹은 양 축소가 나쁘게 보이는 행동 축소의 특수한 경우인지 받칠 출처 필요. age-heaping, rounding-reported-weight 는 judgment-biases 묶음 roots 에 그대로",
-      "createdAt": "2026-12-04T06:35:22.627Z",
-      "seq": 7533
     },
     {
       "id": "ef72c32f",
@@ -877,14 +765,6 @@
       "seq": 7819
     },
     {
-      "id": "a4a4202a",
-      "title": "doorknob-phenomenon 관계: withholding-information-from-doctors",
-      "priority": 30,
-      "note": "회차 446: 원인 not-asking-doctors-questions 그음(AAFP 2018). CBS 2005 'patients natural reluctance to reveal frightening or embarrassing symptoms make those questions at the doorknob almost inevitable' 는 이미 [^1] 과 같은 출처라 다른 출처 필요. Harvard RMF 2019 공공 후보",
-      "createdAt": "2026-12-07T06:32:34.477Z",
-      "seq": 7828
-    },
-    {
       "id": "5ecf3bd9",
       "title": "congratulating-while-envious 보강: 2010년대 비학술 파편",
       "priority": 30,
@@ -909,14 +789,6 @@
       "seq": 7847
     },
     {
-      "id": "069d56e1",
-      "title": "softening-messages-with-laughter 보강: 한국어 ㅋㅋ 파편, 2010년 이전 파편",
-      "priority": 30,
-      "note": "회차 447 신설: 2019 colorado.edu, 2021 Frontiers Schneier, 2022 VICE, 2023 HN 37229196. 한국어 ㅋㅋ 를 붙이지 않으면 화난 것 같아 붙인다는 대목 필요. 관계 후보 laughing-at-own-jokes(HN 댓글 'like I'm laughing at my own joke', 인과 아님). 후보 thecrimson 2020-09-22 vatan-lol",
-      "createdAt": "2026-12-07T09:28:50.289Z",
-      "seq": 7848
-    },
-    {
       "id": "ac0ebedc",
       "title": "screenshotting-conversations-for-advice 보강: 확인되는 학술 파편, 한국어 파편",
       "priority": 30,
@@ -925,28 +797,92 @@
       "seq": 7850
     },
     {
-      "id": "86bbdd3e",
-      "title": "removing-photos-with-an-ex 보강: 학술 파편, 관계",
-      "priority": 30,
-      "note": "회차 447 신설: 매체 LiveScience 2014, SNS 블라인드 2024. 학술 후보 Whittaker·Sas 디지털 소유물 삭제 연구(The Week 2013-05-18 theweek.com/articles/464233 'For the deleters, their actions are often impulsive'). 관계 후보 discarding-an-exs-belongings, checking-an-exs-social-media(PMC3472530 Marshall 2012)",
-      "createdAt": "2026-12-07T09:37:13.917Z",
-      "seq": 7852
-    },
-    {
-      "id": "c315cbc2",
-      "title": "reacting-instead-of-replying 보강: 받는 쪽 반응, 관계",
-      "priority": 30,
-      "note": "회차 447 신설. 서울경제 2023-02-14 같은 기사 b 대목 '보고받으면 네 고생하셨어요 라고 끝내지 않냐' 는 받는 쪽. Upworthy 2024-07-23 thumbs-up 업무 단체방. 관계 후보 leaving-messages-on-read, delaying-message-replies",
-      "createdAt": "2026-12-07T09:39:28.784Z",
-      "seq": 7853
-    },
-    {
       "id": "a03930fb",
       "title": "piling-on-group-congratulations 보강: 한국어 단톡방 파편, 학술 파편",
       "priority": 30,
       "note": "회차 447 신설: 매체 harzing 2016, SNS HN 40986612. 후보 HN 32213849 2022 회사가 Reply All 'Congrats!' 를 권함. 학술 후보 Kreuder 외 2024 Sci Rep s41598-024-67915-9 WhatsApp 단체방 동조(공격 규범). 브런치 @paron 은 order-envy 가 이미 씀",
       "createdAt": "2026-12-07T09:42:34.520Z",
       "seq": 7854
+    },
+    {
+      "id": "d1dab989",
+      "title": "clearing-throat-to-announce-presence 보강: 학술 파편",
+      "priority": 30,
+      "note": "2026-11-04 'ahem' 학술 검색은 사전 항목뿐. Wharton 2003 ResearchGate 403 / 2026-11-24 Trouvain·Truong 2012, Trouvain 2014 는 PDF 뿐 / 2026-12-03 Europe PMC 는 틱·음성장애뿐 / 회차 451: Goffman 1981 Forms of Talk, Hoey 2020 Waiting to Inhale 은 PDF 뿐",
+      "createdAt": "2026-12-07T21:15:41.177Z",
+      "seq": 7915
+    },
+    {
+      "id": "f44ce55c",
+      "title": "isolation-after-driving-cessation 보강: delaying-driving-cessation 관계",
+      "priority": 30,
+      "note": "2026-11-18 인과 한 문장 못 찾음 / 2026-11-24 ajc.com 'fear of isolation' 약함 / 회차 451: umich 뉴스, Qin 2019 PMC6846187 는 운전 중단 뒤 고립만 말함. 미루는 이유로 고립을 든 원문 없음",
+      "createdAt": "2026-12-07T21:16:47.692Z",
+      "seq": 7916
+    },
+    {
+      "id": "b897263a",
+      "title": "sensitive-tasks-on-public-wifi 보강: 한국어 파편",
+      "priority": 30,
+      "note": "2026-11-26 KISA·과기정통부 실태조사 HTML 에 비율 없음 / 2026-12-03 boannews 54100 403 / 회차 451: 한국어 검색은 카페 와이파이 설정 글과 모바일금융 이용률뿐. 매체 후보: researchco.ca 2025-12-18, comparethemarket 2026",
+      "createdAt": "2026-12-07T21:17:59.205Z",
+      "seq": 7917
+    },
+    {
+      "id": "8e6cddc3",
+      "title": "near-miss-effect 관계: loss-chasing",
+      "priority": 30,
+      "note": "2026-12-03 근거 원문 아직 없음. gambleaware.nsw.gov.au 'encourages you to keep playing'(발행일 미상) / 회차 451: 복권 긁기 연구는 계속하려는 충동만 늘고 구매는 같음. PMC5663799 리뷰는 각성·좌절. 손실 만회와 잇는 문장 없음",
+      "createdAt": "2026-12-07T21:20:05.653Z",
+      "seq": 7919
+    },
+    {
+      "id": "5fc75ea0",
+      "title": "keeping-locks-of-hair 보강: 시기 변화",
+      "priority": 30,
+      "note": "2026-11-20 Lutz 2010 초록 없음, Little Women 514·Anne 45 는 4개 문서 사용 중. startribune 403, nationalarchives 405, rafmuseum 홈, hardinmuseums 404, loc.gov 봇 확인 / 회차 451: Gutenberg 157·1450·498·113·47·146·402·51·544 와 Little Colonel·Patty·Bobbsey 에 머리카락 간직 장면 없음. 필요: 1900~2000 파편",
+      "createdAt": "2026-12-07T21:20:27.799Z",
+      "seq": 7920
+    },
+    {
+      "id": "d43ec4fc",
+      "title": "rebound-relationship 보강: 관계, 공공 파편",
+      "priority": 30,
+      "note": "2026-12-03 BBC 코리아 2019 추가. holding-back-tears-at-breakup·reluctant-parting 관계 검토. 공공 파편 없음",
+      "createdAt": "2026-12-07T21:23:35.362Z",
+      "seq": 7921
+    },
+    {
+      "id": "de30d009",
+      "title": "softening-messages-with-laughter 보강: 한국어 ㅋㅋ 파편, 2010년 이전 파편",
+      "priority": 30,
+      "note": "회차 451: 브라보마이라이프 2021 이모티콘 파편 추가(ㅋㅋ 낱말은 없음). ㅋㅋ 를 붙이지 않으면 화난 것 같다는 대목과 2010년 이전 파편은 아직 없음",
+      "createdAt": "2026-12-07T21:24:58.178Z",
+      "seq": 7922
+    },
+    {
+      "id": "069cca6f",
+      "title": "doorknob-phenomenon 관계: withholding-information-from-doctors",
+      "priority": 30,
+      "note": "회차 446: 원인 not-asking-doctors-questions 그음(AAFP 2018). CBS 2005 는 [^1] 과 같은 출처 / 회차 451: Harvard RMF 2019 는 당혹감 언급 없음, comm.uky.edu 2020 포스터는 Anubis 봇 확인, urologytimes 2006 은 미확인. 숨기기와 잇는 인과 문장 필요",
+      "createdAt": "2026-12-07T21:25:17.172Z",
+      "seq": 7923
+    },
+    {
+      "id": "834ccfab",
+      "title": "removing-photos-with-an-ex 보강: 관계",
+      "priority": 30,
+      "note": "회차 451: Sas·Whittaker 2013 학술 파편 추가. 관계 후보 discarding-an-exs-belongings, checking-an-exs-social-media(PMC3472530 Marshall 2012)",
+      "createdAt": "2026-12-07T21:26:07.833Z",
+      "seq": 7924
+    },
+    {
+      "id": "4e456b9f",
+      "title": "reacting-instead-of-replying 보강: 관계",
+      "priority": 30,
+      "note": "회차 451: Upworthy 2024 받는 쪽 파편 추가. 관계 후보 leaving-messages-on-read, delaying-message-replies. rnz.co.nz 518016 (2024-05-28) 'passive aggressive brush off' 도 후보",
+      "createdAt": "2026-12-07T21:27:18.457Z",
+      "seq": 7925
     },
     {
       "id": "9634edf0",
@@ -1115,14 +1051,6 @@
       "note": "2026-10-21 후보: nocutnews.co.kr/news/4596718 (2016-05-22) 노스탤지어가 고향 그리움 병명에서 출발(기사는 향수병과 같은 말로 씀). brunch.co.kr/@illajang/53 (2026-09-19) 노스탤지어와 아네모이아 구분, 그리움은 우울과 달리 따뜻함. kbmaeil.com/article/201409050109180 (2014-09-05) 추석 그때 그 시절. seoulalien.substack.com/p/30 (2021-05-08) 추억과 야만 생각이 함께(원문 대시)",
       "createdAt": "2026-10-21T18:48:14.874Z",
       "seq": 860
-    },
-    {
-      "id": "037a3753",
-      "title": "overfilling-buffet-plates 보강: 비율(대만 1인당 115g)과 쟁반 조건",
-      "priority": 20,
-      "note": "2026-10-21 후보: taiwannews.com.tw/news/6246839 (2025-11-18) 대만 뷔페 손님 1인당 평균 115g, 무제한 방식이 먹을 수 있는 것보다 많이 담게 한다(원인 '욕심' 간선 후보). cbsm.com/articles/32656 (Sarjahani 2009) 쟁반 사용 시 낭비가 유의하게 많음(초록 재수록 사이트). dcinside slife 624099 (2025-04-10) 욕심부려 담았다가 버림(욕설 포함)",
-      "createdAt": "2026-10-21T18:55:01.956Z",
-      "seq": 861
     },
     {
       "id": "64f4058e",
@@ -1405,22 +1333,6 @@
       "seq": 5868
     },
     {
-      "id": "3e6fcba3",
-      "title": "letting-gift-cards-and-points-expire 보강: 2000년대 학술 파편",
-      "priority": 20,
-      "note": "2026-11-20 웹 검색에 2008~2009 공개 학술 없음(paymentsjournal, gcn, pbs 2023~2026 매체뿐). 다음: SSRN, RePEc 'gift card breakage'. 이전: emerald Horne 2007 Cloudflare",
-      "createdAt": "2026-11-20T09:31:14.160Z",
-      "seq": 5869
-    },
-    {
-      "id": "e7b61f5b",
-      "title": "betting-on-overdue-lottery-numbers 보강: 한국어 파편, hot hand 대립",
-      "priority": 20,
-      "note": "2026-11-20 GQ Korea ?p=343790 (2025-11-01) 본문이 받아지지 않고 소제목 '오래 안 나온 숫자는 이제 나올 차례다?' 만 있음. maily.so lottospecial 8mo5e3l1o9p 는 제외수(반대 방향). 이전: repec Dillon & Lybbert 2024 hot hand 대목",
-      "createdAt": "2026-11-20T09:31:36.986Z",
-      "seq": 5870
-    },
-    {
       "id": "682a00b5",
       "title": "attraction-outside-relationship 보강: 한국어 SNS·공공 파편",
       "priority": 20,
@@ -1515,14 +1427,6 @@
       "note": "2026-11-20 상위 후보 없음(unrequited-love 는 마음, 이 문서는 행동이라 특수한 경우 아님). insight 472869 는 이미 [^4] 이고 '눈이라도 마주칠 때면 얼굴이 새빨갛게 달아올라' 는 눈맞춤 때문이지 훔쳐보기 때문이 아님. 훔쳐보다 들켜 얼굴이 붉어졌다는 대목이 있어야 결과 간선. gutenberg 1611 Seventeen 2장 후보",
       "createdAt": "2026-11-20T21:14:24.522Z",
       "seq": 5956
-    },
-    {
-      "id": "42c5954c",
-      "title": "delaying-hearing-help 와 hiding-hearing-loss 원인 간선",
-      "priority": 20,
-      "note": "2026-11-20 racgp newsGP 2025-09-03 을 [^4] 로 더함(낙인이 도움 구하기를 막음). 숨기려고 미룬다는 한 문장 대목은 못 찾음. 후보: 같은 기사 'one third of adults over 50 keep their condition secret out of fear of judgement'(같은 URL 이라 hiding-hearing-loss 쪽에만), bravo.etoday.co.kr atc_view/8742 2018-06-29 '주변 사람들의 시선을 의식하게 되기 때문이다'(not-wearing-hearing-aids 원인 후보), frontiersin fdgth.2023.1075502 'Some also oppose hearing intervention with hearing aids due to social stigma.'",
-      "createdAt": "2026-11-20T21:19:39.230Z",
-      "seq": 5957
     },
     {
       "id": "e39707d4",
@@ -2101,6 +2005,38 @@
       "seq": 7849
     },
     {
+      "id": "6dfe8017",
+      "title": "overfilling-buffet-plates 보강: 대만 1인당 115g 비율",
+      "priority": 20,
+      "note": "회차 451: Sarjahani 2009 쟁반 파편 추가. taiwannews.com.tw/news/6246839 는 403",
+      "createdAt": "2026-12-07T21:18:35.817Z",
+      "seq": 7918
+    },
+    {
+      "id": "a4e6909b",
+      "title": "letting-gift-cards-and-points-expire 보강: 2000년대 학술 파편",
+      "priority": 20,
+      "note": "2026-11-20 웹 검색에 2008~2009 공개 학술 없음. 이전: emerald Horne 2007 Cloudflare / 회차 451: econpapers Offenberg 2007 JEP 초록은 재판매 가치뿐, Horne CIA2013 은 PDF. 후보 yougov 37233 (51% 잊음, 매체)",
+      "createdAt": "2026-12-07T21:28:25.300Z",
+      "seq": 7926
+    },
+    {
+      "id": "2fff40e4",
+      "title": "delaying-hearing-help 와 hiding-hearing-loss 원인 간선",
+      "priority": 20,
+      "note": "2026-11-20 racgp newsGP 2025-09-03 [^4] 더함. 숨기려고 미룬다는 한 문장 대목 못 찾음 / 회차 451: bravo 8742 와 frontiersin fdgth.2023.1075502 는 not-wearing-hearing-aids 에 씀(원인 minding-what-others-think)",
+      "createdAt": "2026-12-07T21:33:11.162Z",
+      "seq": 7928
+    },
+    {
+      "id": "ce93a855",
+      "title": "betting-on-overdue-lottery-numbers 보강: hot hand 대립",
+      "priority": 20,
+      "note": "회차 451: GQ Korea 2025 한국어 파편 추가. 대립 근거 후보 doaj f5a05468 JDM 2023 (번호 선택은 도박사의 오류, 조합은 hot hand)",
+      "createdAt": "2026-12-07T21:33:57.899Z",
+      "seq": 7929
+    },
+    {
       "id": "9c55db6a",
       "title": "nonurgent-emergency-room-visits 와 medical-care-avoidance 관계",
       "priority": 15,
@@ -2405,28 +2341,12 @@
       "seq": 2988
     },
     {
-      "id": "f7926267",
-      "title": "약속 취소 핑계가 거짓일 때의 서운함",
-      "priority": 10,
-      "note": "2026-11-01 Futurity ?p=2863122 (2023-01-25) Chopik 연구: 참가자 80%가 취소 이유가 거짓이면 속상하다. making-excuses-to-skip-plans 결과 후보. Global News 2807021, Ipsos en-ca/node/1031526 (2024-10-03) 48% 핑계 지어냄 도 후보",
-      "createdAt": "2026-11-01T09:11:14.107Z",
-      "seq": 3101
-    },
-    {
       "id": "4d59b071",
       "title": "가난한 친척 외면하기",
       "priority": 10,
       "note": "2026-11-01 문학 후보: Vanity Fair(Gutenberg 599, 이미 2개 문서) 44장 'denies a poor relation'. 비문학 파편 없음. Curl, Lareau, Wu 2018 Sociological Forum socf.12461 계층 상승자와 가족의 충돌(초록 못 읽음). philnews 2025-08-14 은 친척 돈 부탁을 피하려 가난한 척하기라 별개 현상 후보. embarrassed-by-parents 와 관계 검토",
       "createdAt": "2026-11-01T18:35:11.465Z",
       "seq": 3164
-    },
-    {
-      "id": "56dcfd10",
-      "title": "나쁘게 보이는 행동 줄여 답하기",
-      "priority": 10,
-      "note": "2026-11-02 overreporting-desirable-behavior 보강 중. boards.straightdope.com/t/lying-with-statistics/627453/33 (2012-07-09) 부모 옆 신입생 건강 설문 흡연 0%. overreporting-desirable-behavior [^4] Poltavski 2018 이 underreport 도 말함. 대립 또는 형제 현상",
-      "createdAt": "2026-11-02T09:19:51.186Z",
-      "seq": 3250
     },
     {
       "id": "0389050d",
@@ -2443,14 +2363,6 @@
       "note": "2026-11-03 tolerating-unpaid-wages, not-reporting-workplace-injury, enduring-workplace-harassment 의 공통 상위 후보. 상위 문서용 파편 필요",
       "createdAt": "2026-11-03T15:33:57.738Z",
       "seq": 3528
-    },
-    {
-      "id": "a964dadc",
-      "title": "의료진에게 정보 숨기기",
-      "priority": 10,
-      "note": "2026-11-03 privacy-concern [^6] PMC7394042 에서 봄. 개인정보 걱정 때문에 환자가 의료 정보를 말하지 않음, privacy-concern 의 결과 간선 후보",
-      "createdAt": "2026-11-03T21:10:44.272Z",
-      "seq": 3552
     },
     {
       "id": "28bea7be",
@@ -2515,14 +2427,6 @@
       "note": "Chekhov 'Joy' pg13412 'only celebrated people whose names are published in the papers, and now they have gone and published mine!' looking-for-oneself-first 와 관련",
       "createdAt": "2026-11-05T18:13:16.249Z",
       "seq": 3886
-    },
-    {
-      "id": "fed0c580",
-      "title": "검토: go.seoul 2019-04-02 공공기관 상담원 폭언, 스마일 마스크 증후군",
-      "priority": 10,
-      "note": "2026-11-05 m.go.seoul.co.kr/news/2019/04/02/20190402008014 '민원인의 폭언 등으로 스마일 마스크 증후군에 시달렸다' customer-verbal-abuse 결과 후보(진단명 있음, 출처를 밝혀 쓸 것). Szczygiel 2021 fpsyg.2020.506085 고객 무례가 표면 행위를 늘림",
-      "createdAt": "2026-11-05T21:27:08.966Z",
-      "seq": 3903
     },
     {
       "id": "da015d14",
@@ -4011,6 +3915,14 @@
       "note": "회차 450 탐색에서 find 겹침 없음. 공공(세관·검역) HTML 대목 필요",
       "createdAt": "2026-12-07T18:20:06.511Z",
       "seq": 7894
+    },
+    {
+      "id": "80e8df3d",
+      "title": "eating-the-same-breakfast 와 ordering-the-same-dish 관계, SNS·한국어 파편",
+      "priority": 10,
+      "note": "회차 451 신설: 학술 Cadario·Morewedge 2022, 매체 Live Science 2022. Time 2021 time.com/6127616 Morewedge 기고, 주말 아침에는 다양성이 늘어남(나타나지 않는 조건)",
+      "createdAt": "2026-12-07T21:29:53.165Z",
+      "seq": 7927
     },
     {
       "id": "02b2f242",
