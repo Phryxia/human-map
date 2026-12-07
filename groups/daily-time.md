@@ -86,3 +86,4 @@
 - [펜 깨물기](../docs/pen-chewing.md) 글을 쓰거나 무엇에 골몰한 사람이 저도 모르게 펜이나 볼펜 뚜껑을 입에 물고 깨문다.
 - [편식](../docs/picky-eating.md) 아이나 어른이 싫어하는 음식을 가려 먹지 않고 좋아하는 음식만 먹는다.
 - [하려던 여가 대신 누워 화면 보기](../docs/lying-around-instead-of-planned-leisure.md) 쉬는 시간이 생긴 사람이 하고 싶던 활동 대신 누워서 TV나 휴대폰을 보며 그 시간을 보낸다.
+- [할 일 목록 적기](../docs/writing-to-do-lists.md) 해야 할 일이 있는 사람이 그 일들을 목록으로 적어 두고 하나씩 해 나간다.
