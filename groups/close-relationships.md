@@ -195,6 +195,7 @@
 - [편지를 태워 달라고 부탁하기](../docs/asking-to-burn-letters.md) 편지가 남의 눈에 띌까 걱정하는 사람이 편지 안에 받는 사람에게 읽고 나서 태워 달라고 적는다.
 - [할 말을 몰라 아픈 사람과 유족 피하기](../docs/avoiding-the-grieving-and-ill.md) 중병에 걸린 사람이나 가족을 잃은 사람의 주변 사람이 무슨 말을 할지 몰라 그 사람을 찾아가거나 연락하기를 피한다.
 - [함께 묻히기를 바라기](../docs/wishing-to-be-buried-together.md) 어떤 사람은 죽은 뒤 사랑하는 사람이나 반려동물과 한자리에 묻히기를 바라고 그렇게 되도록 미리 손을 쓴다.
+- [헤어진 연인과 찍은 사진 내리기](../docs/removing-photos-with-an-ex.md) 연인과 헤어진 사람이 소셜 미디어나 메신저 프로필에 올려 둔, 상대와 함께 찍은 사진을 내린다.
 - [헤어진 연인에게 연락하기](../docs/contacting-an-ex.md) 연인과 헤어진 사람이 헤어진 상대에게 먼저 문자나 전화로 연락한다.
 - [헤어진 연인의 물건 없애기](../docs/discarding-an-exs-belongings.md) 연인과 헤어진 사람이 상대에게 받은 편지, 사진, 선물을 태우거나 버린다.
 - [헤어진 연인의 SNS 들여다보기](../docs/checking-an-exs-social-media.md) 연인과 헤어진 사람이 헤어진 상대의 SNS 에 찾아 들어가 근황을 살펴본다.
