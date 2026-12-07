@@ -927,6 +927,7 @@
 - [응원 팀의 승리를 내 것처럼 말하기](docs/basking-in-reflected-glory.md) ([스포츠와 놀이](groups/sports-and-games.md))
 - [응원 팀이 진 뒤 거리 두기](docs/cutting-off-reflected-failure.md) ([스포츠와 놀이](groups/sports-and-games.md))
 - [응원하는 팀이 진 뒤 기분 가라앉기](docs/mood-drop-after-teams-loss.md) ([스포츠와 놀이](groups/sports-and-games.md))
+- [의견이 갈릴 때 내기 걸기](docs/betting-to-settle-disagreements.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [의례적 사양](docs/ritual-refusal.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [의무 해제 뒤에도 마스크 쓰기](docs/keeping-mask-after-mandate.md) ([건강과 위험](groups/health-and-safety.md))
 - [의미심장한 글 올리기](docs/vaguebooking.md) ([메시지와 휴대전화](groups/messages-and-phones.md))

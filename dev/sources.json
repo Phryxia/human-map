@@ -44115,5 +44115,34 @@
     "last": "2026-12-07",
     "result": "VERIFIED",
     "lastVerified": "2026-12-07"
+  },
+  "https://www.gutenberg.org/cache/epub/103/pg103-images.html": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
+  },
+  "https://www.gutenberg.org/cache/epub/55283/pg55283-images.html": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
+  },
+  "https://mason.gmu.edu/~rhanson/gamble.html": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
+  },
+  "https://marginalrevolution.com/marginalrevolution/2012/11/a-bet-is-a-tax-on-bullshit.html": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "UNREACHABLE"
+  },
+  "https://vinepair.com/articles/how-smartphones-killed-the-bar-wager/": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
   }
 }
