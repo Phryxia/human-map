@@ -923,6 +923,7 @@
 - [응원하는 팀이 진 뒤 기분 가라앉기](docs/mood-drop-after-teams-loss.md) ([스포츠와 놀이](groups/sports-and-games.md))
 - [의례적 사양](docs/ritual-refusal.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [의무 해제 뒤에도 마스크 쓰기](docs/keeping-mask-after-mandate.md) ([건강과 위험](groups/health-and-safety.md))
+- [의미심장한 글 올리기](docs/vaguebooking.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [의사에게 증상과 습관 줄여 말하기](docs/withholding-information-from-doctors.md) ([건강과 위험](groups/health-and-safety.md))
 - [의사에게 질문하지 못하기](docs/not-asking-doctors-questions.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [의인화](docs/anthropomorphism.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
