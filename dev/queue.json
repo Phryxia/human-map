@@ -1,9 +1,17 @@
 {
   "version": 1,
-  "savedAt": "2026-12-07T03:35:13.813Z",
-  "nextSeq": 7820,
-  "stops": 446,
+  "savedAt": "2026-12-07T06:33:15.984Z",
+  "nextSeq": 7829,
+  "stops": 447,
   "items": [
+    {
+      "id": "4a16c1f1",
+      "title": "congratulating-while-envious 보강: 학술·SNS 파편",
+      "priority": 50,
+      "note": "회차 446: 문학 1844 몽테크리스토, 매체 2026 한국교육신문(envy 와 같은 글). 후보 문학 Chekhov Gooseberries gutenberg 1883 'at the sight of a happy man I was overcome by an oppressive feeling', War and Peace 2600 은 5개 문서 상한이라 못 씀",
+      "createdAt": "2026-12-07T06:22:40.345Z",
+      "seq": 7826
+    },
     {
       "id": "06bf453c",
       "title": "laughing-at-own-jokes 와 laughing-at-the-bosss-jokes 관계",
@@ -867,6 +875,14 @@
       "note": "2026-12-07 회차 445: blaming-others(남 탓하기)는 실패 쪽 절반과 겹치고 Wen 2018 을 함께 씀. 상하위나 인과를 말하는 문장 필요",
       "createdAt": "2026-12-07T03:34:41.155Z",
       "seq": 7819
+    },
+    {
+      "id": "a4a4202a",
+      "title": "doorknob-phenomenon 관계: withholding-information-from-doctors",
+      "priority": 30,
+      "note": "회차 446: 원인 not-asking-doctors-questions 그음(AAFP 2018). CBS 2005 'patients natural reluctance to reveal frightening or embarrassing symptoms make those questions at the doorknob almost inevitable' 는 이미 [^1] 과 같은 출처라 다른 출처 필요. Harvard RMF 2019 공공 후보",
+      "createdAt": "2026-12-07T06:32:34.477Z",
+      "seq": 7828
     },
     {
       "id": "9634edf0",
@@ -3859,6 +3875,14 @@
       "note": "2026-12-06 회차 443: 파이낸셜뉴스 2026-09-03 다음 v.daum.net/v/20260903182730755 '그릇을 씻어 돌려줘야 한다는 부담', 반납이 늦어질수록 미안함. never-returning-a-dish-empty 관계 후보",
       "createdAt": "2026-12-06T21:31:00.568Z",
       "seq": 7789
+    },
+    {
+      "id": "6b1f39e9",
+      "title": "도시의 일요일 우울(city-sunday-gloom)",
+      "priority": 10,
+      "note": "회차 446: 가게가 닫히고 거리가 조용한 도시의 일요일에 우울해지기. 문학 Little Dorrit gutenberg 963 'Melancholy streets, in a penitential garb of soot, steeped the souls of the people who were condemned to look at them out of windows, in dire despondency.' VERIFIED. Lamb 10343 'a gloom for me attendant upon a city Sunday' 와 New Grub Street 1709 'depressing influence of Sunday in London' 은 둘 다 이미 4개 문서가 써 못 씀. 비문학 파편 필요, sunday-night-dread 와 다름",
+      "createdAt": "2026-12-07T06:29:06.566Z",
+      "seq": 7827
     },
     {
       "id": "02b2f242",
