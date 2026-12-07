@@ -136,6 +136,7 @@
   - [보도블록 금 밟지 않기](../docs/avoiding-pavement-cracks.md)
   - [부정 탈까 봐 말 아끼기](../docs/tempting-fate.md)
   - [불길한 숫자 피하기](../docs/avoiding-unlucky-numbers.md)
+  - [생일 촛불 끄며 소원 빌기](../docs/wishing-on-birthday-candles.md)
   - [소원 빌며 동전 던지기](../docs/wishing-coin-toss.md)
   - [행운의 물건 지니기](../docs/carrying-lucky-charms.md)
 - [천둥 번개 무서움](../docs/fear-of-thunderstorms.md) 천둥이 치고 번개가 번쩍이면 사람이 겁에 질려 몸을 떨거나 울거나 잠을 이루지 못한다.
