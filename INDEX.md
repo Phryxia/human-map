@@ -340,6 +340,7 @@
 - [동물에게 말 걸기](docs/talking-to-animals.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [동물에게 먹이 주기](docs/feeding-animals.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [동생 본 맏이의 질투](docs/jealousy-of-a-newborn-sibling.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [동전 던져 결정하기](docs/coin-flip-decision.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [동전을 저금통에 쌓아 두기](docs/keeping-loose-change-in-jars.md) ([돈과 소비](groups/money.md))
 - [동조](docs/conformity.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [되풀이 사과](docs/over-apologizing.md) ([남의 시선과 창피함](groups/others-gaze.md))
