@@ -1,9 +1,81 @@
 {
   "version": 1,
-  "savedAt": "2026-12-07T09:42:44.117Z",
-  "nextSeq": 7855,
-  "stops": 448,
+  "savedAt": "2026-12-07T12:37:13.863Z",
+  "nextSeq": 7875,
+  "stops": 449,
   "items": [
+    {
+      "id": "43053ef5",
+      "title": "dev: style-check 의 앞으로 가 받는 사람 앞으로를 잡는다",
+      "priority": 60,
+      "note": "coin-flip-decision 초안 '볼드우드 앞으로 편지 겉봉을 썼다' 가 막연한 시간으로 걸림. 사람 이름 뒤 '앞으로'(수신인) 는 시간이 아님",
+      "createdAt": "2026-12-07T12:11:15.441Z",
+      "seq": 7865
+    },
+    {
+      "id": "e6caea13",
+      "title": "coin-flip-decision 보강: 비학술 파편, 결과 보고 바람을 아는 면",
+      "priority": 50,
+      "note": "2026-12-07 maily.so/allculture 동전 던지기 상담 글은 계정이 self-consciousness-after-appearance-remark 에 쓰여 못 씀. Levitt w22487 의 'happier six months later' 대목, choice-deferral 관계 검토",
+      "createdAt": "2026-12-07T12:11:15.527Z",
+      "seq": 7866
+    },
+    {
+      "id": "b124b73d",
+      "title": "betting-to-settle-disagreements 보강: 한국어 파편, 스마트폰 이후 시기",
+      "priority": 50,
+      "note": "2026-12-07 brunch.co.kr/@pines365/313 '의견이 갈리면 자연스럽게 내기로 이어지곤 했다' 는 계정이 mistaking-strangers-for-the-deceased 에 쓰여 못 씀. vinepair 2016 은 스마트폰이 바 내기를 없앴다고 말함. damoang·clien 내기 글은 열지 못함",
+      "createdAt": "2026-12-07T12:15:53.451Z",
+      "seq": 7867
+    },
+    {
+      "id": "d6db77a9",
+      "title": "ghostwriting-personal-messages 보강: 위문편지 대필, 한국 근대 문학",
+      "priority": 50,
+      "note": "2026-12-07 bravo.etoday.co.kr atc_view/7006 여고 시절 위문편지 대필 회고(2017) 는 제목에 실명. Two Gentlemen of Verona 2막 1장(Gutenberg 1509) 504. Liu·Kang·Wei 2023 JSPR SAGE 403",
+      "createdAt": "2026-12-07T12:22:12.587Z",
+      "seq": 7868
+    },
+    {
+      "id": "fad040bb",
+      "title": "inscribing-gift-books 보강: 한국어 파편, 받은 사람이 글귀를 다시 읽는 면",
+      "priority": 50,
+      "note": "2026-12-07 한국어 검색은 brunch, maily 뿐. bookriot 은 이미 4개 문서 사용. bookriot 2016 book-inscriptions-as-evidence-of-love 는 받는 쪽 면. metafilter 43004, csmonitor 403",
+      "createdAt": "2026-12-07T12:26:04.692Z",
+      "seq": 7869
+    },
+    {
+      "id": "6592c3bc",
+      "title": "writing-to-do-lists 보강: 한 일을 줄로 지우는 면, 한국어 파편",
+      "priority": 50,
+      "note": "2026-12-07 theweek 628499 'a straight dark line and a sigh of relief' 는 theweek 가 이미 4개 문서 사용. Masicampo & Baumeister 2011 pubmed 21688924 쿠키 확인. apartmenttherapy 403",
+      "createdAt": "2026-12-07T12:29:07.670Z",
+      "seq": 7870
+    },
+    {
+      "id": "5464623c",
+      "title": "wishing-on-birthday-candles 보강: 문학 파편, 이른 시기 파편",
+      "priority": 50,
+      "note": "2026-12-07 Gutenberg 70902 Butler 1924 에는 소원 장면 없음. folklore.usc.edu ?p=74149 503, howstuffworks 403. 모든 파편이 2017 이후",
+      "createdAt": "2026-12-07T12:31:07.399Z",
+      "seq": 7871
+    },
+    {
+      "id": "e86b0ae7",
+      "title": "toasting-with-drinks 보강: 학술 파편, 잔 낮추기와 눈 맞춤",
+      "priority": 50,
+      "note": "2026-12-07 cir.nii.ac.jp crid/1390287363457828992 'Eye-hand coordination when doing a toast' 초록 비어 있음. folklore.usc.edu ?p=32245 503. pressing-drinks-on-others 와 관계 검토",
+      "createdAt": "2026-12-07T12:32:49.465Z",
+      "seq": 7872
+    },
+    {
+      "id": "65375f76",
+      "title": "opening-gifts-in-front-of-giver 보강: 학술, 문학 파편",
+      "priority": 50,
+      "note": "2026-12-07 edepot.wur.nl/380304 403. 같은 straightdope 스레드 2002-10-18 'very embarassing to open gifts in front of a large group' 은 쑥스러움 면. feigning-delight-at-gifts 와 관계 검토",
+      "createdAt": "2026-12-07T12:35:32.253Z",
+      "seq": 7873
+    },
     {
       "id": "fa4b7b84",
       "title": "clearing-throat-to-announce-presence 보강: 학술 파편",
@@ -3931,6 +4003,14 @@
       "note": "회차 447 신설. 보낸 메시지 후회 때문에 지운다는 인과 문장 필요. 학술 후보 Warner 외 CHI 2021 'Oops...: Mobile Message Deletion in Conversation Error and Regret Remediation' 은 PDF 만. 더팩트 2025-08-13 news.tf.co.kr 2233651 '흔적이 남으면 다른 사람들이 무슨 메시지를 지웠는지 묻게 된다'",
       "createdAt": "2026-12-07T09:35:03.147Z",
       "seq": 7851
+    },
+    {
+      "id": "6015d1dc",
+      "title": "악수냐 포옹이냐 인사 머뭇거림",
+      "priority": 10,
+      "note": "2026-12-07 매체 후보만: rnz.co.nz handshake-hug-and-hongi 2026-01-27 'Ever gone in for a handshake just as the other person leans in for a hug?', nzherald 2015-11-08 kiss-on-the-cheek, psychonomic 2020-07-22 awkward. 학술 Kadambi 2020 doi 10.3758/s13414-019-01948-5 HTML 초록 못 엶. 비매체 파편 필요",
+      "createdAt": "2026-12-07T12:37:12.633Z",
+      "seq": 7874
     },
     {
       "id": "02b2f242",
