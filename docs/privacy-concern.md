@@ -34,6 +34,7 @@
 
 ## 결과
 
+- [의사에게 증상과 습관 줄여 말하기](withholding-information-from-doctors.md)[^7]
 - [통계 조사 응답 거부](refusing-statistical-surveys.md)[^5]
 
 ## 대립
