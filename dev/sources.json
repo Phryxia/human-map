@@ -43804,5 +43804,17 @@
     "last": "2026-12-07",
     "result": "VERIFIED",
     "lastVerified": "2026-12-07"
+  },
+  "https://ko.wikisource.org/wiki/%EC%83%81%EC%95%84%ED%83%91/%EA%B8%B8%EC%9D%84_%EB%AC%BB%EA%B8%B0%EC%9A%B4%EB%8B%A4": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
+  },
+  "https://news.ycombinator.com/item?id=9930605": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
   }
 }
