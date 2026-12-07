@@ -398,6 +398,7 @@
 - [멈춰 준 운전자에게 인사하기](docs/thanking-drivers-at-crosswalks.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [멋쩍을 때 뒤통수 긁기](docs/scratching-head-when-sheepish.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [멍때리기](docs/zoning-out.md) ([시간과 하루 습관](groups/daily-time.md))
+- [메시지에 웃음 표시 붙이기](docs/softening-messages-with-laughter.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [메시징 의존](docs/messaging-dependency.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [메신저 알림 꺼 두기](docs/muting-chat-notifications.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [면접 불안](docs/job-interview-anxiety.md) ([일터와 일자리](groups/work.md))
