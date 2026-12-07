@@ -38510,21 +38510,21 @@
   },
   "https://api.crossref.org/works/10.1111/jpr.12285": {
     "first": "2026-11-29",
-    "last": "2026-12-01",
+    "last": "2026-12-07",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-07"
   },
   "https://www.psychologytoday.com/us/blog/dbt-for-daily-life/202408/why-do-you-love-me-the-quest-for-certainty-in-relationships": {
     "first": "2026-11-29",
-    "last": "2026-11-29",
+    "last": "2026-12-07",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-29"
+    "lastVerified": "2026-12-07"
   },
   "https://www.psychologytoday.com/us/blog/liking-the-child-you-love/202605/the-5-word-question-that-can-destroy-loving-relationships": {
     "first": "2026-11-29",
-    "last": "2026-11-29",
+    "last": "2026-12-07",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-29"
+    "lastVerified": "2026-12-07"
   },
   "https://www.brickunderground.com/blog/2011/06/bedbugged_infestation_and_the_people_around_you": {
     "first": "2026-11-29",
@@ -43878,6 +43878,12 @@
     "lastVerified": "2026-12-07"
   },
   "https://www.gutenberg.org/cache/epub/13413/pg13413.txt": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:1537962%20AND%20SRC:MED&resultType=core&format=json": {
     "first": "2026-12-07",
     "last": "2026-12-07",
     "result": "VERIFIED",
