@@ -1,57 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-07T00:28:15.394Z",
-  "nextSeq": 7798,
-  "stops": 445,
+  "savedAt": "2026-12-07T03:35:13.813Z",
+  "nextSeq": 7820,
+  "stops": 446,
   "items": [
-    {
-      "id": "c53e0f89",
-      "title": "family-dinners 와 eating-alone-feelings 관계",
-      "priority": 50,
-      "note": "2026-12-07 서울신문 1991-12-15 기사 seoul.co.kr/news/1991/12/15/19911215015001 가 맞벌이·출퇴근 시간 때문에 혼자 식사하는 어린이가 는다고 씀. HN item?id=30456795(2022-02-24) 봉쇄 때 날마다 함께 저녁 먹던 시절을 그리워함",
-      "createdAt": "2026-12-07T00:18:17.229Z",
-      "seq": 7795
-    },
-    {
-      "id": "78beab73",
-      "title": "primping-before-going-out 보강: 문학 파편",
-      "priority": 50,
-      "note": "2026-12-07 후보 Northanger Abbey(121) 10장, Little Women(514) 'deliberately prinked', Vanity Fair(599) Macmurdo, House of Mirth(284) 거울 앞 — 모두 이미 4개 문서가 써서 5번째가 됨. 다른 작품이나 위키문헌 필요",
-      "createdAt": "2026-12-07T00:21:36.326Z",
-      "seq": 7796
-    },
-    {
-      "id": "d814112d",
-      "title": "first-time-sex-anxiety 보강: fear-of-sexual-rejection 관계",
-      "priority": 30,
-      "note": "2026-11-23 문학 1883 Une Vie, 1913 Sons and Lovers 추가. Sons and Lovers 11장 미리엄의 실망시켜 떠날까 두려움은 거절 두려움과 가깝지만 '때문에' 근거 아님. 2026-12-02 회차 405 시간 부족으로 되돌림",
-      "createdAt": "2026-12-02T03:23:30.457Z",
-      "seq": 7310
-    },
-    {
-      "id": "7e78f18a",
-      "title": "rereading-received-messages 관계: 사별 원인 간선",
-      "priority": 30,
-      "note": "2026-12-02 회차 405: long-distance-longing 원인 간선 넣음. 남은 일: 사별(bereavement 관련 문서)과 잇는 인과 문장. [^3] 2017 게시글, [^5] 2018 에세이가 사별 뒤 문자 읽기",
-      "createdAt": "2026-12-02T03:26:18.550Z",
-      "seq": 7314
-    },
-    {
-      "id": "5ca02506",
-      "title": "having-no-one-to-turn-to 보강: help-seeking-avoidance 관계",
-      "priority": 30,
-      "note": "2026-12-02 회차 405: sick-while-living-alone 을 하위로 둠. 남은 일: help-seeking-avoidance 와의 인과 문장",
-      "createdAt": "2026-12-02T03:26:45.927Z",
-      "seq": 7315
-    },
-    {
-      "id": "9636353f",
-      "title": "credit-stolen-resentment 보강: overclaiming-own-contribution, passed-over-for-promotion 관계",
-      "priority": 30,
-      "note": "2026-12-02 회차 405: 결과 deciding-to-quit-job(MPA 2017-07-24 BambooHR 17%) 걸었다. 나머지 두 관계 근거 아직 없음. Digital Engineering 247 2005-02 미확인 후보",
-      "createdAt": "2026-12-02T03:30:27.686Z",
-      "seq": 7317
-    },
     {
       "id": "06bf453c",
       "title": "laughing-at-own-jokes 와 laughing-at-the-bosss-jokes 관계",
@@ -227,14 +179,6 @@
       "note": "2026-12-03 korea.kr 65067466 (2004) 엄홍길 기고 매체 파편 더함. 공공기관 글은 일반 수칙뿐(korea.kr 148609540 2006 국정넷포터 '산행에서의 욕심은 금물' 시민 기고, 148752449 2012 하이닥 재게재 '좀더 좀더'). 남은 것: 목표 고착(plan continuation bias, get-there-itis) 신규 문서와 상위·원인 간선",
       "createdAt": "2026-12-03T21:10:59.550Z",
       "seq": 7460
-    },
-    {
-      "id": "94558ffd",
-      "title": "comfort-object 보강: 공공 파편, 관계",
-      "priority": 30,
-      "note": "2026-12-03 1922 The Velveteen Rabbit 문학 파편 더함(1990년대 이전 채움). 남은 것: 공공 파편, keeping-belongings-of-the-dead 관계. 미사용 후보: healthychildren.org Transitional-Objects 2021-11-22, Live Science 같은 글 어른의 애착 문장",
-      "createdAt": "2026-12-03T21:16:58.210Z",
-      "seq": 7461
     },
     {
       "id": "15c6344c",
@@ -875,6 +819,54 @@
       "note": "2026-12-07 파편 5개 갖춤. 두 현상의 인과 또는 대립을 말하는 파편 필요",
       "createdAt": "2026-12-07T00:26:20.607Z",
       "seq": 7797
+    },
+    {
+      "id": "a461971f",
+      "title": "self-serving-bias 와 making-excuses-for-mistakes, self-handicapping 관계",
+      "priority": 30,
+      "note": "2026-12-07 회차 445: 인과·상하위 근거 문장 필요. wikitree 1148868(2026-07-28) '자기귀인 편향' 투자 손실은 외부 환경으로",
+      "createdAt": "2026-12-07T03:12:51.267Z",
+      "seq": 7813
+    },
+    {
+      "id": "06478d2e",
+      "title": "having-no-one-to-turn-to 보강: help-seeking-avoidance 관계",
+      "priority": 30,
+      "note": "2026-12-02 회차 405: sick-while-living-alone 을 하위로 둠. 남은 일: help-seeking-avoidance 와의 인과 문장",
+      "createdAt": "2026-12-07T03:22:30.969Z",
+      "seq": 7815
+    },
+    {
+      "id": "aa86b2a9",
+      "title": "comfort-object 보강: keeping-belongings-of-the-dead 관계",
+      "priority": 30,
+      "note": "2026-12-07 회차 445 공공 파편(CCE Parent Pages) 더함. 남은 것: keeping-belongings-of-the-dead 관계 근거 문장. Live Science 같은 글 어른의 애착 문장 후보",
+      "createdAt": "2026-12-07T03:23:47.448Z",
+      "seq": 7816
+    },
+    {
+      "id": "85b1ef9b",
+      "title": "credit-stolen-resentment 보강: overclaiming-own-contribution, passed-over-for-promotion 관계",
+      "priority": 30,
+      "note": "2026-12-02 회차 405: 결과 deciding-to-quit-job(MPA 2017-07-24 BambooHR 17%) 걸었다. 나머지 두 관계 근거 아직 없음. Digital Engineering 247 2005-02 미확인 후보",
+      "createdAt": "2026-12-07T03:23:59.082Z",
+      "seq": 7817
+    },
+    {
+      "id": "6c7441a8",
+      "title": "reviewing-after-extreme-experiences 보강: 2010년 이전 파편",
+      "priority": 30,
+      "note": "2026-12-07 회차 445: Hu·Pavlou·Zhang 2009 CACM 'Overcoming the J-shaped distribution of product reviews' 는 cacm.acm.org 403, NYU archive 2451/14951(2007) 은 초록 없음. 다른 판본 필요",
+      "createdAt": "2026-12-07T03:33:37.365Z",
+      "seq": 7818
+    },
+    {
+      "id": "3c3c91e8",
+      "title": "self-serving-bias 와 blaming-others 관계",
+      "priority": 30,
+      "note": "2026-12-07 회차 445: blaming-others(남 탓하기)는 실패 쪽 절반과 겹치고 Wen 2018 을 함께 씀. 상하위나 인과를 말하는 문장 필요",
+      "createdAt": "2026-12-07T03:34:41.155Z",
+      "seq": 7819
     },
     {
       "id": "9634edf0",
@@ -1973,6 +1965,38 @@
       "seq": 7687
     },
     {
+      "id": "4f27ca78",
+      "title": "family-dinners 와 eating-alone-feelings 관계",
+      "priority": 20,
+      "note": "2026-12-07 회차 445: 1991 서울신문, HN 30456795 모두 두 현상 사이 인과·대립 문장 아님. 혼자 먹는 사람이 가족 식사가 없어서 쓸쓸하다고 말하는 출처 필요",
+      "createdAt": "2026-12-07T03:05:35.784Z",
+      "seq": 7810
+    },
+    {
+      "id": "138a65f6",
+      "title": "first-time-sex-anxiety 보강: fear-of-sexual-rejection 관계",
+      "priority": 20,
+      "note": "2026-12-07 회차 445: 검색에서 두 현상 사이 '때문에' 문장 못 찾음. fear-of-sexual-rejection 은 연인 사이 청하기 망설임이라 첫 경험과 거리 있음",
+      "createdAt": "2026-12-07T03:07:05.478Z",
+      "seq": 7811
+    },
+    {
+      "id": "cd76a29b",
+      "title": "near-miss-effect 관계: loss-chasing",
+      "priority": 20,
+      "note": "2026-12-07 회차 445: 검색에서 니어미스가 잃은 돈을 되찾으려는 베팅을 낳는다는 문장 못 찾음. kormedi 1192458 은 '지면서도 계속 건다' 까지만",
+      "createdAt": "2026-12-07T03:07:23.496Z",
+      "seq": 7812
+    },
+    {
+      "id": "a68e4048",
+      "title": "rereading-received-messages 관계: 사별 원인 간선",
+      "priority": 20,
+      "note": "2026-12-07 회차 445: 사별 쪽 일반 문서(애도)가 없음. continuing-bonds 와 상하위 또는 '그리워서 읽는다' 인과 문장 필요. warwick.ac.uk digitaldeath 는 '애도를 도왔다' 뿐",
+      "createdAt": "2026-12-07T03:14:07.522Z",
+      "seq": 7814
+    },
+    {
       "id": "9c55db6a",
       "title": "nonurgent-emergency-room-visits 와 medical-care-avoidance 관계",
       "priority": 15,
@@ -2243,14 +2267,6 @@
       "note": "2026-10-30 네이트판 202712787 (2010) 은 헤어진 뒤 마주 앉아 운 이야기라 맞지 않음. 이별 때문에 울음을 참았다는 인과 대목 여전히 없음",
       "createdAt": "2026-10-30T09:26:02.945Z",
       "seq": 2812
-    },
-    {
-      "id": "3bac0b19",
-      "title": "나쁜 결과 뒤 핑계 대기",
-      "priority": 10,
-      "note": "2026-10-30 지식iN 495572645 (2026-10-16) 시험 점수가 나쁘면 '할게 너무 많아서', '피곤해서', '일부러 안한거야' 라고 생각함. self-serving-justification 과 별개, impostor-phenomenon 과 반대 방향 귀인",
-      "createdAt": "2026-10-30T09:39:13.185Z",
-      "seq": 2832
     },
     {
       "id": "8ab5036f",
