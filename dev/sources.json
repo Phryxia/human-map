@@ -44354,5 +44354,17 @@
     "last": "2026-12-07",
     "result": "VERIFIED",
     "lastVerified": "2026-12-07"
+  },
+  "https://m.korea.kr/news/healthView.do?newsId=148944128": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
+  },
+  "https://www.mt.co.kr/thebio/2026/01/06/2026010600044461319": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
   }
 }

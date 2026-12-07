@@ -404,6 +404,7 @@
 - [메시지에 웃음 표시 붙이기](docs/softening-messages-with-laughter.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [메시징 의존](docs/messaging-dependency.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [메신저 알림 꺼 두기](docs/muting-chat-notifications.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
+- [면봉으로 귀 후비기](docs/cleaning-ears-with-cotton-swabs.md) ([건강과 위험](groups/health-and-safety.md))
 - [면접 불안](docs/job-interview-anxiety.md) ([일터와 일자리](groups/work.md))
 - [명예 문화의 평판 걱정](docs/honor-culture-reputation-concern.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [명절 귀성 포기](docs/skipping-holiday-homecoming.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
