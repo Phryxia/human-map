@@ -103,6 +103,7 @@
   - [악의적 시기](../docs/malicious-envy.md)
   - [온화한 시기](../docs/benign-envy.md)
   - [젊은 사람 부러워하기](../docs/youth-envy.md)
+  - [축하하며 샘내기](../docs/congratulating-while-envious.md)
 - [식구에게 소리 내어 읽어 주기](../docs/reading-aloud-to-family.md) 집에서 한 사람이 책을 식구들에게 소리 내어 읽어 준다.
 - [썸 관계에서 관계 정의 미루기](../docs/delaying-defining-the-relationship.md) 서로 호감이 있어 연인처럼 지내는 두 사람이 사귀자는 말이나 무슨 사이인지 묻는 일을 미루고 애매한 사이로 지낸다.
 - [아기에게 쓰는 말투](../docs/infant-directed-speech.md) 어른이 아기에게 말할 때 목소리를 높이고 말을 늘이며 맘마 같은 아기 말을 쓴다.

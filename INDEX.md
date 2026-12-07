@@ -1185,6 +1185,7 @@
 - [추위와 연료비 때문에 늦게까지 잠자리에 머물기](docs/staying-in-bed-to-keep-warm.md) ([돈과 소비](groups/money.md))
 - [추위와 연료비 때문에 일찍 잠자리에 들기](docs/going-to-bed-early-to-keep-warm.md) ([돈과 소비](groups/money.md))
 - [축의금 액수 저울질](docs/weighing-gift-money.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
+- [축하하며 샘내기](docs/congratulating-while-envious.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [출국 직전 여권 만료 알아채기](docs/late-passport-expiry-check.md) ([시간과 하루 습관](groups/daily-time.md))
 - [출산 앞둔 둥지 짓기](docs/nesting-instinct.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [출입 금지된 샛길 산행](docs/hiking-closed-trails.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
