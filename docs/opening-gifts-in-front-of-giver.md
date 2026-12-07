@@ -1,0 +1,46 @@
+# 준 사람 앞에서 선물 풀어 보기
+
+별칭: 없음
+
+선물을 받은 사람이 준 사람 앞에서 바로 포장을 풀어 보거나 그 자리에서는 풀지 않고 나중에 연다.
+
+묶음: [선물, 대접과 예의](../groups/gifts-and-hospitality.md)
+
+# 서술
+
+발행일을 알 수 없는 대학 국제처 안내문[^1]은 선물을 준 사람 앞에서 여는지가 문화마다 다르다고 적는다.
+
+2002년 게시판 댓글[^2]의 글쓴이는 인도에서는 준 사람 앞에서 선물을 열지 않는 것이 전통이고 그 자리에서 열면 무례하게 여긴다고 적었다.
+
+2010년 블로그 글[^3]은 받는 사람이 준 사람 앞에서 선물을 열고 고맙다고 하며 얼마나 마음에 드는지 말해야 하는 나라를 소개한다.
+
+2019년 잡지 편집장 글[^4]은 선물을 주고받는 과정의 절정을 준 사람이 풀어 보라고 말한 뒤의 몇 초로 본다.
+
+# 관계
+
+## 상위
+
+없음.
+
+## 하위
+
+없음.
+
+## 원인
+
+없음.
+
+## 결과
+
+없음.
+
+## 대립
+
+없음.
+
+#관계
+
+[^1]: [매체] "Cultures vary in the custom of whether a gift is opened in front of the giver." (선물을 준 사람 앞에서 여는지에 대한 관습은 문화마다 다르다.) — Western University International, "Gift Giving", 발행일 미상, https://international.uwo.ca/staff/hosting/gift_giving.html, 2026-12-07 접속
+[^2]: [SNS] "In India, it is a tradition to not open gifts in front of the giver. It is even considered rude to do so." (인도에서는 준 사람 앞에서 선물을 열지 않는 것이 전통이다. 그렇게 하면 무례하다고까지 여긴다.) — Straight Dope Message Board 댓글, 2002-10-16, https://boards.straightdope.com/t/should-you-open-birthday-gifts-at-the-party/132470, 2026-12-07 접속
+[^3]: [매체] "They should open it in front of the giver, thank and tell them how much they like the gift." (받는 사람은 준 사람 앞에서 선물을 열고, 고맙다고 하며 그 선물이 얼마나 마음에 드는지 말해야 한다.) — Arwa, "Gift etiquette around the world", PocketCultures, 2010-10-13, https://pocketcultures.com/2010/10/13/gift-etiquette-around-the-world/, 2026-12-07 접속
+[^4]: [매체] "선물을 주고받는 과정에서의 절정은 “풀어봐” 이후 몇 초다." — GQ Korea, "EDITOR'S LETTER 포장의 맛", 2019-01-21, https://www.gqkorea.co.kr/?p=134787, 2026-12-07 접속

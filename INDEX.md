@@ -1110,6 +1110,7 @@
 - [죽음 앞의 화해](docs/deathbed-reconciliation.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [죽음 이야기 피하기](docs/avoiding-death-talk.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [죽음을 서로 모르는 척하기](docs/mutual-pretense-about-dying.md) ([걱정과 기분](groups/worry-and-mood.md))
+- [준 사람 앞에서 선물 풀어 보기](docs/opening-gifts-in-front-of-giver.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [준사회적 관계](docs/parasocial-relationship.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [중계를 보며 TV에 대고 소리치기](docs/yelling-at-the-tv-during-sports.md) ([스포츠와 놀이](groups/sports-and-games.md))
 - [중고 직거래 상대를 만나는 부담](docs/wariness-meeting-secondhand-buyers.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
