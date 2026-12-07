@@ -368,6 +368,7 @@
 - [마중 나가 기다리기](docs/meeting-arrivals.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [마지막 한 조각 남기기](docs/leaving-the-last-piece.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [막판에 찍을 후보 정하기](docs/last-minute-vote-decision.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
+- [만나기 전 공들여 몸단장하기](docs/primping-before-going-out.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [말 꺼내기 전 헛기침](docs/clearing-throat-before-speaking.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [말 끊기](docs/interrupting-others.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [말 안 하기로 화 드러내기](docs/silent-treatment.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
