@@ -14,7 +14,7 @@
 
 1990년 논문[^3]의 저자는 내기를 걸자는 도전의 위협만으로도 토론과 논쟁의 유인이 나아질 수 있다고 썼다.
 
-2012년 블로그 글[^4]의 필자는 내기가 허튼소리를 하는 사람에게 더 큰 비용을 지우므로 내기에 응하는지가 진짜 믿음을 드러낸다고 주장한다. 2016년 기사[^5]에서 사람들은 의견이 맞지 않을 때 내기를 걸었다.
+2012년 블로그 글[^4]의 필자는 내기가 허튼소리를 하는 사람에게 더 큰 비용을 지우므로 내기에 응하는지가 진짜 믿음을 드러낸다고 주장한다. 2014년 게시글[^5]의 글쓴이는 순대 껍질이 식용 비닐인지 돼지 창자인지를 두고 의견이 갈리자 엉덩이로 이름 쓰기를 걸고 내기를 했다. 2016년 기사[^6]에서 사람들은 의견이 맞지 않을 때 내기를 걸었다.
 
 # 관계
 
@@ -44,4 +44,5 @@
 [^2]: [문학] "It's a lie. I bet you two millions you wouldn't stick in a cell even for five years." (거짓말이오. 당신이 감방에서 다섯 해도 못 버틴다는 데 2백만을 걸겠소.) — Anton Chekhov, "The Bet", The Bet, and Other Stories, S. S. Koteliansky, J. M. Murry 옮김, Project Gutenberg, 1915, https://www.gutenberg.org/cache/epub/55283/pg55283-images.html, 2026-12-07 접속
 [^3]: [학술] "The mere threat of betting challenges could improve incentives in discussions and debates." (내기를 걸자는 도전의 위협만으로도 토론과 논쟁의 유인이 나아질 수 있다.) — Robin Hanson, "Could Gambling Save Science?", Proceedings of the Eighth International Conference on Risk and Gambling, 1990-07, https://mason.gmu.edu/~rhanson/gamble.html, 2026-12-07 접속
 [^4]: [매체] "A bet costs the bullshitter more than the non-bullshitter so the willingness to bet signals honest belief." (내기는 허튼소리를 하는 사람에게 그렇지 않은 사람보다 더 큰 비용을 지우므로 내기에 응하려는 태도는 진짜 믿음을 알린다.) — Alex Tabarrok, "A Bet is a Tax on Bullshit", Marginal Revolution, 2012-11-02, https://marginalrevolution.com/marginalrevolution/2012/11/a-bet-is-a-tax-on-bullshit.html, 2026-12-07 접속 (미확인)
-[^5]: [매체] "when people could not come to an agreement they would make a bet" (사람들은 의견이 맞지 않으면 내기를 걸곤 했다) — Jaimie Seaton, "How Smartphones Killed the Bar Wager", VinePair, 2016-11-29, https://vinepair.com/articles/how-smartphones-killed-the-bar-wager/, 2026-12-07 접속
+[^5]: [SNS] "순대 껍질이 식용 비닐인가 아닌가 얘기가 나왔습니다 전 식용비닐이 가격이 더 비싸고 순대껍질은 돼지 창자로 만든다고 알고 있는데 아니라고 식용비닐이라고 해서 내기 했어요 엉덩이로 이름쓰기 하기로요." — 클리앙 게시글, 2014-07-27, https://www.clien.net/service/board/park/6299617, 2026-12-07 접속
+[^6]: [매체] "when people could not come to an agreement they would make a bet" (사람들은 의견이 맞지 않으면 내기를 걸곤 했다) — Jaimie Seaton, "How Smartphones Killed the Bar Wager", VinePair, 2016-11-29, https://vinepair.com/articles/how-smartphones-killed-the-bar-wager/, 2026-12-07 접속
