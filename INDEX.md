@@ -765,6 +765,7 @@
 - [아이의 분리 불안](docs/child-separation-anxiety.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [아주 좋거나 아주 나쁠 때 후기 쓰기](docs/reviewing-after-extreme-experiences.md) ([돈과 소비](groups/money.md))
 - [아침 식사 거르기](docs/skipping-breakfast.md) ([시간과 하루 습관](groups/daily-time.md))
+- [아침마다 같은 음식 먹기](docs/eating-the-same-breakfast.md) ([시간과 하루 습관](groups/daily-time.md))
 - [아파도 출근하기](docs/sickness-presenteeism.md) ([일터와 일자리](groups/work.md))
 - [아픈 것을 가족에게 숨기기](docs/hiding-illness-from-family.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [아픈 신발 참고 신기](docs/wearing-painful-shoes.md) ([남의 시선과 창피함](groups/others-gaze.md))

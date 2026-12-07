@@ -57,6 +57,7 @@
 - [쓰기보다 손보기 즐기기](../docs/tinkering-over-using.md) 자전거 같은 기계를 가진 사람이 그것을 쓰기보다 뜯고 조이고 바꾸며 손보는 데 시간을 들인다.
 - [아무도 밟지 않은 눈에 첫 발자국 내기](../docs/first-footprints-in-fresh-snow.md) 새로 쌓인 눈을 본 사람이 아무도 밟지 않은 자리를 골라 먼저 발자국을 낸다.
 - [아침 식사 거르기](../docs/skipping-breakfast.md) 시간이 없거나 입맛이 없는 사람이 아침을 먹지 않고 하루를 시작한다.
+- [아침마다 같은 음식 먹기](../docs/eating-the-same-breakfast.md) 아침을 먹는 사람이 날마다 같은 음식을 아침으로 먹고 점심과 저녁에는 더 여러 가지 음식을 찾는다.
 - [안경 벗어 닦기](../docs/wiping-glasses-to-buy-time.md) 마음이 흔들리거나 시간을 끌고 싶은 안경 쓴 사람이 안경을 벗어 닦으며 뜸을 들인다.
 - [알람 끄고 다시 잠들기](../docs/snoozing-the-alarm.md) 아침에 알람을 들은 사람이 알람을 끄거나 미루고 다시 잠든다.
 - [언 손 녹이기](../docs/warming-cold-hands.md) 손이 찬 사람이 불 앞에 손을 내밀거나 따뜻한 잔을 감싸 쥐어 손을 녹인다.
