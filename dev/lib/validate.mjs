@@ -106,6 +106,7 @@ export function validateDoc(doc, docs, sources = {}, tags = loadTags()) {
     if (!KINDS.includes(f.kind)) err(f.ln, `종류가 다섯 중 하나가 아니다: ${f.kind}`)
     if (!DATE_OK(f.date)) err(f.ln, `발행일 형식: ${f.date}`)
     if (placeholderDate(f.url, f.date)) err(f.ln, `발행일 ${f.date} 은 사이트 이관 시각이다. 발행일 미상으로 쓴다`)
+    if (/\[\^\d+\]/.test(f.quote)) err(f.ln, '원문 안에 각주 참조 [^n] 가 들어 있다. 파편 원문은 출처의 글자 그대로다')
     if ([...f.quote].length > 200) err(f.ln, `원문이 200자를 넘는다 (${[...f.quote].length})`)
     if (/…|\.\.\.$/.test(f.quote) && sources[f.url]?.result !== 'VERIFIED') warn(f.ln, '원문이 줄임표를 담고 있다')
     if (i > 0 && sortKey(f.date) < sortKey(doc.fragments[i - 1].date)) err(f.ln, '파편이 발행일 순이 아니다')

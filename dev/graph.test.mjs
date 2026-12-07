@@ -286,3 +286,9 @@ test('이관 시각으로 알려진 가짜 발행일(insight.co.kr 2018-05-18)�
   assert.ok(errs(mk('2018-05-18')).some(x => x.includes('이관 시각')))
   assert.ok(!errs(mk('2019-04-25')).some(x => x.includes('이관 시각')))
 })
+
+test('각주 정의의 원문 안에 [^n] 참조가 들어가면 ERROR', () => {
+  const frags = [frag(1, '학술', '2001', 'https://a.example/1'), '[^2]: [매체] "더 자주 후비기도 한다.[^2]" — 매체, 2026-01-06, https://b.example/2, 2026-12-07 접속']
+  const docs = loadAll(makeRepo({a: makeDoc({body: '문단.[^1][^2]', frags})}))
+  assert.ok(errs(docs).some(x => x.includes('원문 안에 각주 참조')))
+})
