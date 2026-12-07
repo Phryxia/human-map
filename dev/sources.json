@@ -7424,8 +7424,8 @@
   },
   "https://www.ncl.ac.uk/press/articles/archive/2015/12/eyeslittering/": {
     "first": "2026-10-22",
-    "last": "2026-11-25",
-    "result": "VERIFIED",
+    "last": "2026-12-07",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-25"
   },
   "https://www.gutenberg.org/cache/epub/1532/pg1532-images.html": {
@@ -14650,15 +14650,15 @@
   },
   "https://www.gutenberg.org/cache/epub/543/pg543-images.html": {
     "first": "2026-10-30",
-    "last": "2026-11-25",
-    "result": "UNREACHABLE",
-    "lastVerified": "2026-11-01"
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
   },
   "https://kormedi.com/1610925/": {
     "first": "2026-10-30",
-    "last": "2026-11-25",
+    "last": "2026-12-07",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-25"
+    "lastVerified": "2026-12-07"
   },
   "https://vrbib.rutgers.edu/full-record?entry=5410": {
     "first": "2026-10-30",
@@ -16298,7 +16298,7 @@
   },
   "https://pubmed.ncbi.nlm.nih.gov/30007076/": {
     "first": "2026-11-01",
-    "last": "2026-11-25",
+    "last": "2026-12-07",
     "result": "UNREACHABLE",
     "lastVerified": "2026-11-01"
   },
@@ -18923,9 +18923,9 @@
   },
   "https://over65.thehastingscenter.org/reluctance-to-use-hearing-aids/": {
     "first": "2026-11-04",
-    "last": "2026-12-01",
+    "last": "2026-12-07",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-07"
   },
   "https://www.imaeil.com/page/view/2008050107173176946": {
     "first": "2026-11-04",
@@ -19493,15 +19493,15 @@
   },
   "https://www.nidcd.nih.gov/health/statistics/quick-statistics-hearing": {
     "first": "2026-11-04",
-    "last": "2026-11-05",
+    "last": "2026-12-07",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-05"
+    "lastVerified": "2026-12-07"
   },
   "https://www.mt.co.kr/thebio/2025/09/09/2025090915325596655": {
     "first": "2026-11-04",
-    "last": "2026-11-06",
+    "last": "2026-12-07",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-06"
+    "lastVerified": "2026-12-07"
   },
   "https://mediahub.seoul.go.kr/archives/194001": {
     "first": "2026-11-04",
@@ -36113,9 +36113,9 @@
   },
   "https://www.sciencedaily.com/releases/2006/02/060206231123.htm": {
     "first": "2026-11-25",
-    "last": "2026-11-25",
+    "last": "2026-12-07",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-25"
+    "lastVerified": "2026-12-07"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC27539/": {
     "first": "2026-11-25",
@@ -44500,6 +44500,12 @@
     "lastVerified": "2026-12-07"
   },
   "https://boards.straightdope.com/t/are-you-one-of-those-people-who-eats-the-same-thing-every-day/570679": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
+  },
+  "https://bravo.etoday.co.kr/view/atc_view/8742": {
     "first": "2026-12-07",
     "last": "2026-12-07",
     "result": "VERIFIED",
