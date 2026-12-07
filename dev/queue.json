@@ -1,9 +1,25 @@
 {
   "version": 1,
-  "savedAt": "2026-12-06T21:35:07.886Z",
-  "nextSeq": 7791,
-  "stops": 444,
+  "savedAt": "2026-12-07T00:28:15.394Z",
+  "nextSeq": 7798,
+  "stops": 445,
   "items": [
+    {
+      "id": "c53e0f89",
+      "title": "family-dinners 와 eating-alone-feelings 관계",
+      "priority": 50,
+      "note": "2026-12-07 서울신문 1991-12-15 기사 seoul.co.kr/news/1991/12/15/19911215015001 가 맞벌이·출퇴근 시간 때문에 혼자 식사하는 어린이가 는다고 씀. HN item?id=30456795(2022-02-24) 봉쇄 때 날마다 함께 저녁 먹던 시절을 그리워함",
+      "createdAt": "2026-12-07T00:18:17.229Z",
+      "seq": 7795
+    },
+    {
+      "id": "78beab73",
+      "title": "primping-before-going-out 보강: 문학 파편",
+      "priority": 50,
+      "note": "2026-12-07 후보 Northanger Abbey(121) 10장, Little Women(514) 'deliberately prinked', Vanity Fair(599) Macmurdo, House of Mirth(284) 거울 앞 — 모두 이미 4개 문서가 써서 5번째가 됨. 다른 작품이나 위키문헌 필요",
+      "createdAt": "2026-12-07T00:21:36.326Z",
+      "seq": 7796
+    },
     {
       "id": "d814112d",
       "title": "first-time-sex-anxiety 보강: fear-of-sexual-rejection 관계",
@@ -851,6 +867,14 @@
       "note": "2026-12-02 회차 405, 2026-12-06 회차 443: 인과 문장 아직 없음. 후보는 시간 관계만 말함: cyprus-mail 2025-05-26 the-shock-of-moving-back-to-cyprus 'many of us experience the same thing on our return. Reverse Culture Shock.', egyptianstreets 2015-01-24 'when you return to Egypt you become a stranger'(유학 귀국자). CSO 2025 featurearticles migrationandireland 후보",
       "createdAt": "2026-12-06T21:34:57.272Z",
       "seq": 7790
+    },
+    {
+      "id": "ca0010e6",
+      "title": "choosing-whom-to-ask-for-directions 와 not-asking-for-directions 관계",
+      "priority": 30,
+      "note": "2026-12-07 파편 5개 갖춤. 두 현상의 인과 또는 대립을 말하는 파편 필요",
+      "createdAt": "2026-12-07T00:26:20.607Z",
+      "seq": 7797
     },
     {
       "id": "9634edf0",
