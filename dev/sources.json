@@ -44234,5 +44234,11 @@
     "last": "2026-12-07",
     "result": "VERIFIED",
     "lastVerified": "2026-12-07"
+  },
+  "https://www.gutenberg.org/cache/epub/580/pg580-images.html": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
   }
 }

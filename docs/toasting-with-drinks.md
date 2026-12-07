@@ -8,7 +8,7 @@
 
 # 서술
 
-1843년 디킨스의 소설[^1]에서 밥은 가족 앞에서 스크루지 씨를 이 잔치를 차려 준 사람이라 부르며 그를 위해 잔을 들자고 했다.
+1837년 디킨스의 소설[^1]에서 피크윅 씨는 잔치 자리에서 축하받는 이들의 건강을 위해 마시고 오래 살며 온갖 복을 누리기를 빌자고 말했다.
 
 2024년 기사[^2]는 건배사를 술자리에서 건배하며 잔을 함께 기울일 때 축복을 비는 말이라고 풀이한다. 2025년 칼럼[^3]은 잔을 부딪쳐 술이 섞이게 하고 독이 없음을 보이려 바닥의 술까지 마시는 풍습이 생겼다는 설을 전한다.
 
@@ -36,6 +36,6 @@
 
 #관계
 
-[^1]: [문학] "“Mr. Scrooge!” said Bob; “I’ll give you Mr. Scrooge, the Founder of the Feast!”" (“스크루지 씨!” 밥이 말했다. “스크루지 씨를 위해 듭시다, 이 잔치를 차려 주신 분을!”) — Charles Dickens, A Christmas Carol, Stave Three, Project Gutenberg, 1843, https://www.gutenberg.org/cache/epub/46/pg46-images.html, 2026-12-07 접속
+[^1]: [문학] "So, let us drink their healths, and wish them prolonged life, and every blessing!" (그러니 그분들의 건강을 위해 마시고, 오래 사시며 온갖 복을 누리시기를 빕시다!) — Charles Dickens, The Pickwick Papers, Chapter XXVIII, Project Gutenberg, 1837, https://www.gutenberg.org/cache/epub/580/pg580-images.html, 2026-12-07 접속
 [^2]: [매체] "건배사는 술자리에서 건배하며 잔을 함께 기울일 때, 축복을 기원하는 말을 뜻한다." — 허나우, 「건배사 고민 커진 연말…MZ들은 요즘 이렇게 외친다」, 뉴시스, 2024-12-02, https://www.newsis.com/view/NISX20241202_0002980525, 2026-12-07 접속
 [^3]: [매체] "그래서 잔을 부딪쳐 술이 섞이게 하고, 독이 없음을 증명하고자 바닥에 있는 술까지 마시는 풍습이 생겼다고 전해진다." — 명욱, 「건배, 수작, 짐작… 시대상 반영한 술자리 말들」, 주간동아, 2025-04-08, https://v.daum.net/v/20250408090126361, 2026-12-07 접속
