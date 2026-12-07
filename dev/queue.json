@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-07T18:05:36.775Z",
-  "nextSeq": 7883,
-  "stops": 450,
+  "savedAt": "2026-12-07T18:29:05.553Z",
+  "nextSeq": 7898,
+  "stops": 451,
   "items": [
     {
       "id": "a841737c",
@@ -35,6 +35,30 @@
       "note": "2026-12-07 Anne of Green Gables 25장 매슈의 선물 장면은 Gutenberg 45 가 이미 4개 문서 사용이라 못 씀",
       "createdAt": "2026-12-07T15:42:39.917Z",
       "seq": 7882
+    },
+    {
+      "id": "9a48cd2f",
+      "title": "bringing-back-food-undeclared 보강: 학술·SNS 파편",
+      "priority": 50,
+      "note": "회차 450: 공공 Defra 2014, 매체 세계일보 2024. 후보 arXiv 1702.04044 Lane 외 2017(이유 말하지 않음), NZ Herald 2019 MPI 'unintentionally failed to declare'(개인 사례 기사)",
+      "createdAt": "2026-12-07T18:24:02.753Z",
+      "seq": 7895
+    },
+    {
+      "id": "a0baba94",
+      "title": "crossing-while-barrier-lowering 보강: SNS 파편",
+      "priority": 50,
+      "note": "회차 450: 학술 Liang 외 2017 HAL, 공공 Network Rail 2018, 매체 경향 2026. driving-around-road-barricades 와 공통 상위 후보",
+      "createdAt": "2026-12-07T18:24:55.235Z",
+      "seq": 7896
+    },
+    {
+      "id": "d12b86d7",
+      "title": "cleaning-ears-with-cotton-swabs 보강: 2000년 이전 파편",
+      "priority": 50,
+      "note": "회차 450: 학술 BJGP 2011, 공공 질병청 2025, 매체 머니투데이 2026. Hobson·Lavy 2005 PMC1181836 은 PMC reCAPTCHA",
+      "createdAt": "2026-12-07T18:25:59.025Z",
+      "seq": 7897
     },
     {
       "id": "fa4b7b84",
@@ -3971,6 +3995,22 @@
       "note": "2026-12-07 매체 후보만: rnz.co.nz handshake-hug-and-hongi 2026-01-27 'Ever gone in for a handshake just as the other person leans in for a hug?', nzherald 2015-11-08 kiss-on-the-cheek, psychonomic 2020-07-22 awkward. 학술 Kadambi 2020 doi 10.3758/s13414-019-01948-5 HTML 초록 못 엶. 비매체 파편 필요",
       "createdAt": "2026-12-07T12:37:12.633Z",
       "seq": 7874
+    },
+    {
+      "id": "4511530b",
+      "title": "고속도로 사고 뒤 차 곁에 머물기",
+      "priority": 10,
+      "note": "회차 450 재탐색: gov.uk go-left 2021 은 권고뿐, vitalrecord.tamu.edu 2021 Drake '77 percent of victims were outside a vehicle'(대학 뉴스), J Forensic Nursing 2021 원문 못 봄. 공공·학술 출처 필요",
+      "createdAt": "2026-12-07T18:16:28.488Z",
+      "seq": 7893
+    },
+    {
+      "id": "a4257fed",
+      "title": "해외에서 음식이나 식물을 신고 없이 들여오기",
+      "priority": 10,
+      "note": "회차 450 탐색에서 find 겹침 없음. 공공(세관·검역) HTML 대목 필요",
+      "createdAt": "2026-12-07T18:20:06.511Z",
+      "seq": 7894
     },
     {
       "id": "02b2f242",
