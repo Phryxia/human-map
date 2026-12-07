@@ -315,6 +315,7 @@
 - [대중문화 속 이름으로 아이 이름 짓기](docs/naming-children-after-pop-culture.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [대피 미루기](docs/delayed-evacuation.md) ([건강과 위험](groups/health-and-safety.md))
 - [대화 뒤 되짚기](docs/replaying-conversations-afterward.md) ([남의 시선과 창피함](groups/others-gaze.md))
+- [대화 캡처해 보여 주기](docs/screenshotting-conversations-for-advice.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [대화에 끼어들지 못하기](docs/not-cutting-into-conversation.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [더 받은 거스름돈 돌려주지 않기](docs/keeping-excess-change.md) ([돈과 소비](groups/money.md))
 - [도덕적 위선](docs/moral-hypocrisy.md) ([판단과 어림의 치우침](groups/judgment-biases.md))

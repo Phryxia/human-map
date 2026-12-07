@@ -11,6 +11,7 @@
 - [눈팅](../docs/lurking.md) 온라인 커뮤니티에 드나드는 사람이 다른 사람의 글을 읽기만 하고 자기 글은 거의 올리지 않는다.
 - [단톡방 나가지 못하기](../docs/staying-in-group-chats.md) 단체 대화방에서 나가고 싶은 사람이 퇴장이 남들 눈에 띄어 관계가 상할까 봐 나가지 않고 남아 있다.
 - [답하지 않은 뒤의 수치감](../docs/shame-after-unanswered-message.md) 받은 연락에 답하지 않거나 늦게 답하는 사람이 그 일로 부끄러움이나 죄책감을 느낀다.
+- [대화 캡처해 보여 주기](../docs/screenshotting-conversations-for-advice.md) 메신저나 문자로 누군가와 대화하던 사람이 그 대화를 화면 캡처해 친구에게 보내고 무슨 뜻인지, 어떻게 답할지 묻는다.
 - [먹기 전에 음식 사진 찍기](../docs/photographing-food-before-eating.md) 식당에서 음식을 받은 사람이 먹기 전에 먼저 그 음식을 카메라나 휴대전화로 찍는다.
 - [메시지에 웃음 표시 붙이기](../docs/softening-messages-with-laughter.md) 문자나 메신저로 글을 보내는 사람이 우습지 않은 말 끝에도 lol, haha 같은 웃음 표시를 붙여 말을 누그러뜨린다.
 - [메시징 의존](../docs/messaging-dependency.md) 휴대전화로 메시지를 주고받는 사람이 답이 오지 않거나 읽음 표시가 바뀌지 않으면 불안해서 화면을 거듭 확인한다.

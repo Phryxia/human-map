@@ -44014,5 +44014,28 @@
     "last": "2026-12-07",
     "result": "VERIFIED",
     "lastVerified": "2026-12-07"
+  },
+  "https://news.ycombinator.com/item?id=19603919": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
+  },
+  "https://thehoneycombers.com/singapore/screenshot-text-message-conversation/": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
+  },
+  "https://slate.com/technology/2023/08/stop-taking-screenshots.html": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
+  },
+  "https://academic.oup.com/jcmc/article/30/1/zmae023/7978203": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "UNREACHABLE"
   }
 }
