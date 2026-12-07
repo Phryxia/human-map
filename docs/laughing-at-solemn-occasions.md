@@ -16,7 +16,9 @@
 
 2000년 게시글[^6]의 글쓴이는 무릎 꿇고 혀를 내미는 경건한 신자들의 모습이 우스워 키득거리지 않으려고 겨우 참았다. 2019년 칼럼에 사연을 보낸 사람은 비극적인 이야기를 듣다가 이야기하는 방식 때문에 웃음을 터뜨렸다. 상대는 웃지 않았다.[^7]
 
-2025년 연구[^8]의 저자들은 장례식, 진지한 대화, 징계 자리에서 웃으면 사회 규범을 어기거나 무례하고 미숙하게 비칠 수 있다고 쓴다.
+2021년 심리학회 소식 글[^8]은 장례식처럼 스트레스가 큰 자리에서 웃음을 참지 못하는 사람이 있다고 쓰고 긴장해서 나오는 웃음이 대개 불안, 긴장, 혼란, 당혹감에서 나온다고 적었다.
+
+2025년 연구[^9]의 저자들은 장례식, 진지한 대화, 징계 자리에서 웃으면 사회 규범을 어기거나 무례하고 미숙하게 비칠 수 있다고 쓴다.
 
 # 관계
 
@@ -30,7 +32,7 @@
 
 ## 원인
 
-없음.
+- [긴장해서 웃기](nervous-laughter.md)[^8]
 
 ## 결과
 
@@ -49,4 +51,5 @@
 [^5]: [매체] "Some 90 percent of all the laughter in the study occurred while people talked about negative things" (연구에서 나온 웃음의 약 90%는 사람들이 부정적인 일을 이야기하는 동안 나왔다) — Patricia McBroom, "Smile, Though Your Heart Is Breaking", Berkeleyan, UC Berkeley, 1997-08-27, https://newsarchive.berkeley.edu/news/berkeleyan/1997/0827/keltner.html, 2026-10-22 접속
 [^6]: [SNS] "I thought it was funny to see all these reverent churchgoers kneeling and sticking their tongues out. It was all I could do to keep myself from giggling." (경건한 신자들이 모두 무릎 꿇고 혀를 내미는 모습이 우스웠다. 키득거리지 않으려고 참는 것이 내가 할 수 있는 전부였다.) — Straight Dope 게시글, 2000-05-28, https://boards.straightdope.com/t/don-t-laugh/20753, 2026-10-22 접속
 [^7]: [매체] "I heard about a tragic story the other day, but because of the way in which it was told, I burst out laughing. The person at the receiving end was not amused." (며칠 전 비극적인 이야기를 들었는데 그 이야기를 하는 방식 때문에 웃음을 터뜨렸다. 상대는 웃지 않았다.) — Harry Horgan, "Why Worry: 'I laughed at a funeral'", Gulf News, 2019-10-07, https://gulfnews.com/uae/health/why-worry-i-laughed-at-a-funeral-1.1568189707304, 2026-10-22 접속
-[^8]: [학술] "Laughing during solemn events (e.g., funerals, serious conversations, or disciplinary settings) may violate social norms, undermine the speaker’s message, or be perceived as disrespectful or immature." (엄숙한 자리(장례식, 진지한 대화, 징계 자리 등)에서 웃으면 사회 규범을 어기거나 말하는 사람의 메시지를 깎거나 무례하고 미숙하게 비칠 수 있다.) — Mitschke, Ziereis, Manivasagam, Schacht, "Laughter regulation in solitary and social contexts varies across emotion regulation strategies", Communications Psychology 3:180, 2025-11-28, https://pmc.ncbi.nlm.nih.gov/articles/PMC12673100/, 2026-10-22 접속
+[^8]: [매체] "Some people can’t help but laugh during extremely stressful situations such as a funeral. Typically, nervous laughter results from feelings of anxiety, tension, confusion or even embarrassment." (장례식처럼 스트레스가 극심한 상황에서 웃음을 참지 못하는 사람들이 있다. 긴장해서 나오는 웃음은 대개 불안, 긴장, 혼란, 또는 당혹감에서 나온다.) — Association for Psychological Science, "Why We Laugh at the Most Inappropriate Times and What It Says About Us", 2021-08-24, https://www.psychologicalscience.org/news/why-we-laugh-at-the-most-inappropriate-times-and-what-it-says-about-us.html, 2026-12-07 접속
+[^9]: [학술] "Laughing during solemn events (e.g., funerals, serious conversations, or disciplinary settings) may violate social norms, undermine the speaker’s message, or be perceived as disrespectful or immature." (엄숙한 자리(장례식, 진지한 대화, 징계 자리 등)에서 웃으면 사회 규범을 어기거나 말하는 사람의 메시지를 깎거나 무례하고 미숙하게 비칠 수 있다.) — Mitschke, Ziereis, Manivasagam, Schacht, "Laughter regulation in solitary and social contexts varies across emotion regulation strategies", Communications Psychology 3:180, 2025-11-28, https://pmc.ncbi.nlm.nih.gov/articles/PMC12673100/, 2026-10-22 접속
