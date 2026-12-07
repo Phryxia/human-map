@@ -300,6 +300,7 @@
 - [단골 가게 두기](docs/being-a-regular.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [단속 알리려고 전조등 깜빡이기](docs/flashing-headlights-to-warn-of-speed-traps.md) ([길과 운전](groups/roads-and-driving.md))
 - [단속 카메라 앞에서만 속도 줄이기](docs/slowing-only-at-speed-cameras.md) ([길과 운전](groups/roads-and-driving.md))
+- [단체 공지에 같은 축하 이어 달기](docs/piling-on-group-congratulations.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [단체 사진과 신문에서 자기부터 찾기](docs/looking-for-oneself-first.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [단톡방 나가지 못하기](docs/staying-in-group-chats.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [닫히는 문으로 뛰어들어 타기](docs/rushing-closing-doors.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
