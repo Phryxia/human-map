@@ -26,6 +26,7 @@
 - [떠난 사람과 다니던 장소 피하기](../docs/avoiding-places-of-the-lost.md) 가까운 사람을 잃거나 헤어진 사람이 그 사람과 함께 다니던 장소에 그 사람이 떠올라 가지 못하고 피한다.
 - [묘지 산책](../docs/walking-in-cemeteries.md) 산책이나 구경을 나온 사람이 모르는 이들이 묻힌 묘지를 거닐며 무덤과 묘비 글을 본다.
 - [반려동물 양육 포기](../docs/pet-relinquishment.md) 반려동물을 기르는 사람이 그 동물을 더 기르지 않기로 하고 남에게 넘기거나 보호소에 맡기거나 그렇게 하기를 고려한다.
+  - [기르던 물고기와 거북 자연에 놓아주기](../docs/releasing-pets-into-the-wild.md)
 - [반려동물을 잃은 슬픔](../docs/pet-loss-grief.md) 반려동물이 죽거나 사라진 뒤 그 동물과 함께 살던 사람이 상실감과 슬픔을 겪는다.
   - [반려동물 안락사 뒤 죄책감](../docs/pet-euthanasia-guilt.md)
 - [방과 후 혼자 지내는 아이](../docs/latchkey-children.md) 부모가 일하는 동안 아이가 학교가 끝난 뒤 어른 없이 혼자 집에서 지낸다.

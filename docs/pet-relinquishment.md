@@ -26,7 +26,7 @@
 
 ## 하위
 
-없음.
+- [기르던 물고기와 거북 자연에 놓아주기](releasing-pets-into-the-wild.md)
 
 ## 원인
 
