@@ -24,6 +24,7 @@
 
 ## 하위
 
+- [먹은 양을 적게 적기](underreporting-food-intake.md)
 - [자기 음주량을 적게 답하기](underreporting-own-drinking.md)
 - [흡연 사실 숨기고 답하기](underreporting-own-smoking.md)
 
