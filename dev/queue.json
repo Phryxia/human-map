@@ -1,57 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-07T06:33:15.984Z",
-  "nextSeq": 7829,
-  "stops": 447,
+  "savedAt": "2026-12-07T09:42:44.117Z",
+  "nextSeq": 7855,
+  "stops": 448,
   "items": [
-    {
-      "id": "4a16c1f1",
-      "title": "congratulating-while-envious 보강: 학술·SNS 파편",
-      "priority": 50,
-      "note": "회차 446: 문학 1844 몽테크리스토, 매체 2026 한국교육신문(envy 와 같은 글). 후보 문학 Chekhov Gooseberries gutenberg 1883 'at the sight of a happy man I was overcome by an oppressive feeling', War and Peace 2600 은 5개 문서 상한이라 못 씀",
-      "createdAt": "2026-12-07T06:22:40.345Z",
-      "seq": 7826
-    },
-    {
-      "id": "06bf453c",
-      "title": "laughing-at-own-jokes 와 laughing-at-the-bosss-jokes 관계",
-      "priority": 30,
-      "note": "2026-11-24 학술 Curran 외 2018 더함. 후보 McLachlan 2022 Current Psychology s12144-022-03671-1 'the higher status interlocutor ... generally fails to join in the laughter of the lower status patient', 'instigator of a solidary sign of joint laughter typically occupies the higher status role'. 2026-12-02 회차 405 인과·대립 근거 아님으로 봄, 다른 문장 필요",
-      "createdAt": "2026-12-02T03:34:05.486Z",
-      "seq": 7326
-    },
-    {
-      "id": "b720a0b8",
-      "title": "sneaking-in-late 와 waiting-up-for-family 관계",
-      "priority": 30,
-      "note": "2026-12-02 SNS 파편 2개 더함. Substack sparklewednesday 댓글은 부모가 창가에 선 것을 보고 뒷문으로 들어갔다고 쓰나 인과 표현이 없음. 학술 후보 PMC10991080(깨우지 않으려고 몰래 들어옴, 동기 다름)",
-      "createdAt": "2026-12-02T09:12:44.255Z",
-      "seq": 7337
-    },
-    {
-      "id": "f593f9a9",
-      "title": "displaced-aggression 과 nitpicking 관계",
-      "priority": 30,
-      "note": "2026-12-02 후보: 블라인드 teamblind.com/kr/post/상사한테-불합리한건-따져도돼-aw3BWHui (2020-06-19) '자기 기분 나쁠때 나한테 트집잡으면서 짜증내는 상사', neurolaunch.com/emotional-displacement (2024-10-18) 'So the anger travels'",
-      "createdAt": "2026-12-02T09:28:40.949Z",
-      "seq": 7338
-    },
-    {
-      "id": "238b6d58",
-      "title": "pretending-to-understand 보강: 결과 간선",
-      "priority": 30,
-      "note": "2026-10-22: 결과 상대 문서 없음(지시를 잘못 따름, 복약 오류 등). 후보: superookie.com/contents/5f55ac838b129f4015137a8b (발행일 미상) 무조건 Yes 가 비웃음거리가 됨, hearinghealthmatters 2013 'bluffing, which is a powerful recipe for trouble'. '의사 지시를 잘못 이해한 채 따르기' 신규 문서와 함께 처리",
-      "createdAt": "2026-12-02T09:28:47.300Z",
-      "seq": 7339
-    },
-    {
-      "id": "c2db016f",
-      "title": "ignoring-boil-water-advisories 보강: 원인(번거로움), 한국어 파편",
-      "priority": 30,
-      "note": "2026-11-18 SNS talkofthevillages t-160344 더함. 2026-11-24 한국어 기사 검색 실패. 2026-12-02 번거로움에 맞는 원인 문서 없음. 후보: gransnet 1336103 ?pg=5, city-data austin 974182",
-      "createdAt": "2026-12-02T21:16:33.059Z",
-      "seq": 7367
-    },
     {
       "id": "fa4b7b84",
       "title": "clearing-throat-to-announce-presence 보강: 학술 파편",
@@ -147,14 +99,6 @@
       "note": "2026-12-03 claiming-to-have-voted 는 overreporting-desirable-behavior 하위로 둠. 남은 것: Bond 2012 PMC3834737 'I Voted' 게시가 친구의 투표 참여를 늘림(원인 근거 후보), Butkowski 2022 New Media & Society (SAGE 403)",
       "createdAt": "2026-12-03T15:14:07.722Z",
       "seq": 7435
-    },
-    {
-      "id": "e08228ab",
-      "title": "laughing-at-solemn-occasions 와 nervous-laughter 관계",
-      "priority": 30,
-      "note": "2026-12-03 nervous-laughter 신설. 엄숙한 자리의 웃음이 긴장 때문이라는 파편이 있으면 원인 간선 또는 상위. 후보: vice.com/en/article/experts-explain-why-you-laugh-when-you-shouldnt/ 'You can be talking about something very tense, and your body responds by laughing.', Berkeleyan 1997 keltner",
-      "createdAt": "2026-12-03T15:23:05.095Z",
-      "seq": 7436
     },
     {
       "id": "15578357",
@@ -883,6 +827,70 @@
       "note": "회차 446: 원인 not-asking-doctors-questions 그음(AAFP 2018). CBS 2005 'patients natural reluctance to reveal frightening or embarrassing symptoms make those questions at the doorknob almost inevitable' 는 이미 [^1] 과 같은 출처라 다른 출처 필요. Harvard RMF 2019 공공 후보",
       "createdAt": "2026-12-07T06:32:34.477Z",
       "seq": 7828
+    },
+    {
+      "id": "5ecf3bd9",
+      "title": "congratulating-while-envious 보강: 2010년대 비학술 파편",
+      "priority": 30,
+      "note": "회차 447: 학술 2019 Watkins, SNS 2026 링커리어 6031890 더함. 후보 HN item?id=1192287 (2010-03-15) 'I'd be incredibly happy for him (and a little jealous)' 가정형. PMC4710707 Lin·Utz 2015 'users experience more benign envy when a post comes from a strong tie' 는 reCAPTCHA 로 원문 미확인",
+      "createdAt": "2026-12-07T09:12:09.071Z",
+      "seq": 7842
+    },
+    {
+      "id": "64733f2b",
+      "title": "laughing-at-own-jokes 와 laughing-at-the-bosss-jokes 관계",
+      "priority": 30,
+      "note": "2026-11-24 학술 Curran 외 2018 더함. 후보 McLachlan 2022 s12144-022-03671-1 은 회차 405 에 인과·대립 근거 아님. 회차 447: Provine 계열 '말하는 사람이 듣는 사람보다 더 웃는다' 와 지위 대목을 한 출처에서 찾아야 함",
+      "createdAt": "2026-12-07T09:12:23.227Z",
+      "seq": 7843
+    },
+    {
+      "id": "1f300d41",
+      "title": "pretending-to-understand 보강: 결과 간선",
+      "priority": 30,
+      "note": "2026-10-22: 결과 상대 문서 없음(지시를 잘못 따름, 복약 오류 등). 후보: superookie.com/contents/5f55ac838b129f4015137a8b (발행일 미상), hearinghealthmatters 2013 'bluffing, which is a powerful recipe for trouble'. '의사 지시를 잘못 이해한 채 따르기' 신규 문서와 함께 처리",
+      "createdAt": "2026-12-07T09:24:27.713Z",
+      "seq": 7847
+    },
+    {
+      "id": "069d56e1",
+      "title": "softening-messages-with-laughter 보강: 한국어 ㅋㅋ 파편, 2010년 이전 파편",
+      "priority": 30,
+      "note": "회차 447 신설: 2019 colorado.edu, 2021 Frontiers Schneier, 2022 VICE, 2023 HN 37229196. 한국어 ㅋㅋ 를 붙이지 않으면 화난 것 같아 붙인다는 대목 필요. 관계 후보 laughing-at-own-jokes(HN 댓글 'like I'm laughing at my own joke', 인과 아님). 후보 thecrimson 2020-09-22 vatan-lol",
+      "createdAt": "2026-12-07T09:28:50.289Z",
+      "seq": 7848
+    },
+    {
+      "id": "ac0ebedc",
+      "title": "screenshotting-conversations-for-advice 보강: 확인되는 학술 파편, 한국어 파편",
+      "priority": 30,
+      "note": "회차 447 신설. OUP JCMC zmae023 Shore Ingber 2025 은 봇 확인 페이지로 (미확인). Ali 외 2022 CHI 는 PDF 만. 한국어 '카톡 캡처 보내 해석 묻기' 대목 필요. 매체 후보 datingnews.com Hily 설문",
+      "createdAt": "2026-12-07T09:32:29.087Z",
+      "seq": 7850
+    },
+    {
+      "id": "86bbdd3e",
+      "title": "removing-photos-with-an-ex 보강: 학술 파편, 관계",
+      "priority": 30,
+      "note": "회차 447 신설: 매체 LiveScience 2014, SNS 블라인드 2024. 학술 후보 Whittaker·Sas 디지털 소유물 삭제 연구(The Week 2013-05-18 theweek.com/articles/464233 'For the deleters, their actions are often impulsive'). 관계 후보 discarding-an-exs-belongings, checking-an-exs-social-media(PMC3472530 Marshall 2012)",
+      "createdAt": "2026-12-07T09:37:13.917Z",
+      "seq": 7852
+    },
+    {
+      "id": "c315cbc2",
+      "title": "reacting-instead-of-replying 보강: 받는 쪽 반응, 관계",
+      "priority": 30,
+      "note": "회차 447 신설. 서울경제 2023-02-14 같은 기사 b 대목 '보고받으면 네 고생하셨어요 라고 끝내지 않냐' 는 받는 쪽. Upworthy 2024-07-23 thumbs-up 업무 단체방. 관계 후보 leaving-messages-on-read, delaying-message-replies",
+      "createdAt": "2026-12-07T09:39:28.784Z",
+      "seq": 7853
+    },
+    {
+      "id": "a03930fb",
+      "title": "piling-on-group-congratulations 보강: 한국어 단톡방 파편, 학술 파편",
+      "priority": 30,
+      "note": "회차 447 신설: 매체 harzing 2016, SNS HN 40986612. 후보 HN 32213849 2022 회사가 Reply All 'Congrats!' 를 권함. 학술 후보 Kreuder 외 2024 Sci Rep s41598-024-67915-9 WhatsApp 단체방 동조(공격 규범). 브런치 @paron 은 order-envy 가 이미 씀",
+      "createdAt": "2026-12-07T09:42:34.520Z",
+      "seq": 7854
     },
     {
       "id": "9634edf0",
@@ -2011,6 +2019,30 @@
       "note": "2026-12-07 회차 445: 사별 쪽 일반 문서(애도)가 없음. continuing-bonds 와 상하위 또는 '그리워서 읽는다' 인과 문장 필요. warwick.ac.uk digitaldeath 는 '애도를 도왔다' 뿐",
       "createdAt": "2026-12-07T03:14:07.522Z",
       "seq": 7814
+    },
+    {
+      "id": "3c38806b",
+      "title": "sneaking-in-late 와 waiting-up-for-family 관계",
+      "priority": 20,
+      "note": "회차 447: 인과 대목 못 찾음. 근접 후보 patch.com exeter joyful-musing-i-was-mom-top-stairs 2020-08-18 'Success was especially elusive when Mom was at the top of the stairs'(조건), kveller.com/?p=53901 2017 'fingers crossed that my folks were sound asleep'(함의). Substack sparklewednesday, PMC10991080 은 이전 회차에 봄",
+      "createdAt": "2026-12-07T09:20:25.731Z",
+      "seq": 7844
+    },
+    {
+      "id": "95e71812",
+      "title": "displaced-aggression 과 nitpicking 관계",
+      "priority": 20,
+      "note": "회차 447: teamblind 2020-06-19 '자기 기분 나쁠때 나한테 트집잡으면서 짜증내는 상사' 는 curl 로 열림(meta description). 인과 표현(때문에) 없음. 화가 나서 트집을 잡는다는 인과 문장 필요",
+      "createdAt": "2026-12-07T09:20:47.005Z",
+      "seq": 7845
+    },
+    {
+      "id": "def1ac02",
+      "title": "ignoring-boil-water-advisories 보강: 원인(번거로움), 한국어 파편",
+      "priority": 20,
+      "note": "2026-11-18 SNS talkofthevillages t-160344 더함. 2026-11-24 한국어 기사 검색 실패. 2026-12-02 번거로움에 맞는 원인 문서 없음. 후보: gransnet 1336103 ?pg=5, city-data austin 974182. 회차 447 손대지 않음",
+      "createdAt": "2026-12-07T09:29:01.766Z",
+      "seq": 7849
     },
     {
       "id": "9c55db6a",
@@ -3883,6 +3915,22 @@
       "note": "회차 446: 가게가 닫히고 거리가 조용한 도시의 일요일에 우울해지기. 문학 Little Dorrit gutenberg 963 'Melancholy streets, in a penitential garb of soot, steeped the souls of the people who were condemned to look at them out of windows, in dire despondency.' VERIFIED. Lamb 10343 'a gloom for me attendant upon a city Sunday' 와 New Grub Street 1709 'depressing influence of Sunday in London' 은 둘 다 이미 4개 문서가 써 못 씀. 비문학 파편 필요, sunday-night-dread 와 다름",
       "createdAt": "2026-12-07T06:29:06.566Z",
       "seq": 7827
+    },
+    {
+      "id": "80c30491",
+      "title": "vaguebooking 관계: pressure-to-get-likes, 관심 추구",
+      "priority": 10,
+      "note": "회차 447 신설. PMC10422158 은 관심 추구(연극성 특성)가 vaguebooking 과 관련된다고 씀(인과 아님). 후보 HN 44084328 2025 'vague booking ... intended to possibly elicit sympathy', makeuseof 2012 'Attention Seeking Phenomenon'",
+      "createdAt": "2026-12-07T09:24:17.328Z",
+      "seq": 7846
+    },
+    {
+      "id": "a14e77a4",
+      "title": "unsending-messages 관계: senders-remorse, 2010년대 이전 파편",
+      "priority": 10,
+      "note": "회차 447 신설. 보낸 메시지 후회 때문에 지운다는 인과 문장 필요. 학술 후보 Warner 외 CHI 2021 'Oops...: Mobile Message Deletion in Conversation Error and Regret Remediation' 은 PDF 만. 더팩트 2025-08-13 news.tf.co.kr 2233651 '흔적이 남으면 다른 사람들이 무슨 메시지를 지웠는지 묻게 된다'",
+      "createdAt": "2026-12-07T09:35:03.147Z",
+      "seq": 7851
     },
     {
       "id": "02b2f242",
