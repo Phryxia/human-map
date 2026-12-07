@@ -21,6 +21,7 @@
 - [가문 자랑](docs/boasting-about-lineage.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [가을 타기](docs/autumn-melancholy.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [가장 좋은 옷을 일요일에만 입기](docs/wearing-sunday-best.md) ([돈과 소비](groups/money.md))
+- [가족과 함께 저녁 먹기](docs/family-dinners.md) ([시간과 하루 습관](groups/daily-time.md))
 - [가족을 요양시설에 들인 죄책감](docs/nursing-home-placement-guilt.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [가족이 받은 칭찬을 대신 낮추기](docs/downplaying-praise-of-family.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [가진 것 과시하기](docs/showing-off-possessions.md) ([돈과 소비](groups/money.md))
