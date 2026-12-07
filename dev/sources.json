@@ -43888,5 +43888,11 @@
     "last": "2026-12-07",
     "result": "VERIFIED",
     "lastVerified": "2026-12-07"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:8665276%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
   }
 }
