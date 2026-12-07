@@ -14429,51 +14429,51 @@
   },
   "https://www.gutenberg.org/cache/epub/105/pg105.txt": {
     "first": "2026-10-30",
-    "last": "2026-12-03",
-    "result": "UNREACHABLE",
-    "lastVerified": "2026-11-14"
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
   },
   "https://www.gutenberg.org/cache/epub/844/pg844.txt": {
     "first": "2026-10-30",
-    "last": "2026-12-03",
-    "result": "UNREACHABLE",
-    "lastVerified": "2026-11-01"
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
   },
   "https://m.seoul.co.kr/news/2008/06/17/20080617023002": {
     "first": "2026-10-30",
-    "last": "2026-12-03",
+    "last": "2026-12-07",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-07"
   },
   "https://news.ycombinator.com/item?id=5541562": {
     "first": "2026-10-30",
-    "last": "2026-12-03",
+    "last": "2026-12-07",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-07"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5056179/": {
     "first": "2026-10-30",
-    "last": "2026-12-03",
+    "last": "2026-12-07",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-07"
   },
   "https://www.hks.harvard.edu/centers/mrcbg/programs/growthpolicy/communicating-resource-scarcity": {
     "first": "2026-10-30",
-    "last": "2026-12-03",
+    "last": "2026-12-07",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-07"
   },
   "https://shenandoahcountryq102.iheart.com/content/2019-08-23-the-majority-of-you-have-faked-an-excuse-to-get-out-of-plans": {
     "first": "2026-10-30",
-    "last": "2026-12-03",
+    "last": "2026-12-07",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-07"
   },
   "https://www.npr.org/transcripts/1219901418": {
     "first": "2026-10-30",
-    "last": "2026-12-03",
+    "last": "2026-12-07",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-07"
   },
   "https://www.gutenberg.org/cache/epub/689/pg689.txt": {
     "first": "2026-10-30",
@@ -16202,15 +16202,15 @@
   },
   "https://thenew961.com/have-you-faked-an-excuse-to-get-out-of-plans/": {
     "first": "2026-11-01",
-    "last": "2026-12-03",
+    "last": "2026-12-07",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-07"
   },
   "http://www.doctorstimes.com/news/articleView.html?idxno=228818": {
     "first": "2026-11-01",
-    "last": "2026-12-03",
+    "last": "2026-12-07",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-07"
   },
   "https://www.kbmaeil.com/article/201203060028845": {
     "first": "2026-11-01",
@@ -31942,9 +31942,9 @@
   },
   "https://www.zikoko.com/her/my-friends-think-im-stingy-but-im-just-broke-4-women-on-not-being-able-to-keep-up-financially/": {
     "first": "2026-11-19",
-    "last": "2026-12-03",
+    "last": "2026-12-07",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-07"
   },
   "https://en.wikisource.org/wiki/Ghost_Stories_of_an_Antiquary/Number_13": {
     "first": "2026-11-19",
@@ -44464,6 +44464,12 @@
     "lastVerified": "2026-12-07"
   },
   "https://boards.straightdope.com/t/lying-with-statistics/627453/33": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-07"
+  },
+  "https://www.futurity.org/?p=2863122": {
     "first": "2026-12-07",
     "last": "2026-12-07",
     "result": "VERIFIED",
