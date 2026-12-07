@@ -110,6 +110,7 @@
 - [과도한 안심 구하기](docs/excessive-reassurance-seeking.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [과속 운전](docs/speeding.md) ([길과 운전](groups/roads-and-driving.md))
 - [과음](docs/heavy-drinking.md) ([건강과 위험](groups/health-and-safety.md))
+- [관용구를 본래와 다른 뜻으로 알기](docs/misremembered-idiom-meanings.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [교사가 수업 물품을 제 돈으로 사기](docs/teachers-buying-classroom-supplies.md) ([일터와 일자리](groups/work.md))
 - [교차로 꼬리물기](docs/blocking-the-intersection.md) ([길과 운전](groups/roads-and-driving.md))
 - [구걸하는 사람에게 줄지 망설이기](docs/hesitating-to-give-to-beggars.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
