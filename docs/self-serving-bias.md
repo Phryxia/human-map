@@ -1,0 +1,43 @@
+# 자기 위주 편향
+
+별칭: Self-serving bias[^1]
+
+자기가 거둔 결과를 설명하는 사람이 좋은 결과는 자기 능력과 노력으로 돌리고 나쁜 결과는 운이나 바깥 사정으로 돌린다.
+
+묶음: [판단과 어림의 치우침](../groups/judgment-biases.md)
+
+# 서술
+
+2018년 논문[^1]은 좋은 피드백을 자기 능력으로, 나쁜 피드백을 외부 요인으로 돌리는 경향을 이 이름으로 정의하고 고등학교 교실에서 이를 쟀다.
+
+2024년 기사[^2]는 심리학자들이 자기에게 일어난 좋은 일은 능력이나 노력에, 나쁜 일은 운이나 외부 여건에 돌리는 성향을 자기 위주 편향이라 부른다고 적었다.
+
+2026년 게시글[^3]의 글쓴이는 수행평가나 시험에서 점수가 나쁘면 할 일이 많거나 피곤하거나 일부러 안 해서 그랬다고 속으로 생각한다고 적었다. 글쓴이는 그래야 점수를 보기가 편해서인지 묻는다.
+
+# 관계
+
+## 상위
+
+없음.
+
+## 하위
+
+없음.
+
+## 원인
+
+없음.
+
+## 결과
+
+없음.
+
+## 대립
+
+없음.
+
+#마음 #일
+
+[^1]: [학술] "A self-serving bias means that individuals tend to attribute positive feedback to their own ability, while they attribute negative feedback to external factors." (자기 위주 편향이란 사람들이 긍정적 피드백은 자기 능력으로 돌리고 부정적 피드백은 외부 요인으로 돌리는 경향을 뜻한다.) — Joeri van Hugten, Arjen van Witteloostuijn, "The foreign language effect on the self-serving bias: A field experiment in the high school classroom", PLOS ONE, 2018-02-09, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0192143, 2026-12-07 접속
+[^2]: [매체] "심리학자들은 나에게 일어난 긍정적인 사건의 원인을 내부적인 것(나의 능력이나 노력 등)에 귀인하고, 부정적인 사건의 원인을 외부적인 것(운, 외부 여건, 돌발 요소 등)에 귀인하려는 성향을 가리켜 ‘자기 위주 편향(Self-serving bias)'이라 일컫는다." — 허용회, "높으신 분들을 우리가 믿지 않는 심리학적 이유", ㅍㅍㅅㅅ, 2024-04-12, https://ppss.kr/archives/265555, 2026-12-07 접속
+[^3]: [SNS] "제가 수행평가나 시험에서 좋지않은 점수를 받았을때 계속 속으로 할게 너무 많아서 그랬던거야, 너무 피곤해서 그랬던거야, 일부러 안한거야 라고 생각해요 그럼 그나마 점수를 보기 편해서 그런걸까요?" — 네이버 지식iN, 게시글, 2026-10-16, https://kin.naver.com/qna/detail.naver?d1id=11&dirId=110501&docId=495572645, 2026-12-07 접속

@@ -977,6 +977,7 @@
 - [자기 수명 짧게 내다보기](docs/underestimating-own-survival.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [자기 연민](docs/self-pity.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [자기 운동량을 많게 답하기](docs/overreporting-own-exercise.md) ([남의 시선과 창피함](groups/others-gaze.md))
+- [자기 위주 편향](docs/self-serving-bias.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [자기 음주량을 적게 답하기](docs/underreporting-own-drinking.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [자기 이름 검색하기](docs/searching-ones-own-name.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [자기 이익을 위한 정당화](docs/self-serving-justification.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
