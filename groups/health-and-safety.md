@@ -124,6 +124,7 @@
 - [지붕에 올라 눈 치우기](../docs/clearing-snow-from-roofs.md) 폭설이 내린 뒤 집 주인이 떨어질 위험이 있는데도 지붕에 올라가 쌓인 눈을 치운다.
 - [지진 때 건물 밖으로 뛰어나가기](../docs/running-outside-during-earthquake.md) 지진으로 땅이 흔들릴 때 건물 안에 있던 사람이 그 자리에서 몸을 낮추지 않고 건물 밖으로 걷거나 뛰어나간다.
 - [진단 없이 음식 피하기](../docs/self-diagnosed-food-avoidance.md) 어떤 음식을 먹은 뒤 몸이 불편했다고 여기는 사람이 의학적 진단 없이 그 음식을 먹지 않는다.
+- [진료 끝에 꺼내는 중요한 말](../docs/doorknob-phenomenon.md) 진료를 받는 환자가 진료가 끝나 갈 때나 의사가 방을 나서려 할 때 가장 마음에 걸린 증상이나 질문을 꺼낸다.
 - [진료 예약 부도](../docs/missing-medical-appointments.md) 병원이나 의원에 진료를 예약한 환자가 취소 연락 없이 예약한 때에 나타나지 않는다.
 - [진료를 미루다 응급실 가기](../docs/delayed-care-emergency-visits.md) 진료비 부담 때문에 진료를 미룬 사람이 상태가 나빠진 뒤 응급실을 찾는다.
 - [진통제 먹기 꺼리기](../docs/avoiding-painkillers.md) 통증이 있는 사람이 중독이나 내성, 부작용을 걱정해 진통제를 먹지 않고 통증을 참는다.
