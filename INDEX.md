@@ -1019,6 +1019,7 @@
 - [자전거 헬멧 미착용](docs/bicycle-helmet-nonuse.md) ([건강과 위험](groups/health-and-safety.md))
 - [작별 인사 길게 끌기](docs/lingering-goodbye.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [작심삼일](docs/abandoning-resolutions.md) ([시간과 하루 습관](groups/daily-time.md))
+- [잔 들어 건배하기](docs/toasting-with-drinks.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [잔디밭 질러가기](docs/cutting-across-lawns.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [잔소리](docs/nagging.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [잔액 확인 피하기](docs/avoiding-checking-balance.md) ([걱정과 기분](groups/worry-and-mood.md))
