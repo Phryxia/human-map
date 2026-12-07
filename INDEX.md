@@ -1154,6 +1154,7 @@
 - [차 문 잠그지 않고 자리 비우기](docs/leaving-car-unlocked.md) ([길과 운전](groups/roads-and-driving.md))
 - [차 안에 아이를 잊고 내리기](docs/forgetting-child-in-car.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [차가 무서워 자전거 타지 않기](docs/not-cycling-for-fear-of-traffic.md) ([길과 운전](groups/roads-and-driving.md))
+- [차단기 내려오는 건널목 건너기](docs/crossing-while-barrier-lowering.md) ([길과 운전](groups/roads-and-driving.md))
 - [차로 끝까지 와서 합류하는 차를 새치기로 여기기](docs/resenting-late-mergers.md) ([길과 운전](groups/roads-and-driving.md))
 - [착륙 박수](docs/clapping-on-landing.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [착륙하자마자 일어서기](docs/standing-up-right-after-landing.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))

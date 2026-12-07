@@ -47,6 +47,7 @@
 - [주차 차량 파손 뒤 연락처 없이 떠나기](../docs/leaving-after-hitting-parked-car.md) 주차된 차를 들이받거나 긁은 운전자가 차 주인이 없는 것을 보고 연락처를 남기지 않은 채 그 자리를 떠난다.
 - [차 문 잠그지 않고 자리 비우기](../docs/leaving-car-unlocked.md) 운전자가 잠깐이라거나 도난당하지 않으리라 여기고 차 문을 잠그지 않거나 차 열쇠를 안에 둔 채 자리를 비운다.
 - [차가 무서워 자전거 타지 않기](../docs/not-cycling-for-fear-of-traffic.md) 자전거를 탈 수 있는 사람이 도로에서 차에 다칠까 걱정되어 자전거를 타지 않거나 덜 탄다.
+- [차단기 내려오는 건널목 건너기](../docs/crossing-while-barrier-lowering.md) 철도 건널목에 이른 운전자가 열차가 오지 않는다고 여기거나 차단기가 내려오는 중에도 기다리지 않고 건너간다.
 - [차로 끝까지 와서 합류하는 차를 새치기로 여기기](../docs/resenting-late-mergers.md) 차로가 줄어드는 구간에서 미리 합류해 줄을 선 운전자가 닫히는 차로 끝까지 달려와 합류하는 차를 새치기로 여긴다.
 - [침수 도로 진입](../docs/driving-into-floodwater.md) 운전자가 물에 잠긴 도로를 만나 돌아가지 않고 차를 몰아 그대로 건넌다.
 - [타이어 공기압 점검하지 않기](../docs/not-checking-tire-pressure.md) 자동차 운전자가 타이어 공기압을 몇 달씩 점검하지 않은 채 운전한다.
