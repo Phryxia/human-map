@@ -16,6 +16,8 @@
 
 2019년 잡지 편집장 글[^4]은 선물을 주고받는 과정의 절정을 준 사람이 풀어 보라고 말한 뒤의 몇 초로 본다.
 
+2022년 연구[^5]는 미국 사람들이 준 사람이 그 자리에 있을 때까지 기다렸다가 선물을 여는 쪽을 택한다고 적는다.
+
 # 관계
 
 ## 상위
@@ -44,3 +46,4 @@
 [^2]: [SNS] "In India, it is a tradition to not open gifts in front of the giver. It is even considered rude to do so." (인도에서는 준 사람 앞에서 선물을 열지 않는 것이 전통이다. 그렇게 하면 무례하다고까지 여긴다.) — Straight Dope Message Board 댓글, 2002-10-16, https://boards.straightdope.com/t/should-you-open-birthday-gifts-at-the-party/132470, 2026-12-07 접속
 [^3]: [매체] "They should open it in front of the giver, thank and tell them how much they like the gift." (받는 사람은 준 사람 앞에서 선물을 열고, 고맙다고 하며 그 선물이 얼마나 마음에 드는지 말해야 한다.) — Arwa, "Gift etiquette around the world", PocketCultures, 2010-10-13, https://pocketcultures.com/2010/10/13/gift-etiquette-around-the-world/, 2026-12-07 접속
 [^4]: [매체] "선물을 주고받는 과정에서의 절정은 “풀어봐” 이후 몇 초다." — GQ Korea, "EDITOR'S LETTER 포장의 맛", 2019-01-21, https://www.gqkorea.co.kr/?p=134787, 2026-12-07 접속
+[^5]: [학술] "people in the United States favor waiting to open gifts until the gift givers are present" (미국 사람들은 선물을 준 사람이 그 자리에 있을 때까지 기다렸다가 여는 쪽을 택한다) — Kaichi Yanaoka, Laura E. Michaelson, Ryan M. Guild, Grace Dostart, Jade Yonehiro, Satoru Saito, Yuko Munakata, "Cultures Crossing: The Power of Habit in Delaying Gratification", Psychological Science, 2022-06-24, https://pmc.ncbi.nlm.nih.gov/articles/PMC9437728/, 2026-12-07 접속
