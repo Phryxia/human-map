@@ -19,6 +19,7 @@
 - [모르는 번호의 전화 받지 않기](../docs/not-answering-unknown-numbers.md) 휴대전화를 쓰는 사람이 저장되지 않은 번호로 걸려 온 전화를 받지 않는다.
 - [모르는 번호의 전화를 받고 먼저 말하지 않기](../docs/answering-unknown-calls-silently.md) 모르는 번호의 전화를 받은 사람이 인사하지 않고 상대가 먼저 말할 때까지 기다린다.
 - [반응 없는 게시물 지우기](../docs/deleting-posts-with-few-reactions.md) 소셜 미디어에 글이나 사진을 올린 사람이 반응이 적으면 그 게시물을 지운다.
+- [반응 표시로 답 대신하기](../docs/reacting-instead-of-replying.md) 메신저나 업무 채팅에서 메시지를 받은 사람이 글로 답하지 않고 엄지나 하트 같은 반응 표시만 단다.
 - [받은 편지와 메시지 되풀이해 읽기](../docs/rereading-received-messages.md) 사람이 가까운 사람에게서 받은 편지나 메시지를 몇 번이고 다시 읽는다.
 - [배송 조회 되풀이하기](../docs/checking-parcel-tracking.md) 온라인으로 주문한 물건을 기다리는 사람이 배송 조회 페이지를 되풀이해 확인한다.
 - [배터리 부족 불안](../docs/low-battery-anxiety.md) 휴대전화를 가진 사람이 배터리 잔량이 줄어드는 것을 보고 불안해하며 충전할 곳을 찾거나 쓰임을 줄인다.

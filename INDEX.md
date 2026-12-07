@@ -462,6 +462,7 @@
 - [반려동물에게 말 걸기](docs/talking-to-pets.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [반려동물을 잃은 슬픔](docs/pet-loss-grief.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [반응 없는 게시물 지우기](docs/deleting-posts-with-few-reactions.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
+- [반응 표시로 답 대신하기](docs/reacting-instead-of-replying.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [반추](docs/rumination.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [반품 포기](docs/abandoning-returns.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [받은 선물 다시 선물하기](docs/regifting.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
