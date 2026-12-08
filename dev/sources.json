@@ -34381,15 +34381,15 @@
   },
   "https://m.csmonitor.com/2004/1130/p01s01-ussc.html": {
     "first": "2026-11-22",
-    "last": "2026-12-04",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-04"
+    "lastVerified": "2026-12-08"
   },
   "https://www.ojp.gov/ncjrs/virtual-library/abstracts/witness-intimidation": {
     "first": "2026-11-22",
-    "last": "2026-11-23",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-23"
+    "lastVerified": "2026-12-08"
   },
   "https://www.cascadepbs.org/culture/2020/05/seattle-always-had-anti-vaxxers-even-during-smallpox/": {
     "first": "2026-11-22",
@@ -34735,9 +34735,9 @@
   },
   "https://www.cbsnews.com/news/a-conspiracy-of-silence": {
     "first": "2026-11-23",
-    "last": "2026-11-23",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-23"
+    "lastVerified": "2026-12-08"
   },
   "https://brunch.co.kr/@robin-35/6": {
     "first": "2026-11-23",
@@ -44590,6 +44590,12 @@
     "lastVerified": "2026-12-08"
   },
   "https://www.gutenberg.org/cache/epub/443/pg443.txt": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
+  },
+  "https://www.gutenberg.org/cache/epub/3289/pg3289.txt": {
     "first": "2026-12-08",
     "last": "2026-12-08",
     "result": "VERIFIED",
