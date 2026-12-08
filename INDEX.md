@@ -699,6 +699,7 @@
 - [손 씻기를 부풀려 답하기](docs/overreporting-own-handwashing.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [손가락 마디 꺾기](docs/knuckle-cracking.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [손님 오기 전에 집 치우기](docs/tidying-before-guests.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
+- [손님 올 때만 여는 방](docs/keeping-a-parlor-for-guests.md) ([돈과 소비](groups/money.md))
 - [손님으로 너무 오래 머물까 걱정하기](docs/fear-of-overstaying-welcome.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [손님의 폭언](docs/customer-verbal-abuse.md) ([일터와 일자리](groups/work.md))
 - [손님이 가 주기를 바라기](docs/wishing-guests-would-leave.md) ([남의 시선과 창피함](groups/others-gaze.md))
