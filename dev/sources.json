@@ -44540,5 +44540,41 @@
     "last": "2026-12-08",
     "result": "VERIFIED",
     "lastVerified": "2026-12-08"
+  },
+  "https://www.gutenberg.org/cache/epub/14444/pg14444.txt": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
+  },
+  "https://www.gutenberg.org/cache/epub/23000/pg23000.txt": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
+  },
+  "https://api.crossref.org/works/10.1207/s15327663jcp1504_5": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
+  },
+  "https://koreascience.kr/article/JAKO201513752899366.page": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
+  },
+  "https://www.clien.net/service/board/park/15549955": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
+  },
+  "https://brunch.co.kr/@bosok77/40": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
   }
 }

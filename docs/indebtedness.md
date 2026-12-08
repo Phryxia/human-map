@@ -37,6 +37,7 @@
 - [감사 선물](thank-you-gift.md)[^8]
 - [여행 기념품 사 오기](buying-souvenirs-for-others.md)[^3]
 - [얹혀사는 대가로 집안일 거들기](doing-chores-while-staying.md)
+- [빈손으로 나가기 미안해 물건 사기](buying-out-of-guilt-to-salespeople.md)
 
 ## 대립
 

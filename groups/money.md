@@ -69,6 +69,7 @@
 - [불값 아끼려 어둡게 지내기](../docs/sitting-in-the-dark-to-save-money.md) 조명에 드는 돈을 아끼려는 사람이 날이 어두워져도 불을 켜지 않거나 줄인 채 지낸다.
 - [뷔페 접시 넘치게 담기](../docs/overfilling-buffet-plates.md) 뷔페에서 손님이 먹을 수 있는 양보다 많이 접시에 담고 남긴다.
 - [빈 방에 불 켜 두기](../docs/leaving-lights-on-in-empty-rooms.md) 방을 나서거나 집을 비우는 사람이 불을 끄지 않고 켜 둔 채 둔다.
+- [빈손으로 나가기 미안해 물건 사기](../docs/buying-out-of-guilt-to-salespeople.md) 점원이나 판매원이 오래 응대하거나 공을 들인 가게에서 손님이 빈손으로 나가기 미안해 살 생각이 없던 물건을 산다.
 - [빌려준 돈 돌려 달라고 못 하기](../docs/not-asking-for-loan-back.md) 친구나 가족에게 돈을 빌려준 사람이 관계가 상하거나 어색해질까 봐 돌려 달라는 말을 꺼내지 못한다.
 - [빚 독촉 피하기](../docs/avoiding-creditors.md) 빚을 진 사람이 채권자의 전화, 편지, 방문을 받지 않거나 채권자와 마주치지 않으려고 피하는 행동이다.
   - [야반도주](../docs/moonlight-flit.md)
