@@ -24,6 +24,7 @@
 - [과음](../docs/heavy-drinking.md) 술을 마시는 사람이 한 번의 술자리에서 많은 양을 마신다.
 - [구급차 대신 제 차로 응급실 가기](../docs/getting-to-the-er-without-ambulance.md) 심장마비나 뇌졸중 같은 응급 증상이 온 사람과 가족이 구급차를 부르지 않고 직접 운전하거나 자가용과 택시를 타고 병원에 간다.
 - [금연 뒤 다시 피우기](../docs/smoking-relapse.md) 담배를 끊으려던 사람이 다시 담배를 피운다.
+- [기르는 닭과 오리에게 입 맞추기](../docs/kissing-backyard-poultry.md) 집에서 닭이나 오리 같은 가금을 기르는 사람이 그 새를 집 안에 들이고 입을 맞춘다.
 - [기침할 때 가리지 않기](../docs/not-covering-coughs.md) 공공장소에서 기침이나 재채기를 하는 사람이 습관이 되지 않았거나 귀찮아서 입과 코를 가리지 않거나 맨손으로만 가린다.
 - [끓여 마시라는 권고 따르지 않기](../docs/ignoring-boil-water-advisories.md) 수돗물을 끓여 마시라는 권고가 내려진 동안 주민이 끓이지 않은 수돗물을 마시거나 양치에 쓴다.
 - [나아지면 약 끊기](../docs/stopping-medication-when-feeling-better.md) 처방약을 먹던 사람이 증상이 나아지면 다 나았다고 여겨 정해진 기간을 채우지 않고 스스로 약을 끊는다.
