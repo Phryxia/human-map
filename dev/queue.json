@@ -1,9 +1,17 @@
 {
   "version": 1,
-  "savedAt": "2026-12-08T03:39:16.847Z",
-  "nextSeq": 7946,
-  "stops": 454,
+  "savedAt": "2026-12-08T06:30:30.138Z",
+  "nextSeq": 7952,
+  "stops": 455,
   "items": [
+    {
+      "id": "77a7568d",
+      "title": "keeping-houseplants 보강: 시든 식물에 속상해하기, talking-to-plants 관계",
+      "priority": 50,
+      "note": "2026-12-08 후보: mediahub.seoul.go.kr/archives/2007673 (2023-04-21) '그간 내 마음도 얼마나 타들어갔던가.' 반려식물병원 이용기, rda.go.kr/webzine/2021/10/sub1-3.html (타임아웃), gardeningknowhow mourning-plant-loss 'Regardless of why the plant died, the loss felt is real.' talking-to-plants 와 상위나 관계 검토",
+      "createdAt": "2026-12-08T06:29:28.267Z",
+      "seq": 7951
+    },
     {
       "id": "24896eb8",
       "title": "pre-wedding-doubts 보강: 결과 간선(이혼 문서가 생기면)",
@@ -883,6 +891,14 @@
       "note": "2026-12-03 Choi 2019 JME(119 제거 요청 건수) 추가. 직접 제거 후보: 김지혜·이경열 2013 한국응급구조학회지 17(1) koreascience JAKO201334065043789 는 PDF 뿐, .page HTML 에 문장 없음. 같은 회차 PubMed·KCI·J-STAGE 검색에서 다른 학술 증례 못 찾음",
       "createdAt": "2026-12-08T03:33:54.361Z",
       "seq": 7945
+    },
+    {
+      "id": "e6c32de6",
+      "title": "buying-secondhand-clothes 관계: 남이 쓰던 물건 꺼림",
+      "priority": 30,
+      "note": "2026-12-08 YouGov 2026 [^7] 위생 걱정, Manchester 2024 뉴스 'perceived as dangerous ... contamination' (속옷). disliking-hand-me-downs, traces-of-previous-owners-in-used-books 와의 관계 검토, 공통 상위 후보",
+      "createdAt": "2026-12-08T06:25:22.997Z",
+      "seq": 7950
     },
     {
       "id": "9634edf0",
@@ -3923,6 +3939,14 @@
       "note": "회차 451 신설: 학술 Cadario·Morewedge 2022, 매체 Live Science 2022. Time 2021 time.com/6127616 Morewedge 기고, 주말 아침에는 다양성이 늘어남(나타나지 않는 조건)",
       "createdAt": "2026-12-07T21:29:53.165Z",
       "seq": 7927
+    },
+    {
+      "id": "254edb2d",
+      "title": "주민 눈치 보여 안 해도 되는 일 하는 경비원",
+      "priority": 10,
+      "note": "2026-12-08 nocutnews 5836959 (2022-10-23) 경비원이 '안 해도 되는 일이지만 주민들 눈치가 보여서 (그냥) 한다' 고 함(그 대목엔 실명이 있어 다른 출처 필요). asking-security-guards-for-errands 의 결과 후보",
+      "createdAt": "2026-12-08T06:13:01.514Z",
+      "seq": 7949
     },
     {
       "id": "02b2f242",
