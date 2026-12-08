@@ -597,6 +597,7 @@
 - [사기 전에 온라인 후기 찾아 읽기](docs/reading-reviews-before-buying.md) ([돈과 소비](groups/money.md))
 - [사기 피해 뒤 자책](docs/self-blame-after-fraud.md) ([돈과 소비](groups/money.md))
 - [사기 피해를 부끄러워 숨기기](docs/scam-victim-silence.md) ([남의 시선과 창피함](groups/others-gaze.md), [시민 참여와 공공의 일](groups/civic-life.md))
+- [사내 연애 숨기기](docs/hiding-workplace-romance.md) ([일터와 일자리](groups/work.md))
 - [사람 구경하기](docs/people-watching.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [사람들이 모인 방에 들어서기 꺼리기](docs/hesitating-to-enter-a-full-room.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [사랑 고백 망설이기](docs/hesitating-to-confess-love.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
