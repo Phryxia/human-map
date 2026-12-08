@@ -12925,9 +12925,9 @@
   },
   "https://www.segye.com/newsView/20221022504820": {
     "first": "2026-10-29",
-    "last": "2026-12-03",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-08"
   },
   "https://thelakewoodscoop.com/news/parents-using-smartphones-to-entertain-bored-kids/": {
     "first": "2026-10-29",
@@ -44848,6 +44848,12 @@
     "lastVerified": "2026-12-08"
   },
   "https://www.roberthalf.com/us/en/insights/research/non-manager-promotions": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24023519%20AND%20SRC:MED&resultType=core&format=json": {
     "first": "2026-12-08",
     "last": "2026-12-08",
     "result": "VERIFIED",
