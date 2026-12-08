@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-08T00:31:30.307Z",
-  "nextSeq": 7936,
+  "savedAt": "2026-12-08T00:31:47.640Z",
+  "nextSeq": 7938,
   "stops": 453,
   "items": [
     {
@@ -27,6 +27,14 @@
       "note": "2026-12-08 Gissing Ryecroft pg1463 'I know every book of mine by its scent' 는 pg1463 이 이미 4개 문서에 쓰여 못 씀",
       "createdAt": "2026-12-08T00:31:30.003Z",
       "seq": 7935
+    },
+    {
+      "id": "d3063296",
+      "title": "witness-fearing-retaliation 보강: 1950년 이전 문학 파편",
+      "priority": 50,
+      "note": "2026-12-08 후보: Tom Sawyer pg74 (1876) Huck 'Tom, we got to keep mum. You know that. That Injun devil wouldn't make any more of drownding us than a couple of cats, if we was to squeak ’bout this and they didn't hang him.' 둥근 따옴표와 _got_ 밑줄, 길이 확인 필요. pg74 사용 문서 수 먼저 확인",
+      "createdAt": "2026-12-08T00:31:47.581Z",
+      "seq": 7937
     },
     {
       "id": "0938ccb6",
