@@ -16,7 +16,7 @@
 
 2019년 청소년 대상 척도 연구[^5]의 저자들은 이전 연구들이 반발이 나이가 들수록 줄어든다는 것을 보였다고 썼다.
 
-2020년 칼럼[^6]의 필자는 사람들이 남이 강권하는 것은 의심스럽고 하기 싫어지는 반면 하지 말라는 것은 더 하고 싶어진다고 적었다. 2023년 게시글[^7]의 글쓴이는 하지 말라고 하면 더 하고 싶다고 썼다.
+2020년 칼럼[^6]의 필자는 사람들이 남이 강권하는 것은 의심스럽고 하기 싫어지는 반면 하지 말라는 것은 더 하고 싶어진다고 적었다. 2021년 3월 마이나비뉴스 해설 기사[^7]는 금지로 자유를 빼앗긴 스트레스에 대한 반발이 반사적으로 일어나 칼리굴라 효과가 나타난다고 적었다. 2023년 게시글[^8]의 글쓴이는 하지 말라고 하면 더 하고 싶다고 썼다.
 
 # 관계
 
@@ -34,7 +34,7 @@
 
 ## 결과
 
-없음.
+- [금지된 것에 대한 호기심](forbidden-curiosity.md)[^7]
 
 ## 대립
 
@@ -48,4 +48,5 @@
 [^4]: [학술] "Results indicated that when restricted in an illegitimate or a legitimate way, participants indicated the same amount of reactance as well as anger." (결과에 따르면 정당하지 않은 방식으로 제한받았을 때나 정당한 방식으로 제한받았을 때나 참가자들은 같은 정도의 반발과 분노를 나타냈다.) — Sandra Sittenthaler, Christina Steindl, Eva Jonas, "Legitimate vs. illegitimate restrictions – a motivational and physiological approach investigating reactance processes", Frontiers in Psychology, 2015-05-18, https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00632/full, 2026-12-03 접속
 [^5]: [학술] "In support of this, past studies have also shown that reactance decreases with age" (이를 뒷받침하듯 이전 연구들은 반발이 나이가 들수록 줄어든다는 것도 보였다) — Inman, Sousa, Cunha, Moreira 외, 「Therapeutic reactance in adolescents: the psychometrics of the Therapeutic Reactance Scale in adolescents」, Scandinavian Journal of Child and Adolescent Psychiatry and Psychology 7, 2019-05-30, https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7709934/fullTextXML, 2026-12-03 접속
 [^6]: [매체] "어째서인지 사람들은 남이 강권하는 건 의심스럽고 괜히 하기 싫어지는 반면, 하지 말라고 하는 건 더 하고 싶어지기 때문이다." — 장근영, "[장근영의 팝콘 심리학] 어디로 튈지 모르는 '반심리학(Reverse psychology)'", 이코노미스트, 2020-05-17, https://economist.co.kr/article/view/ecn202005170030, 2026-12-03 접속
-[^7]: [SNS] "하지말라고 하면 더 하고 싶습니다" — 서플 게시글, 2023-10-16, https://supple.kr/community/culture/15954878, 2026-12-03 접속
+[^7]: [매체] "人が何かを禁止されると、言動や思考などに制限をかけられた状態に陥り、自由を奪われたことに伴うストレスを感じてしまいます。そのストレスへの反発が反射的に起こることで、カリギュラ効果が表れます。" (사람은 무언가를 금지당하면 말과 행동, 생각에 제한이 걸린 상태가 되어 자유를 빼앗긴 데 따른 스트레스를 느낀다. 그 스트레스에 대한 반발이 반사적으로 일어나 칼리굴라 효과가 나타난다.) — Branding Engineer, "カリギュラ効果って何ですか? 【今さら聞けないマーケティング用語】", マイナビニュース, 2021-03-13, https://news.mynavi.jp/article/20210313-1748092/, 2026-12-08 접속
+[^8]: [SNS] "하지말라고 하면 더 하고 싶습니다" — 서플 게시글, 2023-10-16, https://supple.kr/community/culture/15954878, 2026-12-03 접속

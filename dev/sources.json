@@ -8468,15 +8468,15 @@
   },
   "https://www.gutenberg.org/cache/epub/503/pg503-images.html": {
     "first": "2026-10-23",
-    "last": "2026-10-25",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-25"
+    "lastVerified": "2026-12-08"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=27000178&rettype=abstract&retmode=text": {
     "first": "2026-10-23",
-    "last": "2026-10-25",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-25"
+    "lastVerified": "2026-12-08"
   },
   "https://www.imaeil.com/page/view/2007031516173977915": {
     "first": "2026-10-23",
@@ -9224,15 +9224,15 @@
   },
   "https://www.casenews.co.kr/news/articleView.html?idxno=3971": {
     "first": "2026-10-24",
-    "last": "2026-10-25",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-25"
+    "lastVerified": "2026-12-08"
   },
   "https://bbs.ruliweb.com/community/board/300143/read/76765240": {
     "first": "2026-10-24",
-    "last": "2026-10-25",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-25"
+    "lastVerified": "2026-12-08"
   },
   "https://bravo.etoday.co.kr/view/atc_view/4989": {
     "first": "2026-10-24",
@@ -9614,9 +9614,9 @@
   },
   "https://www.cctimes.kr/news/articleView.html?idxno=539611": {
     "first": "2026-10-24",
-    "last": "2026-10-25",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-25"
+    "lastVerified": "2026-12-08"
   },
   "https://news.ycombinator.com/item?id=34056049": {
     "first": "2026-10-24",
@@ -10514,9 +10514,9 @@
   },
   "https://www.bravotv.com/kandi-koated-nights/personal-space/people-invade-their-partners-privacy": {
     "first": "2026-10-25",
-    "last": "2026-11-13",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-08"
   },
   "https://www.gutenberg.org/cache/epub/6404/pg6404-images.html": {
     "first": "2026-10-25",
@@ -41186,9 +41186,9 @@
   },
   "https://gutenberg.pglaf.org/cache/epub/157/pg157.txt": {
     "first": "2026-12-03",
-    "last": "2026-12-03",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-08"
   },
   "https://ko.wikisource.org/wiki/%ED%83%80%EC%9B%90%ED%98%95%EC%9D%98_%EA%B1%B0%EC%9A%B8": {
     "first": "2026-12-03",
@@ -41222,33 +41222,33 @@
   },
   "https://www.accesson.kr/kpageneral/v.13/1/153/27109?lang=ko": {
     "first": "2026-12-03",
-    "last": "2026-12-03",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-08"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4675534/": {
     "first": "2026-12-03",
-    "last": "2026-12-03",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-08"
   },
   "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00632/full": {
     "first": "2026-12-03",
-    "last": "2026-12-03",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-08"
   },
   "https://economist.co.kr/article/view/ecn202005170030": {
     "first": "2026-12-03",
-    "last": "2026-12-03",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-08"
   },
   "https://supple.kr/community/culture/15954878": {
     "first": "2026-12-03",
-    "last": "2026-12-03",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-08"
   },
   "https://gutenberg.pglaf.org/cache/epub/2726/pg2726.txt": {
     "first": "2026-12-03",
@@ -41324,9 +41324,9 @@
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7709934/fullTextXML": {
     "first": "2026-12-03",
-    "last": "2026-12-03",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-08"
   },
   "https://www.wremo.nz/hazards/earthquakes": {
     "first": "2026-12-03",
@@ -44596,6 +44596,12 @@
     "lastVerified": "2026-12-08"
   },
   "https://www.gutenberg.org/cache/epub/3289/pg3289.txt": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
+  },
+  "https://news.mynavi.jp/article/20210313-1748092/": {
     "first": "2026-12-08",
     "last": "2026-12-08",
     "result": "VERIFIED",
