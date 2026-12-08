@@ -46,6 +46,7 @@
 - [눈썹 치켜올리기](../docs/raising-eyebrows.md) 뜻밖이거나 미심쩍은 말을 들은 사람이 말없이 눈썹을 치켜올린다.
 - [늦게 오는 가족의 밥 따뜻하게 남겨 두기](../docs/keeping-meals-warm-for-latecomers.md) 늦게 귀가하는 가족이 있는 사람이 그 가족의 밥을 따로 덜어 식지 않게 데우거나 묻어 둔다.
 - [늦은 귀가를 들키지 않으려고 몰래 들어가기](../docs/sneaking-in-late.md) 밤늦게 집에 돌아온 사람이 가족에게 늦은 것을 들키지 않으려고 식구가 잠들어 있기를 바라며 몰래 집에 들어간다.
+- [다시 만난 옛 친구 사이의 서먹함](../docs/reunion-awkwardness-with-old-friends.md) 오랜만에 다시 만난 옛 친구 앞에서 사람이 둘 사이가 멀어졌다고 느끼고 할 말을 찾지 못해 서먹해한다.
 - [다친 사람보다 망가진 물건 먼저 걱정하기](../docs/worrying-about-damage-before-the-injured.md) 가족이 넘어지거나 사고를 당한 자리에서 사람이 다친 사람의 몸보다 깨지거나 망가진 물건의 손해를 먼저 아까워한다.
 - [다투는 두 사람 사이에서 편들지 못하기](../docs/caught-between-quarreling-sides.md) 서로 다투는 두 사람이나 두 집안을 함께 아는 사람이 어느 편도 들지 못하고 난처해한다.
 - [대중문화 속 이름으로 아이 이름 짓기](../docs/naming-children-after-pop-culture.md) 부모가 드라마나 영화, 노래 속 인물의 이름을 아이 이름으로 붙인다.

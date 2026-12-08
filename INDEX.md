@@ -294,6 +294,7 @@
 - [다른 일을 하며 먹기](docs/secondary-eating.md) ([시간과 하루 습관](groups/daily-time.md))
 - [다른 일을 하며 휴대전화 보기](docs/phone-use-while-doing-other-things.md) ([길과 운전](groups/roads-and-driving.md))
 - [다리미 켜 둔 채 자리 뜨기](docs/leaving-iron-on.md) ([건강과 위험](groups/health-and-safety.md))
+- [다시 만난 옛 친구 사이의 서먹함](docs/reunion-awkwardness-with-old-friends.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [다원적 무지](docs/pluralistic-ignorance.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [다이어트 중 폭식](docs/diet-breaking-binge.md) ([시간과 하루 습관](groups/daily-time.md))
 - [다친 사람보다 망가진 물건 먼저 걱정하기](docs/worrying-about-damage-before-the-injured.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
