@@ -50,6 +50,15 @@ test('fetchText: 브라우저형 UA 를 봇으로 막는 사이트는 다른 UA 
   const page = await fetchText('https://example.org/a', {fetchImpl, quote: 'clandestine means'})
   assert.ok(page.ok && quoteIn(page.text, 'clandestine means'))
 })
+test('fetchText: Accept 헤더에 text/html 이 들면 403 을 주는 사이트는 Accept */* 로 다시 받는다', async () => {
+  // boards.straightdope.com/t/cryin-at-work/19029: 2026-12-08 Accept 에 text/html 이 들면 UA 와 상관없이 403, */* 이거나 없으면 200
+  const fetchImpl = async (url, {headers}) => /text\/html/.test(headers.accept ?? '')
+    ? {ok: false, status: 403, headers: new Map(), text: async () => ''}
+    : {ok: true, status: 200, headers: new Map([['content-type', 'text/html']]), text: async () => '<html>frustrated at work</html>'}
+  const failing = async () => ({ok: false, status: 403, headers: new Map(), text: async () => ''})
+  const page = await fetchText('https://boards.straightdope.com/t/cryin-at-work/19029', {fetchImpl, fallbackImpl: failing, quote: 'frustrated at work', challengeDelay: 0})
+  assert.ok(page.ok && quoteIn(page.text, 'frustrated at work'))
+})
 test('fetchText: 모바일 UA 에만 댓글을 주는 페이지는 모바일 UA 로 받는다', async () => {
   // m.dcinside.com/board/bedbug/904: 2026-11-02 iPhone UA 에만 댓글이 본문에 들고 다른 UA 와 node:https 에는 댓글이 없다
   const fetchImpl = async (url, {headers}) => {

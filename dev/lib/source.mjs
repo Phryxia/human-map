@@ -83,7 +83,9 @@ function sniffDecode(bytes) {
 
 async function fetchOnce(url, ua, {timeout, fetchImpl}) {
   try {
-    const res = await fetchImpl(url, {redirect: 'follow', signal: AbortSignal.timeout(timeout), headers: {'user-agent': ua, accept: 'text/html,text/plain,*/*'}})
+    let res = await fetchImpl(url, {redirect: 'follow', signal: AbortSignal.timeout(timeout), headers: {'user-agent': ua, accept: 'text/html,text/plain,*/*'}})
+    // boards.straightdope.com 은 Accept 에 text/html 이 들면 UA 와 상관없이 403 을 주고 */* 에는 글을 준다(2026-12-08).
+    if (res.status === 403 || res.status === 406) res = await fetchImpl(url, {redirect: 'follow', signal: AbortSignal.timeout(timeout), headers: {'user-agent': ua, accept: '*/*'}})
     if (!res.ok) {
       // sgsg.hankyung.com 은 글 경로에 403 과 Cloudflare 봇 확인을 준다(2026-11-07). 4xx 본문이 봇 확인이면 그렇게 본다.
       const errBody = res.status >= 400 && res.status < 500 && res.text ? await res.text().catch(() => '') : ''
