@@ -25743,9 +25743,9 @@
   },
   "https://www.gutenberg.org/cache/epub/160/pg160-images.html": {
     "first": "2026-11-12",
-    "last": "2026-11-20",
-    "result": "UNREACHABLE",
-    "lastVerified": "2026-11-13"
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
   },
   "https://www.bps.org.uk/research-digest/sorry-romantics-new-findings-suggest-love-first-sight-really-lust-first-sight": {
     "first": "2026-11-12",
@@ -45117,6 +45117,12 @@
     "lastVerified": "2026-12-08"
   },
   "https://kyeonggi.com/article/20230711580279": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
+  },
+  "https://theringfinders.com/blog/Brian.Rudolph/2022/08/threw-ring/": {
     "first": "2026-12-08",
     "last": "2026-12-08",
     "result": "VERIFIED",
