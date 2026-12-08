@@ -1,65 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-08T00:31:47.640Z",
-  "nextSeq": 7938,
-  "stops": 453,
+  "savedAt": "2026-12-08T03:39:16.847Z",
+  "nextSeq": 7946,
+  "stops": 454,
   "items": [
-    {
-      "id": "ba3a1c56",
-      "title": "reunion-awkwardness-with-old-friends 보강: 학술 파편, 관계",
-      "priority": 50,
-      "note": "2026-12-08 신설. 후보: Aknin Sandstrom 2024 PMC11332216 'were less willing to contact old friends who felt more like strangers' 는 hesitating-to-contact-old-friends 쪽 근거 후보. Great Expectations 27장 Joe 방문은 pg1400 이 이미 4개 문서에 쓰여 못 씀",
-      "createdAt": "2026-12-08T00:31:29.884Z",
-      "seq": 7933
-    },
-    {
-      "id": "96e98aa9",
-      "title": "buying-out-of-guilt-to-salespeople 보강: 시식 때문에 사기, 공공 파편",
-      "priority": 50,
-      "note": "2026-12-08 신설. 미사용 후보: fool.com 2017-12-19 holiday marketing tricks 'you might feel the need to buy from them', news.ycombinator.com item 796735 (2009) 'too embarrassed to walk away without buying', csmonitor 1995/0119/19161 방문판매. 공공 파편 못 찾음",
-      "createdAt": "2026-12-08T00:31:29.935Z",
-      "seq": 7934
-    },
-    {
-      "id": "d7215c78",
-      "title": "smelling-books 보강: 1950년 이전 문학 파편",
-      "priority": 50,
-      "note": "2026-12-08 Gissing Ryecroft pg1463 'I know every book of mine by its scent' 는 pg1463 이 이미 4개 문서에 쓰여 못 씀",
-      "createdAt": "2026-12-08T00:31:30.003Z",
-      "seq": 7935
-    },
-    {
-      "id": "d3063296",
-      "title": "witness-fearing-retaliation 보강: 1950년 이전 문학 파편",
-      "priority": 50,
-      "note": "2026-12-08 후보: Tom Sawyer pg74 (1876) Huck 'Tom, we got to keep mum. You know that. That Injun devil wouldn't make any more of drownding us than a couple of cats, if we was to squeak ’bout this and they didn't hang him.' 둥근 따옴표와 _got_ 밑줄, 길이 확인 필요. pg74 사용 문서 수 먼저 확인",
-      "createdAt": "2026-12-08T00:31:47.581Z",
-      "seq": 7937
-    },
-    {
-      "id": "0938ccb6",
-      "title": "watching-reactions-to-mentioning-the-dead 관계: avoiding-the-grieving-and-ill",
-      "priority": 30,
-      "note": "2026-12-03 신설. Lewis [^1] 다음 문장 'Some funk it altogether. R. has been avoiding me for a week.' 은 같은 출처. 두 현상의 원인이나 대립을 말하는 파편 필요. [^2] uk.finance.yahoo.com 은 node fetch 에 429",
-      "createdAt": "2026-12-03T03:26:18.487Z",
-      "seq": 7411
-    },
-    {
-      "id": "6fcd2422",
-      "title": "forbidden-curiosity 와 psychological-reactance 관계",
-      "priority": 30,
-      "note": "2026-12-03 두 문서 모두 금지가 하고 싶음을 키우는 면. 원인 간선 근거 파편 필요",
-      "createdAt": "2026-12-03T06:21:48.207Z",
-      "seq": 7416
-    },
-    {
-      "id": "13a58286",
-      "title": "removing-wasp-nests-oneself 보강: 직접 제거를 말하는 학술 파편",
-      "priority": 30,
-      "note": "2026-12-03 Choi 2019 JME(119 제거 요청 건수) 추가. 직접 제거 후보: 김지혜·이경열 2013 한국응급구조학회지 17(1) koreascience JAKO201334065043789 는 PDF 뿐, .page HTML 에 문장 없음. 같은 회차 PubMed·KCI·J-STAGE 검색에서 다른 학술 증례 못 찾음",
-      "createdAt": "2026-12-03T09:32:57.092Z",
-      "seq": 7422
-    },
     {
       "id": "24896eb8",
       "title": "pre-wedding-doubts 보강: 결과 간선(이혼 문서가 생기면)",
@@ -915,6 +859,30 @@
       "note": "회차 451: Upworthy 2024 받는 쪽 파편 추가. 관계 후보 leaving-messages-on-read, delaying-message-replies. rnz.co.nz 518016 (2024-05-28) 'passive aggressive brush off' 도 후보",
       "createdAt": "2026-12-07T21:27:18.457Z",
       "seq": 7925
+    },
+    {
+      "id": "2c4a5e67",
+      "title": "buying-out-of-guilt-to-salespeople 보강: 공공 파편",
+      "priority": 30,
+      "note": "2026-12-08 재탐색. 직접 말하는 공공 HTML 없음. 약한 후보: finra.org/investors/protect-your-money/avoid-fraud 'Reciprocity Tactic', investor.gov updated-4 (2016-07-18) 'commit to yourself before the seminar that you won’t purchase anything'. feel obligated to reciprocate 문구는 FINRA Free Meal Seminars 경보의 PDF 사본(cca.hawaii.gov)뿐. 매체 후보: 뉴스포스트·당진신문 떴다방 기사 '미안한 마음이 들어'",
+      "createdAt": "2026-12-08T03:13:43.976Z",
+      "seq": 7943
+    },
+    {
+      "id": "5b5a92b7",
+      "title": "watching-reactions-to-mentioning-the-dead 관계: avoiding-the-grieving-and-ill",
+      "priority": 30,
+      "note": "2026-12-08 재탐색. 인과를 말하는 대목 없음. 가까운 후보: hexi.ox.ac.uk/bereavement-due-traumatic-death/telling-others-and-other-peoples-reactions 'your new friends they just shy away from it and I sense it as well' (인과 불명), community.sueryder.org/t/24538 (2020-02-07) 'people have stopped talking. Admittedly, that includes me.' 앞 원래 note: Lewis 'R. has been avoiding me for a week.' 같은 출처",
+      "createdAt": "2026-12-08T03:33:42.140Z",
+      "seq": 7944
+    },
+    {
+      "id": "1d6dd459",
+      "title": "removing-wasp-nests-oneself 보강: 직접 제거를 말하는 학술 파편",
+      "priority": 30,
+      "note": "2026-12-03 Choi 2019 JME(119 제거 요청 건수) 추가. 직접 제거 후보: 김지혜·이경열 2013 한국응급구조학회지 17(1) koreascience JAKO201334065043789 는 PDF 뿐, .page HTML 에 문장 없음. 같은 회차 PubMed·KCI·J-STAGE 검색에서 다른 학술 증례 못 찾음",
+      "createdAt": "2026-12-08T03:33:54.361Z",
+      "seq": 7945
     },
     {
       "id": "9634edf0",
