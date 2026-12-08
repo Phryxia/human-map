@@ -44780,5 +44780,17 @@
     "last": "2026-12-08",
     "result": "VERIFIED",
     "lastVerified": "2026-12-08"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:15257832%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
+  },
+  "https://www.spokesman.com/stories/2005/oct/03/a-lack-of-netiquette/": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
   }
 }

@@ -878,6 +878,7 @@
 - [온라인 정보의 진위 확인하기](docs/verifying-online-information.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [온라인 정치 논쟁의 피로](docs/online-political-argument-fatigue.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [온라인 커뮤니티 옮겨 가기](docs/moving-to-another-online-community.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
+- [온라인 탈억제](docs/online-disinhibition.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [온라인 후기 의심하기](docs/distrusting-online-reviews.md) ([돈과 소비](groups/money.md))
 - [온화한 시기](docs/benign-envy.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [올린 글의 반응 자꾸 확인하기](docs/checking-likes-after-posting.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
