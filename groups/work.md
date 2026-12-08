@@ -48,6 +48,7 @@
 - [일터에서 바쁜 척하기](../docs/pretending-to-be-busy.md) 직장인이 실제로 하는 일과 관계없이 일터에서 바빠 보이도록 행동한다.
   - [눈치 야근](../docs/staying-late-for-boss.md)
 - [임금 체불 참기](../docs/tolerating-unpaid-wages.md) 임금을 제때 다 받지 못한 노동자가 일자리를 잃을까 봐 신고하거나 따지지 않고 참으며 일한다.
+- [재직 중 이직 준비](../docs/job-hunting-while-employed.md) 직장인이 다니는 회사를 그만두지 않은 채 다른 일자리를 알아보며 회사 사람들이 눈치챌까 신경 쓴다.
 - [재택근무 중 더 오래 일하기](../docs/working-longer-at-home.md) 재택근무하는 사람이 집에서 일하면서 사업장에서 일할 때보다 더 오래 일한다.
 - [점심 휴식 거르고 일하기](../docs/skipping-lunch-break.md) 일하는 사람이 점심시간이나 휴게시간을 다 쓰지 않고 책상에서 먹거나 곧바로 일로 돌아간다.
 - [조용한 사직](../docs/quiet-quitting.md) 일하는 사람이 회사를 그만두지 않은 채 맡은 최소한의 일만 하고 그 이상은 애쓰지 않는다.
