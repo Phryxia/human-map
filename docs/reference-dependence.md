@@ -22,6 +22,7 @@
 
 ## 하위
 
+- [동료 연봉과 견주기](comparing-pay-with-coworkers.md)
 - [손실 회피](loss-aversion.md)
 
 ## 원인

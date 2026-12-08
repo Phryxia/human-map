@@ -339,6 +339,7 @@
 - [돋보기로 햇빛 모아 종이 그을리며 놀기](docs/burning-paper-with-a-magnifying-glass.md) ([시간과 하루 습관](groups/daily-time.md))
 - [돌멩이 주워 오기](docs/pocketing-pebbles.md) ([시간과 하루 습관](groups/daily-time.md))
 - [돌아온 고향의 낯섦](docs/returning-home-feels-strange.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
+- [동료 연봉과 견주기](docs/comparing-pay-with-coworkers.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [동료의 냄새 거슬려 하기](docs/coworker-odor-annoyance.md) ([일터와 일자리](groups/work.md))
 - [동물에게 말 걸기](docs/talking-to-animals.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [동물에게 먹이 주기](docs/feeding-animals.md) ([시민 참여와 공공의 일](groups/civic-life.md))

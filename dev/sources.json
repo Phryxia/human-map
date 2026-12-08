@@ -1412,12 +1412,6 @@
     "result": "VERIFIED",
     "lastVerified": "2026-10-21"
   },
-  "https://www.nber.org/papers/w16396": {
-    "first": "2026-10-18",
-    "last": "2026-10-21",
-    "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
-  },
   "https://hangyo.com/mobile/article.html?no=98097": {
     "first": "2026-10-18",
     "last": "2026-10-21",
@@ -44732,5 +44726,23 @@
     "last": "2026-12-08",
     "result": "VERIFIED",
     "lastVerified": "2026-12-08"
+  },
+  "https://www.nocutnews.co.kr/news/4876273": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
+  },
+  "https://collaborate.princeton.edu/en/publications/inequality-at-work-the-effect-of-peer-salaries-on-job-satisfactio": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
+  },
+  "https://www.nber.org/papers/w16396": {
+    "first": "2026-10-18",
+    "last": "2026-10-21",
+    "result": "VERIFIED",
+    "lastVerified": "2026-10-21"
   }
 }
