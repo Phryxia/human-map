@@ -10424,9 +10424,9 @@
   },
   "https://www.gutenberg.org/cache/epub/821/pg821-images.html": {
     "first": "2026-10-25",
-    "last": "2026-11-01",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-01"
+    "lastVerified": "2026-12-08"
   },
   "https://www.gutenberg.org/cache/epub/507/pg507-images.html": {
     "first": "2026-10-25",
@@ -45147,6 +45147,12 @@
     "lastVerified": "2026-12-08"
   },
   "https://catherinegiesbrecht.substack.com/p/the-house-at-81": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
+  },
+  "https://www.kitplanes.com/tap-tap/": {
     "first": "2026-12-08",
     "last": "2026-12-08",
     "result": "VERIFIED",
