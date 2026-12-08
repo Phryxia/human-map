@@ -45169,5 +45169,23 @@
     "last": "2026-12-08",
     "result": "VERIFIED",
     "lastVerified": "2026-12-08"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A7411390&resultType=core&format=json": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
+  },
+  "https://pitjournal.unc.edu/2023/01/06/looking-the-trolls-behind-the-screen-an-analysis-of-the-factors-affecting-everyday-sadism-through-trolling-on-the-internet/": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
+  },
+  "http://psytimes.co.kr/news/view.php?idx=11009&mcode=m209etwu": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
   }
 }
