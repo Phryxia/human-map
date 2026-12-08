@@ -481,3 +481,14 @@ test('extractText: 여는 태그와 닫는 태그의 대소문자가 다른 scri
   assert.ok(quoteIn(t, '끝'))
   assert.ok(!t.includes('가짜') && !t.includes('p{}'))
 })
+
+// www.repository.cam.ac.uk 는 2026-12-08 handle/1810/255342 를 301 뒤 타임아웃으로 줬고(curl -L 은 503) / 는 503 이었다. 같은 날 다른 세션에서는 VERIFIED.
+// 같은 호스트가 글에는 타임아웃, 홈에는 5xx 를 준다. 둘 다 호스트가 응답하지 못하는 장애로 묶는다.
+test('hostBlocked: 타임아웃과 5xx 는 같은 호스트 장애로 본다', async () => {
+  const status = code => async () => ({ok: false, status: code, headers: new Map([['content-type', 'text/html']]), text: async () => ''})
+  const timeout = async () => { throw Object.assign(new TypeError('fetch failed'), {cause: {code: 'UND_ERR_CONNECT_TIMEOUT'}}) }
+  const url = 'https://www.repository.cam.ac.uk/handle/1810/255342'
+  assert.equal(await hostBlocked(url, '타임아웃', {fetchImpl: status(503)}), true)
+  assert.equal(await hostBlocked(url, 'HTTP 503', {fetchImpl: timeout}), true)
+  assert.equal(await hostBlocked(url, '타임아웃', {fetchImpl: status(404)}), false)
+})

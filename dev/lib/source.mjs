@@ -173,6 +173,9 @@ export async function recheckText(url, {quote, wasVerified, fetchText: get = fet
 // Location 없는 3xx 로 막는 봇 프록시(www.plansponsor.com 의 Sucuri, 2026-10-24)도 / 가 3xx 면 같다.
 // 소켓 오류(UND_ERR_SOCKET, ECONNRESET)도 / 가 소켓 오류면 프록시가 호스트로 가는 연결을 끊은 것이다(futurechosun.com, www.82cook.com, 2026-10-24).
 // 소켓 오류와 타임아웃은 같은 연결 실패로 묶는다. 같은 호스트가 실행마다 둘을 번갈아 준다(pred.uni-regensburg.de, 2026-10-27).
+// 타임아웃과 5xx 도 호스트가 응답하지 못하는 같은 장애로 묶는다. 글은 리다이렉트 뒤 타임아웃, / 는 503 이었다(www.repository.cam.ac.uk, 2026-12-08).
+const OUTAGE = new Set(['connect', '5xx'])
+const sameKind = (a, b) => a === b || (OUTAGE.has(a) && OUTAGE.has(b))
 const TLS_CODE_RE = /\((?:[A-Z_]*CERT[A-Z_]*|ERR_TLS_[A-Z_]+|ERR_SSL_[A-Z_]+|UNABLE_TO_VERIFY_LEAF_SIGNATURE)\)$/
 export function failureKind(reason = '') {
   if (/^HTTP 3\d\d$/.test(reason)) return '3xx'
@@ -192,7 +195,7 @@ export async function hostBlocked(url, reason, {fetchImpl = fetch, timeout = 200
   const hosts = [url, ...(finalUrl && new URL(finalUrl).host !== new URL(url).host ? [finalUrl] : [])]
   for (const u of hosts) {
     const home = await fetchOnce(new URL('/', u).href, USER_AGENTS.at(-1), {timeout, fetchImpl})
-    if (kind === '4xx' ? !home.ok : !home.ok && failureKind(home.reason) === kind) return true
+    if (kind === '4xx' ? !home.ok : !home.ok && sameKind(failureKind(home.reason), kind)) return true
   }
   // Gutenberg 미러가 실패하고 같은 글의 www.gutenberg.org 판도 4xx 아닌 이유로 실패하면 Gutenberg 전체 장애다
   // (gutenberg.pglaf.org 963-0.txt 가 타임아웃, 미러 / 는 열림, www.gutenberg.org/ebooks/963 은 503, 2026-11-29). 다른 판이 404 면 글이 사라졌을 수 있다.
