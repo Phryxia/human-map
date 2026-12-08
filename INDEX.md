@@ -1268,6 +1268,7 @@
 - [퇴사 결심](docs/deciding-to-quit-job.md) ([일터와 일자리](groups/work.md))
 - [퇴직 대행 맡기기](docs/using-resignation-agency.md) ([일터와 일자리](groups/work.md))
 - [퇴직 뒤 허전함](docs/retirement-emptiness.md) ([일터와 일자리](groups/work.md))
+- [퇴직연금 일시금으로 찾기](docs/cashing-out-retirement-savings.md) ([돈과 소비](groups/money.md))
 - [투표 불참](docs/not-voting.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [투표 인증샷 올리기](docs/posting-voting-selfies.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [투표했다고 거짓으로 답하기](docs/claiming-to-have-voted.md) ([남의 시선과 창피함](groups/others-gaze.md))
