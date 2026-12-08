@@ -896,6 +896,7 @@
 - [외상으로 사기](docs/buying-on-credit-at-local-shops.md) ([돈과 소비](groups/money.md))
 - [외출 전 옷 여러 번 갈아입기](docs/trying-on-outfits-before-going-out.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [요리 기름 싱크대에 붓기](docs/pouring-cooking-oil-down-the-sink.md) ([시민 참여와 공공의 일](groups/civic-life.md))
+- [요실금 때문에 외출과 활동 줄이기](docs/restricting-activities-due-to-incontinence.md) ([건강과 위험](groups/health-and-safety.md))
 - [용서하기](docs/forgiveness.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [우산 없는 사람에게 우산 씌워 주기](docs/sharing-an-umbrella.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [우편물 뜯지 않기](docs/leaving-mail-unopened.md) ([걱정과 기분](groups/worry-and-mood.md))
