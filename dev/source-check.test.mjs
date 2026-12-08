@@ -370,6 +370,15 @@ test('fetchText: AWS WAF 확인 페이지는 봇 확인 페이지다', async () 
   assert.deepEqual(page, {ok: false, reason: '봇 확인 페이지'})
 })
 
+// ditoday.com 은 2026-11-12 VERIFIED 였던 글을 2026-12-08 에 200 과 767바이트의 slowAES 쿠키 확인 페이지
+// (cupid.js, toNumbers 로 쿠키를 만들고 새로고침)로 줬다. 원문이 없는 글이 아니라 봇 확인 페이지다.
+test('fetchText: slowAES 쿠키 확인 페이지는 봇 확인 페이지다', async () => {
+  const body = '<html><body><script type="text/javascript" src="/cupid.js" ></script><script>function toNumbers(d){var e=[];d.replace(/(..)/g,function(d){e.push(parseInt(d,16))});return e}var a=toNumbers("2b06bfd0a54cde599b6d9fa6f94158c1");document.cookie="CUPID="+toHex(slowAES.decrypt(c,2,a,b))+"; path=/";location.href="https://ditoday.com/?p=14673&ckattempt=1";</script></body></html>'
+  const cupid = async () => ({ok: true, status: 200, headers: new Map([['content-type', 'text/html']]), text: async () => body})
+  const page = await fetchText('https://ditoday.com/?p=14673', {quote: '마음의 안정', fetchImpl: cupid, fallbackImpl: cupid, challengeDelay: 0})
+  assert.deepEqual(page, {ok: false, reason: '봇 확인 페이지'})
+})
+
 // www.statcan.gc.ca/pub/71-542-x/... 는 2026-11-19 에 301 로 www150.statcan.gc.ca 로 갔고 그 글과 www150 의 / 가 모두 403 이었다.
 // 원래 호스트 www.statcan.gc.ca 의 / 는 200 이라 리다이렉트된 호스트의 / 로 판정해야 한다.
 test('hostBlocked: 리다이렉트된 호스트의 / 도 막혔으면 true', async () => {

@@ -4342,7 +4342,7 @@
   "https://ditoday.com/?p=14673": {
     "first": "2026-10-19",
     "last": "2026-12-08",
-    "result": "NOT_FOUND",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-11-12"
   },
   "https://kin.naver.com/qna/detail.naver?dirId=8030207&docId=427290424": {
