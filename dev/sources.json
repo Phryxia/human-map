@@ -30192,21 +30192,21 @@
   },
   "https://news.ycombinator.com/item?id=8059111": {
     "first": "2026-11-17",
-    "last": "2026-11-22",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-22"
+    "lastVerified": "2026-12-08"
   },
   "https://heritagesciencejournal.springeropen.com/articles/10.1186/s40494-016-0114-1": {
     "first": "2026-11-17",
-    "last": "2026-11-22",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-22"
+    "lastVerified": "2026-12-08"
   },
   "https://www.sciencehistory.org/stories/magazine/whats-that-smell-youre-reading/": {
     "first": "2026-11-17",
-    "last": "2026-11-22",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-22"
+    "lastVerified": "2026-12-08"
   },
   "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/nagging-and-complaining": {
     "first": "2026-11-17",
@@ -33823,9 +33823,9 @@
   },
   "https://boards.straightdope.com/t/why-do-books-smell/504151": {
     "first": "2026-11-22",
-    "last": "2026-11-22",
+    "last": "2026-12-08",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-22"
+    "lastVerified": "2026-12-08"
   },
   "https://ideas.repec.org/a/eee/trapol/v13y2006i6p479-486.html": {
     "first": "2026-11-22",
@@ -44584,6 +44584,12 @@
     "lastVerified": "2026-12-08"
   },
   "https://www.gutenberg.org/cache/epub/68619/pg68619.txt": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
+  },
+  "https://www.gutenberg.org/cache/epub/443/pg443.txt": {
     "first": "2026-12-08",
     "last": "2026-12-08",
     "result": "VERIFIED",
