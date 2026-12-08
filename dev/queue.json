@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-08T15:37:07.825Z",
-  "nextSeq": 7993,
-  "stops": 458,
+  "savedAt": "2026-12-08T18:38:41.017Z",
+  "nextSeq": 8009,
+  "stops": 459,
   "items": [
     {
       "id": "a270be0d",
@@ -19,6 +19,38 @@
       "note": "2026-12-08 후보: dcinside comic_new4 6435296 (2025-02-28) 외로워서 먹방 키고 밥먹는 중, PMC8103015 Discussion 'dysfunctional coping mechanism ... high loneliness'(인과 표현 아님). 'A 때문에 B' 파편 필요",
       "createdAt": "2026-12-08T15:23:38.101Z",
       "seq": 7992
+    },
+    {
+      "id": "a071d4d7",
+      "title": "throwing-off-wedding-ring 보강: 학술 또는 SNS 파편",
+      "priority": 50,
+      "note": "2026-12-08 후보: teamblind.com/post/marriage-fights-and-ring-vsbowzqb (JS 렌더라 curl 본문 없음), boards.straightdope.com/t/divorced-dopers-what-did-you-do-with-your-wedding-ring-after-the-divorce/334646, newsinfo.inquirer.net/1223588 (매체). 19장 'very foolish, very childish' 대목은 같은 출처라 못 씀",
+      "createdAt": "2026-12-08T18:25:01.781Z",
+      "seq": 8004
+    },
+    {
+      "id": "a8d5f805",
+      "title": "not-anchoring-furniture 보강: 다른 시기와 한국 파편",
+      "priority": 50,
+      "note": "2026-12-08 파편이 2020, 2021 미국뿐. 시도: sports.khan.co.kr 201609091023003, dt.co.kr 11029613 (2016, 이케아 입장뿐), vegannews 385548 (본문에 행동 없음). consumerreports 2018-11-05 a4537497732 는 같은 매체라 못 씀. 한국소비자원 전도사고 보도자료 후보",
+      "createdAt": "2026-12-08T18:25:40.962Z",
+      "seq": 8005
+    },
+    {
+      "id": "20e39667",
+      "title": "tapping-gauge-glass 보강: 바늘이 걸린다는 믿음을 말하는 파편, 다른 시기",
+      "priority": 50,
+      "note": "2026-12-08 kitplanes.com/tap-tap 'Whenever I twiddle the altimeter knob, I tap the face of the gauge.' 는 같은 출처. Three Men in a Boat(308) 기압계 두드리기 대목은 4개 문서가 써서 못 씀. fidgeting 과 관계 검토",
+      "createdAt": "2026-12-08T18:35:24.023Z",
+      "seq": 8007
+    },
+    {
+      "id": "93f31e15",
+      "title": "not-switching-providers 보강: 원인 간선과 SNS 파편",
+      "priority": 50,
+      "note": "2026-12-08 He & Reiner 2015 초록 'complexity of household energy tariffs ... discourage switching' 은 213자라 못 씀. CMA 2018 'Some people wrongly believe that staying will pay off' 는 같은 출처. uea.ac.uk/research/explore/switch-or-not-to-switch (발행일 미상) 'older consumers expected lower savings'",
+      "createdAt": "2026-12-08T18:38:40.141Z",
+      "seq": 8008
     },
     {
       "id": "244e826e",
@@ -923,6 +955,22 @@
       "note": "2026-12-08 잡코리아 2025 더함. 남은 것: on-the-job search 학술(재직자 구직), brunch @@aZC7/89 동료가 이직 준비를 눈치채는 순간",
       "createdAt": "2026-12-08T09:32:24.801Z",
       "seq": 7979
+    },
+    {
+      "id": "79400d05",
+      "title": "going-to-the-water-during-floods 와 storm-wave-watching 관계",
+      "priority": 30,
+      "note": "2026-12-08 둘 다 큰비·폭풍 때 물가로 나가는 현상. 공통 상위(악천후 때 위험한 물가 구경) 문서 후보. 근거 파편 필요",
+      "createdAt": "2026-12-08T18:22:16.586Z",
+      "seq": 8003
+    },
+    {
+      "id": "53cf3869",
+      "title": "keeping-a-parlor-for-guests 상위 saving-things-for-best 검토",
+      "priority": 30,
+      "note": "2026-12-08 좋은 물건 아껴 두기의 방 버전. 상위 간선 근거 확인 필요. 후보: Main Street(543) 'The parlor was kept for visitors.', Great Expectations best parlour (둘 다 4개 문서가 씀), 1900s.org.uk/1900s-parlour.htm (3개 문서가 씀)",
+      "createdAt": "2026-12-08T18:32:56.884Z",
+      "seq": 8006
     },
     {
       "id": "9634edf0",
