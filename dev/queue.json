@@ -1,56 +1,24 @@
 {
   "version": 1,
-  "savedAt": "2026-12-08T18:38:41.017Z",
-  "nextSeq": 8009,
-  "stops": 459,
+  "savedAt": "2026-12-08T21:40:27.363Z",
+  "nextSeq": 8020,
+  "stops": 460,
   "items": [
     {
-      "id": "a270be0d",
-      "title": "online-disinhibition 보강: 원인 간선(시선 부재, 익명성)",
+      "id": "32579d2c",
+      "title": "online-disinhibition 보강: 나타나지 않는 조건",
       "priority": 50,
-      "note": "2026-12-08 후보: brunch @izalco/83 (2026-07-24) Lapidot-Lefler 실험 소개 '시선의 부재', fnnews 202302220601476697 얼굴 감추면 악플 비중 높아짐. 원인 상대 문서가 아직 없음",
-      "createdAt": "2026-12-08T15:07:28.265Z",
-      "seq": 7991
+      "note": "2026-12-08 koreascience JAKO201824753345739 (2018-03-31) 김한민, 페이스북 악성댓글에 익명성 효과가 유의하지 않음. 초록 결론 문장은 201자라 다른 문장 필요. 다른 후보 APS Observer 2018-03-30 anonymity and behavior",
+      "createdAt": "2026-12-08T21:14:16.673Z",
+      "seq": 8015
     },
     {
-      "id": "7121a325",
-      "title": "watching-mukbang 보강: 원인 loneliness, eating-alone-feelings 관계",
+      "id": "9b19a82b",
+      "title": "deindividuation 보강: 2000년대 파편, 긍정적 집단 행동 조건",
       "priority": 50,
-      "note": "2026-12-08 후보: dcinside comic_new4 6435296 (2025-02-28) 외로워서 먹방 키고 밥먹는 중, PMC8103015 Discussion 'dysfunctional coping mechanism ... high loneliness'(인과 표현 아님). 'A 때문에 B' 파편 필요",
-      "createdAt": "2026-12-08T15:23:38.101Z",
-      "seq": 7992
-    },
-    {
-      "id": "a071d4d7",
-      "title": "throwing-off-wedding-ring 보강: 학술 또는 SNS 파편",
-      "priority": 50,
-      "note": "2026-12-08 후보: teamblind.com/post/marriage-fights-and-ring-vsbowzqb (JS 렌더라 curl 본문 없음), boards.straightdope.com/t/divorced-dopers-what-did-you-do-with-your-wedding-ring-after-the-divorce/334646, newsinfo.inquirer.net/1223588 (매체). 19장 'very foolish, very childish' 대목은 같은 출처라 못 씀",
-      "createdAt": "2026-12-08T18:25:01.781Z",
-      "seq": 8004
-    },
-    {
-      "id": "a8d5f805",
-      "title": "not-anchoring-furniture 보강: 다른 시기와 한국 파편",
-      "priority": 50,
-      "note": "2026-12-08 파편이 2020, 2021 미국뿐. 시도: sports.khan.co.kr 201609091023003, dt.co.kr 11029613 (2016, 이케아 입장뿐), vegannews 385548 (본문에 행동 없음). consumerreports 2018-11-05 a4537497732 는 같은 매체라 못 씀. 한국소비자원 전도사고 보도자료 후보",
-      "createdAt": "2026-12-08T18:25:40.962Z",
-      "seq": 8005
-    },
-    {
-      "id": "20e39667",
-      "title": "tapping-gauge-glass 보강: 바늘이 걸린다는 믿음을 말하는 파편, 다른 시기",
-      "priority": 50,
-      "note": "2026-12-08 kitplanes.com/tap-tap 'Whenever I twiddle the altimeter knob, I tap the face of the gauge.' 는 같은 출처. Three Men in a Boat(308) 기압계 두드리기 대목은 4개 문서가 써서 못 씀. fidgeting 과 관계 검토",
-      "createdAt": "2026-12-08T18:35:24.023Z",
-      "seq": 8007
-    },
-    {
-      "id": "93f31e15",
-      "title": "not-switching-providers 보강: 원인 간선과 SNS 파편",
-      "priority": 50,
-      "note": "2026-12-08 He & Reiner 2015 초록 'complexity of household energy tariffs ... discourage switching' 은 213자라 못 씀. CMA 2018 'Some people wrongly believe that staying will pay off' 는 같은 출처. uea.ac.uk/research/explore/switch-or-not-to-switch (발행일 미상) 'older consumers expected lower savings'",
-      "createdAt": "2026-12-08T18:38:40.141Z",
-      "seq": 8008
+      "note": "2026-12-08 Silke 2003 J Soc Psychol PMID 12934837 얼굴 가린 가해자의 공격성(europepmc REST). psytimes 11009 '집단 규범이 공격에서 존중으로 바뀔 때, 몰개성화는 오히려 긍정적 집단 행동을 촉진한다' 는 이미 쓴 출처. gulfnews invisible-cloak-of-cyberspace-1.865948 (발행일 미상) 운전 중 욕설",
+      "createdAt": "2026-12-08T21:14:16.765Z",
+      "seq": 8016
     },
     {
       "id": "244e826e",
@@ -971,6 +939,22 @@
       "note": "2026-12-08 좋은 물건 아껴 두기의 방 버전. 상위 간선 근거 확인 필요. 후보: Main Street(543) 'The parlor was kept for visitors.', Great Expectations best parlour (둘 다 4개 문서가 씀), 1900s.org.uk/1900s-parlour.htm (3개 문서가 씀)",
       "createdAt": "2026-12-08T18:32:56.884Z",
       "seq": 8006
+    },
+    {
+      "id": "3390743d",
+      "title": "watching-mukbang 와 eating-alone-feelings 관계",
+      "priority": 30,
+      "note": "2026-12-08 원인 loneliness 그음(디시 comic_new4 6435296). 혼자 먹는 사람이 먹방을 켜 둔다는 'A 때문에 B' 파편 필요",
+      "createdAt": "2026-12-08T21:15:06.609Z",
+      "seq": 8017
+    },
+    {
+      "id": "d2e56e76",
+      "title": "throwing-off-wedding-ring 보강: 학술 또는 SNS 파편",
+      "priority": 30,
+      "note": "2026-12-08 INQUIRER 2020 더함. mumsnet divorce_separation/5213678-wedding-rings 는 Cloudflare 'Just a moment' 로 막힘. 가트맨 블로그 2025-08-28 은 필자 본인 일화라 뺌. Psychology Today 2018-08-27 Vikki Stark 설문 응답 'threw it at my ex-husband' 후보",
+      "createdAt": "2026-12-08T21:17:57.572Z",
+      "seq": 8018
     },
     {
       "id": "9634edf0",
@@ -4035,6 +4019,14 @@
       "note": "2026-12-08 매체 후보(확인됨): spokesman.com/stories/2005/sep/25/life-changes-and-moves-people-around/ 'it’s so painful to realize their need for me has diminished, while my need for them has remained the same.', weekly.khan.co.kr/article/202505301420001 (2025-05-30). 종류가 다른 출처 필요. 문학은 Emma(158), Little Women(514) 가 이미 문서 넷씩 써서 못 씀. 학술 PMC9942941 은 reCAPTCHA. 가까운 문서 post-wedding-blues",
       "createdAt": "2026-12-08T12:28:55.339Z",
       "seq": 7988
+    },
+    {
+      "id": "29dfd3b7",
+      "title": "tapping-gauge-glass 대립: 두드리지 말라는 기상 관측 관행",
+      "priority": 10,
+      "note": "2026-12-08 yachtingworld 163046 (2026-05-28) 'These often get tapped before the reading is noted, so as ‘to unstick the needle’.' 같은 글에 두드리면 오차가 생긴다는 기상학자 말. TM 11-427 tpub 'reduce residual friction in the linkage system'(발행일 미상)",
+      "createdAt": "2026-12-08T21:25:57.026Z",
+      "seq": 8019
     },
     {
       "id": "02b2f242",
