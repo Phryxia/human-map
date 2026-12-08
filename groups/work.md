@@ -7,6 +7,7 @@
 - [가면 증후군](../docs/impostor-phenomenon.md) 일을 잘 해낸 사람이 그 성과를 자기 능력이 아니라 운으로 돌리고 실력이 들통날까 두려워한다.
 - [감정노동](../docs/emotional-labor.md) 고객을 응대하는 노동자가 일이 요구하는 표정과 말투를 지으려고 실제로 느끼는 감정을 누르거나 꾸민다.
 - [건강보험 때문에 직장에 남기](../docs/staying-in-job-for-health-insurance.md) 그만두거나 옮기고 싶은 직장인이 지금 직장을 통해 받는 건강보험을 잃을까 봐 그 직장에 남는다.
+- [경비원에게 업무 밖 일 시키기](../docs/asking-security-guards-for-errands.md) 아파트 입주민이 경비원에게 택배 배달, 대리주차, 장보기 심부름처럼 경비 밖의 일을 시킨다.
 - [고용 불안](../docs/job-insecurity.md) 일하는 사람이 지금의 일자리를 잃을지 모른다고 걱정한다.
 - [구직 단념](../docs/giving-up-job-search.md) 일할 뜻과 능력이 있는 사람이 일자리를 찾다가 원하는 일자리가 없거나 될 것 같지 않다고 여겨 구직을 그만둔다.
 - [근무 중 사적인 인터넷 사용](../docs/cyberloafing.md) 직장인이 근무 시간에 업무와 상관없는 웹사이트와 SNS 를 본다.

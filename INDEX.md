@@ -67,6 +67,7 @@
 - [결혼식 뒤 허탈감](docs/post-wedding-blues.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [결혼하지 않기로 하기](docs/choosing-not-to-marry.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [경보 피로](docs/alarm-fatigue.md) ([건강과 위험](groups/health-and-safety.md))
+- [경비원에게 업무 밖 일 시키기](docs/asking-security-guards-for-errands.md) ([일터와 일자리](groups/work.md))
 - [경쟁 집단의 불행에 대한 기쁨](docs/intergroup-schadenfreude.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [경증 구급차 호출](docs/nonurgent-ambulance-calls.md) ([건강과 위험](groups/health-and-safety.md))
 - [경증 응급 의료 이용](docs/nonurgent-emergency-care-use.md) ([건강과 위험](groups/health-and-safety.md))
