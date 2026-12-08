@@ -1,72 +1,24 @@
 {
   "version": 1,
-  "savedAt": "2026-12-08T12:29:07.852Z",
-  "nextSeq": 7989,
-  "stops": 457,
+  "savedAt": "2026-12-08T15:37:07.825Z",
+  "nextSeq": 7993,
+  "stops": 458,
   "items": [
     {
-      "id": "8e5dffd4",
-      "title": "online-disinhibition 보강: 2014년 이후 한국어 파편, 원인 간선",
+      "id": "a270be0d",
+      "title": "online-disinhibition 보강: 원인 간선(시선 부재, 익명성)",
       "priority": 50,
-      "note": "2026-12-08 후보: Lapidot-Lefler Barak 2012 Computers in Human Behavior 10.1016/j.chb.2011.10.014 눈맞춤 부재가 독성 탈억제를 부름(원인 근거 후보), brunch @rowkcn/868 (2026-08-09) 악플과 익명성. Spokesman 2005 Miss Manners 'Anonymity ... removes the fear of effective social disapproval'",
-      "createdAt": "2026-12-08T09:24:10.503Z",
-      "seq": 7974
+      "note": "2026-12-08 후보: brunch @izalco/83 (2026-07-24) Lapidot-Lefler 실험 소개 '시선의 부재', fnnews 202302220601476697 얼굴 감추면 악플 비중 높아짐. 원인 상대 문서가 아직 없음",
+      "createdAt": "2026-12-08T15:07:28.265Z",
+      "seq": 7991
     },
     {
-      "id": "aa61d9b3",
-      "title": "avoiding-management-roles 보강: 2010년 이전 파편, 학술 파편",
+      "id": "7121a325",
+      "title": "watching-mukbang 보강: 원인 loneliness, eating-alone-feelings 관계",
       "priority": 50,
-      "note": "2026-12-08 후보: Robert Half non-manager-promotions '19% ... don't like being responsible for others' success', askamanager 2019/08 i-dont-want-to-move-into-a-leadership-role, techrepublic some-people-just-shouldnt-be-managers. robertwalters.co.uk 403",
-      "createdAt": "2026-12-08T09:25:34.576Z",
-      "seq": 7975
-    },
-    {
-      "id": "30695043",
-      "title": "hiding-workplace-romance 보강: 2009년 원 보도나 학술 파편, 숨긴 이유 원인 간선",
-      "priority": 50,
-      "note": "2026-12-08 kormedi 2888614 숨긴 이유 '남들의 뒷담화가 싫어서'(57.3%). 후보: nzherald ask-an-expert marrying co-worker no one at work knows, npr 2024/02/23 im-dating-my-coworker-help",
-      "createdAt": "2026-12-08T09:27:01.674Z",
-      "seq": 7976
-    },
-    {
-      "id": "d4176b6d",
-      "title": "watching-mukbang 보강: SNS 파편, eating-alone-feelings 관계",
-      "priority": 50,
-      "note": "2026-12-08 후보: Kircaburun 2021 PMC8103015 외로움과 문제적 먹방 시청, PMC7263901 2020 대학생 먹방 시청이 외식·배달 음식을 늘림(결과 간선 후보), aol mukbangs-helping-people-feel-less lonely",
-      "createdAt": "2026-12-08T09:29:56.892Z",
-      "seq": 7977
-    },
-    {
-      "id": "f7b27dad",
-      "title": "watching-with-subtitles-on 보강: SNS 파편, 이유(소리 믹싱, 소음) 원인 간선",
-      "priority": 50,
-      "note": "2026-12-08 후보: slashdot 19/04/29 closed captioning 댓글, kottke 2019-04 why-everyone-is-watching-tv-with-closed-captioning, AP-NORC 2025 ktvu young-adults-subtitles 시끄러운 곳, stagetext 2021 80% of 18-24",
-      "createdAt": "2026-12-08T09:31:28.078Z",
-      "seq": 7978
-    },
-    {
-      "id": "b77d6976",
-      "title": "drunk-dialing 보강: SNS 파편, contacting-an-ex·drunken-confession 관계",
-      "priority": 50,
-      "note": "2026-12-08 후보: sidae.com 2015081816488022958 (2015-08-18) 56.5% '술 취해서 연락', psychologytoday 2014-02 why-do-people-drunk-dial-0 'Alcohol lowers our inhibition levels', forums.anandtech.com drunk-dials.294753 (봇 차단), Europe PMC 34353214 drunk texting 2021",
-      "createdAt": "2026-12-08T09:36:15.134Z",
-      "seq": 7981
-    },
-    {
-      "id": "92dc63df",
-      "title": "recreational-fear 보강: SNS나 문학 파편, 2000년 이전 파편",
-      "priority": 50,
-      "note": "2026-12-08 Taranu 2025 더함. 후보: Europe PMC 41264500 (2025) 귀신의 집과 유대, Northanger Abbey 'Oh! the dreadful black veil!'(121 은 이미 문서 넷이 씀), cordis.europa.eu 461632",
-      "createdAt": "2026-12-08T09:40:23.709Z",
-      "seq": 7982
-    },
-    {
-      "id": "c21505e2",
-      "title": "riding-in-pickup-truck-beds 보강: 학술 파편, 짐칸에 타는 이유",
-      "priority": 50,
-      "note": "2026-12-08 후보: lewisburgtn.gov riding-in-truck-beds 'Space limitations often lead parents to allow children to ride in the cargo area.' (발행일 미상), swov.nl/en/publicatie/children-pickup-trucks, NTSB 1981 'Encourage their members to provide an effective reminder to passengers not to ride in the open cargo area'",
-      "createdAt": "2026-12-08T12:25:28.960Z",
-      "seq": 7987
+      "note": "2026-12-08 후보: dcinside comic_new4 6435296 (2025-02-28) 외로워서 먹방 키고 밥먹는 중, PMC8103015 Discussion 'dysfunctional coping mechanism ... high loneliness'(인과 표현 아님). 'A 때문에 B' 파편 필요",
+      "createdAt": "2026-12-08T15:23:38.101Z",
+      "seq": 7992
     },
     {
       "id": "244e826e",
