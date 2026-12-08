@@ -29,6 +29,7 @@
   - [기르던 물고기와 거북 자연에 놓아주기](../docs/releasing-pets-into-the-wild.md)
 - [반려동물을 잃은 슬픔](../docs/pet-loss-grief.md) 반려동물이 죽거나 사라진 뒤 그 동물과 함께 살던 사람이 상실감과 슬픔을 겪는다.
   - [반려동물 안락사 뒤 죄책감](../docs/pet-euthanasia-guilt.md)
+- [반려식물 기르기](../docs/keeping-houseplants.md) 사람들이 집 안에 화분 식물을 두고 돌보며 마음을 기댄다.
 - [방과 후 혼자 지내는 아이](../docs/latchkey-children.md) 부모가 일하는 동안 아이가 학교가 끝난 뒤 어른 없이 혼자 집에서 지낸다.
 - [벌초 대행 맡기기](../docs/outsourcing-grave-mowing.md) 조상의 묘를 둔 사람이 벌초를 직접 하지 않고 조합이나 업체에 돈을 주고 맡긴다.
 - [사별 뒤 후회](../docs/bereavement-regret.md) 가까운 사람을 잃은 사람이 고인이 살아 있을 때 다르게 했더라면 하고 바라며 자신을 탓한다.
