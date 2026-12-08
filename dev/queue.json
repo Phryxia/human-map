@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-08T09:41:05.988Z",
-  "nextSeq": 7983,
-  "stops": 456,
+  "savedAt": "2026-12-08T12:29:07.852Z",
+  "nextSeq": 7989,
+  "stops": 457,
   "items": [
     {
       "id": "8e5dffd4",
@@ -61,12 +61,12 @@
       "seq": 7982
     },
     {
-      "id": "f4a3a914",
-      "title": "dev: source-check 가 www.ebi.ac.uk 타임아웃을 한 번 더 받아 본다",
-      "priority": 40,
-      "note": "2026-12-08 watching-mukbang [^2] 와 drunk-dialing [^1] (europepmc REST) 이 첫 실행에 타임아웃 UNREACHABLE, 바로 다시 돌리면 VERIFIED. 처음 보는 파편의 타임아웃도 한 번 쉬고 다시 받기 검토",
-      "createdAt": "2026-12-08T09:36:15.063Z",
-      "seq": 7980
+      "id": "c21505e2",
+      "title": "riding-in-pickup-truck-beds 보강: 학술 파편, 짐칸에 타는 이유",
+      "priority": 50,
+      "note": "2026-12-08 후보: lewisburgtn.gov riding-in-truck-beds 'Space limitations often lead parents to allow children to ride in the cargo area.' (발행일 미상), swov.nl/en/publicatie/children-pickup-trucks, NTSB 1981 'Encourage their members to provide an effective reminder to passengers not to ride in the open cargo area'",
+      "createdAt": "2026-12-08T12:25:28.960Z",
+      "seq": 7987
     },
     {
       "id": "244e826e",
@@ -4019,6 +4019,22 @@
       "note": "2026-12-08 nocutnews 5836959 (2022-10-23) 경비원이 '안 해도 되는 일이지만 주민들 눈치가 보여서 (그냥) 한다' 고 함(그 대목엔 실명이 있어 다른 출처 필요). asking-security-guards-for-errands 의 결과 후보",
       "createdAt": "2026-12-08T06:13:01.514Z",
       "seq": 7949
+    },
+    {
+      "id": "5b09b856",
+      "title": "having-the-last-word 와 saving-face 관계",
+      "priority": 10,
+      "note": "2026-12-08 WFMY 2022-06-20 기사: 마지막 말을 하면 체면을 지킬 수 있다고 느낀다. 원인 간선은 출처가 'A 때문에 B' 로 말하는지 다시 볼 것. 후보: Psychology Today 2021-09 the-need-be-always-right, Gutenberg 2559 Man of Property 'he had not had the last word'",
+      "createdAt": "2026-12-08T12:21:33.924Z",
+      "seq": 7986
+    },
+    {
+      "id": "b6849f3a",
+      "title": "친구, 가족의 결혼에 느끼는 상실감",
+      "priority": 10,
+      "note": "2026-12-08 매체 후보(확인됨): spokesman.com/stories/2005/sep/25/life-changes-and-moves-people-around/ 'it’s so painful to realize their need for me has diminished, while my need for them has remained the same.', weekly.khan.co.kr/article/202505301420001 (2025-05-30). 종류가 다른 출처 필요. 문학은 Emma(158), Little Women(514) 가 이미 문서 넷씩 써서 못 씀. 학술 PMC9942941 은 reCAPTCHA. 가까운 문서 post-wedding-blues",
+      "createdAt": "2026-12-08T12:28:55.339Z",
+      "seq": 7988
     },
     {
       "id": "02b2f242",
