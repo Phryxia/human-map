@@ -4,6 +4,7 @@
 
 [문서 묶음](../README.md#문서-묶음), [전체 문서 목록](../INDEX.md)
 
+- [가구와 텔레비전 벽에 고정하지 않기](../docs/not-anchoring-furniture.md) 어린아이가 있는 집에서 부모나 양육자가 넘어질 수 있는 가구나 텔레비전을 벽에 고정하지 않고 둔다.
 - [감기에 항생제 기대하기](../docs/expecting-antibiotics-for-colds.md) 감기나 인후통으로 진료받는 사람이 항생제 처방을 기대하거나 요구하고 받지 못하면 불만을 느낀다.
 - [강한 감정에 기절하기](../docs/fainting-from-strong-emotion.md) 충격적인 소식을 듣거나 피를 보는 것처럼 감정이 크게 흔들리는 순간에 사람이 정신을 잃고 쓰러진다.
 - [개인정보 적힌 우편물과 송장 그대로 버리기](../docs/discarding-mail-without-shredding.md) 이름과 주소가 적힌 우편물, 서류, 택배 송장을 버리는 사람이 찢거나 파쇄하지 않고 그대로 버린다.
