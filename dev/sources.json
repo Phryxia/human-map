@@ -44816,5 +44816,17 @@
     "last": "2026-12-08",
     "result": "VERIFIED",
     "lastVerified": "2026-12-08"
+  },
+  "https://www.xportsnews.com/article/417547": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32277331%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
   }
 }

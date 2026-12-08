@@ -400,6 +400,7 @@
 - [먹고 마시라고 거듭 권하기](docs/pressing-hospitality.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [먹기 시작하면 도는 입맛](docs/appetite-comes-with-eating.md) ([시간과 하루 습관](groups/daily-time.md))
 - [먹기 전에 음식 사진 찍기](docs/photographing-food-before-eating.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
+- [먹방 시청](docs/watching-mukbang.md) ([시간과 하루 습관](groups/daily-time.md))
 - [먹은 양을 적게 적기](docs/underreporting-food-intake.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [먼저 값 부르기 꺼림](docs/reluctance-to-name-the-first-price.md) ([돈과 소비](groups/money.md))
 - [멀티탭에 기기 몰아 꽂기](docs/overloading-power-strips.md) ([건강과 위험](groups/health-and-safety.md))
