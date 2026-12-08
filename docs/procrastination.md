@@ -61,6 +61,7 @@
 - [잠자리 미루기](bedtime-procrastination.md)[^9]
 - [미래 기억 실패](prospective-memory-failure.md)[^7]
 - [리베이트 받지 않기](rebate-slippage.md)
+- [쓰던 업체 바꾸지 않기](not-switching-providers.md)
 - [글 막힘](writers-block.md)[^1]
 
 ## 대립

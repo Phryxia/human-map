@@ -45161,7 +45161,7 @@
   "https://www.repository.cam.ac.uk/handle/1810/255342": {
     "first": "2026-12-08",
     "last": "2026-12-08",
-    "result": "VERIFIED",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-12-08"
   },
   "https://www.gov.uk/government/publications/tackling-the-loyalty-penalty/tackling-the-loyalty-penalty": {
@@ -45231,6 +45231,18 @@
     "lastVerified": "2026-12-08"
   },
   "https://flyersforum.org/threads/tapping-on-the-altimeter.290/": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
+  },
+  "https://socialsciences.ku.dk/news/2024/why-you-keep-your-electricity-company/": {
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-08"
+  },
+  "https://boards.straightdope.com/t/how-often-do-you-change-your-monthly-service-providers-includes-cable-tv-cellular-internet-streaming-etc/1031555": {
     "first": "2026-12-08",
     "last": "2026-12-08",
     "result": "VERIFIED",
