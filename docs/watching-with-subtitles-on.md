@@ -1,0 +1,40 @@
+# 자막 켜고 보기
+
+별칭: 없음
+
+듣는 데 어려움이 없는 사람도 텔레비전 프로그램과 영화를 자막을 켜고 본다.
+
+묶음: [시간과 하루 습관](../groups/daily-time.md)
+
+# 서술
+
+2013년 영국 방송통신규제기관 보도자료[^1]는 자막 이용의 많은 부분이 가끔 쓰는 것이라고 적고 자막 이용자 여럿이 청력 손상을 메우려는 것과 다른 이유로 자막을 쓴다고 추정했다.
+
+2026년 YouGov 조사[^2]에서 18\~24세의 53%가 텔레비전 프로그램이나 영화를 볼 때 대개 자막을 켠다고 답했고 25\~34세는 켠다 46%, 끈다 48%였다.
+
+# 관계
+
+## 상위
+
+없음.
+
+## 하위
+
+없음.
+
+## 원인
+
+없음.
+
+## 결과
+
+없음.
+
+## 대립
+
+없음.
+
+#시간
+
+[^1]: [공공] "A large part of subtitle usage is occasional and many subtitling users appear motivated to use the service for reasons other than to compensate for a hearing impairment." (자막 이용의 많은 부분은 가끔 쓰는 것이고 자막 이용자 여럿은 청력 손상을 메우는 것과 다른 이유로 이 서비스를 쓰는 것으로 보인다.) — Ofcom, "Improving the quality of live TV subtitles", Wired-Gov, 2013-05-20, https://www.wired-gov.net/wg/wg-news-1.nsf/0/1DA9C9EEE05E7D1580257B71002CBE8A, 2026-12-08 접속
+[^2]: [매체] "In fact, the youngest generation are now more likely to watch TV shows or movies with the subtitles on, with 53% of 18-24 year olds saying so, while 25-34 year olds are tied 46% on to 48% off." (실제로 가장 젊은 세대는 이제 텔레비전 프로그램이나 영화를 자막을 켜고 볼 가능성이 더 높아 18\~24세의 53%가 그렇다고 했고 25\~34세는 켠다 46%, 끈다 48%로 맞섰다.) — YouGov, "Most young people now watch TV and movies with the subtitles on", 2026-10-26, https://yougov.com/en-gb/articles/55819-most-young-people-now-watch-tv-and-movies-with-the-subtitles-on, 2026-12-08 접속
