@@ -1119,6 +1119,7 @@
 - [준 사람 앞에서 선물 풀어 보기](docs/opening-gifts-in-front-of-giver.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [준사회적 관계](docs/parasocial-relationship.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [중계를 보며 TV에 대고 소리치기](docs/yelling-at-the-tv-during-sports.md) ([스포츠와 놀이](groups/sports-and-games.md))
+- [중고 옷 사 입기](docs/buying-secondhand-clothes.md) ([돈과 소비](groups/money.md))
 - [중고 직거래 상대를 만나는 부담](docs/wariness-meeting-secondhand-buyers.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [중요한 말을 추신에 적기](docs/saving-the-point-for-the-postscript.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [즐거운 일을 기다리는 즐거움](docs/pleasure-of-anticipation.md) ([걱정과 기분](groups/worry-and-mood.md))
