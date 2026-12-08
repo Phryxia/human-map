@@ -1,32 +1,72 @@
 {
   "version": 1,
-  "savedAt": "2026-12-08T06:30:30.138Z",
-  "nextSeq": 7952,
-  "stops": 455,
+  "savedAt": "2026-12-08T09:41:05.988Z",
+  "nextSeq": 7983,
+  "stops": 456,
   "items": [
     {
-      "id": "77a7568d",
-      "title": "keeping-houseplants 보강: 시든 식물에 속상해하기, talking-to-plants 관계",
+      "id": "8e5dffd4",
+      "title": "online-disinhibition 보강: 2014년 이후 한국어 파편, 원인 간선",
       "priority": 50,
-      "note": "2026-12-08 후보: mediahub.seoul.go.kr/archives/2007673 (2023-04-21) '그간 내 마음도 얼마나 타들어갔던가.' 반려식물병원 이용기, rda.go.kr/webzine/2021/10/sub1-3.html (타임아웃), gardeningknowhow mourning-plant-loss 'Regardless of why the plant died, the loss felt is real.' talking-to-plants 와 상위나 관계 검토",
-      "createdAt": "2026-12-08T06:29:28.267Z",
-      "seq": 7951
+      "note": "2026-12-08 후보: Lapidot-Lefler Barak 2012 Computers in Human Behavior 10.1016/j.chb.2011.10.014 눈맞춤 부재가 독성 탈억제를 부름(원인 근거 후보), brunch @rowkcn/868 (2026-08-09) 악플과 익명성. Spokesman 2005 Miss Manners 'Anonymity ... removes the fear of effective social disapproval'",
+      "createdAt": "2026-12-08T09:24:10.503Z",
+      "seq": 7974
     },
     {
-      "id": "24896eb8",
-      "title": "pre-wedding-doubts 보강: 결과 간선(이혼 문서가 생기면)",
-      "priority": 30,
-      "note": "2026-10-23 공공 파편 재탐색 실패(news.seoul 572998, aifs 봇, ag.gov.au 끊김). 이혼이나 결혼 만족 문서가 생기면 [^5] 로 결과 간선 / 2026-11-24 이혼 문서 아직 없음 / 2026-12-03 post-holiday-divorce-filing 만 있음, 명절 뒤라는 조건이 달라 간선 대상 아님",
-      "createdAt": "2026-12-03T09:34:13.948Z",
-      "seq": 7423
+      "id": "aa61d9b3",
+      "title": "avoiding-management-roles 보강: 2010년 이전 파편, 학술 파편",
+      "priority": 50,
+      "note": "2026-12-08 후보: Robert Half non-manager-promotions '19% ... don't like being responsible for others' success', askamanager 2019/08 i-dont-want-to-move-into-a-leadership-role, techrepublic some-people-just-shouldnt-be-managers. robertwalters.co.uk 403",
+      "createdAt": "2026-12-08T09:25:34.576Z",
+      "seq": 7975
     },
     {
-      "id": "501d0a09",
-      "title": "prospective-memory-failure 보강: 결과 간선(기분 저하)",
-      "priority": 30,
-      "note": "2026-10-23 Mogle 2019 [^4] 실패한 날 부정 정서 높음, 기분 저하 문서가 생기면 결과 간선. clien park/2822600 (2012-05-18) / 2026-12-03 기분 저하 문서 아직 없음",
-      "createdAt": "2026-12-03T15:13:39.945Z",
-      "seq": 7434
+      "id": "30695043",
+      "title": "hiding-workplace-romance 보강: 2009년 원 보도나 학술 파편, 숨긴 이유 원인 간선",
+      "priority": 50,
+      "note": "2026-12-08 kormedi 2888614 숨긴 이유 '남들의 뒷담화가 싫어서'(57.3%). 후보: nzherald ask-an-expert marrying co-worker no one at work knows, npr 2024/02/23 im-dating-my-coworker-help",
+      "createdAt": "2026-12-08T09:27:01.674Z",
+      "seq": 7976
+    },
+    {
+      "id": "d4176b6d",
+      "title": "watching-mukbang 보강: SNS 파편, eating-alone-feelings 관계",
+      "priority": 50,
+      "note": "2026-12-08 후보: Kircaburun 2021 PMC8103015 외로움과 문제적 먹방 시청, PMC7263901 2020 대학생 먹방 시청이 외식·배달 음식을 늘림(결과 간선 후보), aol mukbangs-helping-people-feel-less lonely",
+      "createdAt": "2026-12-08T09:29:56.892Z",
+      "seq": 7977
+    },
+    {
+      "id": "f7b27dad",
+      "title": "watching-with-subtitles-on 보강: SNS 파편, 이유(소리 믹싱, 소음) 원인 간선",
+      "priority": 50,
+      "note": "2026-12-08 후보: slashdot 19/04/29 closed captioning 댓글, kottke 2019-04 why-everyone-is-watching-tv-with-closed-captioning, AP-NORC 2025 ktvu young-adults-subtitles 시끄러운 곳, stagetext 2021 80% of 18-24",
+      "createdAt": "2026-12-08T09:31:28.078Z",
+      "seq": 7978
+    },
+    {
+      "id": "b77d6976",
+      "title": "drunk-dialing 보강: SNS 파편, contacting-an-ex·drunken-confession 관계",
+      "priority": 50,
+      "note": "2026-12-08 후보: sidae.com 2015081816488022958 (2015-08-18) 56.5% '술 취해서 연락', psychologytoday 2014-02 why-do-people-drunk-dial-0 'Alcohol lowers our inhibition levels', forums.anandtech.com drunk-dials.294753 (봇 차단), Europe PMC 34353214 drunk texting 2021",
+      "createdAt": "2026-12-08T09:36:15.134Z",
+      "seq": 7981
+    },
+    {
+      "id": "92dc63df",
+      "title": "recreational-fear 보강: SNS나 문학 파편, 2000년 이전 파편",
+      "priority": 50,
+      "note": "2026-12-08 Taranu 2025 더함. 후보: Europe PMC 41264500 (2025) 귀신의 집과 유대, Northanger Abbey 'Oh! the dreadful black veil!'(121 은 이미 문서 넷이 씀), cordis.europa.eu 461632",
+      "createdAt": "2026-12-08T09:40:23.709Z",
+      "seq": 7982
+    },
+    {
+      "id": "f4a3a914",
+      "title": "dev: source-check 가 www.ebi.ac.uk 타임아웃을 한 번 더 받아 본다",
+      "priority": 40,
+      "note": "2026-12-08 watching-mukbang [^2] 와 drunk-dialing [^1] (europepmc REST) 이 첫 실행에 타임아웃 UNREACHABLE, 바로 다시 돌리면 VERIFIED. 처음 보는 파편의 타임아웃도 한 번 쉬고 다시 받기 검토",
+      "createdAt": "2026-12-08T09:36:15.063Z",
+      "seq": 7980
     },
     {
       "id": "244e826e",
@@ -139,14 +179,6 @@
       "note": "2026-12-04 startsat60 2026 [^3] 은 어둠 속에 앉기와 일찍 잠자리 들기를 한 문장에 묶음. 공통 상위 문서 없음",
       "createdAt": "2026-12-04T00:12:30.913Z",
       "seq": 7499
-    },
-    {
-      "id": "ef72c32f",
-      "title": "singing-while-driving 보강: 들켰을 때의 창피함",
-      "priority": 30,
-      "note": "2026-12-04 2006 SNS 추가. Straight Dope 8252 post 3 (1999) 'I guess I figured no one could see me' 는 nose-picking-while-driving 이 같은 글타래를 써서 못 씀. surreynowleader Angus Reid 41% 후보",
-      "createdAt": "2026-12-04T09:31:52.580Z",
-      "seq": 7547
     },
     {
       "id": "1716d1b4",
@@ -899,6 +931,46 @@
       "note": "2026-12-08 YouGov 2026 [^7] 위생 걱정, Manchester 2024 뉴스 'perceived as dangerous ... contamination' (속옷). disliking-hand-me-downs, traces-of-previous-owners-in-used-books 와의 관계 검토, 공통 상위 후보",
       "createdAt": "2026-12-08T06:25:22.997Z",
       "seq": 7950
+    },
+    {
+      "id": "9d04bfbd",
+      "title": "talking-to-plants 와 keeping-houseplants 관계",
+      "priority": 30,
+      "note": "2026-12-08 식물에게 말 걸기가 반려식물 기르기의 하위나 결과라는 원문 없음. talking-to-plants 는 기르지 않고 바라보는 사람(Through the Looking-Glass)도 포함. 인과 원문 찾으면 간선",
+      "createdAt": "2026-12-08T09:06:14.538Z",
+      "seq": 7970
+    },
+    {
+      "id": "a379cb75",
+      "title": "pre-wedding-doubts 보강: 결과 간선(이혼 문서가 생기면)",
+      "priority": 30,
+      "note": "2026-10-23 공공 파편 재탐색 실패(news.seoul 572998, aifs 봇, ag.gov.au 끊김). 이혼이나 결혼 만족 문서가 생기면 [^5] 로 결과 간선 / 2026-12-03 post-holiday-divorce-filing 만 있음 / 2026-12-08 이혼 문서 아직 없음",
+      "createdAt": "2026-12-08T09:06:23.100Z",
+      "seq": 7971
+    },
+    {
+      "id": "e46e5d99",
+      "title": "prospective-memory-failure 보강: 결과 간선(기분 저하)",
+      "priority": 30,
+      "note": "2026-10-23 Mogle 2019 [^4] 실패한 날 부정 정서 높음, 기분 저하 문서가 생기면 결과 간선. clien park/2822600 (2012-05-18) / 2026-12-08 기분 저하 문서 아직 없음",
+      "createdAt": "2026-12-08T09:06:26.477Z",
+      "seq": 7972
+    },
+    {
+      "id": "7b215ad5",
+      "title": "crying-at-work 보강: 학술 파편, crying-in-secret 관계",
+      "priority": 30,
+      "note": "2026-12-08 UC Davis 2018 보도자료 더함. 학술 원문 후보 Elsbach Bechky 2018 Academy of Management Discoveries amd.2016.0025 (journals.aom.org, ouci 403). crying-in-secret [^3] 2008 직장인 설문 화장실 59.7%",
+      "createdAt": "2026-12-08T09:19:45.177Z",
+      "seq": 7973
+    },
+    {
+      "id": "3a44c19a",
+      "title": "job-hunting-while-employed 보강: 학술 파편, deciding-to-quit-job 관계",
+      "priority": 30,
+      "note": "2026-12-08 잡코리아 2025 더함. 남은 것: on-the-job search 학술(재직자 구직), brunch @@aZC7/89 동료가 이직 준비를 눈치채는 순간",
+      "createdAt": "2026-12-08T09:32:24.801Z",
+      "seq": 7979
     },
     {
       "id": "9634edf0",
