@@ -1,9 +1,33 @@
 {
   "version": 1,
-  "savedAt": "2026-12-07T21:34:22.453Z",
-  "nextSeq": 7930,
-  "stops": 452,
+  "savedAt": "2026-12-08T00:31:30.307Z",
+  "nextSeq": 7936,
+  "stops": 453,
   "items": [
+    {
+      "id": "ba3a1c56",
+      "title": "reunion-awkwardness-with-old-friends 보강: 학술 파편, 관계",
+      "priority": 50,
+      "note": "2026-12-08 신설. 후보: Aknin Sandstrom 2024 PMC11332216 'were less willing to contact old friends who felt more like strangers' 는 hesitating-to-contact-old-friends 쪽 근거 후보. Great Expectations 27장 Joe 방문은 pg1400 이 이미 4개 문서에 쓰여 못 씀",
+      "createdAt": "2026-12-08T00:31:29.884Z",
+      "seq": 7933
+    },
+    {
+      "id": "96e98aa9",
+      "title": "buying-out-of-guilt-to-salespeople 보강: 시식 때문에 사기, 공공 파편",
+      "priority": 50,
+      "note": "2026-12-08 신설. 미사용 후보: fool.com 2017-12-19 holiday marketing tricks 'you might feel the need to buy from them', news.ycombinator.com item 796735 (2009) 'too embarrassed to walk away without buying', csmonitor 1995/0119/19161 방문판매. 공공 파편 못 찾음",
+      "createdAt": "2026-12-08T00:31:29.935Z",
+      "seq": 7934
+    },
+    {
+      "id": "d7215c78",
+      "title": "smelling-books 보강: 1950년 이전 문학 파편",
+      "priority": 50,
+      "note": "2026-12-08 Gissing Ryecroft pg1463 'I know every book of mine by its scent' 는 pg1463 이 이미 4개 문서에 쓰여 못 씀",
+      "createdAt": "2026-12-08T00:31:30.003Z",
+      "seq": 7935
+    },
     {
       "id": "0938ccb6",
       "title": "watching-reactions-to-mentioning-the-dead 관계: avoiding-the-grieving-and-ill",
