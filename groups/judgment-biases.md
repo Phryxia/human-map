@@ -53,4 +53,5 @@
 - [핫핸드 믿음](../docs/hot-hand-belief.md) 연달아 성공하거나 당첨되는 것을 본 사람이 서로 무관한 다음 시행에서도 같은 결과가 이어진다고 믿는다.
 - [허위 합의 효과](../docs/false-consensus-effect.md) 사람이 자기와 같은 생각이나 취향인 사람이 실제보다 많다고 여긴다.
 - [현상 유지 편향](../docs/status-quo-bias.md) 선택을 앞둔 사람이 바꾸는 편이 나을 때에도 지금 상태나 기본값을 그대로 둔다.
+  - [쓰던 업체 바꾸지 않기](../docs/not-switching-providers.md)
 - [후회 회피](../docs/regret-aversion.md) 사람이 결정 뒤에 느낄 후회를 미리 떠올리고 그 후회를 피하는 쪽으로 고르거나 결정을 미룬다.
