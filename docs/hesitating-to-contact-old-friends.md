@@ -26,7 +26,7 @@
 
 ## 원인
 
-없음.
+- [다시 만난 옛 친구 사이의 서먹함](reunion-awkwardness-with-old-friends.md)[^5]
 
 ## 결과
 
