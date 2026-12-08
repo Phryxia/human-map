@@ -383,6 +383,7 @@
 - [말 꺼내기 전 헛기침](docs/clearing-throat-before-speaking.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [말 끊기](docs/interrupting-others.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [말 안 하기로 화 드러내기](docs/silent-treatment.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [말다툼에서 마지막 말 하려 하기](docs/having-the-last-word.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [말대꾸](docs/talking-back.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [말라리아 예방약 거르기](docs/skipping-malaria-prophylaxis.md) ([건강과 위험](groups/health-and-safety.md))
 - [말을 섞지 않으려고 시늉하기](docs/feigning-to-avoid-interaction.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
