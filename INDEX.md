@@ -668,6 +668,7 @@
 - [선택 과부하](docs/choice-overload.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [선택 연기](docs/choice-deferral.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [선풍기 틀고 자기 꺼리기](docs/fear-of-fan-death.md) ([건강과 위험](groups/health-and-safety.md))
+- [설교 중 졸기](docs/dozing-off-during-sermons.md) ([시간과 하루 습관](groups/daily-time.md))
 - [설단 현상](docs/tip-of-the-tongue.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [설레는 날 전날 밤 잠 못 들기](docs/sleepless-before-exciting-day.md) ([시간과 하루 습관](groups/daily-time.md))
 - [성과를 가로채였을 때의 분함](docs/credit-stolen-resentment.md) ([일터와 일자리](groups/work.md))
