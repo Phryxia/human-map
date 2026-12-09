@@ -38,7 +38,7 @@ Jowett 이 영어로 옮긴 플라톤의 「국가」 4권[^1]에서 레온티�
 
 ## 대립
 
-없음.
+- [무서운 장면 앞에서 눈 가리기](covering-eyes-at-frightening-sights.md)[^1]
 
 #마음
 
