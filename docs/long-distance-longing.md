@@ -4,7 +4,7 @@
 
 멀리 떨어져 사는 연인이 만나지 못하는 동안 서로를 그리워하고 외로워한다.
 
-묶음: [가까운 사이의 감정과 말](../groups/close-relationships.md)
+묶음: [혼자 있음과 상실](../groups/solitude-and-loss.md)
 
 # 서술
 
@@ -24,7 +24,7 @@
 
 ## 상위
 
-없음.
+- [외로움](loneliness.md)
 
 ## 하위
 

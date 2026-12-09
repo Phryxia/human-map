@@ -45,6 +45,7 @@
 - [예기 애도](../docs/anticipatory-grief.md) 가족이 죽어 가는 것을 지켜보는 사람이 그 가족이 죽기 전에 미리 슬퍼한다.
 - [외로움](../docs/loneliness.md) 사람이 일상생활에서 외롭다고 느낀다.
   - [배우자 사별 뒤의 외로움](../docs/loneliness-after-losing-a-spouse.md)
+  - [장거리 연애의 그리움](../docs/long-distance-longing.md)
 - [운전을 그만둔 뒤의 고립](../docs/isolation-after-driving-cessation.md) 운전을 그만둔 노인이 밖에 나가는 일을 줄이고 남과 떨어져 고립감을 느낀다.
 - [은둔형 외톨이](../docs/social-withdrawal-at-home.md) 대인관계의 어려움을 포함한 여러 이유로 사람이 다른 사람과 관계를 끊고 집에 머문다.
 - [의인화](../docs/anthropomorphism.md) 사람이 동물, 식물, 물건처럼 사람이 아닌 것에 사람의 성질과 마음이 있다고 여기고 그렇게 대한다.

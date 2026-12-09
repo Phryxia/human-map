@@ -33,6 +33,7 @@
 ## 하위
 
 - [배우자 사별 뒤의 외로움](loneliness-after-losing-a-spouse.md)
+- [장거리 연애의 그리움](long-distance-longing.md)
 
 ## 원인
 
