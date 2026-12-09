@@ -20,7 +20,7 @@
 
 ## 상위
 
-없음.
+- [몸에 집중된 반복 행동](body-focused-repetitive-behavior.md)
 
 ## 하위
 

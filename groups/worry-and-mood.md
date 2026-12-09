@@ -71,6 +71,9 @@
 - [들뜸](../docs/excitement.md) 기대되거나 반가운 일을 앞두거나 겪는 사람이 마음이 달아올라 그 일을 자꾸 생각하고 말한다.
 - [들킬까 두려워하기](../docs/fear-of-being-found-out.md) 거짓말을 하거나 잘못을 숨긴 사람이 그것이 드러날까 불안해한다.
 - [뜨개질로 마음 가라앉히기](../docs/knitting-to-calm-down.md) 걱정이나 불안 속에서 소식을 기다리는 사람이 뜨개질을 손에 잡고 마음을 가라앉힌다.
+- [몸에 집중된 반복 행동](../docs/body-focused-repetitive-behavior.md) 사람이 손톱이나 피부, 머리카락을 되풀이해 물어뜯거나 뜯거나 당긴다.
+  - [손톱 물어뜯기](../docs/nail-biting.md)
+  - [피부와 딱지 뜯기](../docs/skin-picking.md)
 - [무서운 장면 앞에서 눈 가리기](../docs/covering-eyes-at-frightening-sights.md) 사람이 보기 두렵거나 끔찍한 장면 앞에서 손으로 눈을 가리거나 고개를 돌린다.
 - [무서움 즐기기](../docs/recreational-fear.md) 사람들이 공포 영화나 귀신의 집처럼 안전한 자리에서 일부러 무서운 것을 찾아 겪으며 즐거워한다.
 - [문과 전기 기구 다시 확인하기](../docs/rechecking-door-and-stove.md) 집을 나서는 사람이 문을 잠갔는지나 기구를 껐는지 이미 확인하고도 그것을 다시 확인한다.
@@ -94,7 +97,6 @@
 - [생각하려고 걷기](../docs/walking-to-think.md) 사람이 생각을 정리하거나 마음을 가라앉히려고 밖으로 나가 걷는다.
 - [생일 우울](../docs/birthday-blues.md) 생일을 맞은 사람이 기뻐하기보다 울적해한다.
 - [성적 압박](../docs/grade-pressure.md) 시험과 성적을 앞둔 학생이 좋은 성적을 내야 한다는 무거운 압박을 느낀다.
-- [손톱 물어뜯기](../docs/nail-biting.md) 사람이 초조하거나 지루하거나 어려운 일을 붙잡고 있을 때 손톱을 물어뜯는다.
 - [쉬는 데 죄책감 느끼기](../docs/guilt-about-resting.md) 쉬거나 아무것도 하지 않고 시간을 보낸 사람이 해야 할 일을 하지 않았다는 죄책감을 느낀다.
 - [스포일러 찾아보기](../docs/seeking-spoilers.md) 영화, 드라마, 책을 접하는 사람이 작품을 다 보기 전에 줄거리와 결말을 스스로 찾아 미리 알아 둔다.
   - [결말 먼저 읽기](../docs/reading-the-ending-first.md)
@@ -146,7 +148,6 @@
 - [천둥 번개 무서움](../docs/fear-of-thunderstorms.md) 천둥이 치고 번개가 번쩍이면 사람이 겁에 질려 몸을 떨거나 울거나 잠을 이루지 못한다.
 - [초인종 소리에 겁먹기](../docs/startled-by-doorbell.md) 예고 없이 초인종이나 노크 소리가 울리면 집에 있던 사람이 깜짝 놀라거나 겁을 먹는다.
 - [쾌락 적응](../docs/hedonic-adaptation.md) 새 물건을 얻거나 좋은 일을 겪은 사람이 처음엔 기뻐하다가 시간이 지나며 그것에 익숙해져 기쁨이 줄어든다.
-- [피부와 딱지 뜯기](../docs/skin-picking.md) 사람이 지루하거나 초조할 때 딱지나 손톱 둘레의 살갗을 손으로 뜯는다.
 - [하품 전염](../docs/contagious-yawning.md) 남이 하품하는 것을 보거나 하품 이야기를 읽은 사람이 따라 하품한다.
 - [한숨 쉬기](../docs/sighing.md) 사람이 답답하거나 안도할 때 숨을 길게 내쉰다.
 - [혹시 몰라 챙겨 두기](../docs/just-in-case-keeping.md) 사람이 언젠가 필요할지 모른다는 생각에 당장 쓰지 않을 물건이나 돈을 챙기거나 쌓아 둔다.
