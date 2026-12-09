@@ -45172,21 +45172,21 @@
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A7411390&resultType=core&format=json": {
     "first": "2026-12-08",
-    "last": "2026-12-08",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-08"
+    "lastVerified": "2026-12-09"
   },
   "https://pitjournal.unc.edu/2023/01/06/looking-the-trolls-behind-the-screen-an-analysis-of-the-factors-affecting-everyday-sadism-through-trolling-on-the-internet/": {
     "first": "2026-12-08",
-    "last": "2026-12-08",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-08"
+    "lastVerified": "2026-12-09"
   },
   "http://psytimes.co.kr/news/view.php?idx=11009&mcode=m209etwu": {
     "first": "2026-12-08",
-    "last": "2026-12-08",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-08"
+    "lastVerified": "2026-12-09"
   },
   "https://gall.dcinside.com/board/view/?id=comic_new4&no=6435296": {
     "first": "2026-12-08",
@@ -45321,6 +45321,12 @@
     "lastVerified": "2026-12-09"
   },
   "https://dailydot.com/dont-fill-gas-tank-after-click": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=12934837&rettype=abstract&retmode=text": {
     "first": "2026-12-09",
     "last": "2026-12-09",
     "result": "VERIFIED",
