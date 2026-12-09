@@ -18,7 +18,7 @@
 
 ## 상위
 
-없음.
+- [남의 성패에 따라 관계를 내세우거나 감추기](associating-with-success-distancing-from-failure.md)
 
 ## 하위
 

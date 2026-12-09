@@ -233,6 +233,7 @@
 - [남의 비위 맞추기](docs/people-pleasing.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [남의 사적인 기록 몰래 보기](docs/reading-others-private-writing.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [남의 사정 캐묻기](docs/prying-into-personal-matters.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
+- [남의 성패에 따라 관계를 내세우거나 감추기](docs/associating-with-success-distancing-from-failure.md) ([스포츠와 놀이](groups/sports-and-games.md))
 - [남의 시선 의식하기](docs/minding-what-others-think.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [남의 아기 안아 보기 꺼리기](docs/reluctance-to-hold-others-babies.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [남의 웃음을 비웃음으로 여기기](docs/assuming-laughter-is-at-oneself.md) ([남의 시선과 창피함](groups/others-gaze.md))
