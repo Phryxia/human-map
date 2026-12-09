@@ -1,65 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-09T21:05:08.079Z",
-  "nextSeq": 8103,
-  "stops": 467,
+  "savedAt": "2026-12-09T21:32:45.557Z",
+  "nextSeq": 8111,
+  "stops": 468,
   "items": [
-    {
-      "id": "53ccced4",
-      "title": "cutting-off-reflected-failure 와 basking-in-reflected-glory 공통 상위 또는 관계",
-      "priority": 30,
-      "note": "2026-12-04 Takemura 2026 Frontiers 'CORFing is often seen as being in the same continuum with BIRGing'(같은 출처라 [^4] 와 따로 못 씀). 팀 동일시로 자존감 지키기 같은 상위 후보. mood-drop-after-teams-loss 원인 근거 없음",
-      "createdAt": "2026-12-04T15:15:14.013Z",
-      "seq": 7560
-    },
-    {
-      "id": "2d79dece",
-      "title": "phone-voice 보강: 낯선 사람에게만 바뀌는 조건",
-      "priority": 30,
-      "note": "2026-12-04 Bradshaw 2022 Interspeech [^4] 넣음. Farley 2013 J Nonverbal Behav(springer s10919-013-0151-3) 연인과 친구에게 거는 전화 목소리 차이 후보. Hirson 1995 전화와 대면 평균 F0 비교는 원문 못 엶",
-      "createdAt": "2026-12-04T15:18:22.046Z",
-      "seq": 7561
-    },
-    {
-      "id": "04f71468",
-      "title": "procrastination-cleaning 원인 간선: 준비 불안",
-      "priority": 30,
-      "note": "2026-12-04 Woolf Night and Day [^1] 문학 넣음. Kafka The Trial 7장(pglaf 7849) 일 대신 책상 물건 옮기기는 한 문장 239자. Horton 2026 [^7] 준비 불안 원인 후보, 원인 쪽 문서 없음",
-      "createdAt": "2026-12-04T15:39:25.310Z",
-      "seq": 7562
-    },
-    {
-      "id": "4c2d4bda",
-      "title": "post-wedding-blues 관계: after-visit-emptiness 와 공통 상위(큰일 뒤 허탈감)",
-      "priority": 30,
-      "note": "2026-12-04 Anne of the Island(51) 'spoiled this long-expected day' 졸업식 뒤 씁쓸함 후보. 공통 상위 문서 없음",
-      "createdAt": "2026-12-04T18:19:52.780Z",
-      "seq": 7568
-    },
-    {
-      "id": "4a7cc034",
-      "title": "empty-nest-syndrome 와 after-visit-emptiness 관계",
-      "priority": 30,
-      "note": "2026-12-04 2002년 Dennerstein 파편 더함(시기 보강 끝). 두 현상 공통 상위(떠난 사람의 빈자리 허전함) 또는 인과 근거 파편 필요. Udolpho(3268) vacant chair 후보",
-      "createdAt": "2026-12-04T21:13:50.135Z",
-      "seq": 7575
-    },
-    {
-      "id": "faf2a484",
-      "title": "doing-chores-while-staying 와 shrinking-in-hosts-home 관계",
-      "priority": 30,
-      "note": "2026-12-05 원인 간선 gratitude [^5], indebtedness [^2] 는 그음. shrinking-in-hosts-home 과 집안일을 한 대목에 잇는 출처 여전히 없음. 남은 길: 위키문헌 더부살이 단편, Gutenberg The Wide, Wide World",
-      "createdAt": "2026-12-05T03:20:45.172Z",
-      "seq": 7591
-    },
-    {
-      "id": "43fce8c0",
-      "title": "running-water-until-it-warms 관계: taking-long-showers",
-      "priority": 30,
-      "note": "2026-11-20 Straight Dope 345236 page=2 (2006-02-20) 물 틀어 두고 옷 벗기, 207231 (2003-10-13) 데워지는 동안 비누 챙기기 후보. 두 현상 공통 상위(샤워 물 흘려보내기) 후보. 2026-12-05 손대지 않고 되돌림",
-      "createdAt": "2026-12-05T03:25:55.375Z",
-      "seq": 7592
-    },
     {
       "id": "b446b48d",
       "title": "concealing-wrongdoing 원인 간선: 처벌하는 환경",
@@ -859,6 +803,30 @@
       "note": "2026-12-09 J-STAGE jssd 71_458 (2024) [^3] 거부감으로 못 침. 같은 글 '現場で起きるコミュニケーションが演奏者の不安やプレッシャーを減少させ' 는 같은 출처. NPR 2008-03-24 88979683 행인이 걸음을 늦춰 듣는 대목. J-STAGE 검색 jila/87/3/87_188, urbanadvance/83/0/83_78, aija/91/850/91_2925 미열람",
       "createdAt": "2026-12-09T18:36:47.345Z",
       "seq": 8102
+    },
+    {
+      "id": "18e81abf",
+      "title": "empty-nest-syndrome 와 after-visit-emptiness 관계",
+      "priority": 30,
+      "note": "2026-12-04 2002년 Dennerstein 파편 더함(시기 보강 끝). 두 현상 공통 상위(떠난 사람의 빈자리 허전함) 또는 인과 근거 파편 필요. Udolpho(3268) vacant chair 후보. 2026-12-09 after-visit-emptiness 는 post-event-blues 하위가 됨. 공통 상위의 요약이 after-visit-emptiness 요약과 거의 같아지는 점을 먼저 정할 것",
+      "createdAt": "2026-12-09T21:30:25.641Z",
+      "seq": 8108
+    },
+    {
+      "id": "a1b40ff7",
+      "title": "doing-chores-while-staying 와 shrinking-in-hosts-home 관계",
+      "priority": 30,
+      "note": "2026-12-05 원인 간선 gratitude [^5], indebtedness [^2] 는 그음. shrinking-in-hosts-home 과 집안일을 한 대목에 잇는 출처 여전히 없음. 남은 길: 위키문헌 더부살이 단편, Gutenberg The Wide, Wide World. 2026-12-09 thebillfold 2013-02 crash-with-your-friends 'we do feel guilty, and we would welcome a work-for-shelter arrangement' 는 미안함(indebtedness) 쪽. 서울신문 20160830011009 처가 설거지는 실명 꼴(박모)이라 못 씀",
+      "createdAt": "2026-12-09T21:32:29.074Z",
+      "seq": 8109
+    },
+    {
+      "id": "6221b1aa",
+      "title": "running-water-until-it-warms 관계: taking-long-showers",
+      "priority": 30,
+      "note": "2026-11-20 Straight Dope 345236 page=2 (2006-02-20) 물 틀어 두고 옷 벗기, 207231 (2003-10-13) 데워지는 동안 비누 챙기기 후보. 두 현상 공통 상위(샤워 물 흘려보내기) 후보. 2026-12-05 손대지 않고 되돌림. 2026-12-09 물·샤워 find 에 공통 상위 후보 문서 없음, 되돌림",
+      "createdAt": "2026-12-09T21:32:38.345Z",
+      "seq": 8110
     },
     {
       "id": "9634edf0",
@@ -3987,6 +3955,14 @@
       "note": "2026-12-09 find 결과 없음. 공공 출처 HTML 본문 못 찾음",
       "createdAt": "2026-12-09T18:33:08.954Z",
       "seq": 8101
+    },
+    {
+      "id": "2d18687d",
+      "title": "post-event-blues 하위: 휴가 뒤 울적함, 경주 뒤 공허함",
+      "priority": 10,
+      "note": "2026-12-09 Nawijn 2010 PMID 20234864 휴가 뒤 행복감(PubMed 막힘), BMC s13102-024-00968-5 post-race blues 는 post-event-blues [^3] 에 씀",
+      "createdAt": "2026-12-09T21:30:14.154Z",
+      "seq": 8107
     },
     {
       "id": "02b2f242",
