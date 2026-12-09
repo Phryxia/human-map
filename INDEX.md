@@ -621,6 +621,7 @@
 - [사랑 고백 망설이기](docs/hesitating-to-confess-love.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [사랑에 빠졌을 때의 설렘](docs/infatuated-excitement.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [사랑을 확인하는 질문 되풀이하기](docs/asking-if-still-loved.md) ([가까운 사이의 감정과 말](groups/close-relationships.md), [걱정과 기분](groups/worry-and-mood.md))
+- [사랑의 자물쇠 걸기](docs/hanging-love-locks.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [사무실 온도 다툼](docs/office-thermostat-conflict.md) ([일터와 일자리](groups/work.md))
 - [사별 뒤 후회](docs/bereavement-regret.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [사용설명서 읽지 않기](docs/not-reading-instruction-manuals.md) ([건강과 위험](groups/health-and-safety.md))
