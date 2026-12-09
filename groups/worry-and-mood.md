@@ -153,3 +153,4 @@
 - [혹시 몰라 챙겨 두기](../docs/just-in-case-keeping.md) 사람이 언젠가 필요할지 모른다는 생각에 당장 쓰지 않을 물건이나 돈을 챙기거나 쌓아 둔다.
   - [여행 짐 많이 싸기](../docs/overpacking.md)
   - [집에 현금 쌓아 두기](../docs/keeping-cash-at-home.md)
+- [화나거나 긴장할 때 이 악물기](../docs/clenching-teeth-under-stress.md) 사람이 깨어 있는 동안 화가 나거나 스트레스를 받거나 집중할 때 이를 악물거나 간다.
