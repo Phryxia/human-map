@@ -24,7 +24,7 @@
 
 ## 상위
 
-없음.
+- [계획 지속 편향](plan-continuation-bias.md)
 
 ## 하위
 

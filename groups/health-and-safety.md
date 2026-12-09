@@ -18,6 +18,8 @@
   - [경증 구급차 호출](../docs/nonurgent-ambulance-calls.md)
   - [경증 응급실 이용](../docs/nonurgent-emergency-room-visits.md)
 - [계단 대신 에스컬레이터와 엘리베이터 타기](../docs/taking-escalator-over-stairs.md) 계단과 에스컬레이터나 엘리베이터가 함께 있는 곳에서 사람이 계단을 두고 에스컬레이터나 엘리베이터를 탄다.
+- [계획 지속 편향](../docs/plan-continuation-bias.md) 사람이 처음 세운 계획을 따라가던 중 조건이 바뀌어도 원래 계획을 그대로 이어 간다.
+  - [정상 집착](../docs/summit-fever.md)
 - [고기 실온 해동](../docs/thawing-meat-at-room-temperature.md) 냉동한 고기나 생선을 녹이는 사람이 냉장고 대신 조리대 같은 실온에 꺼내 둔다.
 - [고데기 켜 둔 채 외출하기](../docs/leaving-hair-straighteners-on.md) 머리를 손질하고 서둘러 집을 나서는 사람이 고데기를 켜 둔 채 나간다.
 - [공중화장실 변기에 앉지 않기](../docs/hovering-over-public-toilet-seats.md) 공중화장실을 쓰는 사람이 세균이나 오물이 옮을까 봐 변기에 앉지 않고 몸을 띄운 채 볼일을 본다.
@@ -122,7 +124,6 @@
 - [자기 체중을 실제보다 가볍게 여기기](../docs/underestimating-own-weight-status.md) 과체중이거나 비만인 사람이 자기 체중을 알맞다거나 비만이 아니라고 여긴다.
 - [자외선 차단제 안 바르기](../docs/sunscreen-nonuse.md) 햇볕에 나가는 사람이 번거롭거나 필요 없다고 여겨 자외선 차단제를 바르지 않는다.
 - [전기자전거 배터리 집 안에서 충전하기](../docs/charging-e-bikes-indoors.md) 전기자전거를 타는 사람이 배터리를 집 안의 복도나 침실에서 충전한다.
-- [정상 집착](../docs/summit-fever.md) 산을 오르는 사람이 날씨가 나빠지거나 시간이 늦어져도 정상에 가겠다는 마음에 돌아서지 않고 계속 오른다.
 - [정전 때 발전기와 숯 그릴을 실내 가까이 쓰기](../docs/indoor-generator-and-grill-use.md) 정전을 겪는 사람이 휴대용 발전기를 집 안이나 창문 옆, 차고에서 돌리거나 숯 그릴을 집 안에 들인다.
 - [조리 중 자리 비우기](../docs/leaving-cooking-unattended.md) 사람이 레인지에 음식을 올려 둔 채 다른 일을 하러 자리를 비우거나 잠들어 조리 중인 것을 잊는다.
 - [주사 공포](../docs/fear-of-needles.md) 주사나 채혈을 앞둔 사람이 바늘을 무서워해 겁을 내거나 주사 맞는 일을 피한다.
