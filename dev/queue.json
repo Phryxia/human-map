@@ -1,25 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-09T06:35:09.238Z",
-  "nextSeq": 8052,
-  "stops": 463,
+  "savedAt": "2026-12-09T09:34:58.016Z",
+  "nextSeq": 8072,
+  "stops": 464,
   "items": [
-    {
-      "id": "667223ac",
-      "title": "slamming-doors-in-anger 보강: 문학 파편",
-      "priority": 50,
-      "note": "2026-12-09 Little Women(514) 'muttering to herself as she slammed the door' 는 514 가 이미 4개 문서라 뺌. 다른 작품 필요. stamping-feet-in-anger 와 공통 상위(화를 몸으로 드러내기) 후보",
-      "createdAt": "2026-12-09T06:34:39.518Z",
-      "seq": 8051
-    },
-    {
-      "id": "7e8e0d28",
-      "title": "fear-of-falling-activity-restriction 보강: 문학 파편, refusing-mobility-aids 관계",
-      "priority": 30,
-      "note": "2026-11-10 Euronews 2026-11-10 더함. Gutenberg 약 340권 grep 으로 노인이 넘어질까 외출을 피하는 장면 못 찾음(Austen, Dickens, Eliot, Cranford, Old Wives' Tale 등 제외). 대립 간선은 한 사람 안에서 반대로 민다는 파편 필요",
-      "createdAt": "2026-12-03T21:26:13.620Z",
-      "seq": 7467
-    },
     {
       "id": "d58d3db4",
       "title": "malicious-envy 보강: 1930년대 한국 문학 파편",
@@ -237,92 +221,12 @@
       "seq": 7624
     },
     {
-      "id": "65c3c757",
-      "title": "inducing-partner-jealousy 보강: 문학 파편",
-      "priority": 30,
-      "note": "2026-12-05 회차 432: 후보 Tom Sawyer pg74 'At recess Tom continued his flirtation with Amy' 와 Jane Eyre pg1260 'I feigned courtship of Miss Ingram' 은 둘 다 이미 4개 문서가 쓰는 출처라 5개 경고. 다른 작품 필요",
-      "createdAt": "2026-12-05T12:17:36.306Z",
-      "seq": 7634
-    },
-    {
-      "id": "838db46b",
-      "title": "poverty-peer-withdrawal 보강: 문학 파편",
-      "priority": 30,
-      "note": "2026-12-05 회차 432: An Old-Fashioned Girl pg2787 Polly 가 파티 초대를 사양하는 대목은 가난을 숨기지 않아 현상과 어긋남. Alice Adams pg980 는 어머니의 말. Born in Exile pg4526 짧은 대목 못 찾음",
-      "createdAt": "2026-12-05T12:17:36.360Z",
-      "seq": 7635
-    },
-    {
-      "id": "6c77fccc",
-      "title": "bedtime-procrastination 보강: 문학 파편",
-      "priority": 30,
-      "note": "2026-12-05 회차 432: 후보 War and Peace pg2600 'still too early to go to bed' 와 Voyage Out pg144 새벽까지 논쟁 은 현상과 어긋남. O Pioneers pg24 'sat up until a late hour reading' 은 미루는 마음이 안 드러남",
-      "createdAt": "2026-12-05T12:24:10.401Z",
-      "seq": 7636
-    },
-    {
-      "id": "26226cd7",
-      "title": "sunday-night-dread 보강: 문학 파편",
-      "priority": 30,
-      "note": "2026-12-05 회차 432: Penrod and Sam pg1158 'On Monday Penrod was virtually an agnostic' 는 월요일 아침 장면이라 일요일 밤과 다름. Beautiful and Damned pg9830 은 두려움 없음",
-      "createdAt": "2026-12-05T12:25:54.099Z",
-      "seq": 7637
-    },
-    {
-      "id": "c73bc6b9",
-      "title": "reluctance-to-delegate 보강: 문학 파편",
-      "priority": 30,
-      "note": "2026-12-05 회차 432: Gutenberg 정규식 탐색 실패. Dead Souls pg1081 Plushkin 장, Trollope·Gaskell·Bennett 의 상인 소설이 후보",
-      "createdAt": "2026-12-05T12:27:27.188Z",
-      "seq": 7638
-    },
-    {
-      "id": "4fbcee85",
-      "title": "fear-of-losing-independence 보강: 문학 파편",
-      "priority": 30,
-      "note": "2026-12-05 회차 432: Gutenberg 구빈원 대목 탐색 실패. Mary E. Wilkins Freeman 'A Mistaken Charity' 'Sister Liddy', Sarah Orne Jewett 'The Town Poor' 가 후보",
-      "createdAt": "2026-12-05T12:29:05.284Z",
-      "seq": 7639
-    },
-    {
-      "id": "f125dbc1",
-      "title": "secondary-eating 보강: 문학 파편",
-      "priority": 30,
-      "note": "2026-12-05 회차 432: Ulysses pg4300 'reading it slowly as he chewed' 와 Dubliners pg2814 'evening paper which he had propped against the water-carafe' 는 둘 다 이미 4개 문서가 쓰는 출처라 5개 경고. 다른 작품 필요",
-      "createdAt": "2026-12-05T12:31:52.476Z",
-      "seq": 7640
-    },
-    {
-      "id": "0aef8007",
-      "title": "first-paycheck-gift-to-parents 보강: 문학 파편",
-      "priority": 30,
-      "note": "2026-12-05 회차 432: Sons and Lovers pg217 'He put his eight shillings proudly on the table' 는 늘 하는 귀가 장면 안이라 첫 급료인지 대목에서 안 드러남. Martin Eden pg1056, The Jungle pg140 은 미확인",
-      "createdAt": "2026-12-05T12:32:41.124Z",
-      "seq": 7641
-    },
-    {
-      "id": "bb3eff44",
-      "title": "loneliness-after-losing-a-spouse 보강: 문학 파편",
-      "priority": 30,
-      "note": "2026-12-05 회차 432: Forsyte Saga pg2559 old Jolyon 외로움 대목(1225, 1465, 1723행 근처)이 아내의 죽음과 이어지는지 미확인",
-      "createdAt": "2026-12-05T12:34:01.243Z",
-      "seq": 7642
-    },
-    {
       "id": "7fab5b32",
       "title": "hesitating-to-take-leave 보강: 원인 간선",
       "priority": 30,
       "note": "2026-11-28 1981 csmonitor 072712 파편 추가. 같은 글 'My boss, before I took leave, hauled me into his office, called me weird, and told me to rethink my decision' (270자). 후보: mt.co.kr 2023032012541368585, Kossek 외 2026 EXT_ID:42474984, csmonitor 1994/0802/02182 'fathers tend to restrict their time off'",
       "createdAt": "2026-12-05T15:09:40.721Z",
       "seq": 7647
-    },
-    {
-      "id": "134399d7",
-      "title": "wiping-glasses-to-buy-time 보강: 비문학 파편",
-      "priority": 30,
-      "note": "2026-11-28 'cleaning his glasses' 'buy time' 영문 검색은 면접 멈춤 조언(lutherwood 2022, upworthy)과 세척법만 나옴. 이전: abovethelaw where-theres-smoke 403, Les Miserables 135 표지 없음, 한국어 검색 세척법뿐",
-      "createdAt": "2026-12-05T15:09:40.783Z",
-      "seq": 7648
     },
     {
       "id": "d1f162a0",
@@ -413,22 +317,6 @@
       "seq": 7709
     },
     {
-      "id": "b46ac9c2",
-      "title": "excessive-reassurance-seeking 보강: 문학 파편",
-      "priority": 30,
-      "note": "2026-12-01 회차 401: Swann·Bosson 1999 더함. Anna Karenina 1399 는 이미 4개 문서가 써서 못 씀. 회차 437: Jane Eyre, P&P, Emma, Middlemarch, Little Women, Wuthering Heights, Tale of Two Cities, War and Peace, Great Expectations, Age of Innocence 에서 reassur/love me still 검색 무소득",
-      "createdAt": "2026-12-06T03:27:39.031Z",
-      "seq": 7710
-    },
-    {
-      "id": "ea612c41",
-      "title": "eating-alone-feelings 보강: 2000년 이전 파편",
-      "priority": 30,
-      "note": "회차 401 note: Madame Bovary 2413, Christmas Carol 46 은 혼자 먹는다는 말 없음. 회차 437: War and Peace 2600 'dined alone' 일기 대목 있으나 이미 4개 문서가 씀. Emma 158 'will not dine alone for her' 는 남의 말",
-      "createdAt": "2026-12-06T03:27:58.292Z",
-      "seq": 7711
-    },
-    {
       "id": "12e3f48c",
       "title": "avoiding-aids-that-look-old 보강: 2000년 이전 파편",
       "priority": 30,
@@ -451,14 +339,6 @@
       "note": "2026-12-06 회차 438 신규. 공통 상위 '곁에 없는 사람의 물건으로 그 사람 가까이 있기' 후보. David Copperfield 766 'placed it tenderly in his breast again'(766 은 이미 4문서). 한국어 파편 미발견",
       "createdAt": "2026-12-06T06:25:10.119Z",
       "seq": 7720
-    },
-    {
-      "id": "fa066946",
-      "title": "first-footprints-in-fresh-snow 보강: 문학·SNS 파편",
-      "priority": 30,
-      "note": "2026-12-01 회차 398 후보 1000awesomethings.com 589(발행일 둘). 회차 399: HN algolia 검색 결과 없음. 회차 438: Gutenberg 약 40권(몽고메리, 올컷, 소로, 디킨스, 브론테 등)과 위키문헌 '밟지 않은 눈','첫 발자국' 에서 처음 밟는 장면 없음. 다음 후보: Mitford Our Village, 19세기 겨울 서정시 선집, 위키문헌 '숫눈'",
-      "createdAt": "2026-12-06T06:32:49.543Z",
-      "seq": 7722
     },
     {
       "id": "8c61312a",
@@ -917,6 +797,62 @@
       "seq": 8050
     },
     {
+      "id": "c9267aae",
+      "title": "fear-of-falling-activity-restriction 보강: 문학 파편, refusing-mobility-aids 관계",
+      "priority": 30,
+      "note": "2026-11-10 Euronews 2026-11-10 더함. Gutenberg 약 340권 grep 으로 노인이 넘어질까 외출을 피하는 장면 못 찾음(Austen, Dickens, Eliot, Cranford, Old Wives' Tale 등 제외). 대립 간선은 한 사람 안에서 반대로 민다는 파편 필요",
+      "createdAt": "2026-12-09T09:08:54.083Z",
+      "seq": 8062
+    },
+    {
+      "id": "6807b7c0",
+      "title": "sunday-night-dread 보강: 문학 파편",
+      "priority": 30,
+      "note": "2026-12-05 회차 432: Penrod and Sam pg1158 'On Monday Penrod was virtually an agnostic' 는 월요일 아침 장면이라 일요일 밤과 다름. Beautiful and Damned pg9830 은 두려움 없음 2026-12-09 회차 463: Gutenberg 약 190권 sunday evening/night 와 office/work 조합 무소득",
+      "createdAt": "2026-12-09T09:28:33.288Z",
+      "seq": 8064
+    },
+    {
+      "id": "f64fd9ad",
+      "title": "reluctance-to-delegate 보강: 문학 파편",
+      "priority": 30,
+      "note": "2026-12-05 회차 432: Gutenberg 정규식 탐색 실패. Dead Souls pg1081 Plushkin 장, Trollope·Gaskell·Bennett 의 상인 소설이 후보 2026-12-09 회차 463: Anne of Avonlea pg47 platter 대목은 일터가 아님. Cloister and the Hearth pg1366 은 실존 화가",
+      "createdAt": "2026-12-09T09:28:33.450Z",
+      "seq": 8065
+    },
+    {
+      "id": "2610a9d8",
+      "title": "fear-of-losing-independence 보강: 문학 파편",
+      "priority": 30,
+      "note": "2026-12-05 회차 432: Gutenberg 구빈원 대목 탐색 실패. Mary E. Wilkins Freeman 'A Mistaken Charity' 'Sister Liddy', Sarah Orne Jewett 'The Town Poor' 가 후보 2026-12-09 회차 463: Jewett Strangers and Wayfarers pg31857 The Town Poor, pg74980 Flight of Betsey Lane 은 두려움 대목 없음",
+      "createdAt": "2026-12-09T09:28:33.601Z",
+      "seq": 8066
+    },
+    {
+      "id": "2dbba592",
+      "title": "first-footprints-in-fresh-snow 보강: 문학·SNS 파편",
+      "priority": 30,
+      "note": "2026-12-01 회차 398 후보 1000awesomethings.com 589(발행일 둘). 회차 399: HN algolia 검색 결과 없음. 회차 438: Gutenberg 약 40권(몽고메리, 올컷, 소로, 디킨스, 브론테 등)과 위키문헌 '밟지 않은 눈','첫 발자국' 에서 처음 밟는 장면 없음. 다음 후보: Mitford Our Village, 19세기 겨울 서정시 선집, 위키문헌 '숫눈' 2026-12-09 회차 463: Gutenberg 약 190권 untrodden/virgin snow 무소득",
+      "createdAt": "2026-12-09T09:28:33.752Z",
+      "seq": 8067
+    },
+    {
+      "id": "fc73abf5",
+      "title": "wiping-glasses-to-buy-time 보강: 비문학 파편",
+      "priority": 30,
+      "note": "2026-11-28 'cleaning his glasses' 'buy time' 영문 검색은 면접 멈춤 조언(lutherwood 2022, upworthy)과 세척법만 나옴. 이전: abovethelaw where-theres-smoke 403, Les Miserables 135 표지 없음, 한국어 검색 세척법뿐 2026-12-09 회차 463: spokesman.com 1996-01-09 seeing-clean-power-gesture 칼럼은 안경 닦기를 권력 몸짓으로 다룸(시간 끌기 아님). 영문·한국어 검색 세척법뿐",
+      "createdAt": "2026-12-09T09:29:03.229Z",
+      "seq": 8069
+    },
+    {
+      "id": "fded7b9e",
+      "title": "eating-alone-feelings 보강: 2000년 이전 파편",
+      "priority": 30,
+      "note": "회차 401 note: Madame Bovary 2413, Christmas Carol 46 은 혼자 먹는다는 말 없음. 회차 437: War and Peace 2600 'dined alone' 일기 대목 있으나 이미 4개 문서가 씀. Emma 158 'will not dine alone for her' 는 남의 말 2026-12-09 회차 463: 후보 Sons and Lovers pg217 'Morel made the meal alone, brutally.'(감정은 소외), The Professor pg1028 'solitary dinner at your lodgings'(단조로움). 이미 1920 문학 있음, 2000년 이전 비문학 필요",
+      "createdAt": "2026-12-09T09:34:43.665Z",
+      "seq": 8071
+    },
+    {
       "id": "9634edf0",
       "title": "ignoring-voicemail 보강: 학술 파편, 한국어 파편, not-answering-unknown-numbers 관계",
       "priority": 25,
@@ -1173,14 +1109,6 @@
       "seq": 4835
     },
     {
-      "id": "dd342ef5",
-      "title": "avoiding-places-of-the-lost 보강: 문학 파편",
-      "priority": 20,
-      "note": "2026-11-01 Gutenberg 23편 무소득. Hardy 1912-13 은 다시 찾아가는 쪽. Wuthering Heights 768 은 이미 4개 문서. 한국 근대 소설(위키문헌) 쪽 후보 탐색 필요",
-      "createdAt": "2026-11-13T09:28:44.367Z",
-      "seq": 4840
-    },
-    {
       "id": "be71b24c",
       "title": "wedding-invitation-burden 보강: 애매한 관계 원인, 모바일 청첩장",
       "priority": 20,
@@ -1323,14 +1251,6 @@
       "note": "2026-11-20 .gov 검색은 PMC 학술 논문만(PMC9055705 MD-PhD 2022, PMC12615355 2025 번아웃 상관). 공공 HTML 없음. 이전: Pannhausen 2022, 2025 메타분석, PMC12692372 모두 상관·예측만",
       "createdAt": "2026-11-20T09:25:29.950Z",
       "seq": 5861
-    },
-    {
-      "id": "dfca3257",
-      "title": "rechecking-door-and-stove 보강: 문학 파편",
-      "priority": 20,
-      "note": "2026-10-31~11-11 青空文庫, Gutenberg 160여 종, pepysdiary 에서 못 찾음. Ulysses 4300 'couldnt rest easy till I bolted all the doors' 근접(재확인 아님)",
-      "createdAt": "2026-11-20T09:25:58.495Z",
-      "seq": 5863
     },
     {
       "id": "0bb10dee",
@@ -1675,14 +1595,6 @@
       "note": "2026-11-26 lithub on-the-heartbreaking-difficulty-of-getting-rid-of-books, bookriot 2016-02-03 kondod-heck-bookshelves, themillions p=111576 에 인과 문장 없음. 이전: Straight Dope search 실패, 서울신문 2021 '읽고 싶었기 때문', Morley 1919 Gutenberg 172 후보",
       "createdAt": "2026-11-26T15:31:18.110Z",
       "seq": 6731
-    },
-    {
-      "id": "0e8f2a8d",
-      "title": "first-paycheck-gift-to-parents 보강: 학술·문학 파편",
-      "priority": 20,
-      "note": "2026-11-26 gutenberg.org 는 503, 미러 gutenberg.pglaf.org 로 68521 Through the mill, 6162, 72065 를 'first wages' 'first pay' 로 찾았으나 없음. 이전: 이무영 월급날 1934(선물 중심 아님), brunch @8728/46",
-      "createdAt": "2026-11-26T15:32:12.391Z",
-      "seq": 6732
     },
     {
       "id": "c9846b1c",
@@ -2069,6 +1981,30 @@
       "seq": 7929
     },
     {
+      "id": "09c71c2d",
+      "title": "first-paycheck-gift-to-parents 보강: 학술 파편",
+      "priority": 20,
+      "note": "2026-12-09 문학 파편 Monte Cristo 1844 [^1] 더함. 학술 파편 필요. 이전: 이무영 월급날 1934(선물 중심 아님), brunch @8728/46",
+      "createdAt": "2026-12-09T09:23:51.313Z",
+      "seq": 8063
+    },
+    {
+      "id": "c8197d8a",
+      "title": "rechecking-door-and-stove 보강: 문학 파편",
+      "priority": 20,
+      "note": "2026-10-31~11-11 青空文庫, Gutenberg 160여 종, pepysdiary 에서 못 찾음. Ulysses 4300 'couldnt rest easy till I bolted all the doors' 근접(재확인 아님) 2026-12-09 회차 463: Gutenberg 약 190권 whether he had locked 류 무소득. Old Curiosity Shop 700 은 4개 문서",
+      "createdAt": "2026-12-09T09:28:33.908Z",
+      "seq": 8068
+    },
+    {
+      "id": "4450fcf4",
+      "title": "avoiding-places-of-the-lost 보강: 문학 파편",
+      "priority": 20,
+      "note": "2026-11-01 Gutenberg 23편 무소득. Hardy 1912-13 은 다시 찾아가는 쪽. Wuthering Heights 768 은 이미 4개 문서. 한국 근대 소설(위키문헌) 쪽 후보 탐색 필요 2026-12-09 회차 463: Gutenberg 약 190권 could not bear to go 류 무소득",
+      "createdAt": "2026-12-09T09:34:43.458Z",
+      "seq": 8070
+    },
+    {
       "id": "9c55db6a",
       "title": "nonurgent-emergency-room-visits 와 medical-care-avoidance 관계",
       "priority": 15,
@@ -2443,14 +2379,6 @@
       "note": "2026-11-05 탐색: PMC3062901 reCAPTCHA, Wiley·SAGE 403. europepmc REST JSON(PMCID:PMC3062901) 에 Rozenblit & Keil 2002 초록 있음(source-check 가 JSON 을 읽는지 확인 필요). dezeen 2016-06-19 velocipedia 자전거 그림, road.cc 185690. BPS Research Digest 2015-08-12 '쉬운 퀴즈로 잘 안다는 느낌을 준 참가자가 더 아는 체했다' 가 원인 간선 근거",
       "createdAt": "2026-11-05T12:28:55.604Z",
       "seq": 3857
-    },
-    {
-      "id": "ec1f9863",
-      "title": "keeping-keepsakes 보강: 다른 출처의 문학 파편",
-      "priority": 10,
-      "note": "2026-11-05 상위 정리 완료. 남은 후보: Dozier 2020 PMC7445186 아이 미술 숙제, 오마이뉴스 A0003067199 아이들 편지 200여 통 보관. Little Women pg514 은 4개 문서가 써서 피함",
-      "createdAt": "2026-11-05T12:35:47.702Z",
-      "seq": 3859
     },
     {
       "id": "d4f5dbde",
