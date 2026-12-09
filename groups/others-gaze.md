@@ -34,6 +34,9 @@
 - [보는 눈이 있을 때 행동 바꾸기](../docs/behaving-better-when-watched.md) 누군가 지켜본다고 느끼는 사람이 혼자일 때와 달리 남이 좋게 볼 만한 쪽으로 행동한다.
   - [바디 더블링](../docs/body-doubling.md)
 - [부끄러운 사실 숨기기](../docs/concealing-stigma.md) 남에게 알려지면 낙인찍히거나 창피를 당할 것이라 여기는 사람이 자기에 관한 그 사실을 남에게 알리지 않고 숨긴다.
+  - [가난 감추기](../docs/concealing-poverty.md)
+    - [가난을 감추려 핑계 지어내기](../docs/making-up-excuses-to-hide-poverty.md)
+    - [가난을 숨기려는 또래 관계 회피](../docs/poverty-peer-withdrawal.md)
   - [글 모르는 것 숨기기](../docs/hiding-illiteracy.md)
   - [사기 피해를 부끄러워 숨기기](../docs/scam-victim-silence.md)
   - [실패 사실 숨기기](../docs/concealing-failure.md)

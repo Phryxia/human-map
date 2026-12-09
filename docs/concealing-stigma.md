@@ -26,6 +26,7 @@ Thomas Hardy 의 1886년 소설[^1]에서 시장이 된 Henchard 는 젊은 시�
 - [실패 사실 숨기기](concealing-failure.md)
 - [청력 손실 숨기기](hiding-hearing-loss.md)
 - [사기 피해를 부끄러워 숨기기](scam-victim-silence.md)
+- [가난 감추기](concealing-poverty.md)
 
 ## 원인
 
