@@ -42679,9 +42679,9 @@
   },
   "https://www.gutenberg.org/cache/epub/146/pg146.txt": {
     "first": "2026-12-05",
-    "last": "2026-12-05",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-05"
+    "lastVerified": "2026-12-09"
   },
   "https://www.gutenberg.org/cache/epub/154/pg154.txt": {
     "first": "2026-12-05",
@@ -45441,6 +45441,36 @@
     "lastVerified": "2026-12-09"
   },
   "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02298/full": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://www.gutenberg.org/cache/epub/730/pg730.txt": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://www.gutenberg.org/cache/epub/113/pg113.txt": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0206494": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9462137/": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://www.msdmanuals.com/ko/home/%EC%95%84%EB%8F%99%EC%9D%98-%EA%B1%B4%EA%B0%95-%EB%AC%B8%EC%A0%9C/%EC%86%8C%EC%95%84%EC%9D%98-%ED%96%89%EB%8F%99-%EB%AC%B8%EC%A0%9C/%EB%B6%84%EB%85%B8-%EB%B0%9C%EC%9E%91": {
     "first": "2026-12-09",
     "last": "2026-12-09",
     "result": "VERIFIED",
