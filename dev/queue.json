@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-09T09:34:58.016Z",
-  "nextSeq": 8072,
-  "stops": 464,
+  "savedAt": "2026-12-09T12:31:27.659Z",
+  "nextSeq": 8076,
+  "stops": 465,
   "items": [
     {
       "id": "d58d3db4",
@@ -851,6 +851,22 @@
       "note": "회차 401 note: Madame Bovary 2413, Christmas Carol 46 은 혼자 먹는다는 말 없음. 회차 437: War and Peace 2600 'dined alone' 일기 대목 있으나 이미 4개 문서가 씀. Emma 158 'will not dine alone for her' 는 남의 말 2026-12-09 회차 463: 후보 Sons and Lovers pg217 'Morel made the meal alone, brutally.'(감정은 소외), The Professor pg1028 'solitary dinner at your lodgings'(단조로움). 이미 1920 문학 있음, 2000년 이전 비문학 필요",
       "createdAt": "2026-12-09T09:34:43.665Z",
       "seq": 8071
+    },
+    {
+      "id": "cdf74c81",
+      "title": "rejecting-fall-risk-label 와 not-seeing-oneself-as-heat-vulnerable 공통 상위(자기를 취약층으로 여기지 않기)",
+      "priority": 30,
+      "note": "2026-12-09 두 문서 모두 노인이 위험군 규정을 자기 일로 받아들이지 않는 모양. Yardley 2006 Gerontologist PMID 17050756 'Barriers to participation included denial of falling risk'(문장이 200자 넘음). 공통 상위 문서와 refusing-mobility-aids, avoiding-aids-that-look-old 관계 검토",
+      "createdAt": "2026-12-09T12:14:43.716Z",
+      "seq": 8074
+    },
+    {
+      "id": "0ab50a9d",
+      "title": "drinking-to-keep-warm 보강: 문학 파편과 관계(heavy-drinking, swimming-after-drinking)",
+      "priority": 30,
+      "note": "2026-12-09 Oliver Twist(730) Blathers 'spirits comes home warmer to the feelings' 는 730 이 이미 4개 문서에 쓰여 못 씀. Kidnapped(421) Hoseason 'nor hot rum, will warm up' 후보. Straight Dope cold-weather-drinks/45586 (2000-12-14) 따뜻한 술 찾기 후보. O'Leary 2024 Campbell PMID 38645303 노숙인 'to keep warm' 후보",
+      "createdAt": "2026-12-09T12:30:25.274Z",
+      "seq": 8075
     },
     {
       "id": "9634edf0",
