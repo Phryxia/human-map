@@ -251,9 +251,9 @@
   },
   "https://sciencenordic.com/poor-kids-help-home-hide-school": {
     "first": "2026-10-17",
-    "last": "2026-12-03",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-09"
   },
   "https://www.redcross.fi/news/2025/survey-on-poverty-among-families-with-children-low-income-reflected-in-lack-of-food-and-clothing--good-holiday-spirit-campaign-helps-families-during-the-holidays/": {
     "first": "2026-10-17",
@@ -2386,9 +2386,9 @@
   },
   "https://ideas.repec.org/a/iab/iabjlr/v46i4p321-333.html": {
     "first": "2026-10-18",
-    "last": "2026-11-17",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-17"
+    "lastVerified": "2026-12-09"
   },
   "https://ora.ox.ac.uk/objects/uuid:287a38d8-48cd-42d3-bb6a-b3509bb2db30": {
     "first": "2026-10-18",
@@ -2410,9 +2410,9 @@
   },
   "https://wiserd.ac.uk/blog/poverty-in-the-classroom-school-pupils-in-wales-are-acutely-aware-of-hardships-experienced-by-their-classmates/": {
     "first": "2026-10-18",
-    "last": "2026-10-28",
-    "result": "UNREACHABLE",
-    "lastVerified": "2026-10-21"
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
   },
   "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html": {
     "first": "2026-10-18",
@@ -12667,9 +12667,9 @@
   },
   "https://www.tes.com/magazine/archive/charity-days-bad-news-poor": {
     "first": "2026-10-28",
-    "last": "2026-10-28",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-28"
+    "lastVerified": "2026-12-09"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=9342962&rettype=abstract&retmode=text": {
     "first": "2026-10-28",
@@ -45501,6 +45501,12 @@
     "lastVerified": "2026-12-09"
   },
   "https://www.gutenberg.org/cache/epub/2833/pg2833.txt": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://www.gutenberg.org/cache/epub/135/pg135.txt": {
     "first": "2026-12-09",
     "last": "2026-12-09",
     "result": "VERIFIED",
