@@ -4,6 +4,7 @@
     "title": "돈과 소비",
     "summary": "사람이 돈을 쓰고 아끼고 빌리고 숨기는 자리에서 느끼고 하는 일이다.",
     "roots": [
+      "rounding-up-payment-amounts",
       "buying-out-of-guilt-to-salespeople",
       "avoiding-creditors",
       "counting-remaining-cash",

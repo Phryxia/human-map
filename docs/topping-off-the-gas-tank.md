@@ -28,7 +28,7 @@
 
 ## 원인
 
-없음.
+- [결제 금액을 둥근 수로 맞추기](rounding-up-payment-amounts.md)[^1]
 
 ## 결과
 
