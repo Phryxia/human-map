@@ -38085,27 +38085,27 @@
   },
   "https://www.churchofjesuschrist.org/study/ensign/1993/06/life-without-him?lang=eng": {
     "first": "2026-11-28",
-    "last": "2026-11-29",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-29"
+    "lastVerified": "2026-12-09"
   },
   "https://api.crossref.org/works/10.1093/geroni/igaa057.2029": {
     "first": "2026-11-28",
-    "last": "2026-11-29",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-29"
+    "lastVerified": "2026-12-09"
   },
   "https://api.crossref.org/works/10.31235/osf.io/uqytc": {
     "first": "2026-11-28",
-    "last": "2026-11-29",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-29"
+    "lastVerified": "2026-12-09"
   },
   "https://community.sueryder.org/t/eating-alone/81384?page=4": {
     "first": "2026-11-28",
-    "last": "2026-11-29",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-29"
+    "lastVerified": "2026-12-09"
   },
   "https://www.psychologytoday.com/us/blog/sliding-vs-deciding/201408/3-reasons-why-people-avoid-talking-about-the-relationship": {
     "first": "2026-11-28",
@@ -38325,9 +38325,9 @@
   },
   "https://weekly.khan.co.kr/article/201701161813161": {
     "first": "2026-11-29",
-    "last": "2026-11-29",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-29"
+    "lastVerified": "2026-12-09"
   },
   "https://community.linkareer.com/jayuu/6004669": {
     "first": "2026-11-29",
@@ -45513,6 +45513,12 @@
     "lastVerified": "2026-12-09"
   },
   "https://www.gutenberg.org/cache/epub/1155/pg1155.txt": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://www.gutenberg.org/cache/epub/25344/pg25344.txt": {
     "first": "2026-12-09",
     "last": "2026-12-09",
     "result": "VERIFIED",
