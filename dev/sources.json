@@ -44783,15 +44783,15 @@
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:15257832%20AND%20SRC:MED&resultType=core&format=json": {
     "first": "2026-12-08",
-    "last": "2026-12-08",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-08"
+    "lastVerified": "2026-12-09"
   },
   "https://www.spokesman.com/stories/2005/oct/03/a-lack-of-netiquette/": {
     "first": "2026-12-08",
-    "last": "2026-12-08",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-08"
+    "lastVerified": "2026-12-09"
   },
   "https://boards.straightdope.com/t/i-am-getting-a-promotion-i-dont-want/951530": {
     "first": "2026-12-08",
@@ -44963,15 +44963,15 @@
   },
   "https://www.ytn.co.kr/_ln/0103_201406030112079015": {
     "first": "2026-12-08",
-    "last": "2026-12-08",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-08"
+    "lastVerified": "2026-12-09"
   },
   "https://www.jnmnews.com/news/article.html?no=668773": {
     "first": "2026-12-08",
-    "last": "2026-12-08",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-08"
+    "lastVerified": "2026-12-09"
   },
   "https://www.edweek.org/leadership/opinion-the-principalship-no-thanks/2003/05": {
     "first": "2026-12-08",
@@ -45327,6 +45327,12 @@
     "lastVerified": "2026-12-09"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=12934837&rettype=abstract&retmode=text": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://koreascience.kr/article/JAKO201824753345739.page": {
     "first": "2026-12-09",
     "last": "2026-12-09",
     "result": "VERIFIED",
