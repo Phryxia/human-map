@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-09T15:35:58.541Z",
-  "nextSeq": 8088,
-  "stops": 466,
+  "savedAt": "2026-12-09T18:36:53.608Z",
+  "nextSeq": 8103,
+  "stops": 467,
   "items": [
     {
       "id": "53ccced4",
@@ -819,6 +819,46 @@
       "note": "2026-11-26 확인되는 공공 파편 추가(chicagofed 2016). 대립 근거 원문 아직 없음. 후보 KDI 2025 analysisView?art_no=3669 는 고령층 소비성향 하락이라 다른 면. 회차 465 건너뜀",
       "createdAt": "2026-12-09T15:15:55.535Z",
       "seq": 8086
+    },
+    {
+      "id": "f241ed4a",
+      "title": "hanging-love-locks 관계: 자물쇠 때문에 다리 훼손, 원인 소설 영향",
+      "priority": 30,
+      "note": "2026-12-09 paris.fr une-seconde-vie-pour-les-cadenas-d-amour-4759 (2017-05-11) 'Paris est une ville romantique ...' 후보, la-beaute-retrouvee-du-pont-de-l-archeveche-decadenasse-4315 'les cadenas de l amour'. Houlbrook 2019 uhra 7928 'sparked ... by an Italian teenage romance novel' 원인 후보(상대 문서 없음). mediahub 2013129 (2025-01-07) 시기 보강 후보. wishing-coin-toss, carving-names-at-visited-places 와 공통 상위 후보",
+      "createdAt": "2026-12-09T18:11:02.294Z",
+      "seq": 8096
+    },
+    {
+      "id": "9cacf4cd",
+      "title": "touching-museum-exhibits 관계와 시기: psychological-reactance, forbidden-curiosity",
+      "priority": 30,
+      "note": "2026-12-09 NZ Herald 2018 [^3] 경고 표지가 반대 효과(반발을 원인으로 말하지는 않음). arXiv 2110.00686 (2021) 'Museum guards need to be constantly vigilant to protect art objects from adoring and exploring touches by visitors.' 후보. 2004년 이전 파편 없음. asia-archive.si.edu/the-lost-finger 2016 예비",
+      "createdAt": "2026-12-09T18:14:53.312Z",
+      "seq": 8097
+    },
+    {
+      "id": "2ab827f4",
+      "title": "tapping-on-animal-enclosure-glass 보강: 한국 파편, 관계",
+      "priority": 30,
+      "note": "2026-12-09 asiae 2024100415572581199 (2024-10-04) 수조 유리 벽을 손으로 내리치는 아이 손님(업주 글 인용 대목뿐). straightdope 228670 (2004-02-11) 다른 글타래. 서울대공원 관람예절 문구는 이미지 alt 뿐. touching-museum-exhibits 와 공통 상위 후보",
+      "createdAt": "2026-12-09T18:21:35.713Z",
+      "seq": 8098
+    },
+    {
+      "id": "a4938c07",
+      "title": "releasing-sky-lanterns 보강: 학술 파편, 관계",
+      "priority": 30,
+      "note": "2026-12-09 NPS fire-prevention-52-sky-lanterns (2016-12-01 갱신) 'used around the world for weddings, parties' 와 'Many house fires have been caused by the release of these lanterns indoors.'(결과 후보). fwi.co.uk farmers-in-chinese-lantern-plea 2013 'Chinese lanterns' 별칭 후보. manchesterfire sky-lanterns 발행일 미상. wishing-coin-toss 와 공통 상위 후보",
+      "createdAt": "2026-12-09T18:33:08.891Z",
+      "seq": 8100
+    },
+    {
+      "id": "c78760ce",
+      "title": "playing-street-pianos 관계: 망설임과 public-speaking-anxiety, 멈춰 듣는 행인",
+      "priority": 30,
+      "note": "2026-12-09 J-STAGE jssd 71_458 (2024) [^3] 거부감으로 못 침. 같은 글 '現場で起きるコミュニケーションが演奏者の不安やプレッシャーを減少させ' 는 같은 출처. NPR 2008-03-24 88979683 행인이 걸음을 늦춰 듣는 대목. J-STAGE 검색 jila/87/3/87_188, urbanadvance/83/0/83_78, aija/91/850/91_2925 미열람",
+      "createdAt": "2026-12-09T18:36:47.345Z",
+      "seq": 8102
     },
     {
       "id": "9634edf0",
@@ -3931,6 +3971,22 @@
       "note": "YouGov 2026-10-19 articles/55778 'Nearly half of Americans (48%) worry that items may not be sufficiently clean'. ecnomikata.com/ecnews/50172 2026-04-15 리네트 조사 買う側の70.6% 清潔さへの不安. 맨체스터 2024 후보 A 속옷 등 몸에 닿은 옷은 되팔기 '위험'",
       "createdAt": "2026-12-09T15:28:05.841Z",
       "seq": 8087
+    },
+    {
+      "id": "c55a2994",
+      "title": "공항 수하물 수취대 앞에 몰려 서기",
+      "priority": 10,
+      "note": "2026-12-09 탐색 중 find 결과 없음 확인. 공공 출처 아직 못 찾음",
+      "createdAt": "2026-12-09T18:21:35.811Z",
+      "seq": 8099
+    },
+    {
+      "id": "fc517b72",
+      "title": "산 정상에서 야호 외치기",
+      "priority": 10,
+      "note": "2026-12-09 find 결과 없음. 공공 출처 HTML 본문 못 찾음",
+      "createdAt": "2026-12-09T18:33:08.954Z",
+      "seq": 8101
     },
     {
       "id": "02b2f242",
