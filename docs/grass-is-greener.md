@@ -14,6 +14,8 @@
 
 2011년 기사[^3]는 둘 가운데 하나를 고르는 소비자가 빼려던 물건을 더 매력적으로 느끼는 심리를 남의 떡이 커 보이는 것과 같다고 적는다.
 
+2022년 연구[^4]의 저자들은 불확실한 가운데 고를 것이 많으면 거의 고를 뻔했던 대안의 매력이 실제보다 크게 여겨진다고 적는다.
+
 # 관계
 
 ## 상위
@@ -42,3 +44,4 @@
 [^1]: [문학] "of corn is always more fertile in the fields of other people; and the herds of our neighbours have their udders more distended." (곡식은 언제나 남의 밭에서 더 잘 되고, 이웃의 가축은 젖이 더 불어 있다.) — Ovid, Ars Amatoria; or, The Art of Love, Henry T. Riley 영역, Project Gutenberg, 1885, https://www.gutenberg.org/cache/epub/47677/pg47677.txt, 2026-12-09 접속
 [^2]: [매체] "As a result, forward looking consumers overestimate how green the grass is on the other side of the fence, leading them to abandon their chosen store for an often objectively inferior alternative." (그 결과 앞을 내다보는 소비자는 울타리 건너편 풀이 얼마나 푸른지를 부풀려 보고, 고른 가게를 버리고 객관적으로 더 못한 대안으로 옮기곤 한다.) — University of Chicago Press Journals, "The Grass Isn't Always Greener", ScienceDaily, 2007-08-09, https://www.sciencedaily.com/releases/2007/08/070807135718.htm, 2026-12-09 접속
 [^3]: [매체] "이같은 소비자 심리는 말 그대로 “남의 떡이 커 보인다”는 것과 같은 것이다." — 박도영, 「쇼핑 때 남의 떡 커 보이고, 그것을 산다?」, 코메디닷컴, 2011-03-14, https://kormedi.com/1200477/, 2026-12-09 접속
+[^4]: [학술] "Second, when there are many alternatives to choose from under uncertainty, the perceived attractiveness of the almost-chosen alternative tends to exceed its reality." (둘째, 불확실한 가운데 고를 대안이 많으면 거의 고를 뻔했던 대안의 매력은 실제보다 크게 여겨지는 경향이 있다.) — Feiler D, Müller-Trede J, "The One That Got Away: Overestimation of Forgone Alternatives as a Hidden Source of Regret", Psychological Science 33(2), Europe PMC, 2022-01-21, https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35060808%20AND%20SRC:MED&resultType=core&format=json, 2026-12-09 접속
