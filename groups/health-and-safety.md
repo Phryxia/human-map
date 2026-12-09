@@ -59,6 +59,7 @@
 - [맨발 걷기](../docs/barefoot-walking.md) 공원이나 산책로의 흙길에서 사람들이 신발을 벗고 맨발로 걷는다.
 - [멀티탭에 기기 몰아 꽂기](../docs/overloading-power-strips.md) 콘센트가 모자란 집이나 일터의 사람이 멀티탭 하나에 여러 전기기기를 꽂거나 멀티탭을 연달아 이어 쓴다.
 - [면봉으로 귀 후비기](../docs/cleaning-ears-with-cotton-swabs.md) 샤워나 물놀이 뒤 또는 평소에 사람이 면봉이나 귀이개로 귓속을 직접 후빈다.
+- [몸 녹이려고 술 마시기](../docs/drinking-to-keep-warm.md) 추위 속에 있는 사람이 몸을 데우려고 술을 마신다.
 - [무더위 쉼터 가지 않기](../docs/not-using-cooling-centers.md) 폭염 때 노인이 지자체가 연 무더위 쉼터에 가지 않고 집이나 다른 곳에서 더위를 보낸다.
 - [문손잡이와 버튼 맨손으로 만지지 않기](../docs/avoiding-touching-door-handles.md) 공공장소에 있는 사람이 세균이 묻을까 봐 문손잡이나 엘리베이터 버튼을 맨손으로 만지지 않고 종이타월, 소매, 발, 엉덩이로 열거나 누른다.
 - [물때 놓쳐 갯벌에 갇히기](../docs/cut-off-by-the-tide.md) 갯벌이나 모래톱에 들어간 사람이 물때를 확인하지 않거나 놓쳐 밀물에 갇힌다.

@@ -440,6 +440,7 @@
 - [목이 메어 말을 잇지 못하기](docs/choking-up-mid-speech.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [몰개성화](docs/deindividuation.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [몰아보기](docs/binge-watching.md) ([시간과 하루 습관](groups/daily-time.md))
+- [몸 녹이려고 술 마시기](docs/drinking-to-keep-warm.md) ([건강과 위험](groups/health-and-safety.md))
 - [몸 확인 행동](docs/body-checking.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [몸에 집중된 반복 행동](docs/body-focused-repetitive-behavior.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [못 들은 척하기](docs/pretending-not-to-hear.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))

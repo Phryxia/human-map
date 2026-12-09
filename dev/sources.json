@@ -45559,5 +45559,29 @@
     "last": "2026-12-09",
     "result": "VERIFIED",
     "lastVerified": "2026-12-09"
+  },
+  "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0142993": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://boards.straightdope.com/t/drinking-alcohol-for-warmth/803985": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39655546%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://www.kdca.go.kr/bbs/kdca/42/309528/artclView.do": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
   }
 }
