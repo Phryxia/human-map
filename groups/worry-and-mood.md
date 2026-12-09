@@ -38,6 +38,7 @@
     - [유언장 작성 미루기](../docs/delaying-will-writing.md)
     - [잠자리 미루기](../docs/bedtime-procrastination.md)
       - [밤늦도록 책 읽기](../docs/staying-up-late-reading.md)
+        - [잘 시간에 몰래 책 읽기](../docs/reading-in-secret-after-bedtime.md)
     - [장기기증 등록 미루기](../docs/delaying-organ-donor-registration.md)
     - [재난 대비 미루기](../docs/not-preparing-for-disasters.md)
       - [재난 훈련 빠지기](../docs/skipping-emergency-drills.md)
