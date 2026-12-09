@@ -1,24 +1,16 @@
 {
   "version": 1,
-  "savedAt": "2026-12-08T21:40:27.363Z",
-  "nextSeq": 8020,
-  "stops": 460,
+  "savedAt": "2026-12-09T00:31:35.170Z",
+  "nextSeq": 8029,
+  "stops": 461,
   "items": [
     {
-      "id": "32579d2c",
-      "title": "online-disinhibition 보강: 나타나지 않는 조건",
+      "id": "c525f80c",
+      "title": "deindividuation 보강: 긍정적 집단 행동 조건",
       "priority": 50,
-      "note": "2026-12-08 koreascience JAKO201824753345739 (2018-03-31) 김한민, 페이스북 악성댓글에 익명성 효과가 유의하지 않음. 초록 결론 문장은 201자라 다른 문장 필요. 다른 후보 APS Observer 2018-03-30 anonymity and behavior",
-      "createdAt": "2026-12-08T21:14:16.673Z",
-      "seq": 8015
-    },
-    {
-      "id": "9b19a82b",
-      "title": "deindividuation 보강: 2000년대 파편, 긍정적 집단 행동 조건",
-      "priority": 50,
-      "note": "2026-12-08 Silke 2003 J Soc Psychol PMID 12934837 얼굴 가린 가해자의 공격성(europepmc REST). psytimes 11009 '집단 규범이 공격에서 존중으로 바뀔 때, 몰개성화는 오히려 긍정적 집단 행동을 촉진한다' 는 이미 쓴 출처. gulfnews invisible-cloak-of-cyberspace-1.865948 (발행일 미상) 운전 중 욕설",
-      "createdAt": "2026-12-08T21:14:16.765Z",
-      "seq": 8016
+      "note": "2026-12-09 Silke 2003(PMID 12934837) 더함. 남은 것: 집단 규범이 친사회적일 때 몰개성화가 긍정적 행동으로 이어진다는 파편(psytimes 11009 는 이미 쓴 출처). gulfnews invisible-cloak-of-cyberspace-1.865948(발행일 미상) 운전 중 욕설 후보",
+      "createdAt": "2026-12-09T00:28:25.803Z",
+      "seq": 8025
     },
     {
       "id": "244e826e",
@@ -43,14 +35,6 @@
       "note": "2026-12-03 Henle 2011 AHA 초록은 누가 없앴는지 말하지 않고 다음 구절이 실존 인물이라 못 씀. 막힘: PMC3677784 Ekerdt(reCAPTCHA, cambridge 봇 확인), erudit Archivaria 2023 1108082ar, Project MUSE 845368. 매체 후보 nextavenue.org/what-should-i-do-with-my-diaries/, oprah.com The Burning Question",
       "createdAt": "2026-12-03T15:34:06.532Z",
       "seq": 7439
-    },
-    {
-      "id": "58f05e4c",
-      "title": "reluctance-to-name-the-first-price 보강: SNS 파편, 관계",
-      "priority": 30,
-      "note": "2026-12-03 Kellogg 2014 더함. 남은 후보: pon.harvard.edu making-the-first-move-2 (2009-12-21), boards.straightdope.com/t/salary-negotiations/163917 (2003, 연봉 숫자 말하기 두려움. 원문만으로는 약함). 관계 후보 avoiding-haggling, not-negotiating-salary",
-      "createdAt": "2026-12-03T18:24:47.891Z",
-      "seq": 7444
     },
     {
       "id": "fa52b474",
@@ -99,14 +83,6 @@
       "note": "2026-11-26 재시도. minding-what-others-think 는 결정에서 남의 평가를 의식하는 것이라 상위로 보지 않음. 인과 원문 없음. Schulze 2013 Front Hum Neurosci PMC3863960 'a biased self-referential perception of gaze directions may underlie the fear of being the center of attention' 는 추정이고 대상 문서 없음. Walk Wheel Cycle Trust 2022 'I’ve had the feeling of being followed a number of times.' 는 인과 낱말 없음",
       "createdAt": "2026-12-03T21:28:55.931Z",
       "seq": 7471
-    },
-    {
-      "id": "c4214b7a",
-      "title": "contacting-an-ex 관계: 술과 충동, 이별",
-      "priority": 30,
-      "note": "2026-12-03 후보: psychologytoday.com/us/blog/adventures-in-dating/201402/why-do-people-drunk-dial-0 (2014-02-06, 저자 확인 필요) 'Alcohol lowers our inhibition levels, which may cause us to say things' 둘째 문장에 'call a former romantic partner'(원인 간선 상대는 heavy-drinking 보다 넓은 '음주' 문서가 맞음). segye.com/newsView/20221022504820 (2022-10-22) '술김에 전화를 건 것’(43.8%)', sidae.com/article/2015081816488022958 (2015-08-18) 56.5% '술 취해서 연락' 후회. drunken-confession 과 관계 검토",
-      "createdAt": "2026-12-03T21:29:55.623Z",
-      "seq": 7472
     },
     {
       "id": "d762e1b4",
@@ -955,6 +931,22 @@
       "note": "2026-12-08 INQUIRER 2020 더함. mumsnet divorce_separation/5213678-wedding-rings 는 Cloudflare 'Just a moment' 로 막힘. 가트맨 블로그 2025-08-28 은 필자 본인 일화라 뺌. Psychology Today 2018-08-27 Vikki Stark 설문 응답 'threw it at my ex-husband' 후보",
       "createdAt": "2026-12-08T21:17:57.572Z",
       "seq": 8018
+    },
+    {
+      "id": "d77347c1",
+      "title": "reluctance-to-name-the-first-price 보강: SNS 파편, 관계",
+      "priority": 30,
+      "note": "2026-12-09 pon.harvard.edu making-the-first-move-2 (2009-12-21) 더함. 남은 후보: boards.straightdope.com/t/salary-negotiations/163917 (2003, 원문만으로는 약함). 관계 후보 avoiding-haggling, not-negotiating-salary",
+      "createdAt": "2026-12-09T00:30:50.111Z",
+      "seq": 8026
+    },
+    {
+      "id": "06cc9ae0",
+      "title": "contacting-an-ex 관계: 술과 충동, 이별",
+      "priority": 30,
+      "note": "2026-12-09 segye 20221022504820 은 이미 [^5]. 같은 기사 '미련과 추억으로 순간의 감정에 동요해 이 같은 행동을 했기 때문으로 가연은 분석했다' 는 원인 문장이나 '미련' 문서 없음(신규 후보). drunk-dialing 과는 상위·원인 어느 쪽도 맞지 않음. 이전: psychologytoday 201402 why-do-people-drunk-dial-0, sidae.com 2015081816488022958",
+      "createdAt": "2026-12-09T00:31:15.072Z",
+      "seq": 8027
     },
     {
       "id": "9634edf0",
@@ -4027,6 +4019,14 @@
       "note": "2026-12-08 yachtingworld 163046 (2026-05-28) 'These often get tapped before the reading is noted, so as ‘to unstick the needle’.' 같은 글에 두드리면 오차가 생긴다는 기상학자 말. TM 11-427 tpub 'reduce residual friction in the linkage system'(발행일 미상)",
       "createdAt": "2026-12-08T21:25:57.026Z",
       "seq": 8019
+    },
+    {
+      "id": "771d58c5",
+      "title": "헤어진 연인에 대한 미련",
+      "priority": 10,
+      "note": "2026-12-09 segye.com/newsView/20221022504820 (2022-10-22) '연인에 대한 미련과 추억으로 순간의 감정에 동요해 이 같은 행동을 했기 때문' contacting-an-ex 의 원인 후보",
+      "createdAt": "2026-12-09T00:31:15.159Z",
+      "seq": 8028
     },
     {
       "id": "02b2f242",
