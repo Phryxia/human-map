@@ -42,6 +42,7 @@
 - [새끼 야생동물 데려오기](../docs/taking-home-young-wildlife.md) 혼자 있는 새끼 야생동물을 본 사람이 어미에게 버려졌다고 여겨 그 새끼를 데려온다.
 - [세금 공제를 노린 기부](../docs/tax-motivated-giving.md) 사람이 세금 공제를 받으려고 기부하거나 공제에 맞춰 기부의 시점과 금액을 정한다.
 - [쇼핑카트 반납하지 않기](../docs/not-returning-shopping-carts.md) 마트에서 쇼핑카트를 다 쓴 사람이 카트를 반납 장소에 돌려놓지 않고 주차장에 두거나 집까지 끌고 가 둔다.
+- [수조와 전시장 유리 두드리기](../docs/tapping-on-animal-enclosure-glass.md) 동물원, 수족관, 어항 앞의 사람이 안에 있는 동물이 반응하게 하려고 유리를 두드린다.
 - [양치하며 물 틀어 두기](../docs/leaving-tap-running-while-brushing.md) 이를 닦거나 설거지를 하는 사람이 그동안 수도꼭지를 잠그지 않고 물을 계속 틀어 둔다.
 - [연말 기부 몰림](../docs/year-end-giving.md) 사람들이 한 해의 기부를 12월과 연말 무렵에 몰아서 한다.
 - [요리 기름 싱크대에 붓기](../docs/pouring-cooking-oil-down-the-sink.md) 요리하고 남은 기름을 버리는 사람이 기름을 쓰레기통 대신 부엌 싱크대에 부어 흘려보낸다.

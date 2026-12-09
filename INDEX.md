@@ -726,6 +726,7 @@
 - [수업 중 졸기](docs/dozing-off-in-class.md) ([시간과 하루 습관](groups/daily-time.md))
 - [수영 전 샤워 건너뛰기](docs/skipping-pre-swim-shower.md) ([건강과 위험](groups/health-and-safety.md))
 - [수의 미리 장만하기](docs/preparing-burial-shroud-in-advance.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
+- [수조와 전시장 유리 두드리기](docs/tapping-on-animal-enclosure-glass.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [수줍은 방광](docs/shy-bladder.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [수줍음](docs/shyness.md) ([성향과 기질](groups/traits.md))
 - [술 마신 뒤 물놀이](docs/swimming-after-drinking.md) ([건강과 위험](groups/health-and-safety.md))
