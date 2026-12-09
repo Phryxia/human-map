@@ -36,6 +36,8 @@ export function extractText(body, contentType = '') {
   // tile.loc.gov 의 text-services 는 OCR 전문을 JSON 문자열에 \n 이스케이프로 준다. 문자열 값을 풀어 이어 붙인다.
   if (/json/i.test(contentType)) { try { return jsonStrings(JSON.parse(body)).join(' ') } catch { return body } }
   if (/^text\//i.test(contentType) || contentType === '') return body
+  // fadedpage.com 은 txt 판 전문을 application/octet-stream 으로 준다(2026-12-09). 제어 문자가 없으면 평문으로 본다.
+  if (/octet-stream/i.test(contentType) && !/[\u0000-\u0008\u000e-\u001f]/.test(body.slice(0, 5000))) return body
   return null
 }
 

@@ -492,3 +492,9 @@ test('hostBlocked: 타임아웃과 5xx 는 같은 호스트 장애로 본다', a
   assert.equal(await hostBlocked(url, 'HTTP 503', {fetchImpl: timeout}), true)
   assert.equal(await hostBlocked(url, '타임아웃', {fetchImpl: status(404)}), false)
 })
+
+test('extractText: application/octet-stream 으로 온 평문을 본문으로 본다', () => {
+  // fadedpage.com 의 link.php?file=<id>.txt 는 책 전문을 application/octet-stream 으로 준다(2026-12-09).
+  assert.ok(quoteIn(extractText('You know--if you\'ve ever picked the scab\r\nof a sore place.', 'application/octet-stream'), 'picked the scab of a sore place'))
+  assert.equal(extractText('%PDF-1.4\u0000\u0001\u0002binary', 'application/octet-stream'), null)
+})
