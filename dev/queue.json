@@ -1,57 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-09T00:31:35.170Z",
-  "nextSeq": 8029,
-  "stops": 461,
+  "savedAt": "2026-12-09T03:11:05.841Z",
+  "nextSeq": 8044,
+  "stops": 462,
   "items": [
-    {
-      "id": "c525f80c",
-      "title": "deindividuation 보강: 긍정적 집단 행동 조건",
-      "priority": 50,
-      "note": "2026-12-09 Silke 2003(PMID 12934837) 더함. 남은 것: 집단 규범이 친사회적일 때 몰개성화가 긍정적 행동으로 이어진다는 파편(psytimes 11009 는 이미 쓴 출처). gulfnews invisible-cloak-of-cyberspace-1.865948(발행일 미상) 운전 중 욕설 후보",
-      "createdAt": "2026-12-09T00:28:25.803Z",
-      "seq": 8025
-    },
-    {
-      "id": "244e826e",
-      "title": "posting-voting-selfies 와 not-voting 관계",
-      "priority": 30,
-      "note": "2026-12-03 claiming-to-have-voted 는 overreporting-desirable-behavior 하위로 둠. 남은 것: Bond 2012 PMC3834737 'I Voted' 게시가 친구의 투표 참여를 늘림(원인 근거 후보), Butkowski 2022 New Media & Society (SAGE 403)",
-      "createdAt": "2026-12-03T15:14:07.722Z",
-      "seq": 7435
-    },
-    {
-      "id": "15578357",
-      "title": "gazing-at-a-sleeping-face 보강: 1950~2013 시기 파편, 잠든 연인을 바라보는 학술 원문",
-      "priority": 30,
-      "note": "2026-11-25 Anna Karenina(1399 pglaf) 'Sometimes for half an hour at a stretch he would sit silently gazing at the saffron-red, downy, wrinkled face of the sleeping baby' 는 한 문장이 200자 넘어 못 씀. Of Human Bondage(351) 는 얼굴 응시가 아님. 82cook bn=15 num=2296884, 2095504, 1408960 은 연결 끊김. 이전: socresonline 12/5/2, 15/2/5 403, PMC4840086",
-      "createdAt": "2026-12-03T15:27:49.407Z",
-      "seq": 7438
-    },
-    {
-      "id": "f681072f",
-      "title": "destroying-private-papers-before-death 보강: 종이 편지 태우기 학술 파편",
-      "priority": 30,
-      "note": "2026-12-03 Henle 2011 AHA 초록은 누가 없앴는지 말하지 않고 다음 구절이 실존 인물이라 못 씀. 막힘: PMC3677784 Ekerdt(reCAPTCHA, cambridge 봇 확인), erudit Archivaria 2023 1108082ar, Project MUSE 845368. 매체 후보 nextavenue.org/what-should-i-do-with-my-diaries/, oprah.com The Burning Question",
-      "createdAt": "2026-12-03T15:34:06.532Z",
-      "seq": 7439
-    },
-    {
-      "id": "fa52b474",
-      "title": "summit-fever 관계: 목표 고착 문서",
-      "priority": 30,
-      "note": "2026-12-03 korea.kr 65067466 (2004) 엄홍길 기고 매체 파편 더함. 공공기관 글은 일반 수칙뿐(korea.kr 148609540 2006 국정넷포터 '산행에서의 욕심은 금물' 시민 기고, 148752449 2012 하이닥 재게재 '좀더 좀더'). 남은 것: 목표 고착(plan continuation bias, get-there-itis) 신규 문서와 상위·원인 간선",
-      "createdAt": "2026-12-03T21:10:59.550Z",
-      "seq": 7460
-    },
-    {
-      "id": "15c6344c",
-      "title": "long-distance-longing 관계",
-      "priority": 30,
-      "note": "2026-12-03 Military OneSource 2024-08-12 공공 파편 더함. 남은 것: 관계(loneliness 원인 등). 미사용 후보: militaryonesource self-care-support-while-your-partner-is-deployed 2026-04-24 'It’s normal to feel sad, lonely or angry when you’ve been separated from your spouse.'",
-      "createdAt": "2026-12-03T21:18:48.062Z",
-      "seq": 7462
-    },
     {
       "id": "7e8e0d28",
       "title": "fear-of-falling-activity-restriction 보강: 문학 파편, refusing-mobility-aids 관계",
@@ -109,22 +61,6 @@
       "seq": 7499
     },
     {
-      "id": "1716d1b4",
-      "title": "underreporting-food-intake 보강: 단것과 체질량지수 조건",
-      "priority": 30,
-      "note": "2026-12-04 2011 SNS 추가로 네 종류. NCI Dietary Assessment Primer misreporting 'sweets/desserts are prone to more underreporting', Stice 2015 PMC4580962 후보",
-      "createdAt": "2026-12-04T09:32:46.326Z",
-      "seq": 7548
-    },
-    {
-      "id": "7bec2061",
-      "title": "feeling-overwhelmed-by-information 와 choice-overload 관계",
-      "priority": 30,
-      "note": "2026-12-04 [^4] PMC7418008 VERIFIED 로 미확인 뗌. choice-overload 와 공통 상위 또는 인과 근거 필요. 대안 frontiersin fpsyg.2022.865246",
-      "createdAt": "2026-12-04T12:22:41.060Z",
-      "seq": 7554
-    },
-    {
       "id": "28027ee9",
       "title": "own-line-feels-slowest 와 switching-to-a-faster-looking-lane 공통 상위",
       "priority": 30,
@@ -173,14 +109,6 @@
       "seq": 7575
     },
     {
-      "id": "f0496c1a",
-      "title": "stopping-clocks-after-death 와 covering-mirrors-after-death 관계",
-      "priority": 30,
-      "note": "2026-12-05 Keller 1909 (Gutenberg 51722) 에서 한 인물이 시계 멈추기와 거울 덮기를 함께 함. 공통 상위(초상집 금기 의례) 후보. 같은 책 앞쪽 'verhängte den Spiegel ... und hielt die Uhr an' 대목도 있음",
-      "createdAt": "2026-12-05T00:33:16.627Z",
-      "seq": 7581
-    },
-    {
       "id": "faf2a484",
       "title": "doing-chores-while-staying 와 shrinking-in-hosts-home 관계",
       "priority": 30,
@@ -195,14 +123,6 @@
       "note": "2026-11-20 Straight Dope 345236 page=2 (2006-02-20) 물 틀어 두고 옷 벗기, 207231 (2003-10-13) 데워지는 동안 비누 챙기기 후보. 두 현상 공통 상위(샤워 물 흘려보내기) 후보. 2026-12-05 손대지 않고 되돌림",
       "createdAt": "2026-12-05T03:25:55.375Z",
       "seq": 7592
-    },
-    {
-      "id": "4747a1b6",
-      "title": "concealing-stigma 하위 후보: concealing-poverty",
-      "priority": 30,
-      "note": "2026-12-05 scam-victim-silence 는 이음. concealing-poverty 는 money 묶음 roots 라 하위로 옮기면 money 묶음에서 빠짐. hiding-illness-from-family 는 가족 걱정 덜기가 동기라 낙인 숨기기와 다름",
-      "createdAt": "2026-12-05T03:32:08.208Z",
-      "seq": 7593
     },
     {
       "id": "b446b48d",
@@ -947,6 +867,38 @@
       "note": "2026-12-09 segye 20221022504820 은 이미 [^5]. 같은 기사 '미련과 추억으로 순간의 감정에 동요해 이 같은 행동을 했기 때문으로 가연은 분석했다' 는 원인 문장이나 '미련' 문서 없음(신규 후보). drunk-dialing 과는 상위·원인 어느 쪽도 맞지 않음. 이전: psychologytoday 201402 why-do-people-drunk-dial-0, sidae.com 2015081816488022958",
       "createdAt": "2026-12-09T00:31:15.072Z",
       "seq": 8027
+    },
+    {
+      "id": "4a6221c7",
+      "title": "gazing-at-a-sleeping-face 보강: 1950~2013 시기 파편, 잠든 연인을 바라보는 학술 원문",
+      "priority": 30,
+      "note": "2026-11-25 Anna Karenina(1399 pglaf) 'Sometimes for half an hour at a stretch he would sit silently gazing at the saffron-red, downy, wrinkled face of the sleeping baby' 는 한 문장이 200자 넘어 못 씀. Of Human Bondage(351) 는 얼굴 응시가 아님. 82cook bn=15 num=2296884, 2095504, 1408960 은 연결 끊김. 이전: socresonline 12/5/2, 15/2/5 403, PMC4840086",
+      "createdAt": "2026-12-09T03:06:17.583Z",
+      "seq": 8037
+    },
+    {
+      "id": "a72a55bd",
+      "title": "plan-continuation-bias 보강: 목적지 근접 조건, sunk-cost-persistence 관계",
+      "priority": 30,
+      "note": "2026-12-09 redbirdflight(발행일 미상) 회항=포기 더함. 남은 것: 목적지에 가까울수록 위험을 덜 피한다는 다른 출처 파편(verticalmag 2025 는 이미 씀), 매몰비용 인과 원문, get-there-itis 별칭이 원문에 든 파편",
+      "createdAt": "2026-12-09T03:08:18.691Z",
+      "seq": 8039
+    },
+    {
+      "id": "83e291b9",
+      "title": "destroying-private-papers-before-death 보강: 종이 편지 태우기 학술 파편",
+      "priority": 30,
+      "note": "2026-12-03 Henle 2011 AHA 초록은 누가 없앴는지 말하지 않고 다음 구절이 실존 인물이라 못 씀. 막힘: PMC3677784 Ekerdt(reCAPTCHA, cambridge 봇 확인), erudit Archivaria 2023 1108082ar, Project MUSE 845368. 매체 후보 nextavenue.org/what-should-i-do-with-my-diaries/, oprah.com The Burning Question",
+      "createdAt": "2026-12-09T03:08:30.932Z",
+      "seq": 8040
+    },
+    {
+      "id": "49969666",
+      "title": "underreporting-food-intake 보강: 체질량지수 조건",
+      "priority": 30,
+      "note": "2026-12-09 NCI primer misreporting 2025-12-29 단것 더함(같은 페이지 BMI 문장은 같은 출처라 못 씀). 후보 Stice 2015 PMC4580962",
+      "createdAt": "2026-12-09T03:09:31.855Z",
+      "seq": 8042
     },
     {
       "id": "9634edf0",
@@ -4027,6 +3979,30 @@
       "note": "2026-12-09 segye.com/newsView/20221022504820 (2022-10-22) '연인에 대한 미련과 추억으로 순간의 감정에 동요해 이 같은 행동을 했기 때문' contacting-an-ex 의 원인 후보",
       "createdAt": "2026-12-09T00:31:15.159Z",
       "seq": 8028
+    },
+    {
+      "id": "1e36f5d5",
+      "title": "posting-voting-selfies 와 claiming-to-have-voted 관계",
+      "priority": 10,
+      "note": "2026-12-09 not-voting 과는 원인·결과·대립 어느 간선에도 맞지 않아 버림. Bond 2012 PMC3834737 'I Voted' 게시가 친구의 투표 참여를 늘림은 voting 쪽 근거라 대상 문서 없음. claiming-to-have-voted 와 공통 상위(투표했음을 남에게 보이기) 후보",
+      "createdAt": "2026-12-09T03:06:17.647Z",
+      "seq": 8038
+    },
+    {
+      "id": "8fd34d2b",
+      "title": "long-distance-longing 관계: 원인 간선",
+      "priority": 10,
+      "note": "2026-12-09 loneliness 하위로 둠. 떨어져 지내 생긴 불안(Military OneSource [^6])을 잇는 대상 문서 후보 없음",
+      "createdAt": "2026-12-09T03:08:51.588Z",
+      "seq": 8041
+    },
+    {
+      "id": "83a57a70",
+      "title": "feeling-overwhelmed-by-information 와 choice-overload 관계",
+      "priority": 10,
+      "note": "2026-12-09 europepmc 초록에서 두 과부하를 사람에게 함께 다룬 인과 원문 없음(37913998 은 모기). fpsyg.2022.865246 은 뉴스 과부하와 큐레이션이라 무관",
+      "createdAt": "2026-12-09T03:10:09.176Z",
+      "seq": 8043
     },
     {
       "id": "02b2f242",
