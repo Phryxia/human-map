@@ -1,65 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-09T12:31:27.659Z",
-  "nextSeq": 8076,
-  "stops": 465,
+  "savedAt": "2026-12-09T15:35:58.541Z",
+  "nextSeq": 8088,
+  "stops": 466,
   "items": [
-    {
-      "id": "d58d3db4",
-      "title": "malicious-envy 보강: 1930년대 한국 문학 파편",
-      "priority": 30,
-      "note": "2026-11-01 이광수 「이차돈의 사」 위키문헌 판은 낱말 중간 줄바꿈으로 전사 불가. 2026-11-02, 2026-11-10 ko.wikisource API 가 요청 과다로 막힘(첫 검색 한 번 뒤 바로). 다른 판본이나 다른 작품, 검색은 웹 검색으로",
-      "createdAt": "2026-12-03T21:28:12.465Z",
-      "seq": 7469
-    },
-    {
-      "id": "6b320af3",
-      "title": "underestimating-own-survival 보강: 2000년 이전 파편",
-      "priority": 30,
-      "note": "2026-12-03 early-pension-claiming 결과 간선 그음(근거 NBER w9140 2002, early-pension-claiming 쪽 [^1]). 남은 것: 2000년 이전 파편. Hurd McGarry 1995, Gan 2003 은 생명표와 대체로 맞다고 보고해 반대 근거. 종신연금 회피 신규 현상 후보(NBER digest 202011 은 404)",
-      "createdAt": "2026-12-03T21:28:46.722Z",
-      "seq": 7470
-    },
-    {
-      "id": "540dcb4e",
-      "title": "feeling-of-being-stared-at 관계: minding-what-others-think, fear-of-walking-alone-at-night",
-      "priority": 30,
-      "note": "2026-11-26 재시도. minding-what-others-think 는 결정에서 남의 평가를 의식하는 것이라 상위로 보지 않음. 인과 원문 없음. Schulze 2013 Front Hum Neurosci PMC3863960 'a biased self-referential perception of gaze directions may underlie the fear of being the center of attention' 는 추정이고 대상 문서 없음. Walk Wheel Cycle Trust 2022 'I’ve had the feeling of being followed a number of times.' 는 인과 낱말 없음",
-      "createdAt": "2026-12-03T21:28:55.931Z",
-      "seq": 7471
-    },
-    {
-      "id": "d762e1b4",
-      "title": "tightwad-spending 와 retail-therapy 대립",
-      "priority": 30,
-      "note": "2026-11-26 확인되는 공공 파편 추가(chicagofed 2016). 대립 근거 원문 아직 없음. 후보 KDI 2025 analysisView?art_no=3669 는 고령층 소비성향 하락이라 다른 면",
-      "createdAt": "2026-12-03T21:30:43.561Z",
-      "seq": 7473
-    },
-    {
-      "id": "2d9c16a3",
-      "title": "aversion-to-warm-seats 관계: hovering-over-public-toilet-seats 와 공통 상위(남의 몸이 닿은 것 꺼리기)",
-      "priority": 30,
-      "note": "2026-12-04 Straight Dope 198257 2003 [^2] 은 따뜻한 변기 시트. 남은 체온과 세균 걱정을 잇는 인과 파편은 아직 없음",
-      "createdAt": "2026-12-04T00:10:42.097Z",
-      "seq": 7498
-    },
-    {
-      "id": "bfb6c37f",
-      "title": "sitting-in-the-dark-to-save-money 관계: energy-limiting-behavior, going-to-bed-early-to-keep-warm 와 공통 상위(에너지 비용 아끼려 참기)",
-      "priority": 30,
-      "note": "2026-12-04 startsat60 2026 [^3] 은 어둠 속에 앉기와 일찍 잠자리 들기를 한 문장에 묶음. 공통 상위 문서 없음",
-      "createdAt": "2026-12-04T00:12:30.913Z",
-      "seq": 7499
-    },
-    {
-      "id": "28027ee9",
-      "title": "own-line-feels-slowest 와 switching-to-a-faster-looking-lane 공통 상위",
-      "priority": 30,
-      "note": "2026-12-04 Maister 1985 [^1] 같은 문단에 'Erma Bombeck’s Law: The other line always moves faster' 별칭 후보(한 출처 한 파편이라 못 씀). 옆 줄·옆 차선이 빨라 보이는 공통 상위(다른 선택지가 나아 보임) 문서 없음",
-      "createdAt": "2026-12-04T15:11:29.762Z",
-      "seq": 7559
-    },
     {
       "id": "53ccced4",
       "title": "cutting-off-reflected-failure 와 basking-in-reflected-glory 공통 상위 또는 관계",
@@ -259,14 +203,6 @@
       "note": "회차 435 새 문서. 후보: abdn.ac.uk news 12245 2018-09-17 'Being forgotten affects the closeness of relationships because the forgotten person infers that they are less important to the forgetter.', Ray 외 2019 JPSP 초록 abdn.elsevierpure.com. 엘르 에세이 1910642 은 이름을 잊는 쪽 이야기(서운함은 가정)",
       "createdAt": "2026-12-05T21:12:34.339Z",
       "seq": 7682
-    },
-    {
-      "id": "9a2065e5",
-      "title": "hiding-hurt-over-forgotten-birthday 보강: 학술 파편",
-      "priority": 30,
-      "note": "회차 399: Ray 외 2019 초록은 잊혀짐 일반의 영향뿐. 회차 435: Ray 2019, 애버딘 대학 소식 2018-09-17 은 hurt-at-being-forgotten 에 씀. 서운함을 내색하지 않는다는 학술 대목 필요",
-      "createdAt": "2026-12-05T21:26:18.536Z",
-      "seq": 7689
     },
     {
       "id": "c5dec75d",
@@ -867,6 +803,22 @@
       "note": "2026-12-09 Oliver Twist(730) Blathers 'spirits comes home warmer to the feelings' 는 730 이 이미 4개 문서에 쓰여 못 씀. Kidnapped(421) Hoseason 'nor hot rum, will warm up' 후보. Straight Dope cold-weather-drinks/45586 (2000-12-14) 따뜻한 술 찾기 후보. O'Leary 2024 Campbell PMID 38645303 노숙인 'to keep warm' 후보",
       "createdAt": "2026-12-09T12:30:25.274Z",
       "seq": 8075
+    },
+    {
+      "id": "173877fe",
+      "title": "hiding-hurt-over-forgotten-birthday 보강: 학술 파편",
+      "priority": 30,
+      "note": "회차 399, 435 기록은 Ray 2019·애버딘 2018 를 hurt-at-being-forgotten 에 씀. 회차 465: PLOS ONE 2020 pone.0239581 은 잊힌 사람이 실망을 드러낸 반대 면. U Montana 학위논문은 PDF. PubMed 37707482 쿠키 확인. 생일 특정 학술 HTML 대목 드묾",
+      "createdAt": "2026-12-09T15:15:13.111Z",
+      "seq": 8085
+    },
+    {
+      "id": "ac30b237",
+      "title": "tightwad-spending 와 retail-therapy 대립",
+      "priority": 30,
+      "note": "2026-11-26 확인되는 공공 파편 추가(chicagofed 2016). 대립 근거 원문 아직 없음. 후보 KDI 2025 analysisView?art_no=3669 는 고령층 소비성향 하락이라 다른 면. 회차 465 건너뜀",
+      "createdAt": "2026-12-09T15:15:55.535Z",
+      "seq": 8086
     },
     {
       "id": "9634edf0",
@@ -2019,6 +1971,14 @@
       "note": "2026-11-01 Gutenberg 23편 무소득. Hardy 1912-13 은 다시 찾아가는 쪽. Wuthering Heights 768 은 이미 4개 문서. 한국 근대 소설(위키문헌) 쪽 후보 탐색 필요 2026-12-09 회차 463: Gutenberg 약 190권 could not bear to go 류 무소득",
       "createdAt": "2026-12-09T09:34:43.458Z",
       "seq": 8070
+    },
+    {
+      "id": "0142d3a2",
+      "title": "feeling-of-being-stared-at 관계: minding-what-others-think, fear-of-walking-alone-at-night",
+      "priority": 20,
+      "note": "2026-11-26 재시도. minding-what-others-think 는 결정에서 남의 평가를 의식하는 것이라 상위로 보지 않음. 인과 원문 없음. Schulze 2013 PMC3863960 은 추정이고 대상 문서 없음. Walk Wheel Cycle Trust 2022 는 인과 낱말 없음. 2026-12-09 우선순위 낮춤",
+      "createdAt": "2026-12-09T15:11:37.750Z",
+      "seq": 8084
     },
     {
       "id": "9c55db6a",
@@ -3963,6 +3923,14 @@
       "note": "2026-12-09 europepmc 초록에서 두 과부하를 사람에게 함께 다룬 인과 원문 없음(37913998 은 모기). fpsyg.2022.865246 은 뉴스 과부하와 큐레이션이라 무관",
       "createdAt": "2026-12-09T03:10:09.176Z",
       "seq": 8043
+    },
+    {
+      "id": "d7727cf7",
+      "title": "중고 옷 위생 걱정: avoiding-what-others-bodies-touched 보강 또는 하위 현상",
+      "priority": 10,
+      "note": "YouGov 2026-10-19 articles/55778 'Nearly half of Americans (48%) worry that items may not be sufficiently clean'. ecnomikata.com/ecnews/50172 2026-04-15 리네트 조사 買う側の70.6% 清潔さへの不安. 맨체스터 2024 후보 A 속옷 등 몸에 닿은 옷은 되팔기 '위험'",
+      "createdAt": "2026-12-09T15:28:05.841Z",
+      "seq": 8087
     },
     {
       "id": "02b2f242",
