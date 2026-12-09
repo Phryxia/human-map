@@ -849,6 +849,7 @@
 - [업무 실수 숨기기](docs/hiding-mistakes-at-work.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [엉뚱한 대상에게 화풀이하기](docs/displaced-aggression.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [에너지 요금 때문에 식비 줄이기](docs/heat-or-eat.md) ([돈과 소비](groups/money.md))
+- [에너지 요금 아끼려 쓰기 줄이기](docs/rationing-energy-use.md) ([돈과 소비](groups/money.md))
 - [에스컬레이터 한 줄 서기](docs/escalator-one-line-standing.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [에어컨이 있어도 켜지 않기](docs/not-using-air-conditioner.md) ([건강과 위험](groups/health-and-safety.md))
 - [엘리베이터 안의 침묵](docs/elevator-silence.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))

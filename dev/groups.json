@@ -13,7 +13,6 @@
       "impulse-buying",
       "self-reward-purchase",
       "discarding-food-by-date-label",
-      "energy-limiting-behavior",
       "guilt-tipping",
       "haggling",
       "heat-or-eat",
@@ -92,7 +91,6 @@
       "distrusting-online-reviews",
       "writing-off-owed-money",
       "reluctance-to-name-the-first-price",
-      "sitting-in-the-dark-to-save-money",
       "reading-in-bookstores-without-buying",
       "taking-hotel-items",
       "returning-purchases",
@@ -100,7 +98,8 @@
       "buying-secondhand-clothes",
       "buying-loot-boxes",
       "cashing-out-retirement-savings",
-      "keeping-a-parlor-for-guests"
+      "keeping-a-parlor-for-guests",
+      "rationing-energy-use"
     ]
   },
   {

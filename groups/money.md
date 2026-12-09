@@ -29,10 +29,6 @@
 - [남의 메뉴 부러워하기](../docs/order-envy.md) 식당에서 음식을 받은 사람이 일행이나 옆자리 사람이 시킨 메뉴가 더 좋아 보여 자기 주문을 후회한다.
 - [남이 버린 꽁초 주워 피우기](../docs/picking-up-cigarette-butts.md) 담배 살 돈이 모자란 흡연자가 남이 버린 담배꽁초를 주워 피운다.
 - [낱개 담배 사 피우기](../docs/buying-single-cigarettes.md) 흡연자가 담배를 한 갑이 아니라 한 개비씩 사서 피운다.
-- [냉난방 참기](../docs/energy-limiting-behavior.md) 전기요금이나 연료비를 부담스러워하는 사람이 더위나 추위 속에서도 냉방이나 난방을 켜지 않거나 줄이고 버틴다.
-  - [난방 대신 껴입기](../docs/wrapping-up-instead-of-heating.md)
-  - [추위와 연료비 때문에 늦게까지 잠자리에 머물기](../docs/staying-in-bed-to-keep-warm.md)
-  - [추위와 연료비 때문에 일찍 잠자리에 들기](../docs/going-to-bed-early-to-keep-warm.md)
 - [냉장고 속 남은 음식 잊고 버리기](../docs/forgotten-fridge-leftovers.md) 먹다 남은 음식을 나중에 먹으려고 냉장고에 넣어 둔 사람이 그것을 먹지 않고 있다가 버린다.
 - [더 받은 거스름돈 돌려주지 않기](../docs/keeping-excess-change.md) 가게에서 거스름돈을 더 받은 손님이 그것을 알고도 돌려주지 않는다.
 - [돈 걱정](../docs/money-worry.md) 돈 사정을 생각하는 사람이 돈이 모자랄까 봐 걱정하고 불안해한다.
@@ -65,7 +61,6 @@
 - [벌금 내지 않기](../docs/not-paying-fines.md) 벌금이나 범칙금을 받은 사람이 그 돈을 기한 안에 내지 않거나 내지 않을까 생각한다.
 - [복권 구매](../docs/buying-lottery-tickets.md) 사람이 당첨을 바라며 복권을 산다.
 - [부유한 척하기](../docs/faking-wealth.md) 남에게 가난해 보이기 싫은 사람이 빌린 물건이나 연출한 사진으로 실제보다 부유해 보이게 꾸민다.
-- [불값 아끼려 어둡게 지내기](../docs/sitting-in-the-dark-to-save-money.md) 조명에 드는 돈을 아끼려는 사람이 날이 어두워져도 불을 켜지 않거나 줄인 채 지낸다.
 - [뷔페 접시 넘치게 담기](../docs/overfilling-buffet-plates.md) 뷔페에서 손님이 먹을 수 있는 양보다 많이 접시에 담고 남긴다.
 - [빈 방에 불 켜 두기](../docs/leaving-lights-on-in-empty-rooms.md) 방을 나서거나 집을 비우는 사람이 불을 끄지 않고 켜 둔 채 둔다.
 - [빈손으로 나가기 미안해 물건 사기](../docs/buying-out-of-guilt-to-salespeople.md) 점원이나 판매원이 오래 응대하거나 공을 들인 가게에서 손님이 빈손으로 나가기 미안해 살 생각이 없던 물건을 산다.
@@ -94,6 +89,12 @@
 - [압박에 못 이겨 팁 주기](../docs/guilt-tipping.md) 손님이 팁을 주지 않으면 받을 눈총이나 어색함이 싫어 내키는 것보다 팁을 주거나 더 많이 준다.
 - [앱 대신 은행 창구 찾기](../docs/visiting-bank-tellers-instead-of-apps.md) 은행 고객이 모바일뱅킹이나 인터넷뱅킹 대신 지점에 찾아가 창구 직원과 얼굴을 맞대고 업무를 본다.
 - [에너지 요금 때문에 식비 줄이기](../docs/heat-or-eat.md) 에너지 요금을 내기 어려운 가구가 그 요금을 내려고 식비나 약값 같은 다른 필수 지출을 줄이거나 포기한다.
+- [에너지 요금 아끼려 쓰기 줄이기](../docs/rationing-energy-use.md) 에너지 요금을 부담스러워하는 사람이 집에서 쓰는 가스나 전기를 필요한 만큼보다 줄여 쓴다.
+  - [냉난방 참기](../docs/energy-limiting-behavior.md)
+    - [난방 대신 껴입기](../docs/wrapping-up-instead-of-heating.md)
+    - [추위와 연료비 때문에 늦게까지 잠자리에 머물기](../docs/staying-in-bed-to-keep-warm.md)
+    - [추위와 연료비 때문에 일찍 잠자리에 들기](../docs/going-to-bed-early-to-keep-warm.md)
+  - [불값 아끼려 어둡게 지내기](../docs/sitting-in-the-dark-to-save-money.md)
 - [연금 조기 수령](../docs/early-pension-claiming.md) 공적 연금을 받을 나이가 다가온 사람이 늦게 받을수록 액수가 커지는데도 생활비가 필요하거나 오래 살지 못할까 봐 깎인 액수로 일찍 받기 시작한다.
 - [연장 보증 구매](../docs/buying-extended-warranties.md) 가전제품이나 전자제품을 사는 사람이 매장에서 권하는 연장 보증을 본 제품과 함께 산다.
 - [예비적 저축](../docs/precautionary-saving.md) 앞날의 소득과 경제를 불안하게 여기는 가계가 지금 쓰는 돈을 줄이고 만일에 대비해 저축을 늘린다.
