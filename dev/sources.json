@@ -45379,5 +45379,46 @@
     "last": "2026-12-09",
     "result": "VERIFIED",
     "lastVerified": "2026-12-09"
+  },
+  "https://www.fadedpage.com/link.php?file=201410B3.txt": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "NOT_FOUND"
+  },
+  "https://www.gutenberg.org/cache/epub/61051/pg61051.txt": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC2528223/": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://kormedi.com/1213656/": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://www.sciencedaily.com/releases/2015/03/150310074101.htm": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8549828/": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://www.nhs.uk/mental-health/conditions/skin-picking-disorder/": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
   }
 }
