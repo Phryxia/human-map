@@ -4,7 +4,7 @@
 
 막힌 도로의 운전자가 옆 차선이 더 빨리 간다고 느껴 차선을 바꾼다.
 
-묶음: [길과 운전](../groups/roads-and-driving.md)
+묶음: [판단과 어림의 치우침](../groups/judgment-biases.md)
 
 # 서술
 
@@ -22,7 +22,7 @@
 
 ## 상위
 
-없음.
+- [남의 떡이 커 보이기](grass-is-greener.md)
 
 ## 하위
 
