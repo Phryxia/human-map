@@ -3633,9 +3633,9 @@
   },
   "https://kbmaeil.com/article/20250819500028": {
     "first": "2026-10-19",
-    "last": "2026-10-21",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-12-09"
   },
   "https://www.seoul.co.kr/news/1993/07/29/19930729009003": {
     "first": "2026-10-19",
@@ -3981,9 +3981,9 @@
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3969748/": {
     "first": "2026-10-19",
-    "last": "2026-10-21",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-12-09"
   },
   "https://ko.wikisource.org/wiki/%EB%82%98%EC%9D%98_%EC%96%B4%EB%A8%B8%EB%8B%88": {
     "first": "2026-10-19",
@@ -45597,6 +45597,24 @@
     "lastVerified": "2026-12-09"
   },
   "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001422279": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://www.gutenberg.org/cache/epub/44155/pg44155-images.html": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://www.pewresearch.org/social-trends/2009/06/29/growing-old-in-america-expectations-vs-reality/": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://kormedi.com/1339902/": {
     "first": "2026-12-09",
     "last": "2026-12-09",
     "result": "VERIFIED",

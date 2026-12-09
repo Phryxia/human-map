@@ -758,6 +758,7 @@
 - [신조어 몰라 뒤처졌다고 느끼기](docs/feeling-behind-on-slang.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [신호 대기 중의 답답함](docs/impatience-at-red-light.md) ([길과 운전](groups/roads-and-driving.md))
 - [실망할까 봐 기대 접기](docs/bracing-for-disappointment.md) ([걱정과 기분](groups/worry-and-mood.md))
+- [실제 나이보다 젊게 느끼기](docs/feeling-younger-than-ones-age.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [실직 뒤 사람 만남 피하기](docs/withdrawing-after-job-loss.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [실직 사실 숨기기](docs/concealing-job-loss.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [실패 사실 숨기기](docs/concealing-failure.md) ([남의 시선과 창피함](groups/others-gaze.md))

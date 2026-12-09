@@ -26,7 +26,7 @@
 
 ## 원인
 
-없음.
+- [실제 나이보다 젊게 느끼기](feeling-younger-than-ones-age.md)[^6]
 
 ## 결과
 
