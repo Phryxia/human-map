@@ -19355,33 +19355,33 @@
   },
   "https://www.gutenberg.org/cache/epub/849/pg849.txt": {
     "first": "2026-11-04",
-    "last": "2026-11-04",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-04"
+    "lastVerified": "2026-12-09"
   },
   "https://eprints.whiterose.ac.uk/3773/": {
     "first": "2026-11-04",
-    "last": "2026-11-04",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-04"
+    "lastVerified": "2026-12-09"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7445186/": {
     "first": "2026-11-04",
-    "last": "2026-11-04",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-04"
+    "lastVerified": "2026-12-09"
   },
   "https://www.ohmynews.com/nws_web/view/at_pg.aspx?CNTN_CD=A0003067199": {
     "first": "2026-11-04",
-    "last": "2026-11-04",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-04"
+    "lastVerified": "2026-12-09"
   },
   "https://brunch.co.kr/@cbpark26/333": {
     "first": "2026-11-04",
-    "last": "2026-11-04",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-04"
+    "lastVerified": "2026-12-09"
   },
   "https://www.gutenberg.org/cache/epub/5247/pg5247.txt": {
     "first": "2026-11-04",
@@ -45531,6 +45531,12 @@
     "lastVerified": "2026-12-09"
   },
   "https://www.gutenberg.org/cache/epub/15294/pg15294.txt": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://www.gutenberg.org/cache/epub/2787/pg2787.txt": {
     "first": "2026-12-09",
     "last": "2026-12-09",
     "result": "VERIFIED",
