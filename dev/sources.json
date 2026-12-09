@@ -37136,27 +37136,27 @@
   },
   "https://www.ers.usda.gov/amber-waves/2008/june/data-feature": {
     "first": "2026-11-27",
-    "last": "2026-12-05",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-05"
+    "lastVerified": "2026-12-09"
   },
   "https://www.ers.usda.gov/data-products/charts-of-note/78970": {
     "first": "2026-11-27",
-    "last": "2026-11-27",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-27"
+    "lastVerified": "2026-12-09"
   },
   "https://www.ers.usda.gov/data-products/charts-of-note/89785": {
     "first": "2026-11-27",
-    "last": "2026-11-27",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-27"
+    "lastVerified": "2026-12-09"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10131140/": {
     "first": "2026-11-27",
-    "last": "2026-11-27",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-27"
+    "lastVerified": "2026-12-09"
   },
   "https://www.abs.gov.au/ausstats/abs@.nsf/mediareleasesbytitle/3489079AC20EE59CCA256AB10081BADF": {
     "first": "2026-11-27",
@@ -37202,9 +37202,9 @@
   },
   "https://boards.straightdope.com/t/tell-us-about-your-daily-work-lunch-experience-not-the-food-everything-else/808988/2": {
     "first": "2026-11-27",
-    "last": "2026-11-27",
+    "last": "2026-12-09",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-27"
+    "lastVerified": "2026-12-09"
   },
   "https://nextgov.com/emerging-tech/2015/03/remember-computerphobia-when-people-feared-pcs/108766": {
     "first": "2026-11-27",
@@ -45507,6 +45507,12 @@
     "lastVerified": "2026-12-09"
   },
   "https://www.gutenberg.org/cache/epub/135/pg135.txt": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
+  },
+  "https://www.gutenberg.org/cache/epub/1155/pg1155.txt": {
     "first": "2026-12-09",
     "last": "2026-12-09",
     "result": "VERIFIED",
