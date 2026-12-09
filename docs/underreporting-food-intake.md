@@ -18,6 +18,8 @@
 
 2018년 2월 FoodNavigator 기사[^5]가 전한 영국 공중보건국 영양 책임자의 말에서 어떤 사람은 먹은 것을 잊고 어떤 사람은 조사 대상인 줄 알고 적는 내용을 바꾼다.
 
+2025년 12월 미국 국립암연구소의 식사 평가 안내서[^6]는 몇몇 연구에서 단것과 디저트가 과일과 채소보다 더 적게 보고되었다고 적었다.
+
 # 관계
 
 ## 상위
@@ -47,3 +49,4 @@
 [^3]: [SNS] "Most people never notice that quick hershey kiss grabbed from the coworkers candy dish, to how many servings of potato chips is in the average bag." (대부분의 사람은 동료의 사탕 그릇에서 얼른 집어 먹은 허쉬 키스 하나도, 감자칩 한 봉지에 몇 회분이 들어 있는지도 알아채지 못한다.) — Straight Dope Message Board 댓글, 2011-06-18, https://boards.straightdope.com/t/not-reeaaaally-connection-between-weight-and-what-you-eat/585900, 2026-12-04 접속
 [^4]: [공공] "Results from the DLW study suggest that reported energy intake in adults was on average 34% lower than energy expenditure measured by DLW, although there was a wide variation between individuals." (이중표지수 연구 결과는 성인이 보고한 에너지 섭취량이 이중표지수로 잰 에너지 소비량보다 평균 34% 낮았음을 시사한다. 다만 개인 사이의 차이가 컸다.) — Office for National Statistics, "A Government Statistical Service perspective on official estimates of calorie consumption", 2016-08-08, https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/conditionsanddiseases/methodologies/agovernmentstatisticalserviceperspectiveonofficialestimatesofcalorieconsumption, 2026-12-04 접속
 [^5]: [매체] "Some people forget what they’ve consumed and some change what they record knowing they are part of a survey," (어떤 사람은 자기가 먹은 것을 잊고 어떤 사람은 조사 대상이라는 것을 알고 기록하는 내용을 바꾼다) — Askew K, "Britons underestimate calorie intake by one-third", FoodNavigator, 2018-02-19, https://www.foodnavigator.com/Article/2018/02/19/Britons-underestimate-calorie-intake-by-one-third, 2026-12-04 접속
+[^6]: [공공] "For example, some studies have show that sweets/desserts are prone to more underreporting than are fruits and vegetables." (예를 들어 일부 연구는 단것과 디저트가 과일과 채소보다 더 적게 보고되기 쉽다는 것을 보였다.) — National Cancer Institute, Dietary Assessment Primer, 「Misreporting」, 2025-12-29, https://epi.grants.cancer.gov/dietary-assessment-primer/learn/misreporting.html, 2026-12-09 접속
