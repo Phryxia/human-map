@@ -4,7 +4,7 @@
 
 공중화장실을 쓰는 사람이 세균이나 오물이 옮을까 봐 변기에 앉지 않고 몸을 띄운 채 볼일을 본다.
 
-묶음: [건강과 위험](../groups/health-and-safety.md)
+묶음: [낯선 사람과 공공장소](../groups/strangers-and-public-places.md)
 
 # 서술
 
@@ -20,7 +20,7 @@
 
 ## 상위
 
-없음.
+- [남의 몸이 닿은 것 꺼리기](avoiding-what-others-bodies-touched.md)
 
 ## 하위
 

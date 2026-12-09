@@ -12,10 +12,12 @@
 - [날씨 이야기로 말문 열기](../docs/weather-small-talk.md) 사람이 덜 친한 사람과 마주치거나 침묵이 흐를 때 날씨 이야기로 대화를 시작한다.
 - [남 앞에서 기침 참기](../docs/holding-back-coughs.md) 사람이 곁의 사람이나 조용해야 하는 자리의 다른 사람에게 폐가 될까 봐 기침을 참으려 한다.
 - [남에게 흔든 손에 마주 손 흔들기](../docs/waving-back-at-a-wave-meant-for-someone-else.md) 자기에게 손을 흔드는 줄 안 사람이 마주 손을 흔들었다가 상대가 뒤에 있는 다른 사람에게 흔든 것임을 알고 머쓱해하거나 다른 동작으로 얼버무린다.
+- [남의 몸이 닿은 것 꺼리기](../docs/avoiding-what-others-bodies-touched.md) 모르는 사람의 몸이 닿았던 물건이나 자리를 쓰게 된 사람이 그것을 꺼리거나 덜 좋게 본다.
+  - [공중화장실 변기에 앉지 않기](../docs/hovering-over-public-toilet-seats.md)
+  - [남이 데워 놓은 자리 꺼리기](../docs/aversion-to-warm-seats.md)
 - [남의 장바구니 훔쳐보기](../docs/peeking-at-others-shopping-carts.md) 마트 계산대 줄에 선 사람이 다른 손님의 카트에 든 물건을 보고 그 사람의 생활을 짐작한다.
 - [남의 집 문 앞에서 망설이기](../docs/hesitating-at-the-door.md) 남의 집을 찾아간 사람이 문 앞에서 문을 두드리거나 초인종을 누르기를 미루고 망설인다.
 - [남의 화면이나 신문 넘겨다보기](../docs/glancing-at-others-screens.md) 곁에 있는 사람이 읽는 신문이나 책, 들여다보는 휴대전화 화면을 옆 사람이 어깨너머로 넘겨다본다.
-- [남이 데워 놓은 자리 꺼리기](../docs/aversion-to-warm-seats.md) 남이 막 일어난 자리에 앉은 사람이 그 사람의 체온이 남은 것을 느끼고 불쾌해하거나 그 자리에 앉기를 꺼린다.
 - [낯선 사람과 눈이 마주치면 시선 돌리기](../docs/averting-gaze-from-strangers.md) 길이나 대중교통에서 낯선 사람과 눈이 마주친 사람이 곧 눈을 내리거나 다른 데로 돌린다.
 - [낯선 사람마다 저만의 삶이 있다고 느끼기](../docs/sensing-strangers-inner-lives.md) 붐비는 곳에서 낯선 사람들을 보는 사람이 그들 하나하나가 자기만큼 복잡한 삶과 비밀을 지니고 있다고 느낀다.
 - [낯선 사람에게 속내 털어놓기](../docs/confiding-in-strangers.md) 다시 만나지 않을 낯선 사람과 함께 있게 된 사람이 가까운 사람에게도 하지 않던 속내를 그 사람에게 털어놓는다.

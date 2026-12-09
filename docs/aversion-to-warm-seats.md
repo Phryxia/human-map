@@ -22,7 +22,7 @@ Douglas Adams 와 John Lloyd 의 1983년 책[^2]은 남의 엉덩이 열기가 �
 
 ## 상위
 
-없음.
+- [남의 몸이 닿은 것 꺼리기](avoiding-what-others-bodies-touched.md)
 
 ## 하위
 
