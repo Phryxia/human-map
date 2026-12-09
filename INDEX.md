@@ -1351,6 +1351,7 @@
 - [혼잣말](docs/talking-to-oneself.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [홍수 때 물가에 나가기](docs/going-to-the-water-during-floods.md) ([건강과 위험](groups/health-and-safety.md))
 - [화가 나서 결혼반지 빼 던지기](docs/throwing-off-wedding-ring.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [화가 나서 문 쾅 닫기](docs/slamming-doors-in-anger.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [화가 나서 발 구르기](docs/stamping-feet-in-anger.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [화나거나 긴장할 때 이 악물기](docs/clenching-teeth-under-stress.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [화날 때 열까지 세기](docs/counting-to-ten-when-angry.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
