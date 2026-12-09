@@ -45817,5 +45817,11 @@
     "last": "2026-12-09",
     "result": "VERIFIED",
     "lastVerified": "2026-12-09"
+  },
+  "https://export.arxiv.org/abs/2110.00686": {
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-09"
   }
 }
