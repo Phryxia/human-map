@@ -1,9 +1,17 @@
 {
   "version": 1,
-  "savedAt": "2026-12-09T03:11:05.841Z",
-  "nextSeq": 8044,
-  "stops": 462,
+  "savedAt": "2026-12-09T06:35:09.238Z",
+  "nextSeq": 8052,
+  "stops": 463,
   "items": [
+    {
+      "id": "667223ac",
+      "title": "slamming-doors-in-anger 보강: 문학 파편",
+      "priority": 50,
+      "note": "2026-12-09 Little Women(514) 'muttering to herself as she slammed the door' 는 514 가 이미 4개 문서라 뺌. 다른 작품 필요. stamping-feet-in-anger 와 공통 상위(화를 몸으로 드러내기) 후보",
+      "createdAt": "2026-12-09T06:34:39.518Z",
+      "seq": 8051
+    },
     {
       "id": "7e8e0d28",
       "title": "fear-of-falling-activity-restriction 보강: 문학 파편, refusing-mobility-aids 관계",
@@ -899,6 +907,14 @@
       "note": "2026-12-09 NCI primer misreporting 2025-12-29 단것 더함(같은 페이지 BMI 문장은 같은 출처라 못 씀). 후보 Stice 2015 PMC4580962",
       "createdAt": "2026-12-09T03:09:31.855Z",
       "seq": 8042
+    },
+    {
+      "id": "b20330ee",
+      "title": "clenching-teeth-under-stress 보강: 학술 파편과 stamping-feet-in-anger 관계",
+      "priority": 30,
+      "note": "2026-12-09 후보: Soto-Goñi 2020 Front Neurol PMC7755641 'awake bruxism may play a positive role in stress coping' (저자 추측), kormedi.com/2782530 2026-01-21 낮 시간 이 악물기 유병률 22~31%. Jane Eyre(1260) 'He ground his teeth and was silent: he arrested his step and struck his boot against the hard ground' 는 이 갈기와 발 구르기를 한 장면에 둠. 1260 은 이미 4개 문서",
+      "createdAt": "2026-12-09T06:31:50.200Z",
+      "seq": 8050
     },
     {
       "id": "9634edf0",
