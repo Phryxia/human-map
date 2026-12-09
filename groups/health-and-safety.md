@@ -31,6 +31,7 @@
 - [끓여 마시라는 권고 따르지 않기](../docs/ignoring-boil-water-advisories.md) 수돗물을 끓여 마시라는 권고가 내려진 동안 주민이 끓이지 않은 수돗물을 마시거나 양치에 쓴다.
 - [나아지면 약 끊기](../docs/stopping-medication-when-feeling-better.md) 처방약을 먹던 사람이 증상이 나아지면 다 나았다고 여겨 정해진 기간을 채우지 않고 스스로 약을 끊는다.
 - [나이 들어서도 사다리에 오르기](../docs/older-adults-climbing-ladders.md) 집을 손보거나 높은 곳의 일을 하려는 나이 든 사람이 떨어질 위험이 있는데도 남에게 맡기지 않고 직접 사다리에 오른다.
+- [낙상 위험군이라는 말 거부하기](../docs/rejecting-fall-risk-label.md) 나이 든 사람이 낙상 예방 조언을 자기와 상관없는 말로 여기고 자신이 넘어질 위험이 있는 사람이라는 규정을 받아들이지 않는다.
 - [난방기기 켜 둔 채 잠들기](../docs/sleeping-with-heater-on.md) 추운 밤에 사람이 전기장판, 전기담요, 전기난로 같은 난방기기를 켜 둔 채 잠든다.
 - [난방기에 빨래 말리기](../docs/drying-laundry-on-heaters.md) 겨울에 집 안에서 빨래를 말리는 사람이 젖은 옷을 히터나 난로 위, 바로 앞에 널어 둔다.
 - [날닭고기 씻기](../docs/washing-raw-chicken.md) 집에서 닭고기를 요리하는 사람이 조리 전에 날닭고기를 물에 씻거나 헹군다.

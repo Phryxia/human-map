@@ -195,6 +195,7 @@
 - [나이를 끝자리 0이나 5로 어림해 답하기](docs/age-heaping.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [나중에 갚기로 하고 사기](docs/buying-now-paying-later.md) ([돈과 소비](groups/money.md))
 - [낙관 편향](docs/unrealistic-optimism.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
+- [낙상 위험군이라는 말 거부하기](docs/rejecting-fall-risk-label.md) ([건강과 위험](groups/health-and-safety.md))
 - [낙엽 타는 냄새 좋아하기](docs/liking-the-smell-of-burning-leaves.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [난방 대신 껴입기](docs/wrapping-up-instead-of-heating.md) ([돈과 소비](groups/money.md))
 - [난방기기 켜 둔 채 잠들기](docs/sleeping-with-heater-on.md) ([건강과 위험](groups/health-and-safety.md))
