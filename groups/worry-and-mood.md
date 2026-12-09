@@ -13,7 +13,6 @@
   - [증상을 읽고 병을 의심하기](../docs/reading-symptoms-and-suspecting-illness.md)
 - [겁날 때 노래하거나 휘파람 불기](../docs/singing-to-keep-up-courage.md) 어둡거나 무서운 곳을 지나는 사람이 겁을 누르려고 소리 내어 노래하거나 휘파람을 분다.
 - [결백한데 의심받을까 겁내기](../docs/fear-of-false-suspicion.md) 잘못이 없는 사람이 의심을 가려내는 자리에서 자기가 누명을 쓸까 봐 겁내고 긴장한다.
-- [결혼식 뒤 허탈감](../docs/post-wedding-blues.md) 결혼식을 치르거나 준비한 사람이 식이 끝난 뒤 맥이 빠지고 울적해한다.
 - [계기 유리 두드리기](../docs/tapping-gauge-glass.md) 기압계나 고도계 같은 계기를 보는 사람이 계기의 유리를 손가락이나 손마디로 톡톡 두드린다.
 - [계절 타기](../docs/seasonal-mood-change.md) 계절이 바뀌거나 어떤 계절이 오면 사람의 기분과 행동이 그 계절에 따라 달라진다.
   - [가을 타기](../docs/autumn-melancholy.md)
@@ -149,6 +148,9 @@
 - [천둥 번개 무서움](../docs/fear-of-thunderstorms.md) 천둥이 치고 번개가 번쩍이면 사람이 겁에 질려 몸을 떨거나 울거나 잠을 이루지 못한다.
 - [초인종 소리에 겁먹기](../docs/startled-by-doorbell.md) 예고 없이 초인종이나 노크 소리가 울리면 집에 있던 사람이 깜짝 놀라거나 겁을 먹는다.
 - [쾌락 적응](../docs/hedonic-adaptation.md) 새 물건을 얻거나 좋은 일을 겪은 사람이 처음엔 기뻐하다가 시간이 지나며 그것에 익숙해져 기쁨이 줄어든다.
+- [큰일을 치른 뒤의 허탈감](../docs/post-event-blues.md) 오래 준비하거나 기다린 행사나 일이 끝난 뒤 사람이 맥이 빠지고 울적해한다.
+  - [결혼식 뒤 허탈감](../docs/post-wedding-blues.md)
+  - [손님이 떠난 뒤의 허전함](../docs/after-visit-emptiness.md)
 - [하품 전염](../docs/contagious-yawning.md) 남이 하품하는 것을 보거나 하품 이야기를 읽은 사람이 따라 하품한다.
 - [한숨 쉬기](../docs/sighing.md) 사람이 답답하거나 안도할 때 숨을 길게 내쉰다.
 - [혹시 몰라 챙겨 두기](../docs/just-in-case-keeping.md) 사람이 언젠가 필요할지 모른다는 생각에 당장 쓰지 않을 물건이나 돈을 챙기거나 쌓아 둔다.
