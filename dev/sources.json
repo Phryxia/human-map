@@ -46421,5 +46421,23 @@
     "last": "2026-12-10",
     "result": "VERIFIED",
     "lastVerified": "2026-12-10"
+  },
+  "https://encykorea.aks.ac.kr/Article/E0011213": {
+    "first": "2026-12-10",
+    "last": "2026-12-10",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-10"
+  },
+  "https://www.gutenberg.org/cache/epub/3623/pg3623.txt": {
+    "first": "2026-12-10",
+    "last": "2026-12-10",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-10"
+  },
+  "https://www.frontiersin.org/articles/10.3389/fdmed.2021.698144": {
+    "first": "2026-12-10",
+    "last": "2026-12-10",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-10"
   }
 }
