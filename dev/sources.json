@@ -26229,27 +26229,27 @@
   },
   "https://www.gutenberg.org/cache/epub/2160/pg2160.txt": {
     "first": "2026-11-13",
-    "last": "2026-11-28",
-    "result": "UNREACHABLE",
-    "lastVerified": "2026-11-13"
+    "last": "2026-12-10",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-10"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2206048/": {
     "first": "2026-11-13",
-    "last": "2026-11-28",
+    "last": "2026-12-10",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-28"
+    "lastVerified": "2026-12-10"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7222305/": {
     "first": "2026-11-13",
-    "last": "2026-11-28",
+    "last": "2026-12-10",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-28"
+    "lastVerified": "2026-12-10"
   },
   "https://www.hse.gov.uk/humanfactors/topics/shift-workers.htm": {
     "first": "2026-11-13",
-    "last": "2026-11-28",
+    "last": "2026-12-10",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-28"
+    "lastVerified": "2026-12-10"
   },
   "https://www.gutenberg.org/cache/epub/1259/pg1259.txt": {
     "first": "2026-11-13",
@@ -26307,9 +26307,9 @@
   },
   "https://m.korea.kr/news/reporterView.do?newsId=148975252": {
     "first": "2026-11-13",
-    "last": "2026-11-28",
+    "last": "2026-12-10",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-28"
+    "lastVerified": "2026-12-10"
   },
   "https://www.gutenberg.org/cache/epub/1184/pg1184.txt": {
     "first": "2026-11-13",
@@ -37895,9 +37895,9 @@
   },
   "https://www.codot.gov/safety/shift-into-safe-news/2026/october/coffee-is-no-cure-survey-data-highlight-risks-of-drowsy-driving-aasm": {
     "first": "2026-11-28",
-    "last": "2026-11-28",
+    "last": "2026-12-10",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-28"
+    "lastVerified": "2026-12-10"
   },
   "https://www.teamblind.com/kr/post/의사선생님께-감사선물-추천-l5evkemh": {
     "first": "2026-11-28",
@@ -39090,9 +39090,9 @@
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6048360/fullTextXML": {
     "first": "2026-11-30",
-    "last": "2026-12-06",
+    "last": "2026-12-10",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-06"
+    "lastVerified": "2026-12-10"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4803845/fullTextXML": {
     "first": "2026-11-30",
@@ -43075,15 +43075,15 @@
   },
   "https://www.segye.com/newsView/20170430001600": {
     "first": "2026-12-05",
-    "last": "2026-12-06",
+    "last": "2026-12-10",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-06"
+    "lastVerified": "2026-12-10"
   },
   "https://www.liberty.edu/champion/2020/02/17/liberty-students-and-experts-evaluate-the-pros-and-cons-of-pulling-consistent-all-nighters": {
     "first": "2026-12-05",
-    "last": "2026-12-06",
+    "last": "2026-12-10",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-06"
+    "lastVerified": "2026-12-10"
   },
   "https://www.nzherald.co.nz/bay-of-plenty-times/news/driving-hazard-as-lights-off-poll/DXCMMW2AGB7Z5BVY2LVRH364QI/": {
     "first": "2026-12-06",
@@ -43273,15 +43273,15 @@
   },
   "https://www.gutenberg.org/cache/epub/16532/pg16532.txt": {
     "first": "2026-12-06",
-    "last": "2026-12-06",
+    "last": "2026-12-10",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-06"
+    "lastVerified": "2026-12-10"
   },
   "https://community.linkareer.com/jayuu/3501992": {
     "first": "2026-12-06",
-    "last": "2026-12-06",
+    "last": "2026-12-10",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-06"
+    "lastVerified": "2026-12-10"
   },
   "https://www.jstage.jst.go.jp/article/jieij1980/75/2/75_2_80/_article/-char/en": {
     "first": "2026-12-06",
@@ -46261,6 +46261,12 @@
     "lastVerified": "2026-12-10"
   },
   "https://www.psychologytoday.com/us/blog/confessions-techie/201406/always-ask-directions": {
+    "first": "2026-12-10",
+    "last": "2026-12-10",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-10"
+  },
+  "https://www.dailylobo.com/article/2014/12/12-2-coffee-column": {
     "first": "2026-12-10",
     "last": "2026-12-10",
     "result": "VERIFIED",
