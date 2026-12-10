@@ -1,137 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-10T00:38:28.707Z",
-  "nextSeq": 8121,
-  "stops": 469,
+  "savedAt": "2026-12-10T03:36:43.425Z",
+  "nextSeq": 8146,
+  "stops": 470,
   "items": [
-    {
-      "id": "f6e46388",
-      "title": "tenants-not-requesting-repairs 보강: SNS 와 한국어 출처",
-      "priority": 50,
-      "note": "2026-12-10 매체 둘, 학술, 공공으로 씀. SNS 와 한국어 출처 못 찾음. 후보: KCUR 2024-12-23 캔자스 저소득 세입자 당국 신고 회피(because they fear risking eviction), PMC12840644 2026-01 'hesitate to report poor conditions either for fear of retaliation from landlords'",
-      "createdAt": "2026-12-10T00:10:50.723Z",
-      "seq": 8116
-    },
-    {
-      "id": "fdd066a7",
-      "title": "signing-lease-without-checking-title 보강: 공공, SNS, 이전 시기 파편",
-      "priority": 50,
-      "note": "2026-12-10 매체 둘, 학술 하나로 씀. 후보: m.korea.kr newsId=148961305 2026-04-07 정책기자단 '권리 관계를 충분히 확인하지 않은 채 계약을 서두르거나'(이 환경 curl 연결 끊김), cctoday 2229104 2026-04-24 '등기부등본을 꼼꼼히 확인하는 문화는 상당 부분 정착됐다'(시기 문단), property118 ?p=30109 2012 '19% mostly trusted a landlord'. 공공 조사 수치 못 찾음",
-      "createdAt": "2026-12-10T00:20:36.584Z",
-      "seq": 8117
-    },
-    {
-      "id": "b446b48d",
-      "title": "concealing-wrongdoing 원인 간선: 처벌하는 환경",
-      "priority": 30,
-      "note": "2026-11-26 hiding-mistakes-at-work 를 하위로 이음. Talwar & Lee 2011 [^2] 'a punitive environment not only fosters increased dishonesty' 는 체벌 환경 원인 근거. 2026-12-05 원인 쪽 문서 여전히 없음(find 처벌, 체벌, punish). Silas Marner(550) 후보",
-      "createdAt": "2026-12-05T03:34:39.848Z",
-      "seq": 7594
-    },
-    {
-      "id": "61eca614",
-      "title": "feeling-of-nothing-to-wear 관계: trying-on-outfits-before-going-out",
-      "priority": 30,
-      "note": "2026-11-20 impulse-buying 결과 간선은 그음(Ethos 2026 [^5]). trying-on-outfits 쪽 파편에 입을 게 없다 표현 없음. '입을 옷이 없어서 여러 번 갈아입' 검색 무소득. whowhatwear first-outfit-challenge 2018 인과 없음. 2026-12-05 손대지 않고 되돌림",
-      "createdAt": "2026-12-05T03:34:43.617Z",
-      "seq": 7595
-    },
-    {
-      "id": "54132a14",
-      "title": "pedestrians-overestimating-night-visibility 관계: 원인, 결과 간선",
-      "priority": 30,
-      "note": "2026-12-05 Tyrrell 2004 Human Factors 초록 '이 때문에 모르는 채 위험한 행동'(결과 후보, 상대 문서 없음). APS 2015 같은 글 운전자도 보행자 발견 정확도 과대평가. 쿠키뉴스 2023-11-30 교통안전공단 흰옷·검은옷 시험 보도는 막힘",
-      "createdAt": "2026-12-05T06:23:30.481Z",
-      "seq": 7601
-    },
-    {
-      "id": "d0e41d22",
-      "title": "kissing-absent-loved-ones-letters 관계: long-distance-longing 원인, smelling-absent-loved-ones-clothes 와 공통 상위",
-      "priority": 30,
-      "note": "2026-12-05 Gutenberg 약 340권(love letters, war letters) 정규식 탐색, 인과 원문 없음. 근접 후보 gutenberg 56911 Chambers New Century Standard Letter-Writer 'I kiss them and treasure them most sacredly. ... I love you and long for you.'(인과 접속어 없음). 다음: 한국어 '보고 싶어서 사진에 뽀뽀' 게시판 글. 이전: 1366 Reade 후보",
-      "createdAt": "2026-12-05T09:27:12.225Z",
-      "seq": 7615
-    },
-    {
-      "id": "cca36689",
-      "title": "spending-big-after-being-snubbed 와 faking-wealth 관계",
-      "priority": 30,
-      "note": "2026-12-05 상위 saving-face 그음. faking-wealth 와 공통 상위나 원인 간선 근거 파편 아직 없음",
-      "createdAt": "2026-12-05T09:27:37.700Z",
-      "seq": 7616
-    },
-    {
-      "id": "e0c18d8a",
-      "title": "grazing 결과 간선",
-      "priority": 30,
-      "note": "2026-11-27 PMC8684066 결론 'Grazing increases daily caloric intake and can decrease dietary quality (particularly when grazing in the evening).' 결과 상대 문서 없음. Straight Dope 518972(2009) 'constantly eating and constantly hungry' 후보. 2026-12-05 find 과식·overeat 없음. 과식 문서 새로 쓰기를 먼저 해야 한다",
-      "createdAt": "2026-12-05T09:29:31.875Z",
-      "seq": 7617
-    },
-    {
-      "id": "7b5f34d0",
-      "title": "eating-poisonous-plants-as-wild-greens 원인 간선",
-      "priority": 30,
-      "note": "2026-11-20 foraging-wild-food 를 상위로 이음. 원인 후보: 서울신문 2021 '이른 봄 잎이나 꽃이 나기 전 뿌리만 보고 구별하기 쉽지 않기 때문', oregonstate poison-hemlock 2018-06 'roots of poison hemlock have been mistaken for wild parsnips'. 원인 상대 문서(생김새로 가려내기 과신 등) 없음. 채취 후보: research.fs.usda.gov/treesearch/55353 Synk 2017 Baltimore foragers 105명",
-      "createdAt": "2026-12-05T09:29:35.654Z",
-      "seq": 7618
-    },
-    {
-      "id": "238102b7",
-      "title": "heavy-drinking 보강: 회식 학술 파편",
-      "priority": 30,
-      "note": "2026-12-05 아시아경제 2012 회식 강권 파편 넣음. 후보 koreascience JAKO200503553210094 권구영 2005 직장인 음주하위문화. m.seoul.co.kr 2023-12-17 20231217500071 직장갑질119 '술이 싫어도 한두 잔' 지표 80.6→73.3",
-      "createdAt": "2026-12-05T09:32:16.574Z",
-      "seq": 7619
-    },
-    {
-      "id": "9df4dc07",
-      "title": "drink-driving 와 driving-overconfidence, unrealistic-optimism 관계",
-      "priority": 30,
-      "note": "2026-10-21 원인 간선은 '괜찮겠지' 판단을 원인으로 말하는 문장 필요. 2026-11-27 후보: PMC5309158 2017-01-17 'DUI offenders systematically underestimate the degree to which alcohol impairs their ability to drive'(남과 견준 과신이 아니라 술의 영향 과소평가), PMC4814299 2016-02-10 'BAC underestimation can promote the decision to drive after drinking'. '술 영향 과소평가' 를 새 현상으로 둘지 정할 것. 2026-12-05 상위 risky-driving 후보",
-      "createdAt": "2026-12-05T09:32:24.931Z",
-      "seq": 7620
-    },
-    {
-      "id": "061c3137",
-      "title": "post-holiday-divorce-filing 보강: SNS 파편",
-      "priority": 30,
-      "note": "2026-12-05 고부 갈등 원인 간선은 서울신문 2015-09-22 로 그음. 공개 게시판 글 아직 없음. nocutnews 1101222 2013-09-17 상담사 인터뷰 후보",
-      "createdAt": "2026-12-05T09:35:26.112Z",
-      "seq": 7621
-    },
-    {
-      "id": "fa326f3c",
-      "title": "too-excited-to-eat 관계: pleasure-of-anticipation 원인 간선",
-      "priority": 30,
-      "note": "2026-11-28 sleepless-before-exciting-day 와 같은 들뜸. '들떠서 때문에 못 먹는다' 를 원인으로 말하는 파편 필요. onefabday.com 은 불안이 섞임. 2026-12-05 후보: gutenberg 140 Sinclair The Jungle 1906 'Little Ona is too excited to eat.'(두려움 섞임), gutenberg 45 Anne 1908 'much too excited to eat'(45번은 이미 여러 문서가 씀). 기대를 원인으로 말하는 문장은 아직 없음",
-      "createdAt": "2026-12-05T09:36:12.655Z",
-      "seq": 7622
-    },
-    {
-      "id": "d5fa0af9",
-      "title": "misparking-shared-scooters 보강: 원인 간선",
-      "priority": 30,
-      "note": "2026-11-28 SNS 파편 더함(HN 20423751). 원인 후보: HN 16875942 '벌금 없어서 신경 안 씀', HN 33409068 dockless 반납, clien park/19107206 '아무데나 버리고 가도 되는 게 매력'. 상대 문서 후보 없음(남의 물건 함부로 쓰기 현상 문서 필요)",
-      "createdAt": "2026-12-05T09:36:17.594Z",
-      "seq": 7623
-    },
-    {
-      "id": "d268b9cb",
-      "title": "not-claiming-small-insurance-payouts 보강: 2010년 이전 시기",
-      "priority": 30,
-      "note": "2026-11-28 HN 22388697 SNS 더함. 2010년 이전 출처 못 찾음. 남은 SNS 후보 clien park/16265720(2021), park/19193453(2026)",
-      "createdAt": "2026-12-05T09:36:21.778Z",
-      "seq": 7624
-    },
-    {
-      "id": "7fab5b32",
-      "title": "hesitating-to-take-leave 보강: 원인 간선",
-      "priority": 30,
-      "note": "2026-11-28 1981 csmonitor 072712 파편 추가. 같은 글 'My boss, before I took leave, hauled me into his office, called me weird, and told me to rethink my decision' (270자). 후보: mt.co.kr 2023032012541368585, Kossek 외 2026 EXT_ID:42474984, csmonitor 1994/0802/02182 'fathers tend to restrict their time off'",
-      "createdAt": "2026-12-05T15:09:40.721Z",
-      "seq": 7647
-    },
     {
       "id": "d1f162a0",
       "title": "not-inviting-guests-during-bedbugs 보강: SNS 또는 한국어 파편, hiding-bedbug-infestation 관계",
@@ -155,14 +27,6 @@
       "note": "회차 390~395: 인과 문장 못 찾음. 회차 435: 잊힘 일반의 서운함은 hurt-at-being-forgotten 으로 새로 씀. 생일이 잊혀 우울하다는 인과 문장이 있으면 hurt-at-being-forgotten 이나 birthday-blues 원인 간선 후보",
       "createdAt": "2026-12-05T21:12:34.271Z",
       "seq": 7681
-    },
-    {
-      "id": "6377952e",
-      "title": "hurt-at-being-forgotten 관계: hiding-hurt-over-forgotten-birthday, forgetting-acquaintances-names",
-      "priority": 30,
-      "note": "회차 435 새 문서. 후보: abdn.ac.uk news 12245 2018-09-17 'Being forgotten affects the closeness of relationships because the forgotten person infers that they are less important to the forgetter.', Ray 외 2019 JPSP 초록 abdn.elsevierpure.com. 엘르 에세이 1910642 은 이름을 잊는 쪽 이야기(서운함은 가정)",
-      "createdAt": "2026-12-05T21:12:34.339Z",
-      "seq": 7682
     },
     {
       "id": "c5dec75d",
@@ -859,6 +723,78 @@
       "note": "2026-12-10 snubh.org disease BNO=471 '무의식적 불안감으로 인해 실제 혈압보다 높게 측정', Springer BF02879915 2007 자신을 고혈압으로 여기는 사람이 불안과 백의 효과가 큼. Straight Dope 273613 2004 'If I’m nervous at all when they strap on the BP cuff' (같은 스레드 이미 씀). 원인 상대 문서(진료실 불안 등) 찾을 것",
       "createdAt": "2026-12-10T00:31:52.459Z",
       "seq": 8119
+    },
+    {
+      "id": "3df61e90",
+      "title": "pedestrians-overestimating-night-visibility 관계: 원인, 결과 간선",
+      "priority": 30,
+      "note": "2026-12-05 Tyrrell 2004 Human Factors 초록 '이 때문에 모르는 채 위험한 행동'(결과 후보, 상대 문서 없음). APS 2015 같은 글 운전자도 보행자 발견 정확도 과대평가. 쿠키뉴스 2023-11-30 교통안전공단 흰옷·검은옷 시험 보도는 막힘. 2026-12-10 결과 쪽 후보 '밤에 반사 소품 없이 걷기' 문서가 없어 되돌림",
+      "createdAt": "2026-12-10T03:27:04.078Z",
+      "seq": 8135
+    },
+    {
+      "id": "8e6c43c5",
+      "title": "grazing 결과 간선",
+      "priority": 30,
+      "note": "2026-11-27 PMC8684066 결론 'Grazing increases daily caloric intake and can decrease dietary quality (particularly when grazing in the evening).' 결과 상대 문서 없음. Straight Dope 518972(2009) 'constantly eating and constantly hungry' 후보. 2026-12-05 find 과식·overeat 없음. 과식 문서 새로 쓰기를 먼저 해야 한다",
+      "createdAt": "2026-12-10T03:28:27.662Z",
+      "seq": 8137
+    },
+    {
+      "id": "1780dc79",
+      "title": "eating-poisonous-plants-as-wild-greens 원인 간선",
+      "priority": 30,
+      "note": "2026-11-20 foraging-wild-food 를 상위로 이음. 원인 후보: 서울신문 2021 '이른 봄 잎이나 꽃이 나기 전 뿌리만 보고 구별하기 쉽지 않기 때문', oregonstate poison-hemlock 2018-06 'roots of poison hemlock have been mistaken for wild parsnips'. 원인 상대 문서(생김새로 가려내기 과신 등) 없음. 채취 후보: research.fs.usda.gov/treesearch/55353 Synk 2017 Baltimore foragers 105명",
+      "createdAt": "2026-12-10T03:28:34.094Z",
+      "seq": 8139
+    },
+    {
+      "id": "3bfa6026",
+      "title": "drink-driving 와 driving-overconfidence 관계",
+      "priority": 30,
+      "note": "2026-12-10 unrealistic-optimism 원인 간선은 서울신문 1997 '별 탈 없겠지 요행 심리' 로 그음. driving-overconfidence 쪽 근거 없음. 후보: PMC5309158 2017 'DUI offenders systematically underestimate', PMC4814299 2016 'BAC underestimation can promote the decision to drive after drinking'",
+      "createdAt": "2026-12-10T03:33:56.441Z",
+      "seq": 8140
+    },
+    {
+      "id": "f393ceb9",
+      "title": "too-excited-to-eat 관계: pleasure-of-anticipation 원인 간선",
+      "priority": 30,
+      "note": "2026-11-28 sleepless-before-exciting-day 와 같은 들뜸. '들떠서 때문에 못 먹는다' 를 원인으로 말하는 파편 필요. onefabday.com 은 불안이 섞임. 2026-12-05 후보: gutenberg 140 The Jungle 1906 'Little Ona is too excited to eat.'(두려움 섞임), gutenberg 45 Anne 1908 'much too excited to eat'(45번은 이미 여러 문서가 씀). 기대를 원인으로 말하는 문장은 아직 없음. 2026-12-10 손대지 않고 되돌림",
+      "createdAt": "2026-12-10T03:34:02.056Z",
+      "seq": 8141
+    },
+    {
+      "id": "406240db",
+      "title": "hurt-at-being-forgotten 관계: forgetting-acquaintances-names",
+      "priority": 30,
+      "note": "2026-12-10 hiding-hurt-over-forgotten-birthday 를 하위로 이음. 후보: abdn.ac.uk news 12245 2018-09-17 'Being forgotten affects the closeness of relationships because the forgotten person infers that they are less important to the forgetter.'",
+      "createdAt": "2026-12-10T03:34:25.136Z",
+      "seq": 8142
+    },
+    {
+      "id": "0c73793e",
+      "title": "misparking-shared-scooters 보강: 원인 간선",
+      "priority": 30,
+      "note": "2026-11-28 SNS 파편 더함(HN 20423751). 원인 후보: HN 16875942 '벌금 없어서 신경 안 씀', HN 33409068 dockless 반납, clien park/19107206 '아무데나 버리고 가도 되는 게 매력'. 상대 문서 후보 없음(남의 물건 함부로 쓰기 현상 문서 필요). 2026-12-10 되돌림",
+      "createdAt": "2026-12-10T03:34:33.476Z",
+      "seq": 8143
+    },
+    {
+      "id": "d203a4fb",
+      "title": "not-claiming-small-insurance-payouts 보강: 보험료 인상 걱정 파편",
+      "priority": 30,
+      "note": "2026-12-10 INFORMS 2006 보도자료 더함. 후보: Medical Economics 2010-07-14 'tempting to ignore a minor fender-bender rather than face the premium hikes', Fox Business 2014-12-04 'Lurking behind the pseudodeductible could be laziness', Management Science 2006 ideas.repec v52y2006i8 'reluctant to file insurance claims'",
+      "createdAt": "2026-12-10T03:36:17.292Z",
+      "seq": 8144
+    },
+    {
+      "id": "fae80447",
+      "title": "hesitating-to-take-leave 보강: 원인 간선",
+      "priority": 30,
+      "note": "2026-11-28 1981 csmonitor 072712 파편 추가. 후보: mt.co.kr 2023032012541368585, Kossek 외 2026 EXT_ID:42474984, csmonitor 1994/0802/02182 'fathers tend to restrict their time off'. 2026-12-10 원인 상대 후보 guilt-about-resting(휴가 관련 인과 파편 없음), [^4] 'guilt related to burdening peers' 는 인과 접속 없음",
+      "createdAt": "2026-12-10T03:36:29.682Z",
+      "seq": 8145
     },
     {
       "id": "9634edf0",
@@ -2019,6 +1955,14 @@
       "note": "2026-11-26 재시도. minding-what-others-think 는 결정에서 남의 평가를 의식하는 것이라 상위로 보지 않음. 인과 원문 없음. Schulze 2013 PMC3863960 은 추정이고 대상 문서 없음. Walk Wheel Cycle Trust 2022 는 인과 낱말 없음. 2026-12-09 우선순위 낮춤",
       "createdAt": "2026-12-09T15:11:37.750Z",
       "seq": 8084
+    },
+    {
+      "id": "1c5b77ec",
+      "title": "kissing-absent-loved-ones-letters 관계: long-distance-longing 원인, smelling-absent-loved-ones-clothes 와 공통 상위",
+      "priority": 20,
+      "note": "2026-12-05 Gutenberg 약 340권 정규식 탐색, 인과 원문 없음. 근접 후보 gutenberg 56911 'I kiss them and treasure them most sacredly.'(인과 접속어 없음). 2026-12-10 한국어 '보고 싶어서 편지에 뽀뽀', 영어 'kissed your letter' 검색과 Gutenberg 15941 41309 41310 16646 46013 8113 무소득. Hawthorne 41309 'I kiss that word when I meet it in your letters' 는 원인이 그리움 아님",
+      "createdAt": "2026-12-10T03:28:00.371Z",
+      "seq": 8136
     },
     {
       "id": "9c55db6a",
@@ -4003,6 +3947,22 @@
       "note": "2026-12-10 둘 다 할인·혜택 조건을 맞추려 계획보다 더 사기. 공통 상위 현상과 근거 파편 필요. 공공 파편도 없음",
       "createdAt": "2026-12-10T00:35:38.399Z",
       "seq": 8120
+    },
+    {
+      "id": "09ae7982",
+      "title": "옷장 앞 분노",
+      "priority": 10,
+      "note": "2026-12-10 hellomagazine 451466 2016-06-06 'And, with having nothing to wear comes wardrobe rage.' feeling-of-nothing-to-wear 의 결과 후보. trying-on-outfits 관계 항목은 세 번째 무소득으로 버림",
+      "createdAt": "2026-12-10T03:26:53.425Z",
+      "seq": 8134
+    },
+    {
+      "id": "02e7e3dc",
+      "title": "과식",
+      "priority": 10,
+      "note": "2026-12-10 grazing 결과 간선의 상대. PMC8684066 'Grazing increases daily caloric intake'",
+      "createdAt": "2026-12-10T03:28:27.741Z",
+      "seq": 8138
     },
     {
       "id": "02b2f242",
