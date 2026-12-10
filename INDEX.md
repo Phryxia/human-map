@@ -799,6 +799,7 @@
 - [아무도 부르지 않은 이름 듣기](docs/hearing-ones-name-called.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [아이 갖기 미루기](docs/delaying-childbearing.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [아이 열에 대한 두려움](docs/parental-fever-phobia.md) ([건강과 위험](groups/health-and-safety.md))
+- [아이 체벌하기](docs/physically-punishing-children.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [아이를 낳지 않기로 하기](docs/choosing-not-to-have-children.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [아이를 보육시설에 처음 맡기는 부모의 불안](docs/parental-separation-anxiety-at-childcare.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [아이의 담배 피우는 흉내](docs/pretend-smoking-in-childhood.md) ([건강과 위험](groups/health-and-safety.md))

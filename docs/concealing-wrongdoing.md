@@ -27,7 +27,7 @@
 
 ## 원인
 
-없음.
+- [아이 체벌하기](physically-punishing-children.md)[^2]
 
 ## 결과
 

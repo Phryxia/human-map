@@ -113,6 +113,7 @@
 - [아기에게 쓰는 말투](../docs/infant-directed-speech.md) 어른이 아기에게 말할 때 목소리를 높이고 말을 늘이며 맘마 같은 아기 말을 쓴다.
 - [아기와 한 침대에서 자기](../docs/bed-sharing-with-infant.md) 영아를 둔 어머니가 아기를 자기 침대에 함께 눕혀 재운다.
 - [아이 갖기 미루기](../docs/delaying-childbearing.md) 아이를 가질 생각이 있는 사람이 학업, 일, 결혼 같은 사정을 이유로 첫 아이 갖기를 뒤로 미룬다.
+- [아이 체벌하기](../docs/physically-punishing-children.md) 부모나 교사가 아이의 잘못을 때려서 벌한다.
 - [아이를 낳지 않기로 하기](../docs/choosing-not-to-have-children.md) 결혼했거나 결혼할 사람이 아이를 낳지 않기로 스스로 정한다.
 - [아이를 보육시설에 처음 맡기는 부모의 불안](../docs/parental-separation-anxiety-at-childcare.md) 아이를 처음 어린이집이나 보육시설에 맡기는 부모가 아이와 떨어지는 일을 앞두거나 겪으며 불안과 슬픔, 죄책감을 느낀다.
 - [아이의 분리 불안](../docs/child-separation-anxiety.md) 어린아이가 부모나 양육자와 떨어지거나 양육자가 자리를 뜨면 울고 매달린다.
