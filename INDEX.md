@@ -571,6 +571,7 @@
 - [부끄러운 사실 숨기기](docs/concealing-stigma.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [부끄러워 귀향 피하기](docs/skipping-homecoming-out-of-shame.md) ([남의 시선과 창피함](groups/others-gaze.md), [가까운 사이의 감정과 말](groups/close-relationships.md))
 - [부끄러워 사람 피하기](docs/avoiding-people-out-of-shame.md) ([남의 시선과 창피함](groups/others-gaze.md))
+- [부모 옷과 구두 걸치고 어른 흉내 내기](docs/dressing-up-in-parents-clothes.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [부모가 창피함](docs/embarrassed-by-parents.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [부모를 닮아 가는 자신 알아차리기](docs/noticing-oneself-becoming-like-parents.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [부업](docs/holding-a-second-job.md) ([일터와 일자리](groups/work.md))

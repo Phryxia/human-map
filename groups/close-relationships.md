@@ -88,6 +88,7 @@
 - [변명](../docs/making-excuses-for-mistakes.md) 잘못이나 실수를 지적받은 사람이 책임을 덜려고 그렇게 된 사정을 늘어놓는다.
 - [복수심](../docs/desire-for-revenge.md) 남에게 해를 입거나 모욕당한 사람이 상대에게 같은 고통을 되갚아 주고 싶어 한다.
   - [층간소음 보복](../docs/neighbor-noise-retaliation.md)
+- [부모 옷과 구두 걸치고 어른 흉내 내기](../docs/dressing-up-in-parents-clothes.md) 어린아이가 엄마나 아빠의 구두, 옷, 가방, 모자를 꺼내 걸치고 어른 흉내를 내며 논다.
 - [부모를 닮아 가는 자신 알아차리기](../docs/noticing-oneself-becoming-like-parents.md) 어른이 된 사람이 자기 말이나 표정, 행동에서 부모를 닮은 모습을 알아차린다.
 - [분노 억누르기](../docs/anger-suppression.md) 화가 난 사람이 그 분노를 겉으로 드러내지 않고 억누른다.
   - [화날 때 열까지 세기](../docs/counting-to-ten-when-angry.md)
