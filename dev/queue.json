@@ -1,9 +1,25 @@
 {
   "version": 1,
-  "savedAt": "2026-12-09T21:32:45.557Z",
-  "nextSeq": 8111,
-  "stops": 468,
+  "savedAt": "2026-12-10T00:38:28.707Z",
+  "nextSeq": 8121,
+  "stops": 469,
   "items": [
+    {
+      "id": "f6e46388",
+      "title": "tenants-not-requesting-repairs 보강: SNS 와 한국어 출처",
+      "priority": 50,
+      "note": "2026-12-10 매체 둘, 학술, 공공으로 씀. SNS 와 한국어 출처 못 찾음. 후보: KCUR 2024-12-23 캔자스 저소득 세입자 당국 신고 회피(because they fear risking eviction), PMC12840644 2026-01 'hesitate to report poor conditions either for fear of retaliation from landlords'",
+      "createdAt": "2026-12-10T00:10:50.723Z",
+      "seq": 8116
+    },
+    {
+      "id": "fdd066a7",
+      "title": "signing-lease-without-checking-title 보강: 공공, SNS, 이전 시기 파편",
+      "priority": 50,
+      "note": "2026-12-10 매체 둘, 학술 하나로 씀. 후보: m.korea.kr newsId=148961305 2026-04-07 정책기자단 '권리 관계를 충분히 확인하지 않은 채 계약을 서두르거나'(이 환경 curl 연결 끊김), cctoday 2229104 2026-04-24 '등기부등본을 꼼꼼히 확인하는 문화는 상당 부분 정착됐다'(시기 문단), property118 ?p=30109 2012 '19% mostly trusted a landlord'. 공공 조사 수치 못 찾음",
+      "createdAt": "2026-12-10T00:20:36.584Z",
+      "seq": 8117
+    },
     {
       "id": "b446b48d",
       "title": "concealing-wrongdoing 원인 간선: 처벌하는 환경",
@@ -827,6 +843,22 @@
       "note": "2026-11-20 Straight Dope 345236 page=2 (2006-02-20) 물 틀어 두고 옷 벗기, 207231 (2003-10-13) 데워지는 동안 비누 챙기기 후보. 두 현상 공통 상위(샤워 물 흘려보내기) 후보. 2026-12-05 손대지 않고 되돌림. 2026-12-09 물·샤워 find 에 공통 상위 후보 문서 없음, 되돌림",
       "createdAt": "2026-12-09T21:32:38.345Z",
       "seq": 8110
+    },
+    {
+      "id": "4277f3d3",
+      "title": "symptomatic-dental-attendance 관계: 원인 skipping-care-due-to-cost, 상위 후보",
+      "priority": 30,
+      "note": "2026-12-10 BDJ 2015 sj.bdj.2015.883 'Common reasons for irregular attendance were lack of perceived need for care and concerns about cost of care.'(같은 출처 [^1] 이라 다른 대목 못 씀, 다른 출처 필요). PMC10504811 2022 'drifted into lapsed attendance, in part because of service-related factors'. 상위 medical-care-avoidance 는 필요를 느끼는 사람이라 맞지 않아 뿌리로 둠",
+      "createdAt": "2026-12-10T00:27:53.266Z",
+      "seq": 8118
+    },
+    {
+      "id": "ad2a6d0d",
+      "title": "white-coat-hypertension 관계: 원인 불안",
+      "priority": 30,
+      "note": "2026-12-10 snubh.org disease BNO=471 '무의식적 불안감으로 인해 실제 혈압보다 높게 측정', Springer BF02879915 2007 자신을 고혈압으로 여기는 사람이 불안과 백의 효과가 큼. Straight Dope 273613 2004 'If I’m nervous at all when they strap on the BP cuff' (같은 스레드 이미 씀). 원인 상대 문서(진료실 불안 등) 찾을 것",
+      "createdAt": "2026-12-10T00:31:52.459Z",
+      "seq": 8119
     },
     {
       "id": "9634edf0",
@@ -3963,6 +3995,14 @@
       "note": "2026-12-09 Nawijn 2010 PMID 20234864 휴가 뒤 행복감(PubMed 막힘), BMC s13102-024-00968-5 post-race blues 는 post-event-blues [^3] 에 씀",
       "createdAt": "2026-12-09T21:30:14.154Z",
       "seq": 8107
+    },
+    {
+      "id": "bc2174c7",
+      "title": "padding-cart-for-free-shipping 와 buying-more-for-multibuy-deals 공통 상위",
+      "priority": 10,
+      "note": "2026-12-10 둘 다 할인·혜택 조건을 맞추려 계획보다 더 사기. 공통 상위 현상과 근거 파편 필요. 공공 파편도 없음",
+      "createdAt": "2026-12-10T00:35:38.399Z",
+      "seq": 8120
     },
     {
       "id": "02b2f242",
