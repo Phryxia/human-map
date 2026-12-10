@@ -31,6 +31,7 @@
 ## 원인
 
 - [과음](heavy-drinking.md)[^2]
+- [낙관 편향](unrealistic-optimism.md)[^1]
 
 ## 결과
 
