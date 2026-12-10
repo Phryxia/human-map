@@ -18,6 +18,8 @@
 
 2023년 연구[^5]에서 치료를 마친 성인 암 생존자의 재발 두려움에 영향을 준 주요 요인은 두 가지 이상의 중복 암 진단과 우울 증상이었다.
 
+2025년 미국 국립암연구소의 안내 페이지[^6]는 추적 검진과 선별 검사, 어떤 증상, 가까운 사람의 병, 진단받은 날의 기념일이 모두 걱정을 불러일으킬 수 있다고 적는다.
+
 # 관계
 
 ## 상위
@@ -47,3 +49,4 @@
 [^3]: [SNS] "I try to remind myself that before I had cancer, I would have figured I just injured myself–but of course, I have had cancer now, so I can no longer bet on it not being cancer." (암에 걸리기 전이었다면 그냥 다친 거라고 여겼을 거라고 스스로 되새기려 하지만 물론 이제는 암을 겪었으니 암이 아니라는 데 더는 걸 수 없다.) — Straight Dope Message Board 댓글, 2018-10-04, https://boards.straightdope.com/t/i-had-an-abnormal-screening-mammogram/797018/238, 2026-11-12 접속
 [^4]: [학술] "FCR decreased with age and women reported more FCR than men." (재발 두려움은 나이가 많을수록 줄었고 여성이 남성보다 재발 두려움을 더 보고했다.) — Yvonne L Luigjes-Huizer 외, "What is the prevalence of fear of cancer recurrence in cancer survivors and patients? A systematic review and individual participant data meta-analysis", Psycho-Oncology 31(6), 2022-04-07, https://pmc.ncbi.nlm.nih.gov/articles/PMC9321869/, 2026-11-04 접속
 [^5]: [학술] "암 재발 두려움에 영향을 미치는 주요 요인은 2가지 이상의 중복 암 진단과 우울 증상으로 나타났다." — 박소영, 박아경, 「암 생존자의 암 재발 두려움 및 관련 요인」, 보건사회연구 43(1), 2023, https://www.kihasa.re.kr/hswr/v.43/1/282/%EC%95%94+%EC%83%9D%EC%A1%B4%EC%9E%90%EC%9D%98+%EC%95%94+%EC%9E%AC%EB%B0%9C+%EB%91%90%EB%A0%A4%EC%9B%80+%EB%B0%8F+%EA%B4%80%EB%A0%A8+%EC%9A%94%EC%9D%B8, 2026-11-02 접속
+[^6]: [공공] "Follow-up visits, screenings, certain symptoms, the illness of a loved one, or the anniversary of the date you were diagnosed can all trigger concern." (추적 진료, 선별 검사, 어떤 증상, 사랑하는 사람의 병, 진단받은 날의 기념일이 모두 걱정을 불러일으킬 수 있다.) — National Cancer Institute, "Coping – Life After Cancer Treatment", 2025-04-01, https://www.cancer.gov/about-cancer/coping/survivorship/new-normal, 2026-12-10 접속
