@@ -1,9 +1,57 @@
 {
   "version": 1,
-  "savedAt": "2026-12-10T18:40:00.356Z",
-  "nextSeq": 8175,
-  "stops": 474,
+  "savedAt": "2026-12-10T21:35:55.298Z",
+  "nextSeq": 8191,
+  "stops": 475,
   "items": [
+    {
+      "id": "05958cb6",
+      "title": "excitement-over-new-school-supplies 보강: 학술 파편, 관계",
+      "priority": 50,
+      "note": "2026-12-10 회차 474 신규. Garland 1917 같은 책에 새 장화·모자·책을 떠올리며 잠 못 들었다는 대목(sleepless-before-exciting-day 관계 후보). smelling-books 관계 후보. 학술 후보 Dai·Milkman·Riis 2015 PMC4839284 학기 시작을 시간 표지로 듦(학용품 언급 없음). Antin 1912 Promised Land 새 석판 들고 첫 등교",
+      "createdAt": "2026-12-10T21:19:21.650Z",
+      "seq": 8185
+    },
+    {
+      "id": "7c209007",
+      "title": "marking-childrens-height-on-door-frames 보강: 학술 또는 SNS 파편, 관계",
+      "priority": 50,
+      "note": "2026-12-10 회차 474 신규. 한국어 후보 brunch @henri/165 2026-06-24 문틀 연필 자국 대목. Dickens 883 바로 뒤 줄 'We must take care of the names' 자국 지키기. last-look-at-empty-house, keeping-belongings-of-the-dead 관계 후보. reddit 응답 없음",
+      "createdAt": "2026-12-10T21:23:44.572Z",
+      "seq": 8186
+    },
+    {
+      "id": "c0be8f13",
+      "title": "playing-with-the-box-instead-of-the-toy 보강: 문학 또는 SNS 파편, 관계",
+      "priority": 50,
+      "note": "2026-12-10 회차 474 신규. 후보 thesector 2023-04-24 'children play with the box the toy came in, or even the gift wrapping'(링크 태그로 공백 생김). pretend-play-with-food 관계 후보(대체 놀이). reddit 막힘, NAEYC 403, slq.qld.gov.au blog christmas-tis-season-boxes 본문 추출 빔",
+      "createdAt": "2026-12-10T21:27:50.875Z",
+      "seq": 8187
+    },
+    {
+      "id": "b624d51f",
+      "title": "dressing-up-in-parents-clothes 보강: 학술 파편, 관계",
+      "priority": 50,
+      "note": "2026-12-10 회차 474 신규. 학술 후보 못 찾음(ERIC EJ985595 는 어른 대상, doi 10.1097/dbp.0000000000000726 는 성별 순응). Child-Land 같은 책 DRESSED UP 캡션. pretend-smoking-in-childhood, pretend-play-with-food 관계 후보",
+      "createdAt": "2026-12-10T21:31:34.394Z",
+      "seq": 8188
+    },
+    {
+      "id": "8500dfe9",
+      "title": "throwing-lost-baby-teeth 보강: 매체 또는 SNS 파편, tooth fairy 베개 풍속",
+      "priority": 50,
+      "note": "2026-12-10 회차 474 신규. Frontiers fdmed.2021.698144 의 pillow ritual 대목(문장 전체 209자). Frazer 3623 바로 뒤 라로통가 지붕 이엉 기도. folklore.usc.edu magpies-and-baby-teeth TLS 실패. 한국어 매체 후보 못 찾음, folkency.nfm.go.kr 미확인",
+      "createdAt": "2026-12-10T21:34:11.683Z",
+      "seq": 8189
+    },
+    {
+      "id": "ece907b5",
+      "title": "hiding-by-covering-eyes 보강: 다른 시기의 문학 또는 SNS 파편",
+      "priority": 50,
+      "note": "2026-12-10 회차 474 신규. 파편 셋 모두 2012년(Russell·Gee·Bullard 연구와 그 보도). Gutenberg 문학 장면 미탐색. ERIC HTML 판 타임아웃, JSON API 로 확인",
+      "createdAt": "2026-12-10T21:35:42.619Z",
+      "seq": 8190
+    },
     {
       "id": "0fd15a5d",
       "title": "keeping-meals-warm-for-latecomers 관계: waiting-up-for-family, 보온밥솥 이후 시기",
@@ -683,6 +731,14 @@
       "note": "회차 473: 매체 4, 학술 1. 문학 후보 Plutarch De curiositate perseus(발행일 미상), cam.ac.uk 2016-02-25 Paul Pry 희곡 소개. SNS 후보 없음",
       "createdAt": "2026-12-10T18:31:27.089Z",
       "seq": 8170
+    },
+    {
+      "id": "bffda60d",
+      "title": "asking-for-the-same-story-again 관계: rereading-favorite-books, reading-aloud-to-family",
+      "priority": 30,
+      "note": "2026-12-10 회차 474 신규. 학술 후보 Horst 2013 Frontiers fpsyg.2013.00149 'repetition can actually increase enjoyment from videos and stories'. Kipling St. Nicholas 1897 서문(kiplingsociety ?p=8598) 낱말 하나도 바꿀 수 없었다는 대목. Chesterton Orthodoxy 1908 'Do it again'",
+      "createdAt": "2026-12-10T21:09:38.496Z",
+      "seq": 8184
     },
     {
       "id": "9634edf0",
