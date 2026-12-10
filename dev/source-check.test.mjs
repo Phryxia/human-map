@@ -106,6 +106,14 @@ test('fetchText: 제목이 "- Maintenance" 로 끝나는 점검 페이지도 UNR
   assert.equal(page.ok, false)
   assert.match(page.reason, /점검 페이지/)
 })
+test('fetchText: 본문 6KB 뒤에 점검 안내가 오는 NBER 점검 페이지도 UNREACHABLE 로 본다', async () => {
+  // www.nber.org/papers/w9140, w31499: 2026-12-10 글과 홈 모두 200 으로 온 7KB 점검 페이지. 안내 문장은 CSS 뒤 6494바이트에 있다
+  const down = '<!DOCTYPE html><html><head><title>NBER: National Bureau of Economic Research</title><style>' + 'x'.repeat(6400) + '</style></head><body><h1>NBER Logo</h1><p>The NBER website and some associated back-office functions are currently unavailable. Our IT team is working to restore normal operations.</p></body></html>'
+  const fetchImpl = async () => ({ok: true, status: 200, headers: new Map([['content-type', 'text/html']]), text: async () => down})
+  const page = await fetchText('https://www.nber.org/papers/w9140', {fetchImpl, fallbackImpl: fetchImpl, quote: 'subjective probabilities of survival', challengeDelay: 0})
+  assert.equal(page.ok, false)
+  assert.match(page.reason, /점검 페이지/)
+})
 test('fetchText: 제목 중간에 maintenance 가 든 글은 점검 페이지로 보지 않는다', async () => {
   const article = '<html><head><title>Home maintenance tips for winter - Example</title></head><body><p>avoided opening their bills</p></body></html>'
   const fetchImpl = async () => ({ok: true, status: 200, headers: new Map([['content-type', 'text/html']]), text: async () => article})

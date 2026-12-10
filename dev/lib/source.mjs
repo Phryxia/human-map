@@ -51,7 +51,9 @@ export const CHALLENGE_PATTERNS = [/recaptcha\/challengepage/i, /<title>Just a m
 
 // 200 으로 오지만 본문 대신 사이트 점검 안내를 띄우는 페이지. Statistics Canada 는 VERIFIED 였던 글 자리에 점검 페이지를 줬다(2026-10-21).
 // OneFamily 는 "OneFamily - Maintenance" 제목의 점검 페이지를 줬다(2026-10-21). 제목 중간의 maintenance 는 글 제목일 수 있어 끝에 올 때만 본다.
+// NBER 는 글과 홈 모두에 사이트 이름 제목의 점검 페이지를 줬고 안내 문장은 CSS 뒤 6494바이트에 있었다(2026-12-10). 그래서 앞 10000자를 본다.
 export const MAINTENANCE_PATTERNS = [
+  /The NBER website and some associated back-office functions are currently unavailable/i,
   /<title>[^<]*website is currently unavailable/i,
   /<title>\s*(?:[^<]*[-|:–]\s*)?(?:site |website )?(?:under )?maintenance\s*<\/title>/i,
 ]
@@ -98,7 +100,7 @@ async function fetchOnce(url, ua, {timeout, fetchImpl}) {
     const body = res.arrayBuffer ? decodeBody(new Uint8Array(await res.arrayBuffer()), ct) : await res.text()
     if (RATE_LIMIT_PATTERNS.some(re => re.test(body.slice(0, 5000)))) return {ok: false, reason: '요청 제한'}
     if (CHALLENGE_PATTERNS.some(re => re.test(body.slice(0, 5000)))) return {ok: false, reason: '봇 확인 페이지'}
-    if (MAINTENANCE_PATTERNS.some(re => re.test(body.slice(0, 5000)))) return {ok: false, reason: '점검 페이지'}
+    if (MAINTENANCE_PATTERNS.some(re => re.test(body.slice(0, 10000)))) return {ok: false, reason: '점검 페이지'}
     const text = extractText(body, ct)
     return text === null ? {ok: false, reason: `텍스트가 아니다 (${ct})`} : {ok: true, text}
   } catch (e) { return {ok: false, reason: e.name === 'TimeoutError' || e.cause?.code === 'UND_ERR_CONNECT_TIMEOUT' ? '타임아웃' : e.cause?.code ? `${e.message} (${e.cause.code})` : e.message} }
