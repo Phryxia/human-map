@@ -20,6 +20,8 @@
 
 2022년 기사[^8]에 따르면 귀성 자제령이 내려진 해에는 명절 직후의 이혼 건수가 예년보다 줄었다.
 
+2024년 게시글[^9]의 글쓴이는 남편과 둘이 지낼 때는 좋은데 명절만 되면 이혼 생각이 난다고 썼다.
+
 # 관계
 
 ## 상위
@@ -52,3 +54,4 @@
 [^6]: [매체] "in some cases people with children might say 'look we're just gonna have one more Christmas with the kids and then in the new year I'm gonna do something about it'." (어떤 경우 자녀가 있는 사람들은 '아이들과 크리스마스를 한 번만 더 보내고 새해에 어떻게든 하겠다'고 말하기도 한다.) — RNZ, "Divorce applications rise sharply after Christmas", 2019-01-07, https://www.rnz.co.nz/news/national/379640/divorce-applications-rise-sharply-after-christmas, 2026-11-28 접속
 [^7]: [매체] "시집 스트레스로 이혼을 결정하게 됐어요." — 박효주, 「"명절마다 싸운다"…연휴 끝나면 정말 이혼 급증할까?[팩트체크]」, 머니투데이, 2021-09-21, https://news.mt.co.kr/mtview.php?no=2021091712145174264, 2026-11-28 접속
 [^8]: [매체] "'귀성 자제령'이 내려진 그해 2월에는 8232건, 3월은 7296건으로 줄어들었고 9월 9536건, 10월 9347건으로 명절 직후 이혼 건수는 과거 사례와 비교해 감소하는 모습을 보였습니다." — CBS노컷뉴스, 「[그래?픽!]부엌만 '콕'?…코로나가 바꾼 '명절 이혼' 풍경」, 2022-01-24, https://nocutnews.co.kr/news/5692435, 2026-11-28 접속
+[^9]: [SNS] "남편이랑 둘이 지낼땐 좋은데 명절만 되면 이혼 생각나.." — 블라인드 게시글, 2024-02-09, https://www.teamblind.com/kr/post/%EB%AA%85%EC%A0%88%EB%A7%88%EB%8B%A4-%EC%9D%B4%ED%98%BC-%EC%83%9D%EA%B0%81%EB%82%9C%EB%8B%A4%E3%85%A0%E3%85%A0-qn3mTuL1, 2026-12-10 접속
