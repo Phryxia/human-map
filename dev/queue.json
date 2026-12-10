@@ -1,25 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-10T06:33:56.493Z",
-  "nextSeq": 8148,
-  "stops": 471,
+  "savedAt": "2026-12-10T09:54:46.656Z",
+  "nextSeq": 8152,
+  "stops": 472,
   "items": [
-    {
-      "id": "d1f162a0",
-      "title": "not-inviting-guests-during-bedbugs 보강: SNS 또는 한국어 파편, hiding-bedbug-infestation 관계",
-      "priority": 30,
-      "note": "2026-12-05 회차 433: 후보 Mumsnet 5435579 2025-11-12 'the thought of sending hitchhikers home with friends and family makes me feel sick', 3415856 2018-11-06. Mumsnet 은 source-check 403. 한국어 커뮤니티(더쿠 403, 에펨 430, 82cook·클리앙 대목 없음)",
-      "createdAt": "2026-12-05T15:37:55.279Z",
-      "seq": 7650
-    },
-    {
-      "id": "6b7a427e",
-      "title": "prying-into-personal-matters 관계: unsolicited-advice·nagging",
-      "priority": 30,
-      "note": "2026-11-29 회차 381: 상위 curiosity 는 Iezzoni 외 2015. 회차 383~391: 서울신문 20240915500021, Above the Law 2016-11-23, 영어 명절 질문 기사 모두 한 문장 인과 없음. 회차 395·435: 손대지 않고 되돌림. laughing-off-holiday-nagging 원인 후보는 '질문 때문에 웃어넘긴다' 문장 필요",
-      "createdAt": "2026-12-05T21:06:57.427Z",
-      "seq": 7680
-    },
     {
       "id": "87f55d0c",
       "title": "birthday-blues 관계: hiding-hurt-over-forgotten-birthday",
@@ -77,14 +61,6 @@
       "seq": 7709
     },
     {
-      "id": "12e3f48c",
-      "title": "avoiding-aids-that-look-old 보강: 2000년 이전 파편",
-      "priority": 30,
-      "note": "회차 437: Collingwood Adventures in Silence 1923 gutenberg 61918 열림. 귀먹음을 숨긴다는 대목(refusing to admit our condition)만 있고 보조기구가 늙어 보인다는 대목 없음. TIME 1939 time.com/archive/6762098 'badge of disgrace' 미확인",
-      "createdAt": "2026-12-06T03:28:18.278Z",
-      "seq": 7712
-    },
-    {
       "id": "4ecd5754",
       "title": "peeping-through-keyholes 관계: 엿듣기 문서들과의 상위 후보",
       "priority": 30,
@@ -115,14 +91,6 @@
       "note": "2026-12-01 회차 398 note: 설레는 날 전날 옷을 꺼내 두는 인과 문장 필요. 회차 399: educationpost.org first-day-jitters-teachers-get-them-too 에 'I've picked out my first-day outfit' 와 'I can't sleep' 이 같은 글에 있으나 Cloudflare 차단. 인과 아님",
       "createdAt": "2026-12-06T09:26:25.211Z",
       "seq": 7739
-    },
-    {
-      "id": "9c29ad22",
-      "title": "waving-back-at-a-wave-meant-for-someone-else 보강: 2000년대 파편, 학술 파편",
-      "priority": 30,
-      "note": "2026-12-01 회차 401: CBS 2013, Yahoo!知恵袋 q11179469606 2017 더함. 회차 439: Springer s13414-019-01948-5 본문은 악수·하이파이브 어색함이라 이 장면 아님. csmonitor 2004/0924/p18s03-hfes 는 상대가 사람을 잘못 알아본 장면이라 다름(관계 후보). straightdope The guilty hand 2004-12-19 없음",
-      "createdAt": "2026-12-06T09:27:35.833Z",
-      "seq": 7740
     },
     {
       "id": "fb79446a",
@@ -803,6 +771,22 @@
       "note": "회차 470: able2know topic/292545-1 2015-09-10 댓글 스트레스 쌓인 시기 매일 같은 자리에서 돌을 찼다, myLot 2269947 2010-03-09 답글 'I can get bored' 지루해서 찬다. 인과 문장이면 boredom 원인 간선 후보. 1866 Gaskell Wives and Daughters gutenberg 4274(이미 3문서 사용) 생각에 잠겨 조약돌 차기, 1923 Walpole Jeremy and Hamlet gutenberg.net.au 0400281h 외톨이 아이",
       "createdAt": "2026-12-10T06:33:55.648Z",
       "seq": 8147
+    },
+    {
+      "id": "b89b8112",
+      "title": "not-inviting-guests-during-bedbugs 관계: hiding-bedbug-infestation",
+      "priority": 30,
+      "note": "회차 471: Substack 댓글 2026-01-11 ronamaynard.substack.com/p/my-bedbug-war/comments 를 SNS 파편으로 더함. 같은 페이지 저자 답글 'you have to be careful who you tell' 은 숨김. 숨기려고 손님을 부르지 않는다는 한 문장 인과가 필요. Straight Dope 416135 2007-08-19 'Who would want to come over' 는 두려움일 뿐",
+      "createdAt": "2026-12-10T09:10:03.869Z",
+      "seq": 8150
+    },
+    {
+      "id": "a2740392",
+      "title": "prying-into-personal-matters 관계: unsolicited-advice·nagging",
+      "priority": 30,
+      "note": "2026-11-29 회차 381: 상위 curiosity 는 Iezzoni 외 2015. 회차 383~391: 서울신문 20240915500021, Above the Law 2016-11-23, 영어 명절 질문 기사 모두 한 문장 인과 없음. 회차 395·435·471: 손대지 않고 되돌림. laughing-off-holiday-nagging 원인 후보는 '질문 때문에 웃어넘긴다' 문장 필요",
+      "createdAt": "2026-12-10T09:10:13.084Z",
+      "seq": 8151
     },
     {
       "id": "9634edf0",
