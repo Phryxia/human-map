@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-10T03:36:43.425Z",
-  "nextSeq": 8146,
-  "stops": 470,
+  "savedAt": "2026-12-10T06:33:56.493Z",
+  "nextSeq": 8148,
+  "stops": 471,
   "items": [
     {
       "id": "d1f162a0",
@@ -795,6 +795,14 @@
       "note": "2026-11-28 1981 csmonitor 072712 파편 추가. 후보: mt.co.kr 2023032012541368585, Kossek 외 2026 EXT_ID:42474984, csmonitor 1994/0802/02182 'fathers tend to restrict their time off'. 2026-12-10 원인 상대 후보 guilt-about-resting(휴가 관련 인과 파편 없음), [^4] 'guilt related to burdening peers' 는 인과 접속 없음",
       "createdAt": "2026-12-10T03:36:29.682Z",
       "seq": 8145
+    },
+    {
+      "id": "032b7d12",
+      "title": "kicking-stones-while-walking 관계: boredom, 스트레스 풀기",
+      "priority": 30,
+      "note": "회차 470: able2know topic/292545-1 2015-09-10 댓글 스트레스 쌓인 시기 매일 같은 자리에서 돌을 찼다, myLot 2269947 2010-03-09 답글 'I can get bored' 지루해서 찬다. 인과 문장이면 boredom 원인 간선 후보. 1866 Gaskell Wives and Daughters gutenberg 4274(이미 3문서 사용) 생각에 잠겨 조약돌 차기, 1923 Walpole Jeremy and Hamlet gutenberg.net.au 0400281h 외톨이 아이",
+      "createdAt": "2026-12-10T06:33:55.648Z",
+      "seq": 8147
     },
     {
       "id": "9634edf0",
