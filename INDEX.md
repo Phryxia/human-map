@@ -664,6 +664,7 @@
 - [새 물건 머리맡에 두고 자기](docs/sleeping-with-new-things-by-the-pillow.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [새 옷 입는 설렘](docs/new-clothes-excitement.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [새 일터나 새 학교 첫날의 떨림](docs/first-day-nerves.md) ([일터와 일자리](groups/work.md))
+- [새 학용품에 설레기](docs/excitement-over-new-school-supplies.md) ([시간과 하루 습관](groups/daily-time.md))
 - [새끼 야생동물 데려오기](docs/taking-home-young-wildlife.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [새치기를 보고도 말하지 않기](docs/staying-silent-at-line-cutting.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [새치기에 항의하기](docs/confronting-line-cutters.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))

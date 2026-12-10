@@ -42,6 +42,7 @@
 - [불 쑤석이기](../docs/poking-the-fire.md) 난롯불이나 모닥불 앞에 앉은 사람이 타는 불을 자꾸 들쑤시고 손본다.
 - [불과 전자제품 켜 두기](../docs/leaving-lights-on.md) 방을 나가거나 기기를 다 쓴 사람이 불이나 전자제품을 끄지 않고 켜 둔다.
 - [상습 지각](../docs/chronic-lateness.md) 약속이나 정해진 시간에 번번이 늦는 사람이 스스로는 제시간에 올 수 있다고 여긴다.
+- [새 학용품에 설레기](../docs/excitement-over-new-school-supplies.md) 학교에 들어가거나 새 학기를 앞둔 아이가 새 공책과 연필과 책을 장만하며 설레고 그 새것을 즐긴다.
 - [새해 결심 세우기](../docs/making-new-years-resolutions.md) 새해를 맞는 사람이 그해에 고치거나 이룰 일을 결심으로 정한다.
 - [새해 해돋이 보기](../docs/watching-new-years-first-sunrise.md) 새해 첫날 새벽에 사람들이 해돋이 명소를 찾아가 첫 해를 보며 소원을 빈다.
 - [샤워 오래 하기](../docs/taking-long-showers.md) 샤워하는 사람이 따뜻한 물을 틀어 둔 채 샤워 부스 안에 오래 머문다.
