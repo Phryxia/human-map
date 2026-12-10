@@ -45972,5 +45972,29 @@
     "last": "2026-12-10",
     "result": "VERIFIED",
     "lastVerified": "2026-12-10"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:3336140%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-10",
+    "last": "2026-12-10",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-10"
+  },
+  "https://boards.straightdope.com/t/doesvisiting-the-doctor-raise-your-blood-pressure/273613": {
+    "first": "2026-12-10",
+    "last": "2026-12-10",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-10"
+  },
+  "https://kormedi.com/1792852/": {
+    "first": "2026-12-10",
+    "last": "2026-12-10",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-10"
+  },
+  "https://www.nhlbi.nih.gov/health/high-blood-pressure/diagnosis": {
+    "first": "2026-12-10",
+    "last": "2026-12-10",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-10"
   }
 }
