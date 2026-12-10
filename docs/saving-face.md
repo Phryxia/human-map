@@ -27,6 +27,7 @@
 ## 하위
 
 - [얕보였다고 느낄 때 일부러 큰돈 쓰기](spending-big-after-being-snubbed.md)
+- [부유한 척하기](faking-wealth.md)
 
 ## 원인
 

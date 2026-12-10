@@ -61,7 +61,6 @@
   - [배우자 몰래 비상금 모으기](../docs/secret-stash-from-spouse.md)
 - [벌금 내지 않기](../docs/not-paying-fines.md) 벌금이나 범칙금을 받은 사람이 그 돈을 기한 안에 내지 않거나 내지 않을까 생각한다.
 - [복권 구매](../docs/buying-lottery-tickets.md) 사람이 당첨을 바라며 복권을 산다.
-- [부유한 척하기](../docs/faking-wealth.md) 남에게 가난해 보이기 싫은 사람이 빌린 물건이나 연출한 사진으로 실제보다 부유해 보이게 꾸민다.
 - [뷔페 접시 넘치게 담기](../docs/overfilling-buffet-plates.md) 뷔페에서 손님이 먹을 수 있는 양보다 많이 접시에 담고 남긴다.
 - [빈 방에 불 켜 두기](../docs/leaving-lights-on-in-empty-rooms.md) 방을 나서거나 집을 비우는 사람이 불을 끄지 않고 켜 둔 채 둔다.
 - [빈손으로 나가기 미안해 물건 사기](../docs/buying-out-of-guilt-to-salespeople.md) 점원이나 판매원이 오래 응대하거나 공을 들인 가게에서 손님이 빈손으로 나가기 미안해 살 생각이 없던 물건을 산다.
