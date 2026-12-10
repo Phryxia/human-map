@@ -36,8 +36,14 @@
 - [남의 불행에 대한 기쁨](../docs/schadenfreude.md) 남의 불행이나 실패를 보거나 떠올린 사람이 기쁨을 느낀다.
   - [경쟁 집단의 불행에 대한 기쁨](../docs/intergroup-schadenfreude.md)
 - [남의 비위 맞추기](../docs/people-pleasing.md) 사람이 남에게 인정받으려고 자기의 바람보다 남의 바람을 앞세워 맞춘다.
-- [남의 사적인 기록 몰래 보기](../docs/reading-others-private-writing.md) 가족이나 연인처럼 가까이 지내는 사람의 일기, 편지, 메시지 같은 사적인 기록을 그 사람 몰래 읽는다.
-  - [연인의 휴대폰 몰래 보기](../docs/snooping-on-partners-phone.md)
+- [남의 사생활 엿보기](../docs/snooping.md) 사람이 다른 사람의 대화나 방이나 물건이나 기록 같은 사적인 일을 그 사람 몰래 엿보거나 엿듣는다.
+  - [남의 사적인 기록 몰래 보기](../docs/reading-others-private-writing.md)
+    - [연인의 휴대폰 몰래 보기](../docs/snooping-on-partners-phone.md)
+  - [남의 집 살림 엿보기](../docs/snooping-in-hosts-home.md)
+    - [남의 집 약장 엿보기](../docs/peeking-into-hosts-medicine-cabinet.md)
+  - [낯선 사람의 대화 엿듣기](../docs/eavesdropping-on-strangers.md)
+  - [열쇠구멍으로 엿보고 엿듣기](../docs/peeping-through-keyholes.md)
+  - [자기에 대한 말 엿듣기](../docs/overhearing-talk-about-oneself.md)
 - [남의 아기 안아 보기 꺼리기](../docs/reluctance-to-hold-others-babies.md) 아기를 키워 보지 않은 어른이 남의 아기를 보러 가거나 안아 보라는 권유를 받으면 어색해하고 안기를 피한다.
 - [남의 자식과 내 자식 비교하기](../docs/comparing-children-to-others.md) 부모가 남의 집 아이나 친척 아이를 본보기로 삼아 자기 자녀와 견준다.
 - [내가 죽으면 다들 미안해하리라는 상상](../docs/imagining-others-sorry-at-own-death.md) 서운하거나 억울한 사람이 자기가 죽은 뒤 주변 사람들이 놀라고 슬퍼하고 미안해하는 모습을 상상한다.
@@ -136,7 +142,6 @@
 - [연인끼리 부르는 애칭](../docs/pet-names-between-partners.md) 연인이나 부부가 서로를 본명 대신 둘만 쓰는 다정한 이름으로 부른다.
 - [연인에게 맞춰 취향 바꾸기](../docs/changing-tastes-for-a-partner.md) 연애하는 사람이 연인이 좋아하는 음식, 음악, 취미를 따라 하거나 좋아하게 되어 자기 취향을 상대 쪽으로 옮긴다.
 - [연인을 일부러 질투하게 만들기](../docs/inducing-partner-jealousy.md) 연인을 둔 사람이 연인의 관심을 확인하거나 앙갚음하려고 다른 사람과 가까운 척하며 연인이 질투하게 만든다.
-- [열쇠구멍으로 엿보고 엿듣기](../docs/peeping-through-keyholes.md) 닫힌 문 너머가 궁금하거나 걱정되는 사람이 열쇠구멍에 눈이나 귀를 대고 안을 엿보거나 엿듣는다.
 - [옛 친구를 다시 만나 처지 견주기](../docs/comparing-lives-with-old-friends.md) 오랜만에 옛 친구나 동창을 만난 사람이 상대의 직업, 지위, 형편을 듣고 자기 처지와 견주며 기분이나 태도가 바뀐다.
 - [옛 친구에게 연락하기 망설이기](../docs/hesitating-to-contact-old-friends.md) 연락이 끊긴 친구를 다시 보고 싶은 사람이 상대가 이상하게 보거나 어색해할까 봐 먼저 연락하기를 망설인다.
 - [용서하기](../docs/forgiveness.md) 자기에게 잘못한 사람을 두고 잘못을 당한 사람이 원한과 앙갚음하려는 마음을 내려놓는다.
@@ -165,7 +170,6 @@
   - [층간소음 참기](../docs/enduring-neighbor-noise.md)
   - [힘든 사정 털어놓지 않기](../docs/keeping-hardship-to-oneself.md)
     - [아픈 것을 가족에게 숨기기](../docs/hiding-illness-from-family.md)
-- [자기에 대한 말 엿듣기](../docs/overhearing-talk-about-oneself.md) 자기 이야기를 하는 다른 사람들의 대화를 그 자리에 없는 줄 아는 상태에서 사람이 몰래 듣는다.
 - [자녀 사진을 소셜 미디어에 올리기](../docs/sharenting.md) 부모가 자녀의 사진과 일상을 소셜 미디어에 올린다.
 - [자녀 시험 날 시험장 밖에서 빌기](../docs/praying-outside-exam-hall.md) 대입 시험을 치르는 자녀를 둔 부모가 시험 날 시험장 밖이나 교회와 절에서 시험이 끝날 때까지 기다리며 합격을 빈다.
 - [자식 자랑](../docs/bragging-about-children.md) 부모가 다른 사람 앞에서 자기 자녀의 외모나 대학, 직장을 자랑한다.

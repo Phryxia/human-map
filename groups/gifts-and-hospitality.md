@@ -13,8 +13,6 @@
   - [멈춰 준 운전자에게 인사하기](../docs/thanking-drivers-at-crosswalks.md)
   - [비상등으로 고마움 전하기](../docs/hazard-light-thank-you.md)
 - [김장 품앗이](../docs/kimjang-together.md) 늦가을에 가족과 이웃이 한자리에 모여 겨울에 먹을 김치를 함께 담그고 나눠 가진다.
-- [남의 집 살림 엿보기](../docs/snooping-in-hosts-home.md) 남의 집에 손님으로 간 사람이 주인이 보지 않는 사이 그 집의 찬장이나 수납장을 열어 살림을 살펴본다.
-  - [남의 집 약장 엿보기](../docs/peeking-into-hosts-medicine-cabinet.md)
 - [남의 책장 훑어보기](../docs/browsing-others-bookshelves.md) 남의 집이나 방에 들어간 사람이 그곳 책장의 책을 훑어보며 주인이 어떤 사람인지 가늠한다.
 - [도움받을 때의 자존감 위협](../docs/threat-in-receiving-help.md) 자기보다 가진 것이 많은 사람에게 도움을 받는 사람이 자신을 낮게 느끼고 그 도움을 밀어내거나 스스로 해결하려 한다.
   - [얻어먹기 거절](../docs/declining-free-meals-out-of-pride.md)

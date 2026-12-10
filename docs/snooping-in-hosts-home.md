@@ -4,7 +4,7 @@
 
 남의 집에 손님으로 간 사람이 주인이 보지 않는 사이 그 집의 찬장이나 수납장을 열어 살림을 살펴본다.
 
-묶음: [선물, 대접과 예의](../groups/gifts-and-hospitality.md)
+묶음: [가까운 사이의 감정과 말](../groups/close-relationships.md)
 
 # 서술
 
@@ -26,7 +26,7 @@
 
 ## 상위
 
-없음.
+- [남의 사생활 엿보기](snooping.md)
 
 ## 하위
 

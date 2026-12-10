@@ -4,7 +4,7 @@
 
 공공장소에서 사람이 가까이 있는 낯선 사람들이 나누는 대화를 몰래 귀 기울여 듣는다.
 
-묶음: [낯선 사람과 공공장소](../groups/strangers-and-public-places.md)
+묶음: [가까운 사이의 감정과 말](../groups/close-relationships.md)
 
 # 서술
 
@@ -20,7 +20,7 @@
 
 ## 상위
 
-없음.
+- [남의 사생활 엿보기](snooping.md)
 
 ## 하위
 

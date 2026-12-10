@@ -4,7 +4,7 @@
 
 남의 집에 손님으로 간 사람이 그 집 욕실의 약장을 몰래 열어 본다.
 
-묶음: [선물, 대접과 예의](../groups/gifts-and-hospitality.md)
+묶음: [가까운 사이의 감정과 말](../groups/close-relationships.md)
 
 # 서술
 
