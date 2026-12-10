@@ -37,6 +37,7 @@
 - [강한 감정에 기절하기](docs/fainting-from-strong-emotion.md) ([건강과 위험](groups/health-and-safety.md))
 - [같은 메뉴만 주문하기](docs/ordering-the-same-dish.md) ([시간과 하루 습관](groups/daily-time.md))
 - [같은 이야기 되풀이](docs/retelling-same-story.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [같은 이야기를 또 들려 달라고 조르기](docs/asking-for-the-same-story-again.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [개인정보 유출 걱정](docs/privacy-concern.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [개인정보 적힌 우편물과 송장 그대로 버리기](docs/discarding-mail-without-shredding.md) ([건강과 위험](groups/health-and-safety.md))
 - [개점 전 줄서기](docs/lining-up-before-opening.md) ([돈과 소비](groups/money.md))

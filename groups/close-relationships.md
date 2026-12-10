@@ -8,6 +8,7 @@
 - [가까운 사람의 발소리 알아듣기](../docs/recognizing-footsteps-of-close-people.md) 함께 사는 가족이나 기다리는 사람의 발소리를 들은 사람이 그 사람을 보지 않고도 누구인지 알아본다.
 - [가족을 요양시설에 들인 죄책감](../docs/nursing-home-placement-guilt.md) 나이 든 가족을 요양시설에 들인 사람이 그 결정을 두고 죄책감을 느낀다.
 - [같은 이야기 되풀이](../docs/retelling-same-story.md) 자기 지난 일을 이야기하는 사람이 이미 그 이야기를 들은 상대에게 같은 이야기를 다시 들려준다.
+- [같은 이야기를 또 들려 달라고 조르기](../docs/asking-for-the-same-story-again.md) 어린아이가 이미 아는 이야기나 그림책을 몇 번이고 다시 들려 달라고 하고 낱말이 바뀌면 바로잡는다.
 - [거듭 안심을 구하는 사람 곁에서 지치기](../docs/wearing-out-from-giving-reassurance.md) 가까운 사람이 거듭 안심을 구하면 안심시켜 주던 사람이 지치고 그 사람에게서 멀어진다.
 - [거절당할 두려움](../docs/fear-of-rejection.md) 사람이 다른 사람에게 다가가거나 마음을 드러낼 때 거절당할까 봐 두려워한다.
   - [성관계 청을 거절당할 두려움](../docs/fear-of-sexual-rejection.md)
