@@ -157,6 +157,7 @@
   - [불만 제기 회피](../docs/non-complaining.md)
     - [머리가 마음에 들지 않아도 미용사에게 괜찮다고 답하기](../docs/saying-haircut-is-fine.md)
     - [반품 포기](../docs/abandoning-returns.md)
+    - [보복이 두려워 수리 요청하지 않기](../docs/tenants-not-requesting-repairs.md)
     - [음식이 마음에 들지 않아도 괜찮다고 답하기](../docs/saying-food-is-fine.md)
     - [조용한 이탈](../docs/silent-exit.md)
   - [직장 문제를 윗사람에게 말하지 않기](../docs/employee-silence.md)

@@ -34,6 +34,7 @@
 - [조용한 이탈](silent-exit.md)
 - [음식이 마음에 들지 않아도 괜찮다고 답하기](saying-food-is-fine.md)
 - [머리가 마음에 들지 않아도 미용사에게 괜찮다고 답하기](saying-haircut-is-fine.md)
+- [보복이 두려워 수리 요청하지 않기](tenants-not-requesting-repairs.md)
 
 ## 원인
 
