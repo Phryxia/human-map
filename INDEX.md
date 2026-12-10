@@ -458,6 +458,7 @@
 - [무단횡단](docs/jaywalking.md) ([길과 운전](groups/roads-and-driving.md))
 - [무더위 쉼터 가지 않기](docs/not-using-cooling-centers.md) ([건강과 위험](groups/health-and-safety.md))
 - [무료 체험 해지 잊기](docs/forgetting-to-cancel-free-trial.md) ([돈과 소비](groups/money.md))
+- [무료배송 기준 맞추려고 더 담기](docs/padding-cart-for-free-shipping.md) ([돈과 소비](groups/money.md))
 - [무서운 장면 앞에서 눈 가리기](docs/covering-eyes-at-frightening-sights.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [무서움 즐기기](docs/recreational-fear.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [무성애](docs/asexuality.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
