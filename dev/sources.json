@@ -149,26 +149,26 @@
   },
   "https://ideas.repec.org/a/ucp/jpolec/v98y1990i6p1325-48.html": {
     "first": "2026-10-16",
-    "last": "2026-10-21",
+    "last": "2026-12-10",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-12-10"
   },
   "https://dlab.sauder.ubc.ca/sjdm/journal/06131/jdm06131.htm": {
     "first": "2026-10-16",
-    "last": "2026-10-21",
-    "result": "VERIFIED",
+    "last": "2026-12-10",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-10-21"
   },
   "https://news.bizwatch.co.kr/article/industry/2019/10/21/0019": {
     "first": "2026-10-16",
-    "last": "2026-10-21",
+    "last": "2026-12-10",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-12-10"
   },
   "https://sgsg.hankyung.com/article/2022122619061": {
     "first": "2026-10-16",
-    "last": "2026-10-21",
-    "result": "VERIFIED",
+    "last": "2026-12-10",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-10-21"
   },
   "https://www.fnnews.com/news/202111121450101495": {
@@ -40564,9 +40564,9 @@
   },
   "https://m.ohmynews.com/NWS_Web/Mobile/at_pg.aspx?CNTN_CD=A0002756604": {
     "first": "2026-12-01",
-    "last": "2026-12-06",
+    "last": "2026-12-10",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-06"
+    "lastVerified": "2026-12-10"
   },
   "https://standardebooks.org/ebooks/charles-dickens/great-expectations/text/chapter-8": {
     "first": "2026-12-02",

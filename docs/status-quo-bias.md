@@ -29,6 +29,7 @@
 ## 원인
 
 - [손실 회피](loss-aversion.md)[^6]
+- [소유 효과](endowment-effect.md)[^6]
 
 ## 결과
 
