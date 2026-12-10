@@ -93,7 +93,6 @@
 - [사랑의 자물쇠 걸기](../docs/hanging-love-locks.md) 연인이 다리 난간이나 전망대 철망에 이름을 적은 자물쇠를 함께 걸어 둔다.
 - [상상 속 연애](../docs/imagined-romance.md) 사람이 실제로 사귀지 않는 상대와 연애하는 장면을 혼자 머릿속으로 그리거나 소리 내어 해 본다.
 - [새 머리를 알아봐 주지 않아 서운해하기](../docs/hurt-when-new-look-goes-unnoticed.md) 머리를 자르거나 모습을 바꾼 사람이 함께 지내는 연인이나 가족이 그 변화를 알아채지 못하면 서운해한다.
-- [생일을 잊혀 서운해도 내색하지 않기](../docs/hiding-hurt-over-forgotten-birthday.md) 가족이나 친구가 자기 생일을 잊었을 때 서운함을 느끼면서 그 마음을 스스로 누르거나 낮춰 말한다.
 - [성관계 뒤의 슬픔](../docs/postcoital-dysphoria.md) 합의한 성관계를 마친 사람이 뚜렷한 이유 없이 슬픔, 눈물, 불안, 짜증을 느낀다.
 - [성관계 수행 불안](../docs/sexual-performance-anxiety.md) 성관계를 앞두거나 하는 중인 사람이 자기가 잘하지 못하거나 기대에 못 미칠까 걱정한다.
   - [첫 성경험 앞의 불안](../docs/first-time-sex-anxiety.md)
@@ -148,6 +147,7 @@
 - [일부러 져 주기](../docs/letting-others-win.md) 놀이나 시합에서 이길 수 있는 사람이 상대가 이기도록 일부러 힘을 빼거나 나쁜 수를 둔다.
   - [윗사람에게 일부러 져 주기](../docs/letting-superiors-win.md)
 - [잊혔을 때의 서운함](../docs/hurt-at-being-forgotten.md) 다른 사람이 자기 이름이나 자기에 관한 일을 잊었을 때 사람이 그 사람에게 자신이 덜 중요하다고 느끼며 서운해한다.
+  - [생일을 잊혀 서운해도 내색하지 않기](../docs/hiding-hurt-over-forgotten-birthday.md)
 - [자기 농담에 자기가 웃기](../docs/laughing-at-own-jokes.md) 농담이나 말장난을 한 사람이 그 말 끝에 스스로 웃는다.
 - [자기 침묵](../docs/self-silencing.md) 관계를 지키거나 갈등을 피하려는 사람이 자기 생각과 불만을 말하지 않고 누른다.
   - [거절하지 못하기](../docs/difficulty-saying-no.md)

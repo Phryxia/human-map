@@ -22,7 +22,7 @@
 
 ## 상위
 
-없음.
+- [잊혔을 때의 서운함](hurt-at-being-forgotten.md)
 
 ## 하위
 

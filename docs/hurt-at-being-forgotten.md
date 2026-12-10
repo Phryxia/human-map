@@ -24,7 +24,7 @@
 
 ## 하위
 
-없음.
+- [생일을 잊혀 서운해도 내색하지 않기](hiding-hurt-over-forgotten-birthday.md)
 
 ## 원인
 
