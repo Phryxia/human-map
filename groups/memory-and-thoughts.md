@@ -21,6 +21,7 @@
   - [가난했던 시절 그리워하기](../docs/missing-leaner-times.md)
 - [높은 곳에서 뛰어내리고 싶은 충동](../docs/urge-to-jump-from-heights.md) 높은 곳의 가장자리에 선 사람이 뛰어내리고 싶은 충동을 순간 느낀다.
 - [누구에게 말했는지 잊기](../docs/destination-memory-failure.md) 이야기나 정보를 남에게 전한 사람이 그것을 누구에게 이미 말했는지 잊는다.
+- [눈 가리고 숨었다고 여기기](../docs/hiding-by-covering-eyes.md) 어린아이가 제 눈을 가리거나 감고 남이 자기를 보지 못한다고 여기며 숨는다.
 - [독서 기록 남기기](../docs/reading-notes.md) 책을 읽는 사람이 읽은 구절이나 그에 대한 생각을 공책이나 일지에 적어 남긴다.
   - [마음에 드는 글귀 손으로 옮겨 적기](../docs/copying-out-favorite-passages.md)
   - [책 여백에 메모하기](../docs/writing-in-book-margins.md)
