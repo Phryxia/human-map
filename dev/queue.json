@@ -1,121 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-10T15:35:50.422Z",
-  "nextSeq": 8154,
-  "stops": 473,
+  "savedAt": "2026-12-10T18:40:00.356Z",
+  "nextSeq": 8175,
+  "stops": 474,
   "items": [
-    {
-      "id": "87f55d0c",
-      "title": "birthday-blues 관계: hiding-hurt-over-forgotten-birthday",
-      "priority": 30,
-      "note": "회차 390~395: 인과 문장 못 찾음. 회차 435: 잊힘 일반의 서운함은 hurt-at-being-forgotten 으로 새로 씀. 생일이 잊혀 우울하다는 인과 문장이 있으면 hurt-at-being-forgotten 이나 birthday-blues 원인 간선 후보",
-      "createdAt": "2026-12-05T21:12:34.271Z",
-      "seq": 7681
-    },
-    {
-      "id": "c5dec75d",
-      "title": "hearing-ones-name-called 관계: sensing-presence-of-the-dead, pulling-an-all-nighter",
-      "priority": 30,
-      "note": "회차 393~399: 사별 뒤 이름 부름 인과 대목 없음. 회차 435: pulling-an-all-nighter 새 문서(Waters 2018 [^2] 하룻밤 뒤 증상). Waters 는 평균 72~92시간 깨어 있기 연구라 밤새우기 → 이름 부르는 소리 결과 간선은 하룻밤 밤샘 뒤 환청을 말하는 파편이 있어야 그음",
-      "createdAt": "2026-12-05T21:27:48.948Z",
-      "seq": 7690
-    },
-    {
-      "id": "b616bfe6",
-      "title": "following-gps-into-trouble 관계: not-asking-for-directions",
-      "priority": 30,
-      "note": "회차 436: GMA 2011-05-20 'fail to crosscheck with maps or ask directions' 는 두 현상이 함께 나오나 인과 문장 아님. 길 묻기 대신 내비에 기댄다는 인과 대목 필요. SNS 파편도 없음",
-      "createdAt": "2026-12-06T00:13:52.553Z",
-      "seq": 7698
-    },
-    {
-      "id": "7155bdb6",
-      "title": "hiding-vote-choice-from-pollsters 관계: overreporting-desirable-behavior, claiming-to-have-voted",
-      "priority": 30,
-      "note": "회차 436: 공공 Hansard 1994, 매체 THE 1997 Crewe(spiral of silence), 매체 주간경향 2020-04-17, 학술 arXiv 2007.04183. 상위 후보 사회적 바람직성 응답. Camatarri 외 2023 digitalcommons.chapman.edu polisci_articles/50 보수 성향 응답자 무응답 조건. Coppock 2017 ideas.repec.org 은 정치인 이름",
-      "createdAt": "2026-12-06T00:29:15.158Z",
-      "seq": 7699
-    },
-    {
-      "id": "37c49025",
-      "title": "pulling-an-all-nighter 관계: caffeine-to-stay-awake 결과 간선",
-      "priority": 30,
-      "note": "회차 437: Plastic Age 1924 문학, 링커리어 2024 SNS 더함. 커피와 밤샘이 한 문장에 있으나 인과 아님. 후보 linkareer jayuu/3498743 시험 기간 졸릴 때 커피(같은 사이트, 다른 글), This Side of Paradise 805 sustained by dark and powerful coffee(공연 리허설). 밤샘하려고 카페인을 마신다는 인과 문장 필요",
-      "createdAt": "2026-12-06T03:11:25.972Z",
-      "seq": 7707
-    },
-    {
-      "id": "039a6c6d",
-      "title": "building-snowmen 관계: first-footprints-in-fresh-snow",
-      "priority": 30,
-      "note": "회차 437: 학술 2026 Borglund 더함. 서울시 mediahub 2009922 에 눈사람과 눈 발자국이 같은 글에 있음. 관계 근거 문장 필요",
-      "createdAt": "2026-12-06T03:27:10.383Z",
-      "seq": 7708
-    },
-    {
-      "id": "7048796b",
-      "title": "teachers-buying-classroom-supplies 관계: 원인 간선",
-      "priority": 30,
-      "note": "2026-12-01 회차 399: 상위 buying-work-tools-with-own-money 그음. NEA Today 2023-08-31 neatoday.org why-are-educators-still-buying 의 districts aren’t supplying everything 대목 후보, 원인 상대 문서 필요",
-      "createdAt": "2026-12-06T03:27:15.785Z",
-      "seq": 7709
-    },
-    {
-      "id": "4ecd5754",
-      "title": "peeping-through-keyholes 관계: 엿듣기 문서들과의 상위 후보",
-      "priority": 30,
-      "note": "2026-12-06 회차 438 신규. eavesdropping-on-strangers, overhearing-talk-about-oneself 와 공통 상위 '남의 말과 모습 몰래 보고 듣기' 후보. Ellison Occasion v11 shc.stanford.edu privacy-and 'Pry’s keyhole peeping' 학술 후보, salon 2013-11-17 18세기 재판 기록 열쇠구멍 엿보기",
-      "createdAt": "2026-12-06T06:10:52.583Z",
-      "seq": 7718
-    },
-    {
-      "id": "9f2e1b60",
-      "title": "carrying-loved-ones-letters 관계: kissing-absent-loved-ones-letters, keeping-belongings-of-the-dead",
-      "priority": 30,
-      "note": "2026-12-06 회차 438 신규. 공통 상위 '곁에 없는 사람의 물건으로 그 사람 가까이 있기' 후보. David Copperfield 766 'placed it tenderly in his breast again'(766 은 이미 4문서). 한국어 파편 미발견",
-      "createdAt": "2026-12-06T06:25:10.119Z",
-      "seq": 7720
-    },
-    {
-      "id": "8c61312a",
-      "title": "practicing-ones-signature 관계: writing-a-crushs-name 과 공통 상위",
-      "priority": 30,
-      "note": "2026-12-06 회차 439: straightdope 246357/3 2004 married name signatures 는 두 문서에 걸치는 장면. 후보 출처 melmagazine no-one-cares-if-your-signature-is-garbage 2018-07-07, papier.com express-yourself-the-writing-styles-of-school 2019-08-19",
-      "createdAt": "2026-12-06T09:15:08.219Z",
-      "seq": 7737
-    },
-    {
-      "id": "9ef6fba7",
-      "title": "laying-out-clothes-the-night-before 관계: sleepless-before-exciting-day",
-      "priority": 30,
-      "note": "2026-12-01 회차 398 note: 설레는 날 전날 옷을 꺼내 두는 인과 문장 필요. 회차 399: educationpost.org first-day-jitters-teachers-get-them-too 에 'I've picked out my first-day outfit' 와 'I can't sleep' 이 같은 글에 있으나 Cloudflare 차단. 인과 아님",
-      "createdAt": "2026-12-06T09:26:25.211Z",
-      "seq": 7739
-    },
-    {
-      "id": "fb79446a",
-      "title": "status-quo-bias 관계: exiting-the-way-you-came 하위 후보",
-      "priority": 30,
-      "note": "2026-12-06 회차 439: 원인 loss-aversion 넣음(ohmynews A0002756604 '현상유지 편견은 손실혐오와 소유효과의 합작이다'). 남은 일 exiting-the-way-you-came 하위 여부, 소유효과(endowment) 문서 있으면 원인 간선. gsb.stanford.edu power-doing-nothing 2018 default effect",
-      "createdAt": "2026-12-06T09:31:20.281Z",
-      "seq": 7742
-    },
-    {
-      "id": "80116968",
-      "title": "body-doubling 관계: procrastination",
-      "priority": 30,
-      "note": "2026-12-01 회차 403 note: thelinknewspaper 2021 'With no one but myself to keep me accountable academically, I got into the habit of ignoring schoolwork' 는 혼자일 때 미루기. HN 8893203 (2015-01-15). 회차 439: 상위 behaving-better-when-watched 넣음",
-      "createdAt": "2026-12-06T09:31:43.827Z",
-      "seq": 7743
-    },
-    {
-      "id": "fe1dfb17",
-      "title": "discovering-partner-infidelity 관계: 의심하고 확인하기",
-      "priority": 30,
-      "note": "2026-12-01 회차 403 note: kormedi 2703567 '탐정처럼 상대방을 의심하고 추적할 수도'. 회차 439: 결과 romantic-jealousy 넣음(mdpi 1660-4601/20/5/3904). 남은 일 snooping-on-partners-phone 과의 관계",
-      "createdAt": "2026-12-06T09:33:12.743Z",
-      "seq": 7744
-    },
     {
       "id": "0fd15a5d",
       "title": "keeping-meals-warm-for-latecomers 관계: waiting-up-for-family, 보온밥솥 이후 시기",
@@ -787,6 +675,14 @@
       "note": "2026-11-29 회차 381: 상위 curiosity 는 Iezzoni 외 2015. 회차 383~391: 서울신문 20240915500021, Above the Law 2016-11-23, 영어 명절 질문 기사 모두 한 문장 인과 없음. 회차 395·435·471: 손대지 않고 되돌림. laughing-off-holiday-nagging 원인 후보는 '질문 때문에 웃어넘긴다' 문장 필요",
       "createdAt": "2026-12-10T09:10:13.084Z",
       "seq": 8151
+    },
+    {
+      "id": "be7c7150",
+      "title": "snooping 보강: SNS, 문학 파편",
+      "priority": 30,
+      "note": "회차 473: 매체 4, 학술 1. 문학 후보 Plutarch De curiositate perseus(발행일 미상), cam.ac.uk 2016-02-25 Paul Pry 희곡 소개. SNS 후보 없음",
+      "createdAt": "2026-12-10T18:31:27.089Z",
+      "seq": 8170
     },
     {
       "id": "9634edf0",
@@ -1955,6 +1851,78 @@
       "note": "2026-12-05 Gutenberg 약 340권 정규식 탐색, 인과 원문 없음. 근접 후보 gutenberg 56911 'I kiss them and treasure them most sacredly.'(인과 접속어 없음). 2026-12-10 한국어 '보고 싶어서 편지에 뽀뽀', 영어 'kissed your letter' 검색과 Gutenberg 15941 41309 41310 16646 46013 8113 무소득. Hawthorne 41309 'I kiss that word when I meet it in your letters' 는 원인이 그리움 아님",
       "createdAt": "2026-12-10T03:28:00.371Z",
       "seq": 8136
+    },
+    {
+      "id": "f5001fe3",
+      "title": "hearing-ones-name-called 관계: sensing-presence-of-the-dead, pulling-an-all-nighter",
+      "priority": 20,
+      "note": "회차 393~399, 435 실패. 회차 473: 사별 쪽 PMC7707065 Kamp 2020 'hearing the deceased calling one’s name' 은 SED 의 한 형태로 드는 포함 관계라 인과 아님. 밤샘 쪽 rethink.org why-do-i-hear-someone-calling-my-name 'Sleep deprivation may lead to hearing sounds that aren’t real' 는 하룻밤 조건 없음. 수면 박탈 일반 문서가 생기면 그 원인 간선 후보",
+      "createdAt": "2026-12-10T18:16:42.277Z",
+      "seq": 8165
+    },
+    {
+      "id": "7eb5bdc0",
+      "title": "following-gps-into-trouble 관계: not-asking-for-directions",
+      "priority": 20,
+      "note": "회차 436 실패. 회차 473: not-asking-for-directions 에 TractorByNet 2011, Psychology Today 2014 더함(GPS 와 휴대폰 때문에 길을 안 묻는다). 이것은 GPS 의존 일반이라 길 잘못 들기와의 간선 근거 아님. 내비 의존 문서가 생기면 그 결과 간선 후보. Irish Examiner 2010-12-28 arid-20140510 남자는 사람 대신 내비에 묻는다",
+      "createdAt": "2026-12-10T18:19:52.990Z",
+      "seq": 8166
+    },
+    {
+      "id": "cfa121c6",
+      "title": "사회적으로 바람직하게 답하기 (socially desirable responding)",
+      "priority": 20,
+      "note": "회차 473: hiding-vote-choice-from-pollsters [^4] arXiv 2007.04183 이 shy voters 를 socially desirable responding 이라 부름. overreporting-desirable-behavior, underreporting-undesirable-behavior, hiding-vote-choice-from-pollsters 의 공통 상위 후보. 상위 간선은 각 하위 문서에 사회적 바람직성 응답의 한 경우라는 파편이 있어야 그음. claiming-to-have-voted 와 hiding-vote-choice 사이 직접 간선 근거 없음",
+      "createdAt": "2026-12-10T18:20:08.797Z",
+      "seq": 8167
+    },
+    {
+      "id": "14cd9a94",
+      "title": "welcoming-first-snow 관계: building-snowmen 결과 간선",
+      "priority": 20,
+      "note": "회차 473: building-snowmen 과 first-footprints-in-fresh-snow 는 맞는 관계 종류가 없어 그 항목은 버림. 첫눈 반가움 → 눈사람 후보: 전북일보 2023-12-28 jjan.kr/articleAmp/20231226580245 '첫눈이 내리면, 손자는 마냥 좋아했다. 눈을 흠뻑 맞으며 ... 눈사람을 만들어'(두 문장, 때문에 없음), FOX 9 2020-10-20 kids-call-early-snow 'plenty of kids were ready to jump into the yard and build snowmen'(반가움은 앞 대비로만). 때문에가 드러난 문장 필요",
+      "createdAt": "2026-12-10T18:27:50.967Z",
+      "seq": 8168
+    },
+    {
+      "id": "ebfc4ea0",
+      "title": "teachers-buying-classroom-supplies 관계: 원인 간선",
+      "priority": 20,
+      "note": "회차 399 상위 그음. 회차 473: 원인 상대가 될 사람 현상 문서가 아직 없음(예산 부족은 현상 아님). NEA Today 2023-08-31 why-are-educators-still-buying 후보. 학생이 빈손으로 오는 걸 못 보는 마음 같은 동기 현상 문서가 생기면 그음",
+      "createdAt": "2026-12-10T18:27:54.924Z",
+      "seq": 8169
+    },
+    {
+      "id": "4aa939ee",
+      "title": "kissing-absent-loved-ones-letters 관계: carrying-loved-ones-letters",
+      "priority": 20,
+      "note": "회차 473: carrying-loved-ones-letters 를 keeping-keepsakes 아래로 넣음. 입 맞추기와 지니고 다니기의 공통 상위(곁에 없는 사람의 물건으로 그 사람 가까이 있기) 후보는 남음. David Copperfield 766 은 이미 4문서",
+      "createdAt": "2026-12-10T18:31:53.618Z",
+      "seq": 8171
+    },
+    {
+      "id": "a9639f5d",
+      "title": "좋아하는 사람의 성을 붙여 자기 이름 써 보기 (practicing-ones-signature 와 writing-a-crushs-name 의 공통 하위)",
+      "priority": 20,
+      "note": "회차 473: 매체 후보만 찾음. effinghamherald.net 10-strange-things-you-definitely-did-when-you-had-a-crush 2016-02-22 'pairing your first name with his last name', shoorayner.com how-to-design-your-own-amazing-signature-2 2019-11-19 'practice a possible married name'. 학술, SNS, 문학 파편 필요. straightdope 246357 은 이미 쓰임",
+      "createdAt": "2026-12-10T18:33:29.341Z",
+      "seq": 8172
+    },
+    {
+      "id": "85f596e1",
+      "title": "laying-out-clothes-the-night-before 관계: sleepless-before-exciting-day",
+      "priority": 20,
+      "note": "회차 398, 399 실패. 회차 473: dailyegyptian.com 113125 2022-08-16 개학 전날 옷 꺼내 두기와 설렘이 다른 문단, 경인일보 2023-07-27 kyeongin.com/article/1648772 소풍 전날 가방 넣었다 뺐다 잠 못 잠(옷 아님). 인과 문장 없음",
+      "createdAt": "2026-12-10T18:35:11.734Z",
+      "seq": 8173
+    },
+    {
+      "id": "286522b8",
+      "title": "status-quo-bias 관계: exiting-the-way-you-came 하위 후보",
+      "priority": 20,
+      "note": "회차 473: endowment-effect 원인 간선 그음. 남은 일 exiting-the-way-you-came 이 현상 유지 편향의 한 경우라는 출처 필요. gsb.stanford.edu power-doing-nothing 2018 default effect 후보",
+      "createdAt": "2026-12-10T18:37:14.046Z",
+      "seq": 8174
     },
     {
       "id": "9c55db6a",
