@@ -30,6 +30,7 @@
 - [고인의 물건 간직하기](keeping-belongings-of-the-dead.md)
 - [헤어진 연인의 물건 간직하기](keeping-an-exs-belongings.md)
 - [머리카락 한 타래 간직하기](keeping-locks-of-hair.md)
+- [곁에 없는 사람의 편지 몸에 지니고 다니기](carrying-loved-ones-letters.md)
 
 ## 원인
 

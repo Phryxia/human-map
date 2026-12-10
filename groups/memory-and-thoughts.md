@@ -57,6 +57,7 @@
 - [책을 아무 데나 펼쳐 답 구하기](../docs/bibliomancy.md) 사람이 경전이나 책을 아무 데나 펼쳐 처음 눈에 든 구절을 자기 처지에 내린 답으로 받아들인다.
 - [책장 모서리 접기](../docs/dog-earing-pages.md) 사람이 읽던 자리를 표시하려고 책장 모서리를 접는다.
 - [추억이 담긴 물건 간직하기](../docs/keeping-keepsakes.md) 사람이 쓸모와 상관없이 추억이 담긴 물건을 버리지 않고 간직한다.
+  - [곁에 없는 사람의 편지 몸에 지니고 다니기](../docs/carrying-loved-ones-letters.md)
   - [고인의 물건 간직하기](../docs/keeping-belongings-of-the-dead.md)
     - [고인의 전화번호 지우지 못하기](../docs/keeping-deceaseds-phone-number.md)
   - [꽃 눌러 말려 책에 끼워 두기](../docs/pressing-flowers-in-books.md)

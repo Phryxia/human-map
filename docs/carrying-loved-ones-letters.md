@@ -4,7 +4,7 @@
 
 가족이나 연인에게서 받은 편지나 쪽지를 받은 사람이 품, 지갑, 철모 같은 곳에 넣어 늘 몸에 지니고 다닌다.
 
-묶음: [혼자 있음과 상실](../groups/solitude-and-loss.md)
+묶음: [기억과 떠오르는 생각](../groups/memory-and-thoughts.md)
 
 # 서술
 
@@ -18,7 +18,7 @@
 
 ## 상위
 
-없음.
+- [추억이 담긴 물건 간직하기](keeping-keepsakes.md)
 
 ## 하위
 
