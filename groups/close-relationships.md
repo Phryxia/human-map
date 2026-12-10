@@ -78,6 +78,7 @@
 - [목이 메어 말을 잇지 못하기](../docs/choking-up-mid-speech.md) 감정이 북받친 사람이 말을 하다가 목이 메어 목소리가 갈라지거나 말을 잇지 못한다.
 - [못하는 척 일 떠넘기기](../docs/weaponized-incompetence.md) 하기 싫은 일을 맡게 된 사람이 그 일을 할 줄 모르거나 못하는 척해 다른 사람이 대신 하게 만든다.
 - [무성애](../docs/asexuality.md) 어떤 사람은 성별과 상관없이 다른 사람에게 성적 끌림을 거의 또는 전혀 느끼지 않는다.
+- [문틀에 아이 키 재어 표시하기](../docs/marking-childrens-height-on-door-frames.md) 집에서 부모나 아이가 문틀이나 벽에 아이의 키를 재어 금을 긋고 날짜와 이름을 적어 두며 그 자국을 지우지 않으려 한다.
 - [물려받은 옷 싫어하기](../docs/disliking-hand-me-downs.md) 손위 형제나 남이 입던 옷을 물려받아 입는 아이가 그 옷을 싫어하거나 원래 주인과 다른 아이들 앞에서 드러날까 봐 부끄러워한다.
 - [배우자 가족 호칭의 어색함](../docs/in-law-address-awkwardness.md) 결혼한 사람이 배우자의 가족을 정해진 호칭으로 부르기를 어색해하거나 그 호칭을 빼고 말한다.
 - [배우자의 외도를 안 뒤의 충격](../docs/discovering-partner-infidelity.md) 배우자나 연인의 외도를 알게 된 사람이 배신감과 충격을 느끼고 그 장면을 거듭 떠올린다.
