@@ -44729,14 +44729,14 @@
   },
   "https://www.nocutnews.co.kr/news/4876273": {
     "first": "2026-12-08",
-    "last": "2026-12-08",
+    "last": "2026-12-10",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-08"
+    "lastVerified": "2026-12-10"
   },
   "https://collaborate.princeton.edu/en/publications/inequality-at-work-the-effect-of-peer-salaries-on-job-satisfactio": {
     "first": "2026-12-08",
-    "last": "2026-12-08",
-    "result": "VERIFIED",
+    "last": "2026-12-10",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-12-08"
   },
   "https://www.nber.org/papers/w16396": {
@@ -44765,9 +44765,9 @@
   },
   "https://boards.straightdope.com/t/advice-needed-work-salary-issue/353130": {
     "first": "2026-12-08",
-    "last": "2026-12-08",
+    "last": "2026-12-10",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-08"
+    "lastVerified": "2026-12-10"
   },
   "https://www.etnews.com/200508290026": {
     "first": "2026-12-08",
@@ -46201,6 +46201,12 @@
     "lastVerified": "2026-12-10"
   },
   "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/teeth-grinding": {
+    "first": "2026-12-10",
+    "last": "2026-12-10",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-10"
+  },
+  "https://www.gov.uk/dfid-research-outputs/the-morale-effects-of-pay-inequality-working-paper": {
     "first": "2026-12-10",
     "last": "2026-12-10",
     "result": "VERIFIED",
