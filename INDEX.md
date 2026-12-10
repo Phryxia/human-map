@@ -688,6 +688,7 @@
 - [선물 미리 알아내려 하기](docs/present-peeking.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [선물 받을 사람이 기뻐할 모습 떠올리기](docs/imagining-recipients-delight.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [선물 포장지 모아 두기](docs/saving-gift-wrap.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
+- [선물보다 상자 가지고 놀기](docs/playing-with-the-box-instead-of-the-toy.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [선물하는 책에 글 적기](docs/inscribing-gift-books.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [선택 과부하](docs/choice-overload.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [선택 연기](docs/choice-deferral.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
