@@ -22,7 +22,7 @@
 
 ## 상위
 
-없음.
+- [자기를 취약층으로 여기지 않기](not-seeing-oneself-as-vulnerable.md)
 
 ## 하위
 

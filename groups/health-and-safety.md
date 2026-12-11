@@ -31,7 +31,6 @@
 - [끓여 마시라는 권고 따르지 않기](../docs/ignoring-boil-water-advisories.md) 수돗물을 끓여 마시라는 권고가 내려진 동안 주민이 끓이지 않은 수돗물을 마시거나 양치에 쓴다.
 - [나아지면 약 끊기](../docs/stopping-medication-when-feeling-better.md) 처방약을 먹던 사람이 증상이 나아지면 다 나았다고 여겨 정해진 기간을 채우지 않고 스스로 약을 끊는다.
 - [나이 들어서도 사다리에 오르기](../docs/older-adults-climbing-ladders.md) 집을 손보거나 높은 곳의 일을 하려는 나이 든 사람이 떨어질 위험이 있는데도 남에게 맡기지 않고 직접 사다리에 오른다.
-- [낙상 위험군이라는 말 거부하기](../docs/rejecting-fall-risk-label.md) 나이 든 사람이 낙상 예방 조언을 자기와 상관없는 말로 여기고 자신이 넘어질 위험이 있는 사람이라는 규정을 받아들이지 않는다.
 - [난방기기 켜 둔 채 잠들기](../docs/sleeping-with-heater-on.md) 추운 밤에 사람이 전기장판, 전기담요, 전기난로 같은 난방기기를 켜 둔 채 잠든다.
 - [난방기에 빨래 말리기](../docs/drying-laundry-on-heaters.md) 겨울에 집 안에서 빨래를 말리는 사람이 젖은 옷을 히터나 난로 위, 바로 앞에 널어 둔다.
 - [날닭고기 씻기](../docs/washing-raw-chicken.md) 집에서 닭고기를 요리하는 사람이 조리 전에 날닭고기를 물에 씻거나 헹군다.
@@ -126,6 +125,9 @@
 - [자거나 외출하며 세탁기와 건조기 돌려 두기](../docs/leaving-appliances-running-unattended.md) 잠자리에 들거나 집을 나서는 사람이 세탁기, 건조기, 식기세척기를 돌려 둔 채 둔다.
 - [자기 전 양치 거르기](../docs/skipping-bedtime-toothbrushing.md) 밤에 잠자리에 드는 사람이 피곤하거나 귀찮아서 이를 닦지 않고 잔다.
 - [자기 체중을 실제보다 가볍게 여기기](../docs/underestimating-own-weight-status.md) 과체중이거나 비만인 사람이 자기 체중을 알맞다거나 비만이 아니라고 여긴다.
+- [자기를 취약층으로 여기지 않기](../docs/not-seeing-oneself-as-vulnerable.md) 나이 든 사람이 어떤 위험에 취약한 사람들이라는 규정을 듣고도 그것을 자기에게 해당하지 않는 말로 여긴다.
+  - [낙상 위험군이라는 말 거부하기](../docs/rejecting-fall-risk-label.md)
+  - [폭염에 취약하지 않다고 여기기](../docs/not-seeing-oneself-as-heat-vulnerable.md)
 - [자외선 차단제 안 바르기](../docs/sunscreen-nonuse.md) 햇볕에 나가는 사람이 번거롭거나 필요 없다고 여겨 자외선 차단제를 바르지 않는다.
 - [전기자전거 배터리 집 안에서 충전하기](../docs/charging-e-bikes-indoors.md) 전기자전거를 타는 사람이 배터리를 집 안의 복도나 침실에서 충전한다.
 - [정전 때 발전기와 숯 그릴을 실내 가까이 쓰기](../docs/indoor-generator-and-grill-use.md) 정전을 겪는 사람이 휴대용 발전기를 집 안이나 창문 옆, 차고에서 돌리거나 숯 그릴을 집 안에 들인다.
@@ -151,7 +153,6 @@
 - [텐트 안에서 난로 켜고 자기](../docs/heating-inside-tents.md) 추운 날 야영하는 사람이 몸을 데우려고 일산화탄소가 나오는 난로나 숯불을 텐트 안에 켜 두고 잠든다.
 - [통증 파국화](../docs/pain-catastrophizing.md) 통증을 겪는 사람이 그 아픔을 곱씹고 실제보다 크게 여기며 어찌할 수 없다고 느낀다.
 - [폭염 속 바깥일 계속하기](../docs/working-through-heat.md) 폭염 속에서 밭일이나 바깥일을 하는 사람이 더위로 몸이 처지거나 쉬라는 말을 들어도 일을 멈추지 않는다.
-- [폭염에 취약하지 않다고 여기기](../docs/not-seeing-oneself-as-heat-vulnerable.md) 나이 든 사람이 폭염이 와도 자신은 더위에 취약하지 않다고 여긴다.
 - [폭풍 때 파도 구경하기](../docs/storm-wave-watching.md) 태풍이나 폭풍이 올 때 사람들이 높은 파도를 보고 찍으려고 바닷가 물가까지 나간다.
 - [해 진 뒤 하산하기](../docs/descending-after-dark.md) 산에 오른 사람이 해 지는 시각 안에 산행을 끝내지 못하고 어두워진 산에서 내려오거나 갇힌다.
 - [해동한 음식 다시 얼리기](../docs/refreezing-thawed-food.md) 가정에서 사람이 녹인 고기나 음식을 다 쓰지 못하면 남은 것을 다시 냉동실에 넣어 얼린다.
