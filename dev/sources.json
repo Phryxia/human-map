@@ -28646,9 +28646,9 @@
   },
   "https://www.aozora.gr.jp/cards/000035/files/1565_8559.html": {
     "first": "2026-11-15",
-    "last": "2026-11-18",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-18"
+    "lastVerified": "2026-12-11"
   },
   "https://www.aozora.gr.jp/cards/000879/files/42_15228.html": {
     "first": "2026-11-15",
@@ -31108,15 +31108,15 @@
   },
   "https://lady.khan.co.kr/education/article/201401091559271": {
     "first": "2026-11-18",
-    "last": "2026-11-18",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-18"
+    "lastVerified": "2026-12-11"
   },
   "https://newsthevoice.com/news/articleView.html?idxno=22839": {
     "first": "2026-11-18",
-    "last": "2026-11-18",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-18"
+    "lastVerified": "2026-12-11"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493221/": {
     "first": "2026-11-18",
@@ -31132,9 +31132,9 @@
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5862195/": {
     "first": "2026-11-18",
-    "last": "2026-11-18",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-18"
+    "lastVerified": "2026-12-11"
   },
   "https://www.seoul.co.kr/news/2000/05/01/20000501003002": {
     "first": "2026-11-18",
@@ -47054,6 +47054,12 @@
     "lastVerified": "2026-12-11"
   },
   "https://news.ycombinator.com/item?id=15679354": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://ko.wikisource.org/wiki/어린이_찬미": {
     "first": "2026-12-11",
     "last": "2026-12-11",
     "result": "VERIFIED",
