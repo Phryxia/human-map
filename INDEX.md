@@ -913,6 +913,7 @@
 - [영상 배속 시청](docs/speed-watching-videos.md) ([시간과 하루 습관](groups/daily-time.md))
 - [영양표시 보지 않고 사기](docs/not-reading-nutrition-labels.md) ([건강과 위험](groups/health-and-safety.md))
 - [영정 사진 미리 찍기](docs/taking-funeral-portraits-in-advance.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
+- [영화 보며 일행과 떠들기](docs/talking-during-movies.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [영화가 끝나면 손뼉 치기](docs/clapping-at-the-end-of-movies.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [옆 빈자리에 가방 두기](docs/blocking-adjacent-seat-with-bag.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [옆 사람 통화에 신경 쓰이기](docs/overheard-phone-calls.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
