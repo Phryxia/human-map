@@ -880,6 +880,7 @@
 - [에너지 요금 아끼려 쓰기 줄이기](docs/rationing-energy-use.md) ([돈과 소비](groups/money.md))
 - [에스컬레이터 한 줄 서기](docs/escalator-one-line-standing.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [에어컨이 있어도 켜지 않기](docs/not-using-air-conditioner.md) ([건강과 위험](groups/health-and-safety.md))
+- [엔딩 크레딧 끝까지 보기](docs/staying-through-end-credits.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [엘리베이터 안의 침묵](docs/elevator-silence.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [여러 병원 전전하기](docs/doctor-shopping.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [여론조사에서 지지 후보 숨기기](docs/hiding-vote-choice-from-pollsters.md) ([남의 시선과 창피함](groups/others-gaze.md))

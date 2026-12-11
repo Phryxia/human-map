@@ -53,6 +53,7 @@
 - [앞장서기 꺼리기](../docs/reluctance-to-go-first.md) 여럿이 함께 해야 한다고 여기는 일 앞에서 사람들이 저마다 남이 먼저 나서기를 기다리고 자기는 앞장서지 않는다.
   - [방관자 효과](../docs/bystander-effect.md)
 - [에스컬레이터 한 줄 서기](../docs/escalator-one-line-standing.md) 에스컬레이터를 탄 사람이 한쪽에 서서 다른 쪽을 걸어 올라가는 사람에게 비워 둔다.
+- [엔딩 크레딧 끝까지 보기](../docs/staying-through-end-credits.md) 극장에서 영화를 본 사람이 엔딩 크레딧이 다 올라갈 때까지 자리를 뜨지 않는다.
 - [엘리베이터 안의 침묵](../docs/elevator-silence.md) 엘리베이터에 낯선 사람과 함께 탄 사람이 말을 멈추고 신발, 문, 층수 표시기를 바라본다.
 - [옆 빈자리에 가방 두기](../docs/blocking-adjacent-seat-with-bag.md) 버스나 기차에 탄 승객이 옆 빈자리에 가방이나 짐을 올려 두어 다른 사람이 옆에 앉지 못하게 한다.
 - [옆 사람 통화에 신경 쓰이기](../docs/overheard-phone-calls.md) 공공장소에 있는 사람이 옆 사람의 휴대전화 통화를 듣게 되면 그 소리에 주의가 쏠려 거슬려한다.
