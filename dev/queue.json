@@ -1,72 +1,56 @@
 {
   "version": 1,
-  "savedAt": "2026-12-11T09:37:23.359Z",
-  "nextSeq": 8281,
-  "stops": 479,
+  "savedAt": "2026-12-11T12:38:34.210Z",
+  "nextSeq": 8298,
+  "stops": 480,
   "items": [
     {
-      "id": "bf13247b",
-      "title": "reading-obituaries 보강: 학술 또는 문학 파편, 한국어 파편",
+      "id": "4a7c0ec3",
+      "title": "using-coupons 보강: 앱 쿠폰 시기 파편, 공공 파편",
       "priority": 50,
-      "note": "회차 478 신설(SNS Straight Dope 193247 2003, 매체 bendsource 2021). 후보 Straight Dope 98306 'I have read the obituaries practically since I could read the paper', christiancentury 2010-09·pressherald 2025-01-26 은 403",
-      "createdAt": "2026-12-11T09:28:45.309Z",
-      "seq": 8273
+      "note": "회차 479 보강(CSM 1984, 경향 2004). 후보 wikitree.co.kr/articles/1148447 2026-07-25 배달 앱 쿠폰 기한 '최소 주문 금액을 맞추기 위해', spokesman.com 1995-10-29 '30 percent ... wouldn’t go to the store without them'",
+      "createdAt": "2026-12-11T12:12:49.474Z",
+      "seq": 8290
     },
     {
-      "id": "2cb0a86c",
-      "title": "using-coupons 보강: 다른 시기 파편, 한국어 파편, buying-more-for-multibuy-deals 관계",
+      "id": "4cbf3e03",
+      "title": "falling-asleep-to-asmr 보강: ASMR 이 잠을 깨우는 면",
       "priority": 50,
-      "note": "회차 478 신설(학술 Zboja·Gatzlaff 2015, 매체 Psychology Today 2015-08-05). 발행일이 같은 시기. 후보 business.time.com ?p=28059 Arizona Bhappu 2011 '83 percent', psu.edu extreme couponing food waste, cbsnews miami affluent women",
-      "createdAt": "2026-12-11T09:30:47.643Z",
-      "seq": 8274
+      "note": "회차 479 보강(브라보 2020, 엘르 2024). 후보 elle.co.kr/article/1891473 2025-11-14 '침대=각성상태', kormedi.com/1382085 2022 '잠을 청하기 위한 ASMR은 영상이 없는 게 좋다'. counting-sheep·rain-sounds-comfort 관계는 근거 파편 없음",
+      "createdAt": "2026-12-11T12:14:55.982Z",
+      "seq": 8291
     },
     {
-      "id": "c741ba2b",
-      "title": "falling-asleep-to-asmr 보강: 한국어 파편, counting-sheep·rain-sounds-comfort 관계",
+      "id": "5057db99",
+      "title": "listening-to-a-song-on-repeat 보강: earworm 관계 근거, 2000년대 파편",
       "priority": 50,
-      "note": "회차 478 신설(학술 Barratt·Davis 2015 PMC4380153, 매체 Sleep Foundation 2021). 같은 연구의 '81% before going to sleep at night'. 국내 후보 koreascience JAKO202211262736824 는 PDF",
-      "createdAt": "2026-12-11T09:32:49.581Z",
-      "seq": 8275
+      "note": "회차 479 보강(코메디닷컴 2018, Conrad 2019 eld.bl.uk). 같은 연구의 'the more times they listened ... the more of the song listeners could hear internally' 는 earworm 원인 근거로 약함. 후보 Williamson 2012 wrap.warwick.ac.uk/id/eprint/163572 'exposure to a tune results in an INMI episode', fanmaum.com/community/075/48698723 2024",
+      "createdAt": "2026-12-11T12:18:43.089Z",
+      "seq": 8292
     },
     {
-      "id": "8088c19d",
-      "title": "listening-to-a-song-on-repeat 보강: 학술 파편, 한국어 파편, earworm 관계",
+      "id": "35167058",
+      "title": "staying-through-end-credits 보강: 학술 또는 공공 파편",
       "priority": 50,
-      "note": "회차 478 신설(SNS Straight Dope 19543 2000, 매체 BPS 2018). Conrad 외 2019 Psychology of Music 초록 HTML 필요(src.isr.umich.edu 403)",
-      "createdAt": "2026-12-11T09:34:11.391Z",
-      "seq": 8276
+      "note": "회차 479 보강(세계일보 2019, 위키트리 2026). 관객 비율을 잰 학술·공공 출처 못 찾음. 후보 koreascience JAKO202013363974876 2020 'The credit cookie was inserted into this ending credit area', imaeil.com 2023122221034753032 2023 쿠키 영상 때 3명만 남음, 영화진흥위원회 관객 조사",
+      "createdAt": "2026-12-11T12:22:18.989Z",
+      "seq": 8293
     },
     {
-      "id": "b4665cdf",
-      "title": "staying-through-end-credits 보강: 학술 또는 공공 파편, 쿠키 영상 시기 변화, 한국어 파편",
+      "id": "b7d90c45",
+      "title": "following-applause 보강: 박수 전염 파편",
       "priority": 50,
-      "note": "회차 478 신설(SNS Straight Dope 49876 2001, 매체 flickfilosopher 2010). 후보 Straight Dope 435318 투표 스레드, 636562, 783540(쿠키 영상), forum.dvdtalk.com 594059",
-      "createdAt": "2026-12-11T09:35:05.162Z",
-      "seq": 8277
+      "note": "회차 479 clapping-at-the-end-of-movies 탐색 중. 후보 scientificamerican.com/podcast/episode/applause-can-be-contagious-13-06-26/ 2013 'strongly swayed by other audience members', wdet.org 2018 MJR Clap 'other people in the theater were doing it'(이미 clapping-at-the-end-of-movies 가 이 URL 사용)",
+      "createdAt": "2026-12-11T12:26:34.233Z",
+      "seq": 8294
     },
     {
-      "id": "223f844c",
-      "title": "clapping-at-the-end-of-movies 보강: 다른 시기 파편, following-applause 관계",
+      "id": "0760bafb",
+      "title": "reading-obituaries 보강: 모르는 사람의 부고를 읽는 한국어 파편, 부고 독자층 조사",
       "priority": 50,
-      "note": "회차 478 신설(매체 Daily Bruin 1998, SNS Straight Dope 107270 2002). 후보 Straight Dope 602581 'Applauding at the movies. why? And why did it end?', 18438 'Do you clap after movies anymore??', rogerebert.com ?p=213",
-      "createdAt": "2026-12-11T09:35:50.869Z",
-      "seq": 8278
-    },
-    {
-      "id": "f22a338c",
-      "title": "talking-during-movies 보강: 학술 파편, 한국어 파편, 관객이 떠드는 사람에게 하는 반응",
-      "priority": 50,
-      "note": "회차 478 신설(SNS Straight Dope 72746 2001, 매체 YouGov 2010). 후보 npr.org 2010-03-08 114560148 The Shusher And The Shushed, yougov en-us 48028, cbsnews fighting-back-against-talkers-and-texters, overheard-phone-calls 관계",
-      "createdAt": "2026-12-11T09:36:59.026Z",
-      "seq": 8279
-    },
-    {
-      "id": "ac0ebedc",
-      "title": "screenshotting-conversations-for-advice 보강: 확인되는 학술 파편, 한국어 파편",
-      "priority": 30,
-      "note": "회차 447 신설. OUP JCMC zmae023 Shore Ingber 2025 은 봇 확인 페이지로 (미확인). Ali 외 2022 CHI 는 PDF 만. 한국어 '카톡 캡처 보내 해석 묻기' 대목 필요. 매체 후보 datingnews.com Hily 설문",
-      "createdAt": "2026-12-07T09:32:29.087Z",
-      "seq": 7850
+      "note": "회차 479 보강(Twain 1884, 경기일보 2010, Hilton 2025 BJPsych Bulletin). 후보 koreadaily.com/article/20240926194238607 2024 지인 부고 챙겨 읽기, Hilton 이 재인용한 1995 BMJ 의사 설문",
+      "createdAt": "2026-12-11T12:28:51.194Z",
+      "seq": 8296
     },
     {
       "id": "a03930fb",
@@ -77,28 +61,12 @@
       "seq": 7854
     },
     {
-      "id": "d1dab989",
-      "title": "clearing-throat-to-announce-presence 보강: 학술 파편",
-      "priority": 30,
-      "note": "2026-11-04 'ahem' 학술 검색은 사전 항목뿐. Wharton 2003 ResearchGate 403 / 2026-11-24 Trouvain·Truong 2012, Trouvain 2014 는 PDF 뿐 / 2026-12-03 Europe PMC 는 틱·음성장애뿐 / 회차 451: Goffman 1981 Forms of Talk, Hoey 2020 Waiting to Inhale 은 PDF 뿐",
-      "createdAt": "2026-12-07T21:15:41.177Z",
-      "seq": 7915
-    },
-    {
       "id": "f44ce55c",
       "title": "isolation-after-driving-cessation 보강: delaying-driving-cessation 관계",
       "priority": 30,
       "note": "2026-11-18 인과 한 문장 못 찾음 / 2026-11-24 ajc.com 'fear of isolation' 약함 / 회차 451: umich 뉴스, Qin 2019 PMC6846187 는 운전 중단 뒤 고립만 말함. 미루는 이유로 고립을 든 원문 없음",
       "createdAt": "2026-12-07T21:16:47.692Z",
       "seq": 7916
-    },
-    {
-      "id": "b897263a",
-      "title": "sensitive-tasks-on-public-wifi 보강: 한국어 파편",
-      "priority": 30,
-      "note": "2026-11-26 KISA·과기정통부 실태조사 HTML 에 비율 없음 / 2026-12-03 boannews 54100 403 / 회차 451: 한국어 검색은 카페 와이파이 설정 글과 모바일금융 이용률뿐. 매체 후보: researchco.ca 2025-12-18, comparethemarket 2026",
-      "createdAt": "2026-12-07T21:17:59.205Z",
-      "seq": 7917
     },
     {
       "id": "8e6cddc3",
@@ -731,6 +699,14 @@
       "note": "2026-10-22: 결과 상대 문서 없음(지시를 잘못 따름, 복약 오류 등). 후보: superookie.com/contents/5f55ac838b129f4015137a8b (발행일 미상), hearinghealthmatters 2013 'bluffing, which is a powerful recipe for trouble'. '의사 지시를 잘못 이해한 채 따르기' 신규 문서와 함께 처리",
       "createdAt": "2026-12-11T09:27:30.377Z",
       "seq": 8272
+    },
+    {
+      "id": "c541f47e",
+      "title": "clearing-throat-to-announce-presence 보강: 학술 파편",
+      "priority": 30,
+      "note": "회차 479 탐색 실패. KCI·koreascience 초록, Gutenberg 67141·69300·55539·67180 에 없음. 다음 후보 Gutenberg 의 하인·예절 지침서(The Complete Servant, Manners and Rules of Good Society), Chamberlain Things Japanese, Arthur H. Smith Chinese Characteristics 의 cough 대목",
+      "createdAt": "2026-12-11T12:38:26.854Z",
+      "seq": 8297
     },
     {
       "id": "9634edf0",
@@ -4043,6 +4019,14 @@
       "note": "회차 478: find 팔걸이·armrest 없음. 후보 thepointsguy airplane-etiquette-survey(YouGov), cbsnews airplane-flying-middle-seat-arm-rests, uproxx who-gets-the-armrest. 의견 조사가 아니라 행동을 말하는 대목 필요",
       "createdAt": "2026-12-11T09:37:19.798Z",
       "seq": 8280
+    },
+    {
+      "id": "d9953450",
+      "title": "reading-subtitles-aloud: 무성영화 관객이 자막을 소리 내 읽기",
+      "priority": 10,
+      "note": "회차 479 talking-during-movies 탐색 중. picturegoing.com/?p=244 Leslie Wood 1927 'the obnoxious practice of reading sub-titles aloud'. talking-during-movies 와 상위 관계 후보",
+      "createdAt": "2026-12-11T12:28:42.548Z",
+      "seq": 8295
     },
     {
       "id": "02b2f242",
