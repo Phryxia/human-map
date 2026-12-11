@@ -30324,9 +30324,9 @@
   },
   "https://www.kfsi.or.kr/contents/webzine/201912/sub02-01.html": {
     "first": "2026-11-17",
-    "last": "2026-11-17",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-17"
+    "lastVerified": "2026-12-11"
   },
   "https://www.microsoft.com/en-us/research/wp-json/wp/v2/msr-research-item/166094": {
     "first": "2026-11-17",
@@ -47096,6 +47096,18 @@
     "lastVerified": "2026-12-11"
   },
   "https://www.asiae.co.kr/article/2024100415572581199": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://www.ncosfm.gov/community-risk-reduction/fire-prevention-education/home-escape-plan": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://stacks.cdc.gov/view/cdc/64681": {
     "first": "2026-12-11",
     "last": "2026-12-11",
     "result": "VERIFIED",

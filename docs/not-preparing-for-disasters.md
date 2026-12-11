@@ -28,6 +28,7 @@
 
 ## 하위
 
+- [집 화재 대피 계획 없이 지내기](not-having-fire-escape-plan.md)
 - [재난 훈련 빠지기](skipping-emergency-drills.md)
 - [재해보험 들지 않기](not-buying-disaster-insurance.md)
 
