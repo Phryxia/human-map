@@ -46854,5 +46854,53 @@
     "last": "2026-12-11",
     "result": "VERIFIED",
     "lastVerified": "2026-12-11"
+  },
+  "https://www.gutenberg.org/cache/epub/39187/pg39187-images.html": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://ko.wikisource.org/wiki/무자리": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://tile.loc.gov/text-services/word-coordinates-service?segment=/service/ndnp/mthi/batch_mthi_adderstongue_ver01/data/sn86075258/00340581787/1949020201/0687.xml&format=alto_xml&full_text=1": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://www.spokesman.com/stories/2008/mar/24/miss-manners-let-nature-cool-your-hot-soup": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4327636/": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://journals.le.ac.uk/index.php/pst/article/view/2058": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://www.elle.co.kr/article/47391": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://www.mt.co.kr/thebio/2024/07/13/2024071115015495042": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
   }
 }
