@@ -45731,21 +45731,21 @@
   },
   "https://www.historynewsnetwork.org/article/41594": {
     "first": "2026-12-09",
-    "last": "2026-12-09",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-09"
+    "lastVerified": "2026-12-11"
   },
   "https://mediahub.seoul.go.kr/archives/179784": {
     "first": "2026-12-09",
-    "last": "2026-12-09",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-09"
+    "lastVerified": "2026-12-11"
   },
   "https://uhra.herts.ac.uk/id/eprint/7928/": {
     "first": "2026-12-09",
-    "last": "2026-12-09",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-09"
+    "lastVerified": "2026-12-11"
   },
   "https://blog.statemuseum.nd.gov/node/151": {
     "first": "2026-12-09",
@@ -45827,9 +45827,9 @@
   },
   "https://www.paris.fr/pages/la-beaute-retrouvee-du-pont-de-l-archeveche-decadenasse-4315": {
     "first": "2026-12-09",
-    "last": "2026-12-09",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-09"
+    "lastVerified": "2026-12-11"
   },
   "https://www.jstage.jst.go.jp/article/jssd/71/0/71_458/_article/-char/ja": {
     "first": "2026-12-09",
@@ -47084,6 +47084,12 @@
     "lastVerified": "2026-12-11"
   },
   "https://www.gutenberg.org/cache/epub/59216/pg59216.txt": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://mediahub.seoul.go.kr/archives/2013129": {
     "first": "2026-12-11",
     "last": "2026-12-11",
     "result": "VERIFIED",

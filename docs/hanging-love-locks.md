@@ -16,6 +16,8 @@
 
 2019년 논문[^4]은 이 자물쇠를 이름이나 머리글자를 새겨 공공 구조물에 단 자물쇠로 정의했다. 같은 논문에 따르면 대개 연인이 사랑의 약속을 밝히려고 건다.
 
+2025년 1월 서울시 시민기자 글[^5]은 남산 사랑의 자물쇠 광장에서 사 온 자물쇠를 어디에 걸지 고민하는 순간도 행복이라고 적었다.
+
 # 관계
 
 ## 상위
@@ -44,3 +46,4 @@
 [^2]: [매체] "Inspired by a best-selling book, then the movie version, young couples wrote their names on a padlock. They chained their locks around lampposts on Ponte Milvio." (베스트셀러 소설과 그 영화에 영향을 받아 젊은 연인들이 자물쇠에 이름을 적었다. 그들은 밀비오 다리의 가로등에 자물쇠를 사슬로 감았다.) — "In Rome, a New Ritual on an Old Bridge", New York Times 발췌, History News Network, 2007-08-05, https://www.historynewsnetwork.org/article/41594, 2026-12-09 접속
 [^3]: [공공] "N서울타워 아래에는 ‘사랑의 자물쇠’라는 연인들이 그들의 사랑이 영원하길 바라는 의미에서 자물쇠를 매다는 곳이 있다." — 서울특별시 내 손안에 서울, 「미국인은 경복궁, 중국인은 N서울타워, 일본인은 북촌」, 2011-11-25, https://mediahub.seoul.go.kr/archives/179784, 2026-12-09 접속
 [^4]: [학술] "These are padlocks inscribed with names or initials and attached to a public structure, typically by a couple in declaration of romantic commitment" (이것들은 이름이나 머리글자를 새겨 공공 구조물에 단 자물쇠이며, 대개 연인이 사랑의 약속을 선언하려고 단다) — Houlbrook, Ceri, "From Popular Culture to Popular Custom, and Back Again: A love-lock's tale", Coolabah 27, 2019, https://uhra.herts.ac.uk/id/eprint/7928/, 2026-12-09 접속
+[^5]: [공공] "이곳에서 구매한 사랑의 자물쇠 혹은 직접 사온 열쇠를 어디에 걸지 고민하는 순간도 행복이다." — 박성애, 「지금 남산은 희망이 반짝반짝 '빛의 연하장'에 새해 소망 빌어요!」, 내 손안에 서울, 2025-01-07, https://mediahub.seoul.go.kr/archives/2013129, 2026-12-11 접속
