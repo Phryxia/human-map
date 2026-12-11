@@ -105,6 +105,7 @@
 - [소개팅 주선](../docs/matchmaking.md) 사람이 자기가 아는 두 사람을 연인으로 이어 주려고 서로 소개한다.
 - [소문 옮기기](../docs/passing-on-rumors.md) 사람이 확인되지 않은 소문을 듣고 다른 사람에게 옮긴다.
   - [확신 없는 정보를 온라인에 공유하기](../docs/sharing-unverified-information-online.md)
+- [손주가 돌아가기를 바라는 마음](../docs/wishing-grandchildren-would-go-home.md) 손주를 맞아 돌보던 조부모가 손주를 반기면서도 돌봄에 지쳐 손주가 제집으로 돌아가기를 바란다.
 - [술 취해 전화하기](../docs/drunk-dialing.md) 술에 취한 사람이 헤어진 연인 같은 상대에게 전화를 건다.
 - [술김에 속마음 털어놓기](../docs/drunken-confession.md) 술에 취한 사람이 평소에 말하지 않던 원망이나 걱정, 감정을 털어놓는다.
 - [시기심](../docs/envy.md) 자기와 비슷한 처지에서 출발한 사람이 자기에게 중요한 영역에서 앞선 것을 본 사람이 고통이나 분함을 느끼고 그 이점을 갖고 싶어 한다.

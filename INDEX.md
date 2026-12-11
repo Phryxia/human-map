@@ -741,6 +741,7 @@
 - [손님이 떠난 뒤의 허전함](docs/after-visit-emptiness.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [손실 추격](docs/loss-chasing.md) ([돈과 소비](groups/money.md))
 - [손실 회피](docs/loss-aversion.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
+- [손주가 돌아가기를 바라는 마음](docs/wishing-grandchildren-would-go-home.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [손톱 물어뜯기](docs/nail-biting.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [쇼핑카트 반납하지 않기](docs/not-returning-shopping-carts.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [수도 동파 대비하지 않기](docs/not-protecting-pipes-from-freezing.md) ([건강과 위험](groups/health-and-safety.md))
