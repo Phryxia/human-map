@@ -41517,21 +41517,21 @@
   },
   "https://ko.wikisource.org/wiki/행랑자식": {
     "first": "2026-12-03",
-    "last": "2026-12-09",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-09"
+    "lastVerified": "2026-12-11"
   },
   "https://www.psychologytoday.com/us/blog/yes/200811/who-should-throw-the-first-persuasive-punch": {
     "first": "2026-12-03",
-    "last": "2026-12-09",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-09"
+    "lastVerified": "2026-12-11"
   },
   "https://link.springer.com/article/10.1007/s10726-013-9348-4": {
     "first": "2026-12-03",
-    "last": "2026-12-09",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-09"
+    "lastVerified": "2026-12-11"
   },
   "https://forums.moneysavingexpert.com/discussion/6351919/go-to-bed-earlier": {
     "first": "2026-12-03",
@@ -41559,9 +41559,9 @@
   },
   "https://www.kellogg.northwestern.edu/news/blog/2014/04/03/negotiation-tips-whos-on-first/": {
     "first": "2026-12-03",
-    "last": "2026-12-09",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-09"
+    "lastVerified": "2026-12-11"
   },
   "https://ko.wikisource.org/wiki/피아노": {
     "first": "2026-12-03",
@@ -45341,9 +45341,9 @@
   },
   "https://www.pon.harvard.edu/daily/negotiation-skills-daily/making-the-first-move-2/": {
     "first": "2026-12-09",
-    "last": "2026-12-09",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-09"
+    "lastVerified": "2026-12-11"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=34297728&rettype=abstract&retmode=text": {
     "first": "2026-12-09",
@@ -47048,6 +47048,12 @@
     "lastVerified": "2026-12-11"
   },
   "https://www.nber.org/papers/w23731": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://news.ycombinator.com/item?id=15679354": {
     "first": "2026-12-11",
     "last": "2026-12-11",
     "result": "VERIFIED",
