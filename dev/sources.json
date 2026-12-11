@@ -12973,9 +12973,9 @@
   },
   "https://www.gutenberg.org/cache/epub/47/pg47-images.html": {
     "first": "2026-10-29",
-    "last": "2026-12-03",
-    "result": "UNREACHABLE",
-    "lastVerified": "2026-11-03"
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
   },
   "https://personal.eur.nl/veenhoven/Pub2010s/2010g-ab.html": {
     "first": "2026-10-29",
@@ -32438,9 +32438,9 @@
   },
   "https://the-edit.co.kr/28211": {
     "first": "2026-11-20",
-    "last": "2026-11-20",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-20"
+    "lastVerified": "2026-12-11"
   },
   "https://news.stv.tv/scotland/dishwasher-debate-to-rinse-or-not-to-rinse-the-cost-of-double-washing": {
     "first": "2026-11-20",
@@ -46519,6 +46519,24 @@
     "lastVerified": "2026-12-11"
   },
   "https://ecommons.udayton.edu/pol_fac_pub/61/": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://www.gutenberg.org/cache/epub/217/pg217-images.html": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://www.ovid.com/journals/cuso/fulltext/10.1177/1749975520922468~domestic-hospitality-as-a-practice-and-an-alternative": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://www.adn.com/alaska-life/advice/2023/03/02/miss-manners-my-dinner-guests-insist-on-cleaning-up-the-dirty-dishes-but-its-not-helpful-how-do-i-get-them-to-stop/": {
     "first": "2026-12-11",
     "last": "2026-12-11",
     "result": "VERIFIED",

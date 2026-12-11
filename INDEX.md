@@ -772,6 +772,7 @@
 - [식기세척기에 넣기 전 그릇 헹구기](docs/pre-rinsing-dishes.md) ([시간과 하루 습관](groups/daily-time.md))
 - [식대를 의식해 결혼식 참석 가리기](docs/choosing-weddings-to-attend-over-meal-costs.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [식물에게 말 걸기](docs/talking-to-plants.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
+- [식사 뒤 설거지 거들겠다고 나서기](docs/offering-to-help-with-dishes.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [식사비 낼 사람 정하기](docs/deciding-who-pays-for-meals.md) ([돈과 소비](groups/money.md))
 - [신고해도 소용없다는 믿음](docs/believing-reporting-is-futile.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [신발 아끼려고 들고 맨발로 걷기](docs/carrying-shoes-to-save-them.md) ([돈과 소비](groups/money.md))
