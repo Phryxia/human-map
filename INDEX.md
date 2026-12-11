@@ -865,6 +865,7 @@
 - [어둠 공포](docs/fear-of-the-dark.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [어린 시절 살던 집 찾아가기](docs/revisiting-childhood-home.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [어린 시절 장소가 작아 보이기](docs/childhood-places-seeming-smaller.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
+- [어색해서 마지막 남은 음식 먹어 버리기](docs/eating-the-last-piece-to-end-awkwardness.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [억양 편견](docs/accent-prejudice.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [언 물 위에 들어가기](docs/walking-on-frozen-water.md) ([건강과 위험](groups/health-and-safety.md))
 - [언 손 녹이기](docs/warming-cold-hands.md) ([시간과 하루 습관](groups/daily-time.md))

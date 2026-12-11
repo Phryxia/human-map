@@ -38,6 +38,7 @@
 - [식대를 의식해 결혼식 참석 가리기](../docs/choosing-weddings-to-attend-over-meal-costs.md) 결혼식에 초대받은 사람이 오른 식대와 축의금 부담을 의식해 참석할지를 가리거나 축의금만 보내고 식사를 하지 않는다.
 - [식사 뒤 설거지 거들겠다고 나서기](../docs/offering-to-help-with-dishes.md) 남의 집에서 대접받은 손님이 식사가 끝나면 집주인에게 설거지나 상 치우기를 거들겠다고 나선다.
 - [약속 취소 충동](../docs/urge-to-cancel-plans.md) 약속 직전에 나가기 싫어진 사람이 약속을 취소할 방법을 찾고 취소하면 안도를 느낀다.
+- [어색해서 마지막 남은 음식 먹어 버리기](../docs/eating-the-last-piece-to-end-awkwardness.md) 여럿이 나눠 먹는 자리에서 아무도 마지막 남은 음식에 손대지 않으면 한 사람이 그 어색함을 끝내려고 그것을 먹어 버린다.
 - [얹혀사는 대가로 집안일 거들기](../docs/doing-chores-while-staying.md) 남의 집에 얹혀 지내는 사람이 집세나 신세를 갚는 몫으로 그 집의 집안일을 맡아 한다.
 - [얹혀사는 집에서 몸 낮추기](../docs/shrinking-in-hosts-home.md) 남의 집에 얹혀사는 사람이 집주인 앞에서 자리를 비키고 말과 몸짓을 줄인다.
 - [여행 기념품 사 오기](../docs/buying-souvenirs-for-others.md) 여행이나 출장에서 돌아오는 사람이 직장 동료나 가족에게 줄 기념품을 사 온다.
