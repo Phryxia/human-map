@@ -5186,9 +5186,9 @@
   },
   "https://www.gutenberg.org/cache/epub/76/pg76-images.html": {
     "first": "2026-10-20",
-    "last": "2026-11-20",
-    "result": "UNREACHABLE",
-    "lastVerified": "2026-11-14"
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
   },
   "https://journals.lib.uth.gr/index.php/inquiries/article/view/1391": {
     "first": "2026-10-20",
@@ -46742,6 +46742,18 @@
     "lastVerified": "2026-12-11"
   },
   "https://yougov.com/en-gb/articles/1214-cinematic-code-conduct": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://kyeonggi.com/article/201002030348058": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://www.cambridge.org/core/product/D652633ED63C9E9DB6FCCBA5A2FEBB59/core-reader": {
     "first": "2026-12-11",
     "last": "2026-12-11",
     "result": "VERIFIED",
