@@ -46340,21 +46340,21 @@
   },
   "https://www.gutenberg.org/cache/epub/28791/pg28791.txt": {
     "first": "2026-12-10",
-    "last": "2026-12-10",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-10"
+    "lastVerified": "2026-12-11"
   },
   "https://knnews.co.kr/news/articleView.php?idxno=686647": {
     "first": "2026-12-10",
-    "last": "2026-12-10",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-10"
+    "lastVerified": "2026-12-11"
   },
   "https://brunch.co.kr/@@2kCs/7": {
     "first": "2026-12-10",
-    "last": "2026-12-10",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-10"
+    "lastVerified": "2026-12-11"
   },
   "https://www.gutenberg.org/cache/epub/883/pg883.txt": {
     "first": "2026-12-10",
@@ -46457,5 +46457,17 @@
     "last": "2026-12-10",
     "result": "VERIFIED",
     "lastVerified": "2026-12-10"
+  },
+  "https://www.psychologytoday.com/us/blog/the-why-behind-the-buy/201808/back-school-shopping-it-goes-deeper-you-think": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://jungleredwriters.com/2021/08/back-to-school.html": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
   }
 }
