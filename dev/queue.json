@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-11T12:38:34.210Z",
-  "nextSeq": 8298,
-  "stops": 480,
+  "savedAt": "2026-12-11T15:35:04.602Z",
+  "nextSeq": 8302,
+  "stops": 481,
   "items": [
     {
       "id": "4a7c0ec3",
@@ -51,6 +51,14 @@
       "note": "회차 479 보강(Twain 1884, 경기일보 2010, Hilton 2025 BJPsych Bulletin). 후보 koreadaily.com/article/20240926194238607 2024 지인 부고 챙겨 읽기, Hilton 이 재인용한 1995 BMJ 의사 설문",
       "createdAt": "2026-12-11T12:28:51.194Z",
       "seq": 8296
+    },
+    {
+      "id": "f8f587e3",
+      "title": "blowing-on-hot-food 보강: 한국어 SNS 파편",
+      "priority": 50,
+      "note": "회차 480 신설, 공공 파편(in.gov) 추가함. 한국어 공개 게시판 글 못 찾음(damoang 봇 확인, instiz 본문 없음). 예비 후보 wikitree.co.kr/articles/1166180 '국물에 담긴 면을 후후 불어 식혀 먹는 것'",
+      "createdAt": "2026-12-11T15:35:01.739Z",
+      "seq": 8301
     },
     {
       "id": "a03930fb",
