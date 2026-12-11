@@ -37573,21 +37573,21 @@
   },
   "https://news.bizwatch.co.kr/article/finance/2018/12/06/0030": {
     "first": "2026-11-28",
-    "last": "2026-12-10",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-10"
+    "lastVerified": "2026-12-11"
   },
   "https://dailypharm.com/user/news/51790": {
     "first": "2026-11-28",
-    "last": "2026-12-10",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-10"
+    "lastVerified": "2026-12-11"
   },
   "https://www.fsc.go.kr/edu/news/86901": {
     "first": "2026-11-28",
-    "last": "2026-12-10",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-10"
+    "lastVerified": "2026-12-11"
   },
   "https://news.usps.com/2016/09/29/hot-stuff/": {
     "first": "2026-11-28",
@@ -37782,9 +37782,9 @@
   },
   "https://news.ycombinator.com/item?id=22388697": {
     "first": "2026-11-28",
-    "last": "2026-12-10",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-10"
+    "lastVerified": "2026-12-11"
   },
   "https://tile.loc.gov/text-services/word-coordinates-service?segment=/service/mss/wpalh/wpalh-37130111/37130106.alto.xml&format=alto_xml&full_text=1": {
     "first": "2026-11-28",
@@ -46137,9 +46137,9 @@
   },
   "https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/Homeowners-are-leaving-money-on-the-table-due-to-a-reluctance-to-file-small-claims-new-MIT-Sloan-study-finds": {
     "first": "2026-12-10",
-    "last": "2026-12-10",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-10"
+    "lastVerified": "2026-12-11"
   },
   "https://www.gutenberg.org/cache/epub/4217/pg4217-images.html": {
     "first": "2026-12-10",
@@ -47186,6 +47186,12 @@
     "lastVerified": "2026-12-11"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39440127%20AND%20SRC:MED&resultType=core&format=xml": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://www.medicaleconomics.com/view/should-you-report-that-fender-bender": {
     "first": "2026-12-11",
     "last": "2026-12-11",
     "result": "VERIFIED",
