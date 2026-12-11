@@ -34,7 +34,7 @@
 
 ## 결과
 
-없음.
+- [변명](making-excuses-for-mistakes.md)
 
 ## 대립
 
