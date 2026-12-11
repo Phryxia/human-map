@@ -30,6 +30,7 @@
 - [꿈에 나타나는 고인](dreams-of-the-deceased.md)
 - [고인의 존재를 느끼기](sensing-presence-of-the-dead.md)
 - [고인의 옷 입기](wearing-the-deceaseds-clothes.md)
+- [고인의 자리 비워 두기](leaving-the-deceaseds-seat-empty.md)
 
 ## 원인
 

@@ -12,6 +12,7 @@
   - [고인의 물건 간직하기](../docs/keeping-belongings-of-the-dead.md)
     - [고인의 전화번호 지우지 못하기](../docs/keeping-deceaseds-phone-number.md)
   - [고인의 옷 입기](../docs/wearing-the-deceaseds-clothes.md)
+  - [고인의 자리 비워 두기](../docs/leaving-the-deceaseds-seat-empty.md)
   - [고인의 존재를 느끼기](../docs/sensing-presence-of-the-dead.md)
   - [꿈에 나타나는 고인](../docs/dreams-of-the-deceased.md)
   - [성묘](../docs/visiting-graves.md)

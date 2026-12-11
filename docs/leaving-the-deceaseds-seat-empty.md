@@ -1,0 +1,46 @@
+# 고인의 자리 비워 두기
+
+별칭: 없음
+
+가족을 잃은 사람들이 고인이 늘 앉던 의자나 식탁 자리를 비워 두고 아무도 그 자리에 앉지 않게 한다.
+
+묶음: [혼자 있음과 상실](../groups/solitude-and-loss.md)
+
+# 서술
+
+1868년 소설[^1]의 화자는 전사한 오빠 로이가 앉던 식탁 맞은편 자리에 손님이 앉자 처음에는 그 모습을 보기 힘들어했다.
+
+2011년 명절 애도 안내문[^2]은 명절 저녁 식탁에 촛불을 켜 두거나 빈 의자를 남겨 두거나 추모의 말을 몇 마디 하는 일을 들었다.
+
+2020년 논문[^3]은 1871년 신문 기사를 옮겨 남편을 잃은 여성이 식탁의 빈 의자 앞에 나이프와 포크를 놓고 코스 요리를 하나하나 차리게 했다고 적었다.
+
+2024년 유족 단체 글[^4]의 필자는 가족 누구도 고인의 의자를 옮기거나 치우자고 하지 않고 아무도 거기 앉지 않는다고 썼다.
+
+# 관계
+
+## 상위
+
+- [고인과 이어 가는 유대](continuing-bonds.md)
+
+## 하위
+
+없음.
+
+## 원인
+
+없음.
+
+## 결과
+
+없음.
+
+## 대립
+
+없음.
+
+#관계 #마음
+
+[^1]: [문학] "It was a little hard at first to see her opposite me at the table; it was Roy’s place." (처음에는 그녀가 식탁에서 내 맞은편에 앉은 것을 보기가 조금 힘들었다. 그곳은 로이의 자리였다.) — Elizabeth Stuart Phelps, The Gates Ajar, 1868, https://www.gutenberg.org/cache/epub/54230/pg54230-images.html, 2026-12-11 접속
+[^2]: [매체] "During a holiday dinner, place a lighted candle on the dinner table, leave an empty chair, or say a few words of remembrance." (명절 저녁 식사 때 식탁에 촛불을 켜 두거나 빈 의자를 남겨 두거나 추모의 말 몇 마디를 하라.) — Harvard Health Publishing, 「Coping with grief and loss during the holidays」, Harvard Health Blog, 2011-12-24, https://www.health.harvard.edu/blog/coping-with-grief-and-loss-during-the-holidays-201112244028, 2026-12-11 접속
+[^3]: [학술] "the poor, fond woman will order a knife and fork to be placed on the dinner-table for him, and cause the attendants to place every course before the empty chair as if the master still occupied it." (그 가엾고 다정한 여인은 그를 위해 식탁에 나이프와 포크를 놓게 하고 주인이 아직 앉아 있는 것처럼 하인들에게 모든 코스 요리를 빈 의자 앞에 차리게 한다.) — P. Sabucedo, C. Evans, J. Hayes, "Perceiving those who are gone: Cultural research on post-bereavement perception or hallucination of the deceased", Transcultural Psychiatry, 2020-10-11, https://pmc.ncbi.nlm.nih.gov/articles/PMC10725084/, 2026-12-11 접속
+[^4]: [매체] "No one moves it; no one suggests putting it away. No one sits in it. It’s just an empty chair." (아무도 그것을 옮기지 않고 치우자고 말하지도 않는다. 아무도 거기 앉지 않는다. 그저 빈 의자다.) — Darcie Sims, 「The Empty Chair」, TAPS, 2024-11-26, https://www.taps.org/articles/30-4/emptychair, 2026-12-11 접속
