@@ -1293,6 +1293,7 @@
 - [컴퓨터 불안](docs/computer-anxiety.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [쾌락 적응](docs/hedonic-adaptation.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [쿠키 배너에서 모두 수락 누르기](docs/accepting-all-cookies.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
+- [쿠폰 모아 쓰기](docs/using-coupons.md) ([돈과 소비](groups/money.md))
 - [큰돈이 생기는 공상](docs/daydreaming-about-windfall.md) ([돈과 소비](groups/money.md))
 - [큰일을 치른 뒤의 허탈감](docs/post-event-blues.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [키오스크 주문 포기](docs/kiosk-order-abandonment.md) ([남의 시선과 창피함](groups/others-gaze.md))

@@ -127,6 +127,7 @@
 - [책 사 두고 읽지 않기](../docs/buying-books-without-reading.md) 책을 사는 사람이 산 책을 읽지 않은 채 쌓아 두고 또 책을 산다.
 - [충동구매](../docs/impulse-buying.md) 살 계획이 없던 물건을 본 사람이 그 자리에서 사고 싶어져 산다.
   - [기분을 달래려는 소비](../docs/retail-therapy.md)
+- [쿠폰 모아 쓰기](../docs/using-coupons.md) 장을 보는 사람이 할인 쿠폰을 모으고 쿠폰이 붙은 물건을 골라 산다.
 - [큰돈이 생기는 공상](../docs/daydreaming-about-windfall.md) 아직 손에 없는 큰돈이 생기는 장면을 떠올린 사람이 그 돈으로 무엇을 사고 무엇을 할지 자세히 상상한다.
 - [탐욕](../docs/greed.md) 이미 가진 것이 있는 사람이 그것에 만족하지 못하고 더 많은 돈이나 것을 바란다.
 - [퇴직연금 일시금으로 찾기](../docs/cashing-out-retirement-savings.md) 직장을 떠나거나 퇴직연금을 받기 시작하는 사람이 적립금을 연금으로 나눠 받지 않고 한꺼번에 찾는다.
