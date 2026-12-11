@@ -44772,15 +44772,15 @@
   },
   "https://www.etnews.com/200508290026": {
     "first": "2026-12-08",
-    "last": "2026-12-08",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-08"
+    "lastVerified": "2026-12-11"
   },
   "https://comento.kr/job-questions/%EB%AA%A8%EB%93%A0%ED%9A%8C%EC%82%AC/%EB%AA%A8%EB%93%A0%EC%A7%81%EB%AC%B4/%EB%AA%B0%EB%9E%98_%EC%9D%B4%EC%A7%81%EC%A4%80%EB%B9%84_%ED%8C%81-569299": {
     "first": "2026-12-08",
-    "last": "2026-12-08",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-08"
+    "lastVerified": "2026-12-11"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:15257832%20AND%20SRC:MED&resultType=core&format=json": {
     "first": "2026-12-08",
@@ -44844,8 +44844,8 @@
   },
   "https://www.jobkorea.co.kr/GoodJob/Tip/View?News_No=22466": {
     "first": "2026-12-08",
-    "last": "2026-12-08",
-    "result": "VERIFIED",
+    "last": "2026-12-11",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-12-08"
   },
   "https://www.roberthalf.com/us/en/insights/research/non-manager-promotions": {
@@ -47042,6 +47042,12 @@
     "lastVerified": "2026-12-11"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607828/": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://www.nber.org/papers/w23731": {
     "first": "2026-12-11",
     "last": "2026-12-11",
     "result": "VERIFIED",
