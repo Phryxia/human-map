@@ -43627,21 +43627,21 @@
   },
   "https://today.yougov.com/politics/articles/32651-why-are-americans-voting-early": {
     "first": "2026-12-06",
-    "last": "2026-12-06",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-06"
+    "lastVerified": "2026-12-11"
   },
   "https://www.census.gov/library/stories/2021/04/record-high-turnout-in-2020-general-election.html": {
     "first": "2026-12-06",
-    "last": "2026-12-06",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-06"
+    "lastVerified": "2026-12-11"
   },
   "https://www.newsis.com/view/NISX20250529_0003194561": {
     "first": "2026-12-06",
-    "last": "2026-12-06",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-06"
+    "lastVerified": "2026-12-11"
   },
   "https://www.clien.net/service/board/park/19145451": {
     "first": "2026-12-06",
@@ -43651,9 +43651,9 @@
   },
   "https://www.newdaily.co.kr/site/data/html/2013/04/21/2013042100007.html": {
     "first": "2026-12-06",
-    "last": "2026-12-06",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-06"
+    "lastVerified": "2026-12-11"
   },
   "https://weekly.khan.co.kr/article/11696": {
     "first": "2026-12-06",
@@ -46513,6 +46513,12 @@
     "lastVerified": "2026-12-11"
   },
   "https://jinjibu.jp/qa/detl/151957/1/": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://ecommons.udayton.edu/pol_fac_pub/61/": {
     "first": "2026-12-11",
     "last": "2026-12-11",
     "result": "VERIFIED",
