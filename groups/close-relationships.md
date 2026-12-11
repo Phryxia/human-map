@@ -154,6 +154,7 @@
 - [일기 숨기기](../docs/hiding-ones-diary.md) 일기나 사적인 글을 쓰는 사람이 가족이나 같이 사는 사람이 읽을까 봐 그것을 숨겨 두거나 치운다.
 - [일부러 져 주기](../docs/letting-others-win.md) 놀이나 시합에서 이길 수 있는 사람이 상대가 이기도록 일부러 힘을 빼거나 나쁜 수를 둔다.
   - [윗사람에게 일부러 져 주기](../docs/letting-superiors-win.md)
+- [일상 대화에 욕설 섞기](../docs/habitual-swearing.md) 사람이 친구와 이야기하거나 문자를 주고받을 때 습관처럼 욕설을 섞어 쓴다.
 - [잊혔을 때의 서운함](../docs/hurt-at-being-forgotten.md) 다른 사람이 자기 이름이나 자기에 관한 일을 잊었을 때 사람이 그 사람에게 자신이 덜 중요하다고 느끼며 서운해한다.
   - [생일을 잊혀 서운해도 내색하지 않기](../docs/hiding-hurt-over-forgotten-birthday.md)
 - [자기 농담에 자기가 웃기](../docs/laughing-at-own-jokes.md) 농담이나 말장난을 한 사람이 그 말 끝에 스스로 웃는다.

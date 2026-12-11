@@ -1023,6 +1023,7 @@
 - [일부러 져 주기](docs/letting-others-win.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [일부러 피부 태우기](docs/intentional-tanning.md) ([건강과 위험](groups/health-and-safety.md))
 - [일산화탄소 경보기 꺼 두기](docs/unplugging-carbon-monoxide-alarms.md) ([건강과 위험](groups/health-and-safety.md))
+- [일상 대화에 욕설 섞기](docs/habitual-swearing.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [일요일 밤의 출근 걱정](docs/sunday-night-dread.md) ([일터와 일자리](groups/work.md))
 - [일자리와 학교를 찾아 대도시로 떠나기](docs/leaving-hometown-for-city-jobs.md) ([사는 곳과 옮겨 살기](groups/where-to-live.md))
 - [일터에서 바쁜 척하기](docs/pretending-to-be-busy.md) ([일터와 일자리](groups/work.md))
