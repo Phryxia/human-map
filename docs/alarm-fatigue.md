@@ -29,6 +29,7 @@
 - [재난 문자 무시하기](ignoring-emergency-alerts.md)
 - [화재감지기 꺼 두기](disabling-smoke-alarms.md)
 - [화재경보를 오작동으로 여기기](dismissing-fire-alarms.md)
+- [일산화탄소 경보기 꺼 두기](unplugging-carbon-monoxide-alarms.md)
 
 ## 원인
 

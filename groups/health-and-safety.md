@@ -11,6 +11,7 @@
 - [건강기능식품 겹쳐 먹기](../docs/dietary-supplement-stacking.md) 건강을 챙기려는 사람이 건강기능식품을 여러 개 먹고 같은 원료의 제품까지 겹쳐 먹는다.
 - [겨울에 환기하지 않기](../docs/not-ventilating-in-winter.md) 추운 계절에 집에 있는 사람이 추위나 난방비를 이유로 창문을 열지 않고 환기를 줄인다.
 - [경보 피로](../docs/alarm-fatigue.md) 거짓 경보가 잦은 곳에서 일하거나 사는 사람이 경보에 무뎌져 경보를 무시하거나 소리를 끄거나 장치를 꺼 둔다.
+  - [일산화탄소 경보기 꺼 두기](../docs/unplugging-carbon-monoxide-alarms.md)
   - [재난 문자 무시하기](../docs/ignoring-emergency-alerts.md)
   - [화재감지기 꺼 두기](../docs/disabling-smoke-alarms.md)
   - [화재경보를 오작동으로 여기기](../docs/dismissing-fire-alarms.md)
