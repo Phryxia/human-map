@@ -16,7 +16,7 @@
 
 ## 상위
 
-없음.
+- [좋은 물건 아껴 두기](saving-things-for-best.md)
 
 ## 하위
 

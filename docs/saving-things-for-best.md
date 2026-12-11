@@ -26,6 +26,7 @@
 
 - [새 공책 첫 장 쓰기 망설이기](hesitating-to-write-in-new-notebooks.md)
 - [가장 좋은 옷을 일요일에만 입기](wearing-sunday-best.md)
+- [손님 올 때만 여는 방](keeping-a-parlor-for-guests.md)
 
 ## 원인
 
