@@ -506,3 +506,19 @@ test('extractText: application/octet-stream 으로 온 평문을 본문으로 �
   assert.ok(quoteIn(extractText('You know--if you\'ve ever picked the scab\r\nof a sore place.', 'application/octet-stream'), 'picked the scab of a sore place'))
   assert.equal(extractText('%PDF-1.4\u0000\u0001\u0002binary', 'application/octet-stream'), null)
 })
+
+// 2026-12-11 habitual-swearing [^1] 의 korea.kr/briefing/pressReleaseView.do?newsId=155711920 은 같은 날 VERIFIED 뒤
+// 한 실행에서 두 번 모두 타임아웃이었고 바로 다음 실행에서 다시 VERIFIED 였다. 연결 실패(타임아웃, 소켓 오류)가 두 번이면 더 쉬고 한 번 더 받는다.
+test('recheckText: 연결 실패가 두 번이면 길게 쉬고 세 번째로 받는다', async () => {
+  const quote = '청소년의 73.4%가 매일 욕설을 사용하며'
+  const ok = {ok: true, text: `앞 ${quote} 뒤`}
+  const seq = pages => { let i = 0; const calls = []; return {calls, fetch: async url => { calls.push(url); return pages[Math.min(i++, pages.length - 1)] }} }
+  const kr = seq([{ok: false, reason: '타임아웃'}, {ok: false, reason: '타임아웃'}, ok])
+  const p = await recheckText('https://www.korea.kr/briefing/pressReleaseView.do?newsId=155711920', {quote, wasVerified: true, fetchText: kr.fetch, delay: 0})
+  assert.ok(p.ok && quoteIn(p.text, quote)); assert.equal(kr.calls.length, 3)
+  const sock = seq([{ok: false, reason: 'fetch failed (ECONNRESET)'}, {ok: false, reason: '타임아웃'}, ok])
+  assert.ok((await recheckText('https://example.com/s', {quote, wasVerified: true, fetchText: sock.fetch, delay: 0})).ok)
+  // 4xx 는 세 번째로 받지 않는다
+  const gone = seq([{ok: false, reason: 'HTTP 404'}, {ok: false, reason: 'HTTP 404'}, ok])
+  await recheckText('https://example.com/g', {quote, wasVerified: true, fetchText: gone.fetch, delay: 0}); assert.equal(gone.calls.length, 2)
+})

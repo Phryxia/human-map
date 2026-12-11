@@ -167,6 +167,11 @@ export async function recheckText(url, {quote, wasVerified, fetchText: get = fet
   const page = await get(url, {quote})
   if (!wasVerified || (page.ok && quoteIn(page.text, quote))) return page
   await new Promise(r => setTimeout(r, delay))
+  const again = await get(url, {quote})
+  // korea.kr 은 같은 날 VERIFIED 였던 글을 한 실행에서 두 번 모두 타임아웃으로 주고 다음 실행에 다시 줬다(2026-12-11).
+  // 두 번 모두 연결 실패(타임아웃, 소켓 오류)면 delay 의 세 배를 쉬고 한 번 더 받는다.
+  if (again.ok || failureKind(again.reason) !== 'connect' || failureKind(page.reason) !== 'connect') return again
+  await new Promise(r => setTimeout(r, delay * 3))
   return get(url, {quote})
 }
 
