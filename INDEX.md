@@ -1318,6 +1318,7 @@
 - [택배 기사에게 음료와 간식 두기](docs/leaving-drinks-for-delivery-workers.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [텃밭 가꾸기](docs/vegetable-gardening.md) ([시간과 하루 습관](groups/daily-time.md))
 - [텐트 안에서 난로 켜고 자기](docs/heating-inside-tents.md) ([건강과 위험](groups/health-and-safety.md))
+- [텔레비전 보며 다른 기기 쓰기](docs/second-screening.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [통계 조사 응답 거부](docs/refusing-statistical-surveys.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [통근 피로](docs/commute-fatigue.md) ([일터와 일자리](groups/work.md))
 - [통제 착각](docs/illusion-of-control.md) ([판단과 어림의 치우침](groups/judgment-biases.md))

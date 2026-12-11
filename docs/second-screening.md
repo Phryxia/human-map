@@ -1,8 +1,10 @@
 # 텔레비전 보며 다른 기기 쓰기
 
-별칭: ながら視聴[^1], Second screening[^2]
+별칭: Second screening[^2]
 
 텔레비전 프로그램이나 영화를 보는 사람이 그동안 휴대전화나 인터넷 같은 다른 기기를 함께 쓴다.
+
+묶음: [메시지와 휴대전화](../groups/messages-and-phones.md)
 
 # 서술
 
