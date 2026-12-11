@@ -1,121 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-10T21:35:55.298Z",
-  "nextSeq": 8191,
-  "stops": 475,
+  "savedAt": "2026-12-11T00:32:14.730Z",
+  "nextSeq": 8223,
+  "stops": 476,
   "items": [
-    {
-      "id": "05958cb6",
-      "title": "excitement-over-new-school-supplies 보강: 학술 파편, 관계",
-      "priority": 50,
-      "note": "2026-12-10 회차 474 신규. Garland 1917 같은 책에 새 장화·모자·책을 떠올리며 잠 못 들었다는 대목(sleepless-before-exciting-day 관계 후보). smelling-books 관계 후보. 학술 후보 Dai·Milkman·Riis 2015 PMC4839284 학기 시작을 시간 표지로 듦(학용품 언급 없음). Antin 1912 Promised Land 새 석판 들고 첫 등교",
-      "createdAt": "2026-12-10T21:19:21.650Z",
-      "seq": 8185
-    },
-    {
-      "id": "7c209007",
-      "title": "marking-childrens-height-on-door-frames 보강: 학술 또는 SNS 파편, 관계",
-      "priority": 50,
-      "note": "2026-12-10 회차 474 신규. 한국어 후보 brunch @henri/165 2026-06-24 문틀 연필 자국 대목. Dickens 883 바로 뒤 줄 'We must take care of the names' 자국 지키기. last-look-at-empty-house, keeping-belongings-of-the-dead 관계 후보. reddit 응답 없음",
-      "createdAt": "2026-12-10T21:23:44.572Z",
-      "seq": 8186
-    },
-    {
-      "id": "c0be8f13",
-      "title": "playing-with-the-box-instead-of-the-toy 보강: 문학 또는 SNS 파편, 관계",
-      "priority": 50,
-      "note": "2026-12-10 회차 474 신규. 후보 thesector 2023-04-24 'children play with the box the toy came in, or even the gift wrapping'(링크 태그로 공백 생김). pretend-play-with-food 관계 후보(대체 놀이). reddit 막힘, NAEYC 403, slq.qld.gov.au blog christmas-tis-season-boxes 본문 추출 빔",
-      "createdAt": "2026-12-10T21:27:50.875Z",
-      "seq": 8187
-    },
-    {
-      "id": "b624d51f",
-      "title": "dressing-up-in-parents-clothes 보강: 학술 파편, 관계",
-      "priority": 50,
-      "note": "2026-12-10 회차 474 신규. 학술 후보 못 찾음(ERIC EJ985595 는 어른 대상, doi 10.1097/dbp.0000000000000726 는 성별 순응). Child-Land 같은 책 DRESSED UP 캡션. pretend-smoking-in-childhood, pretend-play-with-food 관계 후보",
-      "createdAt": "2026-12-10T21:31:34.394Z",
-      "seq": 8188
-    },
-    {
-      "id": "8500dfe9",
-      "title": "throwing-lost-baby-teeth 보강: 매체 또는 SNS 파편, tooth fairy 베개 풍속",
-      "priority": 50,
-      "note": "2026-12-10 회차 474 신규. Frontiers fdmed.2021.698144 의 pillow ritual 대목(문장 전체 209자). Frazer 3623 바로 뒤 라로통가 지붕 이엉 기도. folklore.usc.edu magpies-and-baby-teeth TLS 실패. 한국어 매체 후보 못 찾음, folkency.nfm.go.kr 미확인",
-      "createdAt": "2026-12-10T21:34:11.683Z",
-      "seq": 8189
-    },
-    {
-      "id": "ece907b5",
-      "title": "hiding-by-covering-eyes 보강: 다른 시기의 문학 또는 SNS 파편",
-      "priority": 50,
-      "note": "2026-12-10 회차 474 신규. 파편 셋 모두 2012년(Russell·Gee·Bullard 연구와 그 보도). Gutenberg 문학 장면 미탐색. ERIC HTML 판 타임아웃, JSON API 로 확인",
-      "createdAt": "2026-12-10T21:35:42.619Z",
-      "seq": 8190
-    },
-    {
-      "id": "0fd15a5d",
-      "title": "keeping-meals-warm-for-latecomers 관계: waiting-up-for-family, 보온밥솥 이후 시기",
-      "priority": 30,
-      "note": "2026-12-06 회차 440 신규. brunch @baei/36 뒤쪽에 보온밥솥이 들어온 뒤 늦는 식구 공기를 밥솥 안에 넣어 두었다는 대목. aol stay-home-mom-refuses-change 2025-11-10 'Having a plate of warm food for him after he gets home'. 학술 파편 없음, Devine 2006 PMC1694441 reCAPTCHA",
-      "createdAt": "2026-12-06T12:15:23.317Z",
-      "seq": 7748
-    },
-    {
-      "id": "b7668299",
-      "title": "changing-tastes-for-a-partner 관계",
-      "priority": 30,
-      "note": "2026-12-06 회차 441: 한국어 SNS 네이트판 368231711 더함. 관계 후보 greatergood 2022 자기 확장, bustle 2021-09-23 relationship-chameleon. 네이트판 341312438 (2018-03-09) 전남친 영향으로 옷 입는 법 바뀜",
-      "createdAt": "2026-12-06T15:31:11.908Z",
-      "seq": 7760
-    },
-    {
-      "id": "5b9d2cc9",
-      "title": "asexuality 관계: sexual-desire-discrepancy",
-      "priority": 30,
-      "note": "2026-12-06 회차 441: 인과 직접 대목 없음. embracesexualwellness 2024-06-27 'may be wary of becoming involved with an allosexual due to the mismatch in sexual needs'. mic.com 2021-06-29 mismatched sex drives. MDPI 2827474 403. scientificamerican 2009-10-29 celibate 구별",
-      "createdAt": "2026-12-06T15:32:28.721Z",
-      "seq": 7762
-    },
-    {
-      "id": "a254f0e0",
-      "title": "hurt-when-new-look-goes-unnoticed 보강: 학술 파편, spotlight-effect·sulking 관계",
-      "priority": 30,
-      "note": "2026-12-02 회차 405: Psychology Today 1998-09 Bad Hair Day 대목 더함. 학술 후보 Gilovich·Kruger·Medvec 2002 JESP spotlight effect revisited(Bad Hair Day 원 논문). spotlight-effect 와의 인과 문장은 아직 없음. 2026-12-06 회차 442: kellogg 상세 페이지 404, scinapse 2084569750 reCAPTCHA. ScienceDirect 초록 페이지 미시도",
-      "createdAt": "2026-12-06T18:31:19.112Z",
-      "seq": 7776
-    },
-    {
-      "id": "30026ffc",
-      "title": "early-voting 보강: 학술, 관계",
-      "priority": 30,
-      "note": "2026-12-06 회차 442: 뉴데일리 2013 더함. Pew 2008 section-4 와 2012 early-voting-increased-in-2008 은 403. 주간경향 201405201628431(2014) 후보이나 가명 인터뷰 대목. last-minute-vote-decision 대립 후보",
-      "createdAt": "2026-12-06T18:34:52.460Z",
-      "seq": 7778
-    },
-    {
-      "id": "e4b1f9ff",
-      "title": "visiting-bank-tellers-instead-of-apps 보강: SNS, 관계",
-      "priority": 30,
-      "note": "2026-12-06 회차 442: Age UK 2023, 주간경향 2006 더함. hankyung 2020101158851 봇 확인. avoiding-self-checkout, computer-anxiety 관계 후보(서울신문 2019 이유 대목은 모바일뱅킹 미사용 이유)",
-      "createdAt": "2026-12-06T18:35:57.387Z",
-      "seq": 7779
-    },
-    {
-      "id": "ae1b5579",
-      "title": "simplifying-holiday-ancestral-rites 보강: 원인 관계",
-      "priority": 30,
-      "note": "2026-12-06 회차 443: 서울신문 2000-09-04 더함. 서울신문 2000-02-01 20000201018001 '현대화와실용주의에 의해 대폭 간소화' 대목. 서울신문 1992-09-21 북한 식량난 때문에 제물 따로 안 차림(강제된 축소). 원인 상대 문서(상차림 노동 부담) 없음",
-      "createdAt": "2026-12-06T21:22:43.219Z",
-      "seq": 7787
-    },
-    {
-      "id": "452d6b00",
-      "title": "masturbation-guilt 보강: 관계",
-      "priority": 30,
-      "note": "2026-12-06 회차 443: Mosher 1979, Choi 2000 더함. Clarke 1976 Europe PMC 952635 'Anxiety arising from masturbatory guilt plays a major role in the production of frigidity and impotence' 결과 간선 후보(상대 문서 없음). postcoital-dysphoria 관계 후보 kormedi 1726485. Davidson 2004 PMID 15228970 종교성과 죄책감 문장은 200자 넘음",
-      "createdAt": "2026-12-06T21:28:44.238Z",
-      "seq": 7788
-    },
     {
       "id": "1d9ec1d8",
       "title": "return-migration 보강: returning-home-feels-strange 관계",
@@ -739,6 +627,62 @@
       "note": "2026-12-10 회차 474 신규. 학술 후보 Horst 2013 Frontiers fpsyg.2013.00149 'repetition can actually increase enjoyment from videos and stories'. Kipling St. Nicholas 1897 서문(kiplingsociety ?p=8598) 낱말 하나도 바꿀 수 없었다는 대목. Chesterton Orthodoxy 1908 'Do it again'",
       "createdAt": "2026-12-10T21:09:38.496Z",
       "seq": 8184
+    },
+    {
+      "id": "14eb8335",
+      "title": "excitement-over-new-school-supplies 보강: 학술 파편, sleepless-before-exciting-day 관계",
+      "priority": 30,
+      "note": "2026-12-11 회차 475: Yarrow 2018 Psychology Today, Crombie 2021 Jungle Red 더함. 학술 후보 없음(Sredl·Butigan·Renko 2012 Market-Tržište 본문 PDF, USC folklore 86343 503). 전북일보 20210413730239 새 학기 전날 밤잠 설침(원인이 학용품 아님). Dallas News 2013 칼럼 tollbit 402",
+      "createdAt": "2026-12-11T00:15:08.749Z",
+      "seq": 8208
+    },
+    {
+      "id": "ea2f34d8",
+      "title": "marking-childrens-height-on-door-frames 보강: 학술 또는 SNS 파편, 관계",
+      "priority": 30,
+      "note": "2026-12-11 회차 475: brunch @henri/165 더함. 학술 후보 검색 없음. csmonitor 2006-08-22 p18s02-hfes 유료벽. inquirer 2023-03-11 이사 때 테이프 자국 옮김, aol Woodburn Measuring Door 후보. last-look-at-empty-house 관계 후보",
+      "createdAt": "2026-12-11T00:16:03.755Z",
+      "seq": 8209
+    },
+    {
+      "id": "e3881a33",
+      "title": "playing-with-the-box-instead-of-the-toy 보강: 문학 또는 SNS 파편, 관계",
+      "priority": 30,
+      "note": "2026-12-10 회차 474 신규. 2026-12-11 회차 475: Mumsnet christmas/3001697-Enough-toys 2017-08-09 댓글 'Remember he will just want to play with the box anyway.' 후보이나 curl 403. tvtropes KidsPreferBoxes, metafilter, online-literature 403. Gutenberg 41894 Christmas-Tide 장면 없음. thesector 2023-04-24 매체 후보. pretend-play-with-food 관계 후보",
+      "createdAt": "2026-12-11T00:19:30.756Z",
+      "seq": 8210
+    },
+    {
+      "id": "18323891",
+      "title": "dressing-up-in-parents-clothes 보강: 학술 파편, 관계",
+      "priority": 30,
+      "note": "2026-12-10 회차 474 신규. 2026-12-11 회차 475: PMC 검색 결과 없음. raisingchildren.net.au dress-up-games 403. NAEYC node/930 Halloween 과 역할놀이 의상(403 가능). Child-Land DRESSED UP 캡션. pretend-smoking-in-childhood, pretend-play-with-food 관계 후보",
+      "createdAt": "2026-12-11T00:19:50.027Z",
+      "seq": 8211
+    },
+    {
+      "id": "a27bc3ab",
+      "title": "throwing-lost-baby-teeth 보강: 매체 또는 SNS 파편",
+      "priority": 30,
+      "note": "2026-12-10 회차 474 신규. 2026-12-11 회차 475: spokesman.com 2020-08-19 Curley 의 아시아 위아래 이 지붕·땅 던지기 문장 233자, 이븐 아비 엘하디드 하늘 던지기 문장 250자로 둘 다 초과. smithsonianmag origins-tooth-fairy-180949746 던지기 대목 없음. 한국어 매체 검색 결과 없음",
+      "createdAt": "2026-12-11T00:20:43.498Z",
+      "seq": 8212
+    },
+    {
+      "id": "26347211",
+      "title": "unplugging-carbon-monoxide-alarms 보강: 공공·SNS 파편",
+      "priority": 30,
+      "note": "2026-12-11 회차 475 신규. 공공 후보 aberdeenwa.gov DocumentCenter/View/2209 보도자료 2024-01-16 PDF(미확인 될 것). newsroom.calgary.ca three-taradale-residents 2024-01-10 오작동으로 여겨 새 경보기를 삼(끄지는 않음). easthamptonstar 2015-02-15 감지기 떼어 냄 대목은 소방서장 실명 문장. indoor-generator-and-grill-use 와 같은 inforum 기사, 원인 관계 후보",
+      "createdAt": "2026-12-11T00:27:00.168Z",
+      "seq": 8215
+    },
+    {
+      "id": "cb9942bf",
+      "title": "hurt-when-new-look-goes-unnoticed 보강: 학술 파편, spotlight-effect·sulking 관계",
+      "priority": 30,
+      "note": "2026-12-02 회차 405, 2026-12-06 회차 442, 2026-12-11 회차 475: Gilovich·Kruger·Medvec 2002 doi 10.1006/jesp.2001.1490, ScienceDirect abs/pii/S0022103101914900 403, semanticscholar API 429",
+      "createdAt": "2026-12-11T00:27:19.166Z",
+      "seq": 8217
     },
     {
       "id": "9634edf0",
@@ -1981,6 +1925,70 @@
       "seq": 8174
     },
     {
+      "id": "4db5a522",
+      "title": "keeping-meals-warm-for-latecomers 관계: waiting-up-for-family",
+      "priority": 20,
+      "note": "2026-12-11 회차 475: aol 2025-11-10 People 전재 댓글 더함. waiting-up-for-family 와 인과를 말하는 대목은 아직 없음. sheknows 2022-03-21 2547373 다시 데우기를 두고 다툰 부부 글. Devine 2006 PMC1694441 reCAPTCHA",
+      "createdAt": "2026-12-11T00:22:37.954Z",
+      "seq": 8213
+    },
+    {
+      "id": "6243be93",
+      "title": "changing-tastes-for-a-partner 관계",
+      "priority": 20,
+      "note": "2026-12-06 회차 441, 2026-12-11 회차 475: 상대 문서(자기 확장, relationship-chameleon) 없음. people-pleasing 상위 후보이나 이 현상의 특수한 경우라는 근거 없음. greatergood 2022 자기 확장, bustle 2021-09-23 relationship-chameleon, 네이트판 341312438",
+      "createdAt": "2026-12-11T00:22:52.423Z",
+      "seq": 8214
+    },
+    {
+      "id": "88d0678c",
+      "title": "asexuality 관계: sexual-desire-discrepancy",
+      "priority": 20,
+      "note": "2026-12-06 회차 441, 2026-12-11 회차 475 미처리: 인과 직접 대목 없음. embracesexualwellness 2024-06-27 'may be wary of becoming involved with an allosexual due to the mismatch in sexual needs'. mic.com 2021-06-29. MDPI 2827474 403",
+      "createdAt": "2026-12-11T00:27:06.393Z",
+      "seq": 8216
+    },
+    {
+      "id": "faf65182",
+      "title": "expecting-juniors-to-repeat-own-long-hours 관계: staying-late-for-boss 원인",
+      "priority": 20,
+      "note": "2026-12-11 회차 475 신규. BMC Med Educ 2017 s12909-017-0963-7 Table 2 'When I was training, we worked much longer hours and were better physicians for it' (레지던트 23명 자주). 상사 눈치로 늦게 남는 원인이라는 인과 대목 필요. 한국어 파편 없음",
+      "createdAt": "2026-12-11T00:30:25.424Z",
+      "seq": 8218
+    },
+    {
+      "id": "7d221fd5",
+      "title": "early-voting 관계: last-minute-vote-decision 대립",
+      "priority": 20,
+      "note": "2026-12-06 회차 442, 2026-12-11 회차 475: Neeley·Richardson 2001 학술 더함. 대립 근거 대목 필요. Bliss Institute 2010 Ohio 보고서 convenience 가 가장 흔한 이유(PDF)",
+      "createdAt": "2026-12-11T00:31:09.761Z",
+      "seq": 8219
+    },
+    {
+      "id": "5a93a6fb",
+      "title": "visiting-bank-tellers-instead-of-apps 보강: SNS, 관계",
+      "priority": 20,
+      "note": "2026-12-06 회차 442: Age UK 2023, 주간경향 2006 더함. hankyung 2020101158851 봇 확인. avoiding-self-checkout, computer-anxiety 관계 후보. 2026-12-11 회차 475: 한국어 SNS 검색 결과 매체만(segye 20190617506377 68세 '휴대폰으로 돈이 오고 가는 게 불안해', ajunews 20200302162841161, heraldk 2024-11-17)",
+      "createdAt": "2026-12-11T00:31:37.642Z",
+      "seq": 8220
+    },
+    {
+      "id": "35196f19",
+      "title": "simplifying-holiday-ancestral-rites 보강: 원인 관계",
+      "priority": 20,
+      "note": "2026-12-06 회차 443, 2026-12-11 회차 475 미처리: 원인 상대 문서(상차림 노동 부담) 없음. 서울신문 2000-02-01 20000201018001 '현대화와실용주의에 의해 대폭 간소화'. 서울신문 1992-09-21 북한 식량난",
+      "createdAt": "2026-12-11T00:31:41.711Z",
+      "seq": 8221
+    },
+    {
+      "id": "2194875b",
+      "title": "masturbation-guilt 보강: 관계",
+      "priority": 20,
+      "note": "2026-12-06 회차 443, 2026-12-11 회차 475: kormedi 1726485 (2024) Rafferty 교수 '자위와 관련된 이번 결과가 주로 죄책감과 수치심에 연관되어 있을 가능성이 높다' 는 추측이라 원인 간선 근거로 약함. Clarke 1976 Europe PMC 952635 결과 간선 후보(상대 문서 없음)",
+      "createdAt": "2026-12-11T00:31:55.320Z",
+      "seq": 8222
+    },
+    {
       "id": "9c55db6a",
       "title": "nonurgent-emergency-room-visits 와 medical-care-avoidance 관계",
       "priority": 15,
@@ -2389,14 +2397,6 @@
       "seq": 3990
     },
     {
-      "id": "69564b5b",
-      "title": "일산화탄소 경보기 뽑아 두기",
-      "priority": 10,
-      "note": "inforum.com 2023-12-29 couple-shares-story-of-fluke-carbon-monoxide-poisoning: 정전으로 계속 울려 CO 감지기를 뽑았다. disabling-smoke-alarms 의 하위 또는 형제 후보",
-      "createdAt": "2026-11-06T18:12:46.227Z",
-      "seq": 4008
-    },
-    {
       "id": "91b8cec1",
       "title": "손주를 돌본 뒤 떠나기를 바라는 마음",
       "priority": 10,
@@ -2539,14 +2539,6 @@
       "note": "Straight Dope 스레드 276278 (2004) 'Ever glance at a reflection of yourself and not recognize it?'. glancing-at-own-reflection-in-windows 와 이웃",
       "createdAt": "2026-11-10T03:23:24.810Z",
       "seq": 4381
-    },
-    {
-      "id": "54bfc366",
-      "title": "상사가 겪은 장시간 근무를 부하에게 되풀이하기",
-      "priority": 10,
-      "note": "president.jp/articles/-/28249 (2019-04-10, 中原淳) '上司は、自分が若いころ体験した働き方を再生産して部下に強いるところがあります。' 확인. 2026-11-10 매체만 찾음(businessinsider.jp 162146, livedoor 17733967 도 매체). 학술·SNS 필요: パーソル総合研究所 원 보고서, CiNii '残業 世代間'. staying-late-for-boss 원인 간선 후보",
-      "createdAt": "2026-11-10T09:16:27.602Z",
-      "seq": 4421
     },
     {
       "id": "3cf6a4f6",
