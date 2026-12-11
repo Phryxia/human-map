@@ -40738,38 +40738,39 @@
   },
   "https://gutenberg.pglaf.org/cache/epub/2302/pg2302.txt": {
     "first": "2026-12-02",
-    "last": "2026-12-02",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-02"
+    "lastVerified": "2026-12-11"
   },
   "https://gutenberg.pglaf.org/cache/epub/8387/pg8387.txt": {
     "first": "2026-12-02",
-    "last": "2026-12-02",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-02"
+    "lastVerified": "2026-12-11"
   },
   "https://tile.loc.gov/text-services/word-coordinates-service?segment=/service/ndnp/gu/batch_gu_kraken_ver01/data/sn88071001/00529044689/1949070401/0468.xml&format=alto_xml&full_text=1": {
     "first": "2026-12-02",
-    "last": "2026-12-02",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-02"
+    "lastVerified": "2026-12-11"
   },
   "https://mg.co.za/article/2008-08-15-shopping-mall-cinderella": {
     "first": "2026-12-02",
-    "last": "2026-12-02",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-02"
+    "lastVerified": "2026-12-11"
   },
   "https://boards.straightdope.com/t/stores-you-go-to-often-but-never-buy-anything-from/605086?page=3": {
     "first": "2026-12-02",
-    "last": "2026-12-02",
-    "result": "UNREACHABLE"
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
   },
   "https://journals.openedition.org/bagf/2656": {
     "first": "2026-12-02",
-    "last": "2026-12-02",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-02"
+    "lastVerified": "2026-12-11"
   },
   "https://gutenberg.pglaf.org/cache/epub/13505/pg13505.txt": {
     "first": "2026-12-02",
@@ -46561,6 +46562,12 @@
     "lastVerified": "2026-12-11"
   },
   "https://www.cambridge.org/core/journals/journal-of-international-and-comparative-social-policy/article/understanding-the-role-of-hospitality-and-reciprocity-in-homestay-policy-support-for-ukrainian-displaced-migrants-in-the-narratives-of-hosts-in-poland-and-the-united-kingdom/9DB9EC3FF27DFA725C06E8DD43C8DF20": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://www.gutenberg.org/cache/epub/2153/pg2153-images.html": {
     "first": "2026-12-11",
     "last": "2026-12-11",
     "result": "VERIFIED",
