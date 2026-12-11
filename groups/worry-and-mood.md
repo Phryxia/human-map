@@ -158,3 +158,4 @@
   - [여행 짐 많이 싸기](../docs/overpacking.md)
   - [집에 현금 쌓아 두기](../docs/keeping-cash-at-home.md)
 - [화나거나 긴장할 때 이 악물기](../docs/clenching-teeth-under-stress.md) 사람이 깨어 있는 동안 화가 나거나 스트레스를 받거나 집중할 때 이를 악물거나 간다.
+- [ASMR 틀어 놓고 잠들기](../docs/falling-asleep-to-asmr.md) 잠자리에 든 사람이 속삭임이나 작은 소리를 담은 ASMR 영상을 틀어 놓고 잠을 청한다.

@@ -1424,3 +1424,4 @@
 - [흰머리 뽑기](docs/plucking-gray-hairs.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [흰머리 염색하기](docs/dyeing-gray-hair.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [힘든 사정 털어놓지 않기](docs/keeping-hardship-to-oneself.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [ASMR 틀어 놓고 잠들기](docs/falling-asleep-to-asmr.md) ([걱정과 기분](groups/worry-and-mood.md))
