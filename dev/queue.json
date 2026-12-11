@@ -1,56 +1,64 @@
 {
   "version": 1,
-  "savedAt": "2026-12-11T06:36:52.708Z",
-  "nextSeq": 8242,
-  "stops": 478,
+  "savedAt": "2026-12-11T09:37:23.359Z",
+  "nextSeq": 8281,
+  "stops": 479,
   "items": [
     {
-      "id": "85b1ef9b",
-      "title": "credit-stolen-resentment 보강: overclaiming-own-contribution, passed-over-for-promotion 관계",
-      "priority": 30,
-      "note": "2026-12-02 회차 405: 결과 deciding-to-quit-job(MPA 2017-07-24 BambooHR 17%) 걸었다. 나머지 두 관계 근거 아직 없음. Digital Engineering 247 2005-02 미확인 후보",
-      "createdAt": "2026-12-07T03:23:59.082Z",
-      "seq": 7817
+      "id": "bf13247b",
+      "title": "reading-obituaries 보강: 학술 또는 문학 파편, 한국어 파편",
+      "priority": 50,
+      "note": "회차 478 신설(SNS Straight Dope 193247 2003, 매체 bendsource 2021). 후보 Straight Dope 98306 'I have read the obituaries practically since I could read the paper', christiancentury 2010-09·pressherald 2025-01-26 은 403",
+      "createdAt": "2026-12-11T09:28:45.309Z",
+      "seq": 8273
     },
     {
-      "id": "6c7441a8",
-      "title": "reviewing-after-extreme-experiences 보강: 2010년 이전 파편",
-      "priority": 30,
-      "note": "2026-12-07 회차 445: Hu·Pavlou·Zhang 2009 CACM 'Overcoming the J-shaped distribution of product reviews' 는 cacm.acm.org 403, NYU archive 2451/14951(2007) 은 초록 없음. 다른 판본 필요",
-      "createdAt": "2026-12-07T03:33:37.365Z",
-      "seq": 7818
+      "id": "2cb0a86c",
+      "title": "using-coupons 보강: 다른 시기 파편, 한국어 파편, buying-more-for-multibuy-deals 관계",
+      "priority": 50,
+      "note": "회차 478 신설(학술 Zboja·Gatzlaff 2015, 매체 Psychology Today 2015-08-05). 발행일이 같은 시기. 후보 business.time.com ?p=28059 Arizona Bhappu 2011 '83 percent', psu.edu extreme couponing food waste, cbsnews miami affluent women",
+      "createdAt": "2026-12-11T09:30:47.643Z",
+      "seq": 8274
     },
     {
-      "id": "3c3c91e8",
-      "title": "self-serving-bias 와 blaming-others 관계",
-      "priority": 30,
-      "note": "2026-12-07 회차 445: blaming-others(남 탓하기)는 실패 쪽 절반과 겹치고 Wen 2018 을 함께 씀. 상하위나 인과를 말하는 문장 필요",
-      "createdAt": "2026-12-07T03:34:41.155Z",
-      "seq": 7819
+      "id": "c741ba2b",
+      "title": "falling-asleep-to-asmr 보강: 한국어 파편, counting-sheep·rain-sounds-comfort 관계",
+      "priority": 50,
+      "note": "회차 478 신설(학술 Barratt·Davis 2015 PMC4380153, 매체 Sleep Foundation 2021). 같은 연구의 '81% before going to sleep at night'. 국내 후보 koreascience JAKO202211262736824 는 PDF",
+      "createdAt": "2026-12-11T09:32:49.581Z",
+      "seq": 8275
     },
     {
-      "id": "5ecf3bd9",
-      "title": "congratulating-while-envious 보강: 2010년대 비학술 파편",
-      "priority": 30,
-      "note": "회차 447: 학술 2019 Watkins, SNS 2026 링커리어 6031890 더함. 후보 HN item?id=1192287 (2010-03-15) 'I'd be incredibly happy for him (and a little jealous)' 가정형. PMC4710707 Lin·Utz 2015 'users experience more benign envy when a post comes from a strong tie' 는 reCAPTCHA 로 원문 미확인",
-      "createdAt": "2026-12-07T09:12:09.071Z",
-      "seq": 7842
+      "id": "8088c19d",
+      "title": "listening-to-a-song-on-repeat 보강: 학술 파편, 한국어 파편, earworm 관계",
+      "priority": 50,
+      "note": "회차 478 신설(SNS Straight Dope 19543 2000, 매체 BPS 2018). Conrad 외 2019 Psychology of Music 초록 HTML 필요(src.isr.umich.edu 403)",
+      "createdAt": "2026-12-11T09:34:11.391Z",
+      "seq": 8276
     },
     {
-      "id": "64733f2b",
-      "title": "laughing-at-own-jokes 와 laughing-at-the-bosss-jokes 관계",
-      "priority": 30,
-      "note": "2026-11-24 학술 Curran 외 2018 더함. 후보 McLachlan 2022 s12144-022-03671-1 은 회차 405 에 인과·대립 근거 아님. 회차 447: Provine 계열 '말하는 사람이 듣는 사람보다 더 웃는다' 와 지위 대목을 한 출처에서 찾아야 함",
-      "createdAt": "2026-12-07T09:12:23.227Z",
-      "seq": 7843
+      "id": "b4665cdf",
+      "title": "staying-through-end-credits 보강: 학술 또는 공공 파편, 쿠키 영상 시기 변화, 한국어 파편",
+      "priority": 50,
+      "note": "회차 478 신설(SNS Straight Dope 49876 2001, 매체 flickfilosopher 2010). 후보 Straight Dope 435318 투표 스레드, 636562, 783540(쿠키 영상), forum.dvdtalk.com 594059",
+      "createdAt": "2026-12-11T09:35:05.162Z",
+      "seq": 8277
     },
     {
-      "id": "1f300d41",
-      "title": "pretending-to-understand 보강: 결과 간선",
-      "priority": 30,
-      "note": "2026-10-22: 결과 상대 문서 없음(지시를 잘못 따름, 복약 오류 등). 후보: superookie.com/contents/5f55ac838b129f4015137a8b (발행일 미상), hearinghealthmatters 2013 'bluffing, which is a powerful recipe for trouble'. '의사 지시를 잘못 이해한 채 따르기' 신규 문서와 함께 처리",
-      "createdAt": "2026-12-07T09:24:27.713Z",
-      "seq": 7847
+      "id": "223f844c",
+      "title": "clapping-at-the-end-of-movies 보강: 다른 시기 파편, following-applause 관계",
+      "priority": 50,
+      "note": "회차 478 신설(매체 Daily Bruin 1998, SNS Straight Dope 107270 2002). 후보 Straight Dope 602581 'Applauding at the movies. why? And why did it end?', 18438 'Do you clap after movies anymore??', rogerebert.com ?p=213",
+      "createdAt": "2026-12-11T09:35:50.869Z",
+      "seq": 8278
+    },
+    {
+      "id": "f22a338c",
+      "title": "talking-during-movies 보강: 학술 파편, 한국어 파편, 관객이 떠드는 사람에게 하는 반응",
+      "priority": 50,
+      "note": "회차 478 신설(SNS Straight Dope 72746 2001, 매체 YouGov 2010). 후보 npr.org 2010-03-08 114560148 The Shusher And The Shushed, yougov en-us 48028, cbsnews fighting-back-against-talkers-and-texters, overheard-phone-calls 관계",
+      "createdAt": "2026-12-11T09:36:59.026Z",
+      "seq": 8279
     },
     {
       "id": "ac0ebedc",
@@ -131,14 +139,6 @@
       "note": "회차 446: 원인 not-asking-doctors-questions 그음(AAFP 2018). CBS 2005 는 [^1] 과 같은 출처 / 회차 451: Harvard RMF 2019 는 당혹감 언급 없음, comm.uky.edu 2020 포스터는 Anubis 봇 확인, urologytimes 2006 은 미확인. 숨기기와 잇는 인과 문장 필요",
       "createdAt": "2026-12-07T21:25:17.172Z",
       "seq": 7923
-    },
-    {
-      "id": "834ccfab",
-      "title": "removing-photos-with-an-ex 보강: 관계",
-      "priority": 30,
-      "note": "회차 451: Sas·Whittaker 2013 학술 파편 추가. 관계 후보 discarding-an-exs-belongings, checking-an-exs-social-media(PMC3472530 Marshall 2012)",
-      "createdAt": "2026-12-07T21:26:07.833Z",
-      "seq": 7924
     },
     {
       "id": "4e456b9f",
@@ -683,6 +683,54 @@
       "note": "회차 477: comfort-object 요약이 아이로 한정돼 상위 간선은 맞지 않음. 어른 애착 물건으로 요약을 넓히거나 '유품을 애착 물건처럼 쓰기' 신규 문서 검토. 후보 PMC7351592 Goldstein 외 2020-01-11 'items we refer to as transitional objects of grief', glam.com/1194443 2023-02-09 'The belongings of loved ones who die can also take on the role of transitional objects of grief.', sg.news.yahoo.com profound-way-keeping-loved-one-130612881 2023-04-03",
       "createdAt": "2026-12-11T06:36:30.688Z",
       "seq": 8241
+    },
+    {
+      "id": "77f8eed6",
+      "title": "credit-stolen-resentment 보강: overclaiming-own-contribution, passed-over-for-promotion 관계",
+      "priority": 30,
+      "note": "2026-12-02 회차 405: 결과 deciding-to-quit-job 걸었다 / 회차 478: fastcompany 3064879, inc.com 403. anderson-review.ucla.edu/overclaiming-credit, yahoo 120202012468 은 과대 주장만 말하고 남이 공을 가져갔다는 분함과 잇는 문장 없음",
+      "createdAt": "2026-12-11T09:25:15.538Z",
+      "seq": 8267
+    },
+    {
+      "id": "2634508f",
+      "title": "reviewing-after-extreme-experiences 보강: 2010년 이전 파편",
+      "priority": 30,
+      "note": "회차 445: CACM 403, NYU 2451/14951 초록 없음 / 회차 478: ink.library.smu.edu.sg 빈 본문, scholar.xjtu.edu.cn 초록은 '두 자기선택 편향' 만 말함. Anderson 1998 Customer Satisfaction and Word of Mouth(U자) 는 deepblue 403, synapsesocial 429, scilit·bibsonomy 초록 없음",
+      "createdAt": "2026-12-11T09:26:09.112Z",
+      "seq": 8268
+    },
+    {
+      "id": "d87c8ebc",
+      "title": "congratulating-while-envious 보강: 2010년대 비학술 파편",
+      "priority": 30,
+      "note": "회차 447: 학술 2019 Watkins, SNS 2026 링커리어 6031890 더함. 후보 HN 1192287 가정형, PMC4710707 reCAPTCHA / 회차 478: offbeathome.com best-friend-is-pregnant 2012-05-01 은 아기에 대한 질투라 축하 장면 없음. insight.co.kr 61980 듀오 설문은 발행일 이관값이고 축하 장면 아님",
+      "createdAt": "2026-12-11T09:27:08.185Z",
+      "seq": 8269
+    },
+    {
+      "id": "dfeec73a",
+      "title": "removing-photos-with-an-ex 보강: 관계",
+      "priority": 30,
+      "note": "회차 451: Sas·Whittaker 2013 학술 파편 추가. 관계 후보 discarding-an-exs-belongings(편지·사진·선물을 태우거나 버림, 온라인 게시물 내리기와 상하위로 보기 어려움), checking-an-exs-social-media(PMC3472530 Marshall 2012)",
+      "createdAt": "2026-12-11T09:27:19.844Z",
+      "seq": 8270
+    },
+    {
+      "id": "0450493a",
+      "title": "laughing-at-own-jokes 와 laughing-at-the-bosss-jokes 관계",
+      "priority": 30,
+      "note": "2026-11-24 학술 Curran 외 2018 더함. 후보 McLachlan 2022 s12144-022-03671-1 은 회차 405 에 인과·대립 근거 아님. 회차 447: Provine 계열 '말하는 사람이 듣는 사람보다 더 웃는다' 와 지위 대목을 한 출처에서 찾아야 함",
+      "createdAt": "2026-12-11T09:27:30.281Z",
+      "seq": 8271
+    },
+    {
+      "id": "ad902b65",
+      "title": "pretending-to-understand 보강: 결과 간선",
+      "priority": 30,
+      "note": "2026-10-22: 결과 상대 문서 없음(지시를 잘못 따름, 복약 오류 등). 후보: superookie.com/contents/5f55ac838b129f4015137a8b (발행일 미상), hearinghealthmatters 2013 'bluffing, which is a powerful recipe for trouble'. '의사 지시를 잘못 이해한 채 따르기' 신규 문서와 함께 처리",
+      "createdAt": "2026-12-11T09:27:30.377Z",
+      "seq": 8272
     },
     {
       "id": "9634edf0",
@@ -3979,6 +4027,22 @@
       "note": "회차 476: Scientific American 블로그 Anthropology in Practice 2011-08-25 'Clear the table... three ladies here' 이 블로그는 이미 두 문서가 씀. 다른 출처 필요. offering-to-help-with-dishes 와 관련",
       "createdAt": "2026-12-11T03:11:21.733Z",
       "seq": 8230
+    },
+    {
+      "id": "56dc8be1",
+      "title": "편지를 여러 번 쓰다 찢고 다시 쓰기",
+      "priority": 10,
+      "note": "회차 478: Gaskell Wives and Daughters(4274) 'she tore up two or three copies before she could manage it to her satisfaction' 확인, 단 4274 는 이미 4개 문서 사용. rereading-messages-before-sending 과 경계 확인 필요",
+      "createdAt": "2026-12-11T09:20:22.274Z",
+      "seq": 8266
+    },
+    {
+      "id": "330960da",
+      "title": "비행기 팔걸이 차지하기",
+      "priority": 10,
+      "note": "회차 478: find 팔걸이·armrest 없음. 후보 thepointsguy airplane-etiquette-survey(YouGov), cbsnews airplane-flying-middle-seat-arm-rests, uproxx who-gets-the-armrest. 의견 조사가 아니라 행동을 말하는 대목 필요",
+      "createdAt": "2026-12-11T09:37:19.798Z",
+      "seq": 8280
     },
     {
       "id": "02b2f242",
