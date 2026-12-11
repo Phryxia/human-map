@@ -44083,15 +44083,15 @@
   },
   "https://harzing.com/blog/2016/10/please-dont-respond-to-the-entire-mailing-list": {
     "first": "2026-12-07",
-    "last": "2026-12-07",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-07"
+    "lastVerified": "2026-12-11"
   },
   "https://news.ycombinator.com/item?id=40986612": {
     "first": "2026-12-07",
-    "last": "2026-12-07",
+    "last": "2026-12-11",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-07"
+    "lastVerified": "2026-12-11"
   },
   "https://www.gutenberg.org/cache/epub/27/pg27-images.html": {
     "first": "2026-12-07",
@@ -46976,6 +46976,12 @@
     "lastVerified": "2026-12-11"
   },
   "https://www.yugacrew.com/crewtalk/12014": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://news.ycombinator.com/item?id=32213849": {
     "first": "2026-12-11",
     "last": "2026-12-11",
     "result": "VERIFIED",
