@@ -1,0 +1,40 @@
+# 아이를 혼자 바깥에 다니게 하지 않기
+
+별칭: 없음
+
+부모가 아이를 어른 없이 걸어서 학교에 가거나 혼자 집 밖에 나가 놀게 하지 않는다.
+
+묶음: [가까운 사이의 감정과 말](../groups/close-relationships.md)
+
+# 서술
+
+2005년 9월 미국 질병통제예방센터 보고서[^1]에서 부모들이 자녀가 걸어서 등하교하지 못하는 이유로 가장 많이 꼽은 것은 학교까지 거리(61.5%)였고 교통 위험(30.4%), 날씨(18.6%)가 뒤를 이었다.
+
+2021년 4월 영국 부모 조사 논문[^2]에서 놀이 속 위험 감수를 너그럽게 보는 부모의 아이일수록 노는 시간이 길었고 더 어린 나이에 혼자 집 밖에 나가도록 허락받았다.
+
+# 관계
+
+## 상위
+
+없음.
+
+## 하위
+
+없음.
+
+## 원인
+
+없음.
+
+## 결과
+
+없음.
+
+## 대립
+
+없음.
+
+#관계 #건강
+
+[^1]: [공공] "The most commonly reported barrier was distance to school (61.5%), followed by traffic-related danger (30.4%), then weather (18.6%)." (가장 많이 보고된 장벽은 학교까지 거리(61.5%)였고 교통 관련 위험(30.4%), 날씨(18.6%)가 뒤를 이었다.) — Centers for Disease Control and Prevention, "Barriers to Children Walking to or from School --- United States, 2004", MMWR 54(38), 2005-09-30, https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5438a2.htm, 2026-12-11 접속
+[^2]: [학술] "when parents/caregivers had more positive attitudes around children’s risk-taking in play, children spent more time playing and were allowed to be out of the house independently at a younger age." (부모나 보호자가 놀이에서 아이의 위험 감수에 더 긍정적인 태도를 가질 때 아이들은 더 오래 놀았고 더 어린 나이에 혼자 집 밖에 나가도록 허락받았다.) — Helen F. Dodd 외, "Children’s Play and Independent Mobility in 2020: Results from the British Children’s Play Survey", International Journal of Environmental Research and Public Health 18(8), 2021-04-20, https://www.mdpi.com/1660-4601/18/8/4334, 2026-12-11 접속

@@ -124,6 +124,7 @@
 - [아이 체벌하기](../docs/physically-punishing-children.md) 부모나 교사가 아이의 잘못을 때려서 벌한다.
 - [아이를 낳지 않기로 하기](../docs/choosing-not-to-have-children.md) 결혼했거나 결혼할 사람이 아이를 낳지 않기로 스스로 정한다.
 - [아이를 보육시설에 처음 맡기는 부모의 불안](../docs/parental-separation-anxiety-at-childcare.md) 아이를 처음 어린이집이나 보육시설에 맡기는 부모가 아이와 떨어지는 일을 앞두거나 겪으며 불안과 슬픔, 죄책감을 느낀다.
+- [아이를 혼자 바깥에 다니게 하지 않기](../docs/keeping-children-from-going-out-alone.md) 부모가 아이를 어른 없이 걸어서 학교에 가거나 혼자 집 밖에 나가 놀게 하지 않는다.
 - [아이의 분리 불안](../docs/child-separation-anxiety.md) 어린아이가 부모나 양육자와 떨어지거나 양육자가 자리를 뜨면 울고 매달린다.
 - [애정을 거친 말이나 행동으로 드러내기](../docs/rough-affection.md) 가까운 사람을 아끼는 사람이 그 마음을 다정한 말 대신 퉁명스러운 말이나 놀림으로 드러낸다.
   - [거친 말로 드러내는 걱정](../docs/harsh-words-for-worry.md)

@@ -46626,5 +46626,17 @@
     "last": "2026-12-11",
     "result": "VERIFIED",
     "lastVerified": "2026-12-11"
+  },
+  "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5438a2.htm": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
+  },
+  "https://www.mdpi.com/1660-4601/18/8/4334": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-11"
   }
 }

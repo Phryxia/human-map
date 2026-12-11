@@ -813,6 +813,7 @@
 - [아이 체벌하기](docs/physically-punishing-children.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [아이를 낳지 않기로 하기](docs/choosing-not-to-have-children.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [아이를 보육시설에 처음 맡기는 부모의 불안](docs/parental-separation-anxiety-at-childcare.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [아이를 혼자 바깥에 다니게 하지 않기](docs/keeping-children-from-going-out-alone.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [아이의 담배 피우는 흉내](docs/pretend-smoking-in-childhood.md) ([건강과 위험](groups/health-and-safety.md))
 - [아이의 분리 불안](docs/child-separation-anxiety.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [아주 좋거나 아주 나쁠 때 후기 쓰기](docs/reviewing-after-extreme-experiences.md) ([돈과 소비](groups/money.md))
