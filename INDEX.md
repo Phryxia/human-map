@@ -844,6 +844,7 @@
 - [압박에 못 이겨 팁 주기](docs/guilt-tipping.md) ([돈과 소비](groups/money.md))
 - [앞서 살던 사람 상상하기](docs/imagining-previous-residents.md) ([사는 곳과 옮겨 살기](groups/where-to-live.md))
 - [앞장서기 꺼리기](docs/reluctance-to-go-first.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
+- [앞차에 바짝 붙어 달리기](docs/tailgating.md) ([길과 운전](groups/roads-and-driving.md))
 - [애정을 거친 말이나 행동으로 드러내기](docs/rough-affection.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [애착 물건](docs/comfort-object.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [애착 불안](docs/attachment-anxiety.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
