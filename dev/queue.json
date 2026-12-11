@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-11T18:40:37.709Z",
-  "nextSeq": 8394,
-  "stops": 482,
+  "savedAt": "2026-12-11T21:31:51.695Z",
+  "nextSeq": 8399,
+  "stops": 483,
   "items": [
     {
       "id": "a4938c07",
@@ -115,14 +115,6 @@
       "note": "2026-11-28 SNS 파편 더함(HN 20423751). 원인 후보: HN 16875942 '벌금 없어서 신경 안 씀', HN 33409068 dockless 반납, clien park/19107206 '아무데나 버리고 가도 되는 게 매력'. 상대 문서 후보 없음(남의 물건 함부로 쓰기 현상 문서 필요). 2026-12-10 되돌림",
       "createdAt": "2026-12-10T03:34:33.476Z",
       "seq": 8143
-    },
-    {
-      "id": "d203a4fb",
-      "title": "not-claiming-small-insurance-payouts 보강: 보험료 인상 걱정 파편",
-      "priority": 30,
-      "note": "2026-12-10 INFORMS 2006 보도자료 더함. 후보: Medical Economics 2010-07-14 'tempting to ignore a minor fender-bender rather than face the premium hikes', Fox Business 2014-12-04 'Lurking behind the pseudodeductible could be laziness', Management Science 2006 ideas.repec v52y2006i8 'reluctant to file insurance claims'",
-      "createdAt": "2026-12-10T03:36:17.292Z",
-      "seq": 8144
     },
     {
       "id": "fae80447",
@@ -3931,6 +3923,14 @@
       "note": "Mogle 2019 [^4] 실패한 날 부정 정서 높음. 기분 저하 문서가 생기면 결과 간선. clien park/2822600 (2012-05-18). 2026-12-11 회차 481 에도 문서 없음",
       "createdAt": "2026-12-11T18:24:32.144Z",
       "seq": 8369
+    },
+    {
+      "id": "961da7b0",
+      "title": "가스 조리 뒤 중간밸브 잠그지 않기",
+      "priority": 10,
+      "note": "2026-12-11 kfsi.or.kr webzine/201912/sub02-01.html 에 가스 중간밸브 차단 여부 조사 수치. find 밸브 없음",
+      "createdAt": "2026-12-11T21:12:11.763Z",
+      "seq": 8398
     },
     {
       "id": "02b2f242",
