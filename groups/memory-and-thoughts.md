@@ -39,6 +39,7 @@
 - [반추](../docs/rumination.md) 사람이 지난 일이나 자기 문제와 실수를 결론 없이 되풀이해 곱씹는다.
   - [분노 반추](../docs/anger-rumination.md)
   - [퇴근 뒤 일 생각 곱씹기](../docs/work-rumination-after-hours.md)
+- [밤에 손톱 깎지 않기](../docs/not-cutting-nails-at-night.md) 밤에 손톱이나 발톱을 깎으면 나쁜 일이 생긴다는 말을 들은 사람이 밤에 깎기를 꺼리거나 남이 깎으면 말린다.
 - [방에 들어서며 무엇 하러 왔는지 잊기](../docs/forgetting-why-you-entered-a-room.md) 무언가를 하려고 다른 방으로 간 사람이 문을 지나 들어선 뒤 무엇을 하러 왔는지 잊는다.
 - [설단 현상](../docs/tip-of-the-tongue.md) 말하려는 사람이 떠올리려는 단어를 알고 있다고 느끼면서도 그 단어를 끝내 떠올리지 못한다.
 - [성적 환상](../docs/sexual-fantasy.md) 사람이 깨어 있는 동안 성적인 장면이나 상대를 머릿속에 그린다.
