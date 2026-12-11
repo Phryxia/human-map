@@ -446,6 +446,7 @@
 - [모르는 번호의 전화 받지 않기](docs/not-answering-unknown-numbers.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [모르는 번호의 전화를 받고 먼저 말하지 않기](docs/answering-unknown-calls-silently.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [모은 돈 들여다보기](docs/gazing-at-saved-money.md) ([돈과 소비](groups/money.md))
+- [모음 완성 뒤의 허전함](docs/collection-completion-emptiness.md) ([돈과 소비](groups/money.md))
 - [모음 채우기](docs/completing-a-collection.md) ([돈과 소비](groups/money.md))
 - [모인 자리에서 말하지 않기](docs/staying-quiet-in-groups.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [모임 뒤 참석자 품평하기](docs/post-party-debrief.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
