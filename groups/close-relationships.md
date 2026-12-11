@@ -175,6 +175,7 @@
     - [아픈 것을 가족에게 숨기기](../docs/hiding-illness-from-family.md)
 - [자녀 사진을 소셜 미디어에 올리기](../docs/sharenting.md) 부모가 자녀의 사진과 일상을 소셜 미디어에 올린다.
 - [자녀 시험 날 시험장 밖에서 빌기](../docs/praying-outside-exam-hall.md) 대입 시험을 치르는 자녀를 둔 부모가 시험 날 시험장 밖이나 교회와 절에서 시험이 끝날 때까지 기다리며 합격을 빈다.
+- [자녀를 먹이려고 자기 끼니 거르기](../docs/skipping-meals-so-children-can-eat.md) 집에 먹을 것이 모자란 부모가 아이가 먹을 양을 지키려고 자기 몫을 줄이거나 끼니를 거른다.
 - [자식 자랑](../docs/bragging-about-children.md) 부모가 다른 사람 앞에서 자기 자녀의 외모나 대학, 직장을 자랑한다.
 - [자식에게 해 주지 못하는 미안함](../docs/guilt-over-not-providing-for-children.md) 형편이 어려운 부모가 자식에게 먹을 것이나 활동비, 학비를 대 주지 못해 미안해하거나 죄책감을 느낀다.
 - [잔소리](../docs/nagging.md) 가까운 사람이 상대에게 같은 요구나 지적을 되풀이해 말한다.

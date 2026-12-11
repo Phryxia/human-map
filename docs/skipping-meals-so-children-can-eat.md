@@ -1,0 +1,40 @@
+# 자녀를 먹이려고 자기 끼니 거르기
+
+별칭: 없음
+
+집에 먹을 것이 모자란 부모가 아이가 먹을 양을 지키려고 자기 몫을 줄이거나 끼니를 거른다.
+
+묶음: [가까운 사이의 감정과 말](../groups/close-relationships.md)
+
+# 서술
+
+2026년 3월 미국 농무부 경제연구소 자료[^1]는 식량이 매우 모자란 가구에서도 아이들은 대개 먹는 양이 크게 줄지 않는다고 적었다.
+
+2026년 5월 Otago Daily Times 기사[^2]가 전한 뉴질랜드 연구에서 어머니들은 아이가 충분히 먹으려면 자기가 굶어야 한다고 굳게 여겼다.
+
+# 관계
+
+## 상위
+
+없음.
+
+## 하위
+
+없음.
+
+## 원인
+
+없음.
+
+## 결과
+
+없음.
+
+## 대립
+
+없음.
+
+#관계 #돈
+
+[^1]: [공공] "Children are usually protected from substantial reductions in food intake even in households with very low food security." (식량 보장이 매우 낮은 가구에서도 아이들은 대개 먹는 양이 크게 줄지 않도록 보호받는다.) — USDA Economic Research Service, "Food Security in the U.S. - Key Statistics & Graphics", 2026-03-30, https://www.ers.usda.gov/topics/food-nutrition-assistance/food-security-in-the-us/key-statistics-graphics, 2026-12-11 접속
+[^2]: [매체] "They were adamant that they had to go without, so their children would have enough food." (그들은 아이들이 충분히 먹을 수 있도록 자기가 굶어야 한다고 단호하게 말했다.) — John Lewis, "Mums going without for children: study", Otago Daily Times, 2026-05-09, https://www.odt.co.nz/star-news/star-national/mums-going-without-children-study, 2026-12-11 접속
