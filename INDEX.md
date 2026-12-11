@@ -570,6 +570,7 @@
 - [복직 앞의 걱정](docs/return-to-work-worry.md) ([일터와 일자리](groups/work.md))
 - [봄 타기](docs/spring-fever.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [봄맞이 대청소](docs/spring-cleaning.md) ([시간과 하루 습관](groups/daily-time.md))
+- [부고란 찾아 읽기](docs/reading-obituaries.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [부끄러운 사실 숨기기](docs/concealing-stigma.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [부끄러워 귀향 피하기](docs/skipping-homecoming-out-of-shame.md) ([남의 시선과 창피함](groups/others-gaze.md), [가까운 사이의 감정과 말](groups/close-relationships.md))
 - [부끄러워 사람 피하기](docs/avoiding-people-out-of-shame.md) ([남의 시선과 창피함](groups/others-gaze.md))
