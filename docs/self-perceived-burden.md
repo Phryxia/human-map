@@ -36,6 +36,7 @@
 
 - [도움 요청 회피](help-seeking-avoidance.md)[^4]
 - [노후에 자녀와 따로 살기 바라기](wanting-to-live-apart-from-children.md)[^6]
+- [길을 잃고도 길 묻지 않기](not-asking-for-directions.md)
 
 ## 대립
 
