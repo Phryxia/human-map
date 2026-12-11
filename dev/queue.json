@@ -1,9 +1,25 @@
 {
   "version": 1,
-  "savedAt": "2026-12-11T00:32:14.730Z",
-  "nextSeq": 8223,
-  "stops": 476,
+  "savedAt": "2026-12-11T03:32:51.174Z",
+  "nextSeq": 8233,
+  "stops": 477,
   "items": [
+    {
+      "id": "cf15120e",
+      "title": "offering-to-help-with-dishes 보강: indebtedness 원인 관계",
+      "priority": 50,
+      "note": "회차 476: Warde·Paddock·Whillans 2020 Cultural Sociology(ovid.com 전문) 'help prepare the meal in their host’s kitchen may immediately reduce a sense of debt' 는 221자라 200자 상한을 넘음. 같은 뜻의 짧은 문장 필요",
+      "createdAt": "2026-12-11T03:11:21.617Z",
+      "seq": 8229
+    },
+    {
+      "id": "876e447e",
+      "title": "leaving-the-deceaseds-seat-empty 보강: 빈자리를 없애려 가구를 옮기는 반대 대응, 한국어 파편",
+      "priority": 50,
+      "note": "회차 476: PMC10887668 Freitas 외 2024 유족 P7 'so that his chair isn’t empty' 원문에 줄임표. 매일신문 [그립습니다] 글은 제목에 실명. 블라인드 q51a8ta0 댓글 '혼주석도 아빠자리는 비워두었고' 는 로그인 커뮤니티라 뺌. 다음 검색어: 혼주석 비워, 제사상 아버지 자리 수저. Rilla(3796), Great Expectations(1400)는 이미 4문서",
+      "createdAt": "2026-12-11T03:32:41.200Z",
+      "seq": 8232
+    },
     {
       "id": "1d9ec1d8",
       "title": "return-migration 보강: returning-home-feels-strange 관계",
@@ -683,6 +699,14 @@
       "note": "2026-12-02 회차 405, 2026-12-06 회차 442, 2026-12-11 회차 475: Gilovich·Kruger·Medvec 2002 doi 10.1006/jesp.2001.1490, ScienceDirect abs/pii/S0022103101914900 403, semanticscholar API 429",
       "createdAt": "2026-12-11T00:27:19.166Z",
       "seq": 8217
+    },
+    {
+      "id": "713995c6",
+      "title": "recognizing-sender-by-handwriting 보강: 1800년대 전반 문학 파편",
+      "priority": 30,
+      "note": "회차 476: Pickwick Papers(580) 'It can’t be from the gov’ner,’ said Sam, looking at the direction' 확인됐으나 580 이 이미 4문서라 5번째가 됨. Northanger Abbey(121) '’Tis only from James, however' 도 121 이 4문서. 다른 판본이나 작품 필요. 이번 실행에 MetaFilter [^6] 가 한 번 타임아웃",
+      "createdAt": "2026-12-11T03:29:23.931Z",
+      "seq": 8231
     },
     {
       "id": "9634edf0",
@@ -3971,6 +3995,14 @@
       "note": "2026-12-10 grazing 결과 간선의 상대. PMC8684066 'Grazing increases daily caloric intake'",
       "createdAt": "2026-12-10T03:28:27.741Z",
       "seq": 8138
+    },
+    {
+      "id": "da0b0a60",
+      "title": "식사 뒤 상 치우기를 여성 손님에게 맡기기",
+      "priority": 10,
+      "note": "회차 476: Scientific American 블로그 Anthropology in Practice 2011-08-25 'Clear the table... three ladies here' 이 블로그는 이미 두 문서가 씀. 다른 출처 필요. offering-to-help-with-dishes 와 관련",
+      "createdAt": "2026-12-11T03:11:21.733Z",
+      "seq": 8230
     },
     {
       "id": "02b2f242",
