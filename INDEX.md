@@ -988,6 +988,7 @@
 - [유언장 작성 미루기](docs/delaying-will-writing.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [유족의 장기기증 거부](docs/families-refusing-organ-donation.md) ([건강과 위험](groups/health-and-safety.md))
 - [육아휴직 망설이기](docs/hesitating-to-take-parental-leave.md) ([일터와 일자리](groups/work.md))
+- [윤리 상품을 지지하면서 사지 않기](docs/ethical-purchasing-gap.md) ([돈과 소비](groups/money.md))
 - [은둔형 외톨이](docs/social-withdrawal-at-home.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [은퇴 뒤 따뜻한 곳으로 옮겨 살기](docs/retirement-migration.md) ([사는 곳과 옮겨 살기](groups/where-to-live.md))
 - [은퇴 번복](docs/unretirement.md) ([일터와 일자리](groups/work.md))
