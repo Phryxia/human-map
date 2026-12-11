@@ -177,6 +177,7 @@
 - [자식 자랑](../docs/bragging-about-children.md) 부모가 다른 사람 앞에서 자기 자녀의 외모나 대학, 직장을 자랑한다.
 - [자식에게 해 주지 못하는 미안함](../docs/guilt-over-not-providing-for-children.md) 형편이 어려운 부모가 자식에게 먹을 것이나 활동비, 학비를 대 주지 못해 미안해하거나 죄책감을 느낀다.
 - [잔소리](../docs/nagging.md) 가까운 사람이 상대에게 같은 요구나 지적을 되풀이해 말한다.
+- [잠든 반려동물 때문에 움직이지 않기](../docs/staying-still-for-sleeping-pet.md) 반려동물이 무릎이나 몸 위에서 잠들면 사람이 그 동물을 깨우지 않으려고 움직이지 않고 버틴다.
 - [잠든 사람 바라보기](../docs/watching-a-loved-one-sleep.md) 가까운 사람이 잠들어 있을 때 깨우지 않고 그 얼굴을 오래 바라본다.
 - [잠든 사람을 깨우지 않으려고 소리 죽이기](../docs/keeping-quiet-for-sleepers.md) 집 안에 잠든 식구가 있을 때 다른 사람이 그를 깨우지 않으려고 발소리와 말소리를 줄인다.
 - [잠든 얼굴 바라보기](../docs/gazing-at-a-sleeping-face.md) 사람이 곁에서 잠든 가족이나 연인의 얼굴을 한참 들여다본다.

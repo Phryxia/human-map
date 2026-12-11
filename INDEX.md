@@ -1101,6 +1101,7 @@
 - [잘못 숨기기](docs/concealing-wrongdoing.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [잠깐 세우는 불법 주정차](docs/brief-illegal-parking.md) ([길과 운전](groups/roads-and-driving.md))
 - [잠꼬대](docs/sleep-talking.md) ([시간과 하루 습관](groups/daily-time.md))
+- [잠든 반려동물 때문에 움직이지 않기](docs/staying-still-for-sleeping-pet.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [잠든 사람 바라보기](docs/watching-a-loved-one-sleep.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [잠든 사람을 깨우지 않으려고 소리 죽이기](docs/keeping-quiet-for-sleepers.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [잠든 아기의 숨 확인하기](docs/checking-sleeping-babys-breathing.md) ([걱정과 기분](groups/worry-and-mood.md))
