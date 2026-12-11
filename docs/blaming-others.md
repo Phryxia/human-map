@@ -4,7 +4,7 @@
 
 잘못이나 실패를 겪은 사람이 그 원인을 자기가 아닌 다른 사람이나 주위 환경에 돌린다.
 
-묶음: [가까운 사이의 감정과 말](../groups/close-relationships.md)
+묶음: [판단과 어림의 치우침](../groups/judgment-biases.md)
 
 # 서술
 
@@ -18,7 +18,7 @@
 
 ## 상위
 
-없음.
+- [자기 위주 편향](self-serving-bias.md)
 
 ## 하위
 

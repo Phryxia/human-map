@@ -4,7 +4,7 @@
 
 다른 사람이 실수를 남에게 돌리는 것을 본 사람이 자기 실수도 남 탓으로 돌린다.
 
-묶음: [가까운 사이의 감정과 말](../groups/close-relationships.md)
+묶음: [판단과 어림의 치우침](../groups/judgment-biases.md)
 
 # 서술
 
