@@ -1019,6 +1019,7 @@
 - [이사 뒤 주소 변경 미루기](docs/delaying-address-update-after-moving.md) ([사는 곳과 옮겨 살기](groups/where-to-live.md))
 - [이삿날 빈집 둘러보기](docs/last-look-at-empty-house.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [이안류 거슬러 헤엄치기](docs/swimming-against-rip-current.md) ([건강과 위험](groups/health-and-safety.md))
+- [이야기할수록 바뀌는 기억](docs/memory-shaped-by-retelling.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [이어폰 끼고 길 걷기](docs/walking-with-earphones.md) ([길과 운전](groups/roads-and-driving.md))
 - [이웃과 엘리베이터 같이 타지 않기](docs/avoiding-shared-elevator.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [이웃과 인사 이상의 말 나누지 않기](docs/not-chatting-with-neighbors.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))

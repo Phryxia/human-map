@@ -34,7 +34,7 @@
 
 ## 결과
 
-없음.
+- [이야기할수록 바뀌는 기억](memory-shaped-by-retelling.md)
 
 ## 대립
 
