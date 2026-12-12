@@ -98,7 +98,6 @@
 - [생각하려고 걷기](../docs/walking-to-think.md) 사람이 생각을 정리하거나 마음을 가라앉히려고 밖으로 나가 걷는다.
 - [생일 우울](../docs/birthday-blues.md) 생일을 맞은 사람이 기뻐하기보다 울적해한다.
 - [성적 압박](../docs/grade-pressure.md) 시험과 성적을 앞둔 학생이 좋은 성적을 내야 한다는 무거운 압박을 느낀다.
-- [소원 빌며 풍등 날리기](../docs/releasing-sky-lanterns.md) 축제나 기념일에 사람들이 불을 붙인 풍등에 소원을 담아 하늘로 날려 보낸다.
 - [쉬는 데 죄책감 느끼기](../docs/guilt-about-resting.md) 쉬거나 아무것도 하지 않고 시간을 보낸 사람이 해야 할 일을 하지 않았다는 죄책감을 느낀다.
 - [스포일러 찾아보기](../docs/seeking-spoilers.md) 영화, 드라마, 책을 접하는 사람이 작품을 다 보기 전에 줄거리와 결말을 스스로 찾아 미리 알아 둔다.
   - [결말 먼저 읽기](../docs/reading-the-ending-first.md)
@@ -146,6 +145,7 @@
   - [불길한 숫자 피하기](../docs/avoiding-unlucky-numbers.md)
   - [생일 촛불 끄며 소원 빌기](../docs/wishing-on-birthday-candles.md)
   - [소원 빌며 동전 던지기](../docs/wishing-coin-toss.md)
+  - [소원 빌며 풍등 날리기](../docs/releasing-sky-lanterns.md)
   - [행운의 물건 지니기](../docs/carrying-lucky-charms.md)
 - [천둥 번개 무서움](../docs/fear-of-thunderstorms.md) 천둥이 치고 번개가 번쩍이면 사람이 겁에 질려 몸을 떨거나 울거나 잠을 이루지 못한다.
 - [초인종 소리에 겁먹기](../docs/startled-by-doorbell.md) 예고 없이 초인종이나 노크 소리가 울리면 집에 있던 사람이 깜짝 놀라거나 겁을 먹는다.

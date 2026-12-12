@@ -45797,27 +45797,27 @@
   },
   "https://www.gov.uk/government/news/sky-lanterns-cause-bonfire-night-nuisance": {
     "first": "2026-12-09",
-    "last": "2026-12-09",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-09"
+    "lastVerified": "2026-12-12"
   },
   "https://www.mt.co.kr/society/2019/04/05/2019040509138283361": {
     "first": "2026-12-09",
-    "last": "2026-12-09",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-09"
+    "lastVerified": "2026-12-12"
   },
   "https://newtaipei.travel/en/column/916": {
     "first": "2026-12-09",
-    "last": "2026-12-09",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-09"
+    "lastVerified": "2026-12-12"
   },
   "https://www.nps.gov/articles/fire-prevention-52-sky-lanterns.htm": {
     "first": "2026-12-09",
-    "last": "2026-12-09",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-09"
+    "lastVerified": "2026-12-12"
   },
   "https://export.arxiv.org/abs/2110.00686": {
     "first": "2026-12-09",
@@ -47202,5 +47202,11 @@
     "last": "2026-12-11",
     "result": "VERIFIED",
     "lastVerified": "2026-12-11"
+  },
+  "https://www.sciencepubco.com/index.php/IJET/article/view/11572": {
+    "first": "2026-12-12",
+    "last": "2026-12-12",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-12"
   }
 }

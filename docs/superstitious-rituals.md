@@ -31,6 +31,7 @@
 - [소원 빌며 동전 던지기](wishing-coin-toss.md)
 - [달과 별똥별에 소원 빌기](wishing-on-moon-and-stars.md)
 - [생일 촛불 끄며 소원 빌기](wishing-on-birthday-candles.md)
+- [소원 빌며 풍등 날리기](releasing-sky-lanterns.md)
 - [행운의 물건 지니기](carrying-lucky-charms.md)
 - [네잎클로버 찾기](four-leaf-clover-hunting.md)
 - [불길한 숫자 피하기](avoiding-unlucky-numbers.md)
