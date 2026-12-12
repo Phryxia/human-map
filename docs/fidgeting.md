@@ -40,6 +40,7 @@
 - [손가락 마디 꺾기](knuckle-cracking.md)
 - [머리카락 배배 꼬기](hair-twirling.md)
 - [무심코 얼굴 만지기](touching-own-face.md)
+- [식탁에서 빵 부스러뜨리기](crumbling-bread-at-table.md)
 
 ## 원인
 

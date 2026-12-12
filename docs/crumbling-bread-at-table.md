@@ -1,0 +1,43 @@
+# 식탁에서 빵 부스러뜨리기
+
+별칭: 없음
+
+식탁에 앉은 사람이 남의 말을 듣는 동안 무심코 빵을 손가락으로 잘게 부스러뜨리거나 뭉쳐 굴린다.
+
+묶음: [걱정과 기분](../groups/worry-and-mood.md)
+
+# 서술
+
+1869년 예절서[^1]는 소금 그릇을 만지작거리고 숟가락을 컵 위에 올려 균형을 잡는 일과 함께 빵으로 알약을 빚는 일을 식탁에서 자주 보이는 행동으로 든다. 저자는 이 행동들을 천박한 장난(vulgar antics)이라 부른다.
+
+1908년 소설[^2]에서 허니처치 부인이 젊은이들은 늙는 느낌을 모른다고 말하자 세실은 빵을 부스러뜨렸다.
+
+1914년 예절서[^3]의 저자는 은식기를 만지작거리거나 식탁보 위에 빵을 부스러뜨리는 일을 어떤 사람들이 가진 신경질적 버릇(nervous habit)이라 부른다.
+
+# 관계
+
+## 상위
+
+- [꼼지락거리기](fidgeting.md)
+
+## 하위
+
+없음.
+
+## 원인
+
+없음.
+
+## 결과
+
+없음.
+
+## 대립
+
+없음.
+
+#마음
+
+[^1]: [매체] "fidget with your salt-cellar, balance your spoon on your tumbler, make pills of your bread, or perform any of those vulgar antics unfortunately too often seen at table." (소금 그릇을 만지작거리거나, 숟가락을 컵 위에 올려 균형을 잡거나, 빵으로 알약을 빚거나, 안타깝게도 식탁에서 너무 자주 보이는 그 밖의 천박한 장난을 하는 일) — S. A. Frost, 「Frost's Laws and By-Laws of American Society」, Project Gutenberg, 1869, https://www.gutenberg.org/cache/epub/8467/pg8467.txt, 2026-12-12 접속
+[^2]: [문학] "Cecil crumbled his bread." (세실은 빵을 부스러뜨렸다.) — E. M. Forster, 「A Room with a View」, Project Gutenberg, 1908, https://www.gutenberg.org/cache/epub/2641/pg2641.txt, 2026-12-12 접속
+[^3]: [매체] "The nervous habit some people have of playing with the silver or crumbling bread on the cloth looks very bad." (어떤 사람들이 가진, 은식기를 만지작거리거나 식탁보 위에 빵을 부스러뜨리는 신경질적 버릇은 몹시 보기 흉하다.) — Marion Harland, Virginia Van de Water, 「Marion Harland's Complete Etiquette」, Project Gutenberg, 1914, https://www.gutenberg.org/cache/epub/50058/pg50058.txt, 2026-12-12 접속

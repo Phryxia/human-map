@@ -19775,9 +19775,9 @@
   },
   "https://www.gutenberg.org/cache/epub/2641/pg2641.txt": {
     "first": "2026-11-05",
-    "last": "2026-12-05",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-05"
+    "lastVerified": "2026-12-12"
   },
   "https://www.pewresearch.org/internet/2011/08/15/americans-and-their-cell-phones-3/": {
     "first": "2026-11-05",
@@ -47312,6 +47312,18 @@
     "lastVerified": "2026-12-12"
   },
   "https://www.npr.org/sections/goatsandsoda/2015/07/16/423204177/chicken-owners-brood-over-cdc-advice-not-to-kiss-cuddle-birds": {
+    "first": "2026-12-12",
+    "last": "2026-12-12",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-12"
+  },
+  "https://www.gutenberg.org/cache/epub/8467/pg8467.txt": {
+    "first": "2026-12-12",
+    "last": "2026-12-12",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-12"
+  },
+  "https://www.gutenberg.org/cache/epub/50058/pg50058.txt": {
     "first": "2026-12-12",
     "last": "2026-12-12",
     "result": "VERIFIED",
