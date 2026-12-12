@@ -3759,9 +3759,9 @@
   },
   "https://www.gutenberg.org/cache/epub/2148/pg2148-images.html": {
     "first": "2026-10-19",
-    "last": "2026-11-15",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-15"
+    "lastVerified": "2026-12-12"
   },
   "https://ko.wikisource.org/wiki/%EC%86%A5": {
     "first": "2026-10-19",
@@ -10082,39 +10082,39 @@
   },
   "https://www.gutenberg.org/cache/epub/1515/pg1515-images.html": {
     "first": "2026-10-25",
-    "last": "2026-12-03",
-    "result": "UNREACHABLE",
-    "lastVerified": "2026-11-15"
+    "last": "2026-12-12",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-12"
   },
   "https://www.psychologicalscience.org/observer/the-complicated-psychology-of-revenge": {
     "first": "2026-10-25",
-    "last": "2026-11-15",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-15"
+    "lastVerified": "2026-12-12"
   },
   "https://boards.straightdope.com/t/holding-grudges/634263": {
     "first": "2026-10-25",
-    "last": "2026-11-15",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-15"
+    "lastVerified": "2026-12-12"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6520653/": {
     "first": "2026-10-25",
-    "last": "2026-11-15",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-15"
+    "lastVerified": "2026-12-12"
   },
   "https://news.vcu.edu/article/2021/08/is-revenge-a-dish-best-served-cold-for-most-hot-and-ready-is-preferable-vcu-study-finds": {
     "first": "2026-10-25",
-    "last": "2026-11-15",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-15"
+    "lastVerified": "2026-12-12"
   },
   "https://letstalk.mindline.sg/t/triggered-by-past-experience-resentment-and-grudges/15850": {
     "first": "2026-10-25",
-    "last": "2026-11-15",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-15"
+    "lastVerified": "2026-12-12"
   },
   "https://ko.wikisource.org/wiki/%EB%91%90%EA%BA%BC%EB%B9%84_%28%EA%B9%80%EC%9C%A0%EC%A0%95%29": {
     "first": "2026-10-25",
@@ -10940,9 +10940,9 @@
   },
   "https://kormedi.com/1221497": {
     "first": "2026-10-26",
-    "last": "2026-11-15",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-15"
+    "lastVerified": "2026-12-12"
   },
   "https://www.marieclaire.co.uk/life/snooping-670110": {
     "first": "2026-10-26",
@@ -12847,9 +12847,9 @@
   },
   "https://bostonkravmaga.com/blog/personal-safety/grudges-and-revenge.html": {
     "first": "2026-10-28",
-    "last": "2026-12-02",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-02"
+    "lastVerified": "2026-12-12"
   },
   "https://pubmed.ncbi.nlm.nih.gov/8376674/": {
     "first": "2026-10-28",
@@ -13117,9 +13117,9 @@
   },
   "https://www.frontiersin.org/articles/10.3389/fpsyg.2023.1255880/full": {
     "first": "2026-10-29",
-    "last": "2026-11-16",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-16"
+    "lastVerified": "2026-12-12"
   },
   "https://www.thecrimson.com/article/1998/1/16/diary-of-an-insomniac-pbtbell-me/": {
     "first": "2026-10-29",
@@ -22278,9 +22278,9 @@
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7360792/": {
     "first": "2026-11-08",
-    "last": "2026-11-15",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-15"
+    "lastVerified": "2026-12-12"
   },
   "https://www.ag.state.mn.us/Consumer/Publications/CanYouHearMe.asp": {
     "first": "2026-11-08",
@@ -47228,6 +47228,12 @@
     "lastVerified": "2026-12-12"
   },
   "https://fs.blog/the-fatal-flaw-of-the-storyteller/": {
+    "first": "2026-12-12",
+    "last": "2026-12-12",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-12"
+  },
+  "https://www.frontiersin.org/articles/10.3389/fpsyg.2018.02603/full": {
     "first": "2026-12-12",
     "last": "2026-12-12",
     "result": "VERIFIED",

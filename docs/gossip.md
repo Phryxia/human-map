@@ -30,6 +30,7 @@
 
 ## 결과
 
+- [복수심](desire-for-revenge.md)
 - [사내 연애 숨기기](hiding-workplace-romance.md)
 
 ## 대립
