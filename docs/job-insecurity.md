@@ -46,6 +46,7 @@
 - [직장 문제를 윗사람에게 말하지 않기](employee-silence.md)[^7]
 - [돈 걱정](money-worry.md)[^9]
 - [불안해서 하는 자기계발](anxious-self-improvement.md)
+- [임금 인상 요청 망설이기](hesitating-to-ask-for-a-raise.md)
 
 ## 대립
 

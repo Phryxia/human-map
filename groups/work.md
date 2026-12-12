@@ -49,6 +49,7 @@
 - [일요일 밤의 출근 걱정](../docs/sunday-night-dread.md) 주중에 일하는 사람이 일요일 저녁이나 밤에 다음 날 출근을 떠올리며 긴장하거나 우울해진다.
 - [일터에서 바쁜 척하기](../docs/pretending-to-be-busy.md) 직장인이 실제로 하는 일과 관계없이 일터에서 바빠 보이도록 행동한다.
   - [눈치 야근](../docs/staying-late-for-boss.md)
+- [임금 인상 요청 망설이기](../docs/hesitating-to-ask-for-a-raise.md) 직장에 다니는 사람이 거절당하거나 일자리가 위태로워질까 걱정해 고용주에게 급료를 올려 달라는 말을 꺼내지 못하거나 미룬다.
 - [임금 체불 참기](../docs/tolerating-unpaid-wages.md) 임금을 제때 다 받지 못한 노동자가 일자리를 잃을까 봐 신고하거나 따지지 않고 참으며 일한다.
 - [자기가 겪은 장시간 근무를 후배에게 기대하기](../docs/expecting-juniors-to-repeat-own-long-hours.md) 장시간 일하며 일을 배운 상사나 선배가 자기가 젊을 때 일한 방식을 들어 부하나 후배에게도 그만큼 오래 일하기를 기대하거나 요구한다.
 - [재직 중 이직 준비](../docs/job-hunting-while-employed.md) 직장인이 다니는 회사를 그만두지 않은 채 다른 일자리를 알아보며 회사 사람들이 눈치챌까 신경 쓴다.
