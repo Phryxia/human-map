@@ -24,6 +24,7 @@
 
 - [결혼식 뒤 허탈감](post-wedding-blues.md)
 - [손님이 떠난 뒤의 허전함](after-visit-emptiness.md)
+- [모음 완성 뒤의 허전함](collection-completion-emptiness.md)
 
 ## 원인
 

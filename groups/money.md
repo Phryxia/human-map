@@ -37,7 +37,6 @@
 - [동전을 저금통에 쌓아 두기](../docs/keeping-loose-change-in-jars.md) 거스름돈으로 받은 동전을 쓰지 않는 사람이 그 동전을 집의 저금통, 병, 서랍에 넣어 두고 다시 꺼내지 않는다.
 - [먼저 값 부르기 꺼림](../docs/reluctance-to-name-the-first-price.md) 흥정이나 협상을 하는 사람이 손해를 볼까 걱정해 자기가 먼저 값이나 조건을 부르지 않고 상대가 부르기를 기다린다.
 - [모은 돈 들여다보기](../docs/gazing-at-saved-money.md) 돈을 모아 둔 사람이 그 돈이나 통장 잔고를 거듭 들여다보며 기쁨이나 위안을 얻는다.
-- [모음 완성 뒤의 허전함](../docs/collection-completion-emptiness.md) 물건을 모으는 사람이 모음을 다 채웠거나 곧 채울 때 그다음에 할 일이 없다는 허전함을 느낀다.
 - [모음 채우기](../docs/completing-a-collection.md) 물건을 모으는 사람이 빠진 한 점을 찾아 모음을 완성하려 애쓴다.
 - [무료 체험 해지 잊기](../docs/forgetting-to-cancel-free-trial.md) 무료 체험으로 정기 결제 서비스에 가입한 사람이 체험 기간이 끝나기 전에 해지하기를 잊어 유료 결제를 치른다.
 - [무료배송 기준 맞추려고 더 담기](../docs/padding-cart-for-free-shipping.md) 온라인으로 물건을 사는 사람이 무료배송 기준 금액을 넘기려고 사려던 것 말고 다른 물건을 장바구니에 더 담는다.

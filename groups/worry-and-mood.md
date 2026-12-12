@@ -152,6 +152,7 @@
 - [쾌락 적응](../docs/hedonic-adaptation.md) 새 물건을 얻거나 좋은 일을 겪은 사람이 처음엔 기뻐하다가 시간이 지나며 그것에 익숙해져 기쁨이 줄어든다.
 - [큰일을 치른 뒤의 허탈감](../docs/post-event-blues.md) 오래 준비하거나 기다린 행사나 일이 끝난 뒤 사람이 맥이 빠지고 울적해한다.
   - [결혼식 뒤 허탈감](../docs/post-wedding-blues.md)
+  - [모음 완성 뒤의 허전함](../docs/collection-completion-emptiness.md)
   - [손님이 떠난 뒤의 허전함](../docs/after-visit-emptiness.md)
 - [하품 전염](../docs/contagious-yawning.md) 남이 하품하는 것을 보거나 하품 이야기를 읽은 사람이 따라 하품한다.
 - [한숨 쉬기](../docs/sighing.md) 사람이 답답하거나 안도할 때 숨을 길게 내쉰다.
