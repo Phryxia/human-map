@@ -32,7 +32,7 @@
 
 ## 결과
 
-없음.
+- [어색해서 마지막 남은 음식 먹어 버리기](eating-the-last-piece-to-end-awkwardness.md)
 
 ## 대립
 
