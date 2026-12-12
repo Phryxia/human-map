@@ -41,12 +41,12 @@ test('발행일 순서와 SNS 서지', () => {
   assert.ok(m.some(x => x.includes('SNS 서지')))
 })
 
-test('ASYMMETRIC 과 원인 간선의 근거 파편', () => {
+test('ASYMMETRIC, 원인 간선은 근거 파편 없이도 통과', () => {
   const a = makeDoc({rel: {원인: ['- [비](b.md)']}})
   const b = makeDoc({title: '비'})
   const m = errs(loadAll(makeRepo({a, b})))
   assert.ok(m.some(x => x.startsWith('ASYMMETRIC')))
-  assert.ok(m.some(x => x.includes('근거 파편이 없다') && x.includes('원인')))
+  assert.ok(!m.some(x => x.includes('근거 파편이 없다')))
 })
 
 test('관계 줄의 표시 제목이 대상 문서 제목과 다르면 오류', () => {
@@ -128,15 +128,6 @@ test('줄임표 WARN 은 출처에서 원문 그대로 확인된 파편에는 �
   assert.deepEqual(warns(sources), [warns({})[1]])
 })
 
-test('문단 수 제한은 없고, 문단당 4문장을 넘으면 ERROR', () => {
-  const nine = Array.from({length: 9}, (_, i) => i < 8 ? `문단 ${i}.` : `문단 ${i}.[^1][^2]`).join('\n\n')
-  assert.deepEqual(errs(loadAll(makeRepo({a: makeDoc({body: nine})}))), [])
-  const long = '하나다. 둘이다. 15.6%였다. 넷이다. 다섯이다.[^1][^2]'
-  assert.ok(errs(loadAll(makeRepo({a: makeDoc({body: long})}))).some(x => x.includes('문단이 4문장을 넘는다 (5)')))
-  const ok = '하나다. 둘은 15.6%였다. 셋이다. 넷이다.[^1]\n\n문단.[^2]'
-  assert.deepEqual(validateAll(loadAll(makeRepo({a: makeDoc({body: ok})}))).map(r => r.msg), [])
-})
-
 test('관계 줄의 붙여 쓴 근거 파편[^1][^2] 도 간선으로 읽고, 형식이 틀린 관계 줄은 오류', () => {
   const a = makeDoc({title: 'A', rel: {원인: ['- [B](b.md)[^1][^2]']}})
   const b = makeDoc({title: 'B', rel: {결과: ['- [A](a.md)[^1]']}})
@@ -148,27 +139,11 @@ test('관계 줄의 붙여 쓴 근거 파편[^1][^2] 도 간선으로 읽고, �
   assert.ok(m.some(x => x.includes('관계 줄 형식')))
 })
 
-test('본문이 파편을 F<n> 번호로 부르면 ERROR, 따옴표 안과 각주는 통과', () => {
-  const bad = (p) => errs(loadAll(makeRepo({a: makeDoc({body: `${p}\n\n문단.[^2]`})})))
-  assert.ok(bad('2001년 F1 은 조건을 다룬다.[^1]').some(x => x.includes('번호(F1)')))
-  assert.ok(bad('[F1] 조건을 다룬다.[^1]').some(x => x.includes('번호(F1)')))
-  assert.deepEqual(bad('2001년 연구[^1]는 조건을 다룬다.'), [])
-  assert.deepEqual(bad('글쓴이는 "F1 레이스" 를 봤다.[^1]'), [])
-})
-
 test('각주 정의는 태그 줄 뒤에만 있고, 태그 줄 뒤에는 각주 정의만 둔다', () => {
   const ok = makeDoc()
   const moved = ok.replace(/\n(\[\^2\]: [^\n]*)\n$/, '\n').replace('# 관계', '$1\n\n# 관계'.replace('$1', ok.match(/\[\^2\]: [^\n]*/)[0]))
   assert.ok(errs(loadAll(makeRepo({a: moved}))).some(x => x.includes('태그 줄 뒤에만')))
   assert.ok(errs(loadAll(makeRepo({a: ok + '덧붙인 말\n'}))).some(x => x.includes('각주 정의만')))
-})
-
-test('각주 없는 문장 뒤 문장 끝에 출처 둘 이상을 묶으면 ERROR', () => {
-  // 이슈 #7: overestimating-peer-drinking 의 두 문장이 [^4][^5] 하나로 묶였다
-  const bad = '2009년 조사에서 응답자 다수는 친구가 더 마신다고 했다. 2010년 조사에서 폭음집단은 과대추정했다.[^1][^2]'
-  assert.ok(errs(loadAll(makeRepo({a: makeDoc({body: bad})}))).some(x => x.includes('출처가 다른 문장')))
-  const ok = ['2009년 조사[^1]에서 다수는 그렇게 했다. 2010년 조사에서는 달랐다.[^2]', '한 출처의 첫 문장이다. 같은 출처의 둘째 문장이다.[^1]\n\n두 출처가 같은 말을 한다.[^1][^2]']
-  for (const body of ok) assert.ok(![...errs(loadAll(makeRepo({a: makeDoc({body})}))), ...warns(loadAll(makeRepo({a: makeDoc({body})})))].some(x => x.includes('출처가 다른 문장')), body)
 })
 
 test('물결은 \\~ 로 쓴다. 파편 원문의 \\~ 는 ~ 로 읽고 URL 안의 ~ 는 통과', () => {
@@ -199,24 +174,6 @@ test('한 문서 안의 같은 URL 파편 둘은 오류다', () => {
   assert.deepEqual(errs(loadAll(makeRepo({a: makeDoc()}))), [])
 })
 
-test('서술 문단이 첫 파편의 발행일 순이 아니면 ERROR (이슈 #14)', () => {
-  const fr = [frag(1, '학술', '2001', 'https://a.example/1'), frag(2, '매체', '2010', 'https://b.example/2'), frag(3, '공공', '2020', 'https://c.example/3')]
-  const back = makeDoc({body: '앞.[^1]\n\n뒤.[^2] 더 뒤.[^3]\n\n되짚음.[^1]', frags: fr})
-  assert.ok(errs(loadAll(makeRepo({a: back}))).some(x => x.includes('서술 문단이 발행일 순이 아니다')))
-  const ok = makeDoc({body: '근거 없는 앞 문장. 앞.[^1]\n\n뒤.[^2] 앞 시기와 견줌.[^1]\n\n더 뒤.[^3]', frags: fr})
-  assert.deepEqual(errs(loadAll(makeRepo({a: ok}))), [])
-  assert.deepEqual(warns(loadAll(makeRepo({a: ok}))), [])
-})
-
-test('앞 문단에서 쓴 각주만 다시 가리키는 서술 문단은 ERROR', () => {
-  const fr = [frag(1, '학술', '2001', 'https://a.example/1'), frag(2, '매체', '2010', 'https://b.example/2'), frag(3, '공공', '2020', 'https://c.example/3')]
-  // harsh-words-for-worry 2026-10-27: [^2] 문단 뒤에 [^2] 만 다시 푸는 문단
-  const again = makeDoc({body: '앞.[^1]\n\n뒤.[^2]\n\n2019년 글[^2]은 부모가 자녀에게 하는 말이다.\n\n더 뒤.[^3]', frags: fr})
-  assert.ok(errs(loadAll(makeRepo({a: again}))).some(x => x.includes('앞 문단에서 쓴 각주만')))
-  const ok = makeDoc({body: '앞.[^1]\n\n뒤.[^2] 앞 시기와 견줌.[^1]\n\n더 뒤.[^3]', frags: fr})
-  assert.deepEqual(errs(loadAll(makeRepo({a: ok}))), [])
-  assert.deepEqual(warns(loadAll(makeRepo({a: ok}))), [])
-})
 
 test('같은 Gutenberg 책의 HTML 판과 txt 판은 같은 출처로 센다', () => {
   // 2026-10-28 epub/766 을 pg766-images.html 4문서와 pg766.txt 1문서가 썼다

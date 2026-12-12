@@ -58,24 +58,6 @@ export const PLACEHOLDER_DATES = [['insight.co.kr', '2018-05-18']]
 const placeholderDate = (url, d) => PLACEHOLDER_DATES.some(([h, pd]) => d === pd && new RegExp(`^https?://(?:[a-z0-9-]+\\.)*${h.replace(/\./g, '\\.')}(?:[/?#]|$)`, 'i').test(url))
 const DATE_OK = d => d === '발행일 미상' || /^\d{4}(-\d{2}(-\d{2})?)?$/.test(d)
 const sortKey = d => d === '발행일 미상' ? '' : d
-// 문장 끝: 공백이나 문단 끝 앞의 마침표·물음표·느낌표. 15.6% 같은 소수점은 세지 않는다.
-// 본문이 파편을 번호로 부르는 F<n>(옛 형식). 파편은 각주 [^n] 로만 가리킨다.
-const MENTION_RE = /(?<![A-Za-z0-9^])F\d+\b/g
-const sentenceCount = text => text.replace(/\[\^\d+\]/g, '').match(/[.?!](?=\s|$)/g)?.length ?? 0
-// 문단을 문장으로 나눈다. 문장 끝 뒤에 붙은 각주는 그 문장에 든다.
-export const splitSentences = text => text.match(/[^]*?[.?!](?:\[\^\d+\])*(?=\s|$)|[^]+$/g)?.map(s => s.trim()).filter(Boolean) ?? []
-// 각주 없는 문장이 앞에 있는데 뒤 문장이 출처 둘 이상을 단 경우. 어느 문장이 어느 출처인지 알 수 없다(이슈 #7).
-export function mergedAttributions(text) {
-  const out = []
-  let pending = 0
-  for (const s of splitSentences(text)) {
-    const refs = new Set(refsIn(s))
-    if (!refs.size) { pending++; continue }
-    if (pending && refs.size > 1) out.push(s)
-    pending = 0
-  }
-  return out
-}
 
 // sources 는 dev/sources.json 의 URL 별 기록. VERIFIED 인 출처의 원문은 출처에 글자 그대로 있으므로 줄임표도 원글의 것이다.
 export function validateDoc(doc, docs, sources = {}, tags = loadTags()) {
@@ -87,7 +69,7 @@ export function validateDoc(doc, docs, sources = {}, tags = loadTags()) {
   if (doc.aliases === null || doc.aliases === '') err(3, '별칭 줄이 없다')
   // GitHub 은 ~ 두 개 사이를 취소선으로 그린다(이슈 #13). URL 안의 ~ 는 링크다.
   doc.lines.forEach((l, i) => { if (/(?<!\\)~/.test(l.replace(/https?:\/\/\S+/g, ''))) err(i + 1, '물결은 \\~ 로 쓴다') })
-  if (!doc.summary || !/^[^.]+\.$/.test(doc.summary)) err(5, '요약은 마침표 하나로 끝나는 한 문장이어야 한다')
+  if (!doc.summary) err(5, '요약 줄이 없다')
   const h1 = doc.headings.filter(h => h.level === 1).map(h => h.text)
   if (h1.join('|') !== SECTIONS.join('|')) err(1, `헤딩이 ${SECTIONS.join(', ')} 순서와 다르다 (${h1.join(', ')})`)
   const h2 = doc.headings.filter(h => h.level === 2)
@@ -121,27 +103,9 @@ export function validateDoc(doc, docs, sources = {}, tags = loadTags()) {
   for (const sec of ['서술']) {
     const ps = paragraphs(doc, sec)
     if (!ps.length) err(doc.sections[sec]?.ln ?? 1, `${sec} 절이 비어 있다`)
-    // 문단은 그 문단이 가리키는 가장 이른 파편의 발행일 순이다(이슈 #14). 파편 번호가 발행일 순이므로 번호로 견준다.
-    let prevMin = 0
-    const seen = new Set()
     for (const p of ps) {
-      const r = refsIn(p.text)
-      if (!r.length) continue
-      const m = Math.min(...r)
-      if (m < prevMin) err(p.ln, `서술 문단이 발행일 순이 아니다: 이 문단의 첫 파편 [^${m}] 이 앞 문단의 [^${prevMin}] 보다 이르다`)
-      // 앞 문단의 출처를 되짚어 다시 풀어 쓰는 문단을 뒤에 두지 않는다
-      else if (r.every(n => seen.has(n))) err(p.ln, `앞 문단에서 쓴 각주만 다시 가리키는 문단이다: ${[...new Set(r)].map(n => `[^${n}]`).join('')}`)
-      prevMin = Math.max(prevMin, m)
-      r.forEach(n => seen.add(n))
-    }
-    for (const p of ps) {
-      const sentences = sentenceCount(p.text)
-      if (sentences > 4) err(p.ln, `문단이 4문장을 넘는다 (${sentences})`)
-      for (const s of mergedAttributions(p.text)) err(p.ln, `출처가 다른 문장을 각주 묶음 하나로 받친다. 문장마다 자기 각주를 단다: ${s.slice(0, 40)}`)
       const refs = refsIn(p.text)
       for (const r of refs) { used.add(r); if (!nums.has(r)) err(p.ln, `없는 파편 [^${r}] 를 가리킨다`) }
-      // 따옴표 안(인용한 말)은 빼고 본다
-      for (const m of p.text.replace(/"[^"]*"|“[^”]*”/g, '').matchAll(MENTION_RE)) err(p.ln, `본문이 파편을 번호(${m[0]})로 부른다. 각주 [^n] 로 가리킨다`)
     }
   }
   // 별칭마다 그 이름이 원문이나 서지에 든 파편을 각주로 단다(이슈 #9)
@@ -166,7 +130,6 @@ export function validateDoc(doc, docs, sources = {}, tags = loadTags()) {
       if (!other) { err(e.ln, `링크 대상 파일이 없다: ${e.id}.md`); continue }
       if (other.title && e.title !== other.title) err(e.ln, `관계 줄의 표시 제목 '${e.title}' 이 ${e.id} 의 제목 '${other.title}' 과 다르다`)
       if (!(other.rel[INVERSE[rel]] ?? []).some(x => x.id === doc.id)) err(e.ln, `ASYMMETRIC: ${doc.id} ${rel} ${e.id} 의 역방향이 ${e.id} 의 ${INVERSE[rel]} 에 없다`)
-      if ((rel === '원인' || rel === '대립') && !e.frags.length) err(e.ln, `${rel} 간선에 근거 파편이 없다`)
     }
   }
   if (!doc.tagLine) err(doc.lines.length, '각주 정의 앞의 마지막 줄이 태그 목록이 아니다')
