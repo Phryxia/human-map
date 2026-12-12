@@ -93,6 +93,7 @@
   - [예배 참석을 많게 답하기](../docs/overreporting-religious-attendance.md)
   - [자기 운동량을 많게 답하기](../docs/overreporting-own-exercise.md)
   - [투표했다고 거짓으로 답하기](../docs/claiming-to-have-voted.md)
+- [좋아하는 것을 부끄러워 숨기기](../docs/hiding-guilty-pleasures.md) 자기가 좋아하는 책, 음악, 볼거리가 남에게 하찮아 보일까 봐 그 취향을 남 앞에서 숨긴다.
 - [지체 높은 지인 내세우기](../docs/name-dropping.md) 사람이 남에게 좋게 보이려고 이름난 사람이나 지위 높은 사람과 아는 사이라는 말을 대화에 끼워 넣는다.
 - [참으려고 입술 깨물기](../docs/biting-lips-to-hold-back.md) 웃음, 눈물, 화를 남 앞에서 참으려는 사람이 입술을 깨문다.
 - [창피한 순간에 아무렇지 않은 척하기](../docs/feigning-nonchalance-after-embarrassment.md) 남 앞에서 넘어지거나 실수한 사람이 당황한 것을 감추려고 아무 일 없었다는 듯이 행동한다.

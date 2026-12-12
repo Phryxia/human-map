@@ -13536,9 +13536,9 @@
   },
   "https://www.gutenberg.org/cache/epub/4313/pg4313-images.html": {
     "first": "2026-10-30",
-    "last": "2026-10-30",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-30"
+    "lastVerified": "2026-12-12"
   },
   "https://www.gutenberg.org/cache/epub/2183/pg2183-images.html": {
     "first": "2026-10-30",
@@ -47468,6 +47468,18 @@
     "lastVerified": "2026-12-12"
   },
   "https://www.gutenberg.org/cache/epub/13178/pg13178-images.html": {
+    "first": "2026-12-12",
+    "last": "2026-12-12",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-12"
+  },
+  "https://soar.suny.edu/entities/publication/1673a44c-782b-42f4-90bf-e2060457746b": {
+    "first": "2026-12-12",
+    "last": "2026-12-12",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-12"
+  },
+  "https://stellar.ie/?p=110115": {
     "first": "2026-12-12",
     "last": "2026-12-12",
     "result": "VERIFIED",
