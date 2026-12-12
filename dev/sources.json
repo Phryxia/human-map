@@ -9836,27 +9836,27 @@
   },
   "https://www.gutenberg.org/cache/epub/917/pg917-images.html": {
     "first": "2026-10-24",
-    "last": "2026-10-24",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-24"
+    "lastVerified": "2026-12-12"
   },
   "https://kormedi.com/1202447/": {
     "first": "2026-10-24",
-    "last": "2026-10-24",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-24"
+    "lastVerified": "2026-12-12"
   },
   "https://hdl.handle.net/2268/288436": {
     "first": "2026-10-24",
-    "last": "2026-10-24",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-24"
+    "lastVerified": "2026-12-12"
   },
   "https://lady.khan.co.kr/culture/article/202603041510001": {
     "first": "2026-10-24",
-    "last": "2026-10-24",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-24"
+    "lastVerified": "2026-12-12"
   },
   "https://kormedi.com/1197634/": {
     "first": "2026-10-24",
@@ -42998,15 +42998,15 @@
   },
   "https://theconversation.com/how-often-do-people-forget-things-about-one-another-we-decided-to-find-out-103494": {
     "first": "2026-12-05",
-    "last": "2026-12-10",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-10"
+    "lastVerified": "2026-12-12"
   },
   "https://orbi.uliege.be/handle/2268/329388": {
     "first": "2026-12-05",
-    "last": "2026-12-10",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-10"
+    "lastVerified": "2026-12-12"
   },
   "https://www.gutenberg.org/cache/epub/2302/pg2302.txt": {
     "first": "2026-12-05",
@@ -43064,13 +43064,13 @@
   },
   "https://www.abdn.ac.uk/research/interdisciplinary/news/12245/": {
     "first": "2026-12-05",
-    "last": "2026-12-10",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-10"
+    "lastVerified": "2026-12-12"
   },
   "https://abdn.elsevierpure.com/en/publications/on-being-forgotten-memory-and-forgetting-serve-as-signals-of-inte/": {
     "first": "2026-12-05",
-    "last": "2026-12-10",
+    "last": "2026-12-12",
     "result": "UNREACHABLE",
     "lastVerified": "2026-12-07"
   },
@@ -43874,9 +43874,9 @@
   },
   "https://www.gutenberg.org/cache/epub/13413/pg13413.txt": {
     "first": "2026-12-07",
-    "last": "2026-12-10",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-10"
+    "lastVerified": "2026-12-12"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:1537962%20AND%20SRC:MED&resultType=core&format=json": {
     "first": "2026-12-07",
@@ -46251,9 +46251,9 @@
   },
   "https://www.scarymommy.com/everyone-forgets-my-birthday-bitter-about-it": {
     "first": "2026-12-10",
-    "last": "2026-12-10",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-10"
+    "lastVerified": "2026-12-12"
   },
   "https://www.tractorbynet.com/forums/threads/asking-for-directions-old-custom-now.228942/": {
     "first": "2026-12-10",
@@ -47336,6 +47336,12 @@
     "lastVerified": "2026-12-12"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4250316/": {
+    "first": "2026-12-12",
+    "last": "2026-12-12",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-12"
+  },
+  "https://www.aol.com/lifestyle/9-traits-may-often-forget-004100902.html": {
     "first": "2026-12-12",
     "last": "2026-12-12",
     "result": "VERIFIED",
