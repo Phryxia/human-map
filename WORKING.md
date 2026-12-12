@@ -2,4 +2,4 @@
 
 편집 잠금(mutation-lock) 목록이다. 형식과 규칙은 CLAUDE.md 0.5절에 있다.
 
-- 2026-12-12T00:04Z | 2026-12-12T00:12Z | playing-street-pianos 대립 public-speaking-anxiety | playing-street-pianos public-speaking-anxiety
+없음.
