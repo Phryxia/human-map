@@ -47268,5 +47268,17 @@
     "last": "2026-12-12",
     "result": "VERIFIED",
     "lastVerified": "2026-12-12"
+  },
+  "https://www.npr.org/transcripts/88979683": {
+    "first": "2026-12-12",
+    "last": "2026-12-12",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-12"
+  },
+  "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.647863/full": {
+    "first": "2026-12-12",
+    "last": "2026-12-12",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-12"
   }
 }

@@ -4,6 +4,7 @@
 
 [문서 묶음](../README.md#문서-묶음), [전체 문서 목록](../INDEX.md)
 
+- [거리 공연 앞에서 멈춰 듣기](../docs/stopping-for-street-performers.md) 길에서 연주나 공연을 하는 사람 곁을 지나던 행인이 걸음을 늦추거나 멈춰 서서 보고 듣는다.
 - [거리 피아노 치기](../docs/playing-street-pianos.md) 길이나 광장에 아무나 칠 수 있게 놓아둔 피아노를 본 행인이 그 앞에 앉아 건반을 누른다.
 - [구걸하는 사람에게 줄지 망설이기](../docs/hesitating-to-give-to-beggars.md) 길이나 전철에서 돈을 청하는 사람을 만난 행인이 줄지 말지 망설이고 주지 못하면 무안해한다.
 - [금연구역에서 담배 피우기](../docs/smoking-in-no-smoking-areas.md) 흡연자가 건물 비상계단, 지하철 출입구, 병원 구내 같은 금연구역에서 담배를 피운다.
