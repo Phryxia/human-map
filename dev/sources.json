@@ -42302,21 +42302,21 @@
   },
   "https://www.betterhealth.vic.gov.au/health/HealthyLiving/empty-nest-syndrome": {
     "first": "2026-12-04",
-    "last": "2026-12-04",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-04"
+    "lastVerified": "2026-12-12"
   },
   "https://grownandflown.com/reminders-college-son-everywhere/": {
     "first": "2026-12-04",
-    "last": "2026-12-04",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-04"
+    "lastVerified": "2026-12-12"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11414866/": {
     "first": "2026-12-04",
-    "last": "2026-12-04",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-04"
+    "lastVerified": "2026-12-12"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6166439": {
     "first": "2026-12-04",
@@ -42326,9 +42326,9 @@
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:11989999%20AND%20SRC:MED&resultType=core&format=xml": {
     "first": "2026-12-04",
-    "last": "2026-12-04",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-04"
+    "lastVerified": "2026-12-12"
   },
   "https://kormedi.com/1200346/": {
     "first": "2026-12-04",
@@ -47258,6 +47258,12 @@
     "lastVerified": "2026-12-12"
   },
   "https://source.washu.edu/2022/10/covid-messaging-caring-or-condescending/": {
+    "first": "2026-12-12",
+    "last": "2026-12-12",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-12"
+  },
+  "https://my.vanderbilthealth.com/advice-for-adjusting-to-an-empty-nest/": {
     "first": "2026-12-12",
     "last": "2026-12-12",
     "result": "VERIFIED",
