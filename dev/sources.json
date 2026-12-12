@@ -42572,9 +42572,9 @@
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:15151163%20AND%20SRC:MED&format=json&resultType=core": {
     "first": "2026-12-05",
-    "last": "2026-12-05",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-05"
+    "lastVerified": "2026-12-12"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24237867%20AND%20SRC:MED&format=json&resultType=core": {
     "first": "2026-12-05",
@@ -47282,6 +47282,12 @@
     "lastVerified": "2026-12-12"
   },
   "https://mediahub.seoul.go.kr/archives/2008389": {
+    "first": "2026-12-12",
+    "last": "2026-12-12",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-12"
+  },
+  "https://www.vol.at/majority-of-pedestrians-hardly-visible-in-the-dark/9775967": {
     "first": "2026-12-12",
     "last": "2026-12-12",
     "result": "VERIFIED",

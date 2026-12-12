@@ -517,6 +517,7 @@
 - [발표 불안](docs/public-speaking-anxiety.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [밤 소리를 침입자로 여기기](docs/imagining-intruders-at-night.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [밤길 혼자 걷기 두려움](docs/fear-of-walking-alone-at-night.md) ([걱정과 기분](groups/worry-and-mood.md))
+- [밤길에 반사 소품 없이 걷기](docs/walking-at-night-without-reflectors.md) ([길과 운전](groups/roads-and-driving.md))
 - [밤늦도록 책 읽기](docs/staying-up-late-reading.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [밤새우기](docs/pulling-an-all-nighter.md) ([시간과 하루 습관](groups/daily-time.md))
 - [밤에 거울 보기 두려워하기](docs/fear-of-mirrors-at-night.md) ([걱정과 기분](groups/worry-and-mood.md))
