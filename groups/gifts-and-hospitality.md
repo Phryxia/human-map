@@ -14,6 +14,7 @@
   - [비상등으로 고마움 전하기](../docs/hazard-light-thank-you.md)
 - [김장 품앗이](../docs/kimjang-together.md) 늦가을에 가족과 이웃이 한자리에 모여 겨울에 먹을 김치를 함께 담그고 나눠 가진다.
 - [남의 책장 훑어보기](../docs/browsing-others-bookshelves.md) 남의 집이나 방에 들어간 사람이 그곳 책장의 책을 훑어보며 주인이 어떤 사람인지 가늠한다.
+- [남이 일할 때 가만히 앉아 있지 못하기](../docs/unable-to-sit-idle-while-others-work.md) 곁에서 다른 사람이 일하고 있을 때 혼자 앉아 있기가 불편한 사람이 일어나 그 일을 거들거나 손을 댄다.
 - [도움받을 때의 자존감 위협](../docs/threat-in-receiving-help.md) 자기보다 가진 것이 많은 사람에게 도움을 받는 사람이 자신을 낮게 느끼고 그 도움을 밀어내거나 스스로 해결하려 한다.
   - [얻어먹기 거절](../docs/declining-free-meals-out-of-pride.md)
 - [마음에 들지 않는 선물에 기뻐하는 척하기](../docs/feigning-delight-at-gifts.md) 마음에 들지 않는 선물을 받은 사람이 준 사람 앞에서 실망을 감추고 기뻐하는 척한다.
