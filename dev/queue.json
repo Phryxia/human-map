@@ -1,89 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-11T21:31:51.695Z",
-  "nextSeq": 8399,
-  "stops": 483,
+  "savedAt": "2026-12-12T00:33:24.263Z",
+  "nextSeq": 8431,
+  "stops": 484,
   "items": [
-    {
-      "id": "a4938c07",
-      "title": "releasing-sky-lanterns 보강: 학술 파편, 관계",
-      "priority": 30,
-      "note": "2026-12-09 NPS fire-prevention-52-sky-lanterns (2016-12-01 갱신) 'used around the world for weddings, parties' 와 'Many house fires have been caused by the release of these lanterns indoors.'(결과 후보). fwi.co.uk farmers-in-chinese-lantern-plea 2013 'Chinese lanterns' 별칭 후보. manchesterfire sky-lanterns 발행일 미상. wishing-coin-toss 와 공통 상위 후보",
-      "createdAt": "2026-12-09T18:33:08.891Z",
-      "seq": 8100
-    },
-    {
-      "id": "c78760ce",
-      "title": "playing-street-pianos 관계: 망설임과 public-speaking-anxiety, 멈춰 듣는 행인",
-      "priority": 30,
-      "note": "2026-12-09 J-STAGE jssd 71_458 (2024) [^3] 거부감으로 못 침. 같은 글 '現場で起きるコミュニケーションが演奏者の不安やプレッシャーを減少させ' 는 같은 출처. NPR 2008-03-24 88979683 행인이 걸음을 늦춰 듣는 대목. J-STAGE 검색 jila/87/3/87_188, urbanadvance/83/0/83_78, aija/91/850/91_2925 미열람",
-      "createdAt": "2026-12-09T18:36:47.345Z",
-      "seq": 8102
-    },
-    {
-      "id": "18e81abf",
-      "title": "empty-nest-syndrome 와 after-visit-emptiness 관계",
-      "priority": 30,
-      "note": "2026-12-04 2002년 Dennerstein 파편 더함(시기 보강 끝). 두 현상 공통 상위(떠난 사람의 빈자리 허전함) 또는 인과 근거 파편 필요. Udolpho(3268) vacant chair 후보. 2026-12-09 after-visit-emptiness 는 post-event-blues 하위가 됨. 공통 상위의 요약이 after-visit-emptiness 요약과 거의 같아지는 점을 먼저 정할 것",
-      "createdAt": "2026-12-09T21:30:25.641Z",
-      "seq": 8108
-    },
-    {
-      "id": "a1b40ff7",
-      "title": "doing-chores-while-staying 와 shrinking-in-hosts-home 관계",
-      "priority": 30,
-      "note": "2026-12-05 원인 간선 gratitude [^5], indebtedness [^2] 는 그음. shrinking-in-hosts-home 과 집안일을 한 대목에 잇는 출처 여전히 없음. 남은 길: 위키문헌 더부살이 단편, Gutenberg The Wide, Wide World. 2026-12-09 thebillfold 2013-02 crash-with-your-friends 'we do feel guilty, and we would welcome a work-for-shelter arrangement' 는 미안함(indebtedness) 쪽. 서울신문 20160830011009 처가 설거지는 실명 꼴(박모)이라 못 씀",
-      "createdAt": "2026-12-09T21:32:29.074Z",
-      "seq": 8109
-    },
-    {
-      "id": "6221b1aa",
-      "title": "running-water-until-it-warms 관계: taking-long-showers",
-      "priority": 30,
-      "note": "2026-11-20 Straight Dope 345236 page=2 (2006-02-20) 물 틀어 두고 옷 벗기, 207231 (2003-10-13) 데워지는 동안 비누 챙기기 후보. 두 현상 공통 상위(샤워 물 흘려보내기) 후보. 2026-12-05 손대지 않고 되돌림. 2026-12-09 물·샤워 find 에 공통 상위 후보 문서 없음, 되돌림",
-      "createdAt": "2026-12-09T21:32:38.345Z",
-      "seq": 8110
-    },
-    {
-      "id": "4277f3d3",
-      "title": "symptomatic-dental-attendance 관계: 원인 skipping-care-due-to-cost, 상위 후보",
-      "priority": 30,
-      "note": "2026-12-10 BDJ 2015 sj.bdj.2015.883 'Common reasons for irregular attendance were lack of perceived need for care and concerns about cost of care.'(같은 출처 [^1] 이라 다른 대목 못 씀, 다른 출처 필요). PMC10504811 2022 'drifted into lapsed attendance, in part because of service-related factors'. 상위 medical-care-avoidance 는 필요를 느끼는 사람이라 맞지 않아 뿌리로 둠",
-      "createdAt": "2026-12-10T00:27:53.266Z",
-      "seq": 8118
-    },
-    {
-      "id": "ad2a6d0d",
-      "title": "white-coat-hypertension 관계: 원인 불안",
-      "priority": 30,
-      "note": "2026-12-10 snubh.org disease BNO=471 '무의식적 불안감으로 인해 실제 혈압보다 높게 측정', Springer BF02879915 2007 자신을 고혈압으로 여기는 사람이 불안과 백의 효과가 큼. Straight Dope 273613 2004 'If I’m nervous at all when they strap on the BP cuff' (같은 스레드 이미 씀). 원인 상대 문서(진료실 불안 등) 찾을 것",
-      "createdAt": "2026-12-10T00:31:52.459Z",
-      "seq": 8119
-    },
-    {
-      "id": "3df61e90",
-      "title": "pedestrians-overestimating-night-visibility 관계: 원인, 결과 간선",
-      "priority": 30,
-      "note": "2026-12-05 Tyrrell 2004 Human Factors 초록 '이 때문에 모르는 채 위험한 행동'(결과 후보, 상대 문서 없음). APS 2015 같은 글 운전자도 보행자 발견 정확도 과대평가. 쿠키뉴스 2023-11-30 교통안전공단 흰옷·검은옷 시험 보도는 막힘. 2026-12-10 결과 쪽 후보 '밤에 반사 소품 없이 걷기' 문서가 없어 되돌림",
-      "createdAt": "2026-12-10T03:27:04.078Z",
-      "seq": 8135
-    },
-    {
-      "id": "8e6c43c5",
-      "title": "grazing 결과 간선",
-      "priority": 30,
-      "note": "2026-11-27 PMC8684066 결론 'Grazing increases daily caloric intake and can decrease dietary quality (particularly when grazing in the evening).' 결과 상대 문서 없음. Straight Dope 518972(2009) 'constantly eating and constantly hungry' 후보. 2026-12-05 find 과식·overeat 없음. 과식 문서 새로 쓰기를 먼저 해야 한다",
-      "createdAt": "2026-12-10T03:28:27.662Z",
-      "seq": 8137
-    },
-    {
-      "id": "1780dc79",
-      "title": "eating-poisonous-plants-as-wild-greens 원인 간선",
-      "priority": 30,
-      "note": "2026-11-20 foraging-wild-food 를 상위로 이음. 원인 후보: 서울신문 2021 '이른 봄 잎이나 꽃이 나기 전 뿌리만 보고 구별하기 쉽지 않기 때문', oregonstate poison-hemlock 2018-06 'roots of poison hemlock have been mistaken for wild parsnips'. 원인 상대 문서(생김새로 가려내기 과신 등) 없음. 채취 후보: research.fs.usda.gov/treesearch/55353 Synk 2017 Baltimore foragers 105명",
-      "createdAt": "2026-12-10T03:28:34.094Z",
-      "seq": 8139
-    },
     {
       "id": "3bfa6026",
       "title": "drink-driving 와 driving-overconfidence 관계",
@@ -341,14 +261,6 @@
       "seq": 8357
     },
     {
-      "id": "1dd45831",
-      "title": "feeling-older-than-ones-age 보강: 다른 시기 파편, feeling-younger-than-ones-age 관계",
-      "priority": 30,
-      "note": "회차 481 신설(Hughes·Touron 2021 PMC8062800, 코메디닷컴 2026 수면). medicaldaily.co.kr/news/15284 (2023) 403. news.ncsu.edu 2021-07-27 SAD(느끼는 나이 - 바라는 나이) 후보. MIDUS 1차 조사 약 7% 가 더 늙게 느낌(Mock·Eibach 2011)",
-      "createdAt": "2026-12-11T18:19:49.598Z",
-      "seq": 8361
-    },
-    {
       "id": "466b61c6",
       "title": "wishing-grandchildren-would-go-home 관계: grandparent-childcare 결과, wishing-guests-would-leave 상위 검토",
       "priority": 30,
@@ -363,6 +275,22 @@
       "note": "회차 481 신설, 파편은 두 하위 문서의 것을 다시 씀. Yardley 2006 PMID 17050756 'denial of falling risk' 는 200자 넘음. 감염병·추위 등 다른 위험에서 노인이 자기를 취약층으로 보지 않는다는 출처 필요",
       "createdAt": "2026-12-11T18:38:20.315Z",
       "seq": 8387
+    },
+    {
+      "id": "603b1e33",
+      "title": "pedestrians-overestimating-night-visibility 관계: 결과 walking-at-night-without-reflectors",
+      "priority": 30,
+      "note": "2026-12-12 walking-at-night-without-reflectors 신설(Tyrrell 2004 '반사 옷 이점 모름', VOL.AT 2025 ÖAMTC 71%). 과대평가 때문에 반사 소품을 안 단다는 인과 원문 필요. 후보: Transport Problems 2022 폴란드(doaj 165354ee, Cloudflare; yadda 2022t17z1_11 PDF), Aviva Ireland 보행자 설문, APS 2015 운전자 과대평가",
+      "createdAt": "2026-12-12T00:29:10.996Z",
+      "seq": 8427
+    },
+    {
+      "id": "08b6a43a",
+      "title": "feeling-older-than-ones-age 관계: feeling-younger-than-ones-age",
+      "priority": 30,
+      "note": "회차 481 신설(Hughes·Touron 2021 PMC8062800, 코메디닷컴 2026 수면). 2026-12-12 Daily Princetonian 2014-09-18 칼럼으로 다른 시기 파편 더함. 남은 것: feeling-younger-than-ones-age 관계. medicaldaily.co.kr/news/15284 (2023) 403. news.ncsu.edu 2021-07-27 SAD 후보. MIDUS 1차 조사 약 7% 가 더 늙게 느낌(Mock·Eibach 2011)",
+      "createdAt": "2026-12-12T00:32:45.367Z",
+      "seq": 8430
     },
     {
       "id": "9634edf0",
@@ -1925,6 +1853,94 @@
       "seq": 8393
     },
     {
+      "id": "4054bb19",
+      "title": "releasing-sky-lanterns 별칭과 결과 간선",
+      "priority": 20,
+      "note": "2026-12-12 상위 superstitious-rituals 와 학술 파편(IJET 2018 항공 안전) 더함. 남은 것: fwi.co.uk farmers-in-chinese-lantern-plea 2013 'Chinese lanterns' 별칭 후보, NPS 'Many house fires have been caused by the release of these lanterns indoors.' 결과 후보(상대 문서 없음). religionnews 2017 yee-peng 불운 날려 보내기 대목은 403",
+      "createdAt": "2026-12-12T00:07:39.518Z",
+      "seq": 8417
+    },
+    {
+      "id": "7922ae59",
+      "title": "playing-street-pianos 관계: 거리 피아노 앞 부끄러움과 긴장",
+      "priority": 20,
+      "note": "2026-12-12 대립 public-speaking-anxiety 그음. 남은 후보: note.com aki0305 n7726c8be8e01 2022-06-27 첫 스트리트 피아노에서 긴장을 넘어 공포, ameblo ohana-45 entry-12830597267 2023-11-29 '人前で失敗するのは恥ずかしい。', note.com kasako n8ad4bc69e594 2025-01-17 'それでも緊張するんですよ。'",
+      "createdAt": "2026-12-12T00:13:21.445Z",
+      "seq": 8418
+    },
+    {
+      "id": "a55542e4",
+      "title": "empty-nest-syndrome 와 after-visit-emptiness 관계",
+      "priority": 20,
+      "note": "2026-12-04 2002년 Dennerstein 파편 더함. 공통 상위나 인과 근거 파편 필요. 2026-12-09 after-visit-emptiness 는 post-event-blues 하위. 2026-12-12 my.vanderbilthealth.com advice-for-adjusting-to-an-empty-nest (2017-02-02) 'For new empty nesters, the post-holiday letdown may be even more pronounced.' 는 세기를 말할 뿐 인과가 아니라 긋지 않음. community.today.com empty-nester holiday 글 'you go through it over and over again in different ways' 미열람",
+      "createdAt": "2026-12-12T00:13:54.617Z",
+      "seq": 8419
+    },
+    {
+      "id": "3baf8ef1",
+      "title": "doing-chores-while-staying 와 shrinking-in-hosts-home 관계",
+      "priority": 20,
+      "note": "2026-12-05 원인 gratitude [^5], indebtedness [^2] 그음. 두 현상을 한 대목에 잇는 출처 없음. 남은 길: 위키문헌 더부살이 단편, Gutenberg The Wide, Wide World. thebillfold 2013-02 crash-with-your-friends 는 indebtedness 쪽. 서울신문 20160830011009 실명 꼴. 2026-12-12 '얹혀 사는데 눈치 설거지' 검색: instiz 는 호스트 차단, clien park 19019094 는 무관",
+      "createdAt": "2026-12-12T00:14:17.118Z",
+      "seq": 8420
+    },
+    {
+      "id": "cde2af4a",
+      "title": "eating-the-last-piece-to-end-awkwardness 보강: 2010년 이전 파편",
+      "priority": 20,
+      "note": "2026-12-12 파편 둘 다 2024년. spokesman.com blogs/hbo 2010-11-22 crump-no-really-i-must-insist 는 남기는 쪽(leaving-the-last-piece 보강 후보 'I never eat the last piece of pumpkin pie.'). straightdope the-last-donut 374338 은 다른 상황",
+      "createdAt": "2026-12-12T00:21:33.722Z",
+      "seq": 8421
+    },
+    {
+      "id": "c7ea8ad2",
+      "title": "going-to-the-water-during-floods 보강: 학술 또는 다른 시기 파편",
+      "priority": 20,
+      "note": "2026-12-12 PMC6028280 (2018 River Users) 는 운전·수영만 다룸. bnhcrc flood fatality report 는 PDF. Zola The Flood pg7011 에 구경 대목 없음. storm-wave-watching 과 공통 상위 후보",
+      "createdAt": "2026-12-12T00:22:51.445Z",
+      "seq": 8422
+    },
+    {
+      "id": "44dcc8d7",
+      "title": "stopping-for-street-performers 관계: playing-street-pianos",
+      "priority": 20,
+      "note": "2026-12-12 한국어 공공 파편 더함. 두 현상을 잇는 인과 원문 필요. NPR 2008 88979683 은 거리 피아노 연주에 행인이 걸음을 늦춘 장면이나 인과 표지 없음",
+      "createdAt": "2026-12-12T00:27:04.505Z",
+      "seq": 8423
+    },
+    {
+      "id": "0c6e1174",
+      "title": "symptomatic-dental-attendance 관계: 원인 skipping-care-due-to-cost, 상위 후보",
+      "priority": 20,
+      "note": "2026-12-10 BDJ 2015 [^1] 같은 출처라 못 씀. PMC10504811 2022 'drifted into lapsed attendance'. 상위 medical-care-avoidance 는 맞지 않아 뿌리. 2026-12-12 ada.org.au dental-health-week-2-cost-of-living-affects-dental-habits (2024, '두 사람 중 셋이 문제 있을 때만, 비용이 주된 이유') 는 403. 같은 내용의 다른 판 찾을 것",
+      "createdAt": "2026-12-12T00:27:35.160Z",
+      "seq": 8425
+    },
+    {
+      "id": "aacd4792",
+      "title": "white-coat-hypertension 관계: 원인 불안",
+      "priority": 20,
+      "note": "2026-12-10 snubh.org disease BNO=471 '무의식적 불안감으로 인해 실제 혈압보다 높게 측정', Springer BF02879915 2007, Straight Dope 273613 (같은 스레드 이미 씀). 2026-12-12 find 결과 health-anxiety 는 병을 걱정하는 현상이라 맞지 않음. 진료실 불안(진료 받을 때의 긴장) 문서를 먼저 쓸 것",
+      "createdAt": "2026-12-12T00:27:41.173Z",
+      "seq": 8426
+    },
+    {
+      "id": "07ea61ec",
+      "title": "grazing 결과 간선",
+      "priority": 20,
+      "note": "2026-11-27 PMC8684066 결론 'Grazing increases daily caloric intake and can decrease dietary quality'. Straight Dope 518972(2009) 'constantly eating and constantly hungry' 후보. 2026-12-12 eating-past-fullness(배불러도 계속 먹기) 문서는 있으나 하루 섭취량 증가와 같은 현상이 아니라 긋지 않음. 하루 섭취 열량 과다를 다룬 문서가 생기면 결과 간선",
+      "createdAt": "2026-12-12T00:29:27.103Z",
+      "seq": 8428
+    },
+    {
+      "id": "4ceb4f25",
+      "title": "eating-poisonous-plants-as-wild-greens 원인 간선",
+      "priority": 20,
+      "note": "2026-11-20 원인 후보: 서울신문 2021 '뿌리만 보고 구별하기 쉽지 않기 때문', oregonstate poison-hemlock 2018-06. 원인 상대 문서(생김새로 가려내기 과신 등) 없음. 채취 후보 Synk 2017 treesearch 55353. 2026-12-12 상대 문서 없어 되돌림",
+      "createdAt": "2026-12-12T00:29:32.591Z",
+      "seq": 8429
+    },
+    {
       "id": "9c55db6a",
       "title": "nonurgent-emergency-room-visits 와 medical-care-avoidance 관계",
       "priority": 15,
@@ -2195,22 +2211,6 @@
       "note": "2026-10-30 재탐색. Simmons·Sutter 2008 AMS 초록은 'widely perceived' 뿐이라 인과 근거 아님. Dow·Cutter 1998 Coastal Management(doi 10.1080/08920759809362356)는 거짓 경보 뒤에도 주민이 관리를 불신하지 않았다고 결론(반대 근거). LeClerc·Joslyn 2015 Risk Analysis 실험은 cry wolf 효과(대피가 아니라 보호 조치). insurancejournal.com 2015-01-28 기사 후보",
       "createdAt": "2026-10-30T15:28:43.753Z",
       "seq": 2879
-    },
-    {
-      "id": "dbe16c9f",
-      "title": "뒷말에 대한 분노와 보복 의도",
-      "priority": 10,
-      "note": "Martinescu 외 2019 Frontiers fpsyg.2018.02603 확인(2026-10-31): 'anger), especially for targets with high reputational concerns, which in turn predicted retaliation intentions against the gossiper.' 비학술 파편 못 찾음(한국어 뒷담화 복수 검색, lawtalk qna 77811 무소득). overhearing-talk-about-oneself 의 결과 후보",
-      "createdAt": "2026-10-31T09:30:22.863Z",
-      "seq": 2983
-    },
-    {
-      "id": "1e5135ce",
-      "title": "이야기를 되풀이하며 바뀌는 기억",
-      "priority": 10,
-      "note": "2026-10-31 exaggerating-own-stories 작업 중. Marsh & Tversky 2004 (scholars.duke.edu/publication/677284) 참가자가 재진술의 61%를 왜곡이라 표시. PMC4243986 Barber 2014 재진술이 기억을 바꿈. exaggerating-own-stories 의 결과 후보",
-      "createdAt": "2026-10-31T12:13:47.050Z",
-      "seq": 2988
     },
     {
       "id": "4d59b071",
@@ -3931,6 +3931,14 @@
       "note": "2026-12-11 kfsi.or.kr webzine/201912/sub02-01.html 에 가스 중간밸브 차단 여부 조사 수치. find 밸브 없음",
       "createdAt": "2026-12-11T21:12:11.763Z",
       "seq": 8398
+    },
+    {
+      "id": "c10f71d2",
+      "title": "running-water-until-it-warms 관계: taking-long-showers",
+      "priority": 10,
+      "note": "2026-11-20 Straight Dope 345236 page=2 (2006-02-20), 207231 (2003-10-13) 후보. 공통 상위(샤워 물 흘려보내기) 문서 없음. 2026-12-05, 12-09, 12-12 세 차례 되돌림. 공통 상위를 새로 쓸 출처를 먼저 찾을 것",
+      "createdAt": "2026-12-12T00:27:12.834Z",
+      "seq": 8424
     },
     {
       "id": "02b2f242",
