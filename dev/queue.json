@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-12T06:36:29.278Z",
-  "nextSeq": 8450,
-  "stops": 486,
+  "savedAt": "2026-12-12T09:40:49.733Z",
+  "nextSeq": 8456,
+  "stops": 487,
   "items": [
     {
       "id": "f48e02ef",
@@ -19,6 +19,14 @@
       "note": "2026-12-12 JAIST 2012 遠慮のかたまり 논문 추가. 후보: spokesman.com/blogs/hbo/2010/nov/22/crump-no-really-i-must-insist 2010 'Nobody else in my family ever eats the last slice of pie either.'(남기기 쪽). 먹어 버리는 쪽의 오래된 출처 필요. 한자 별칭은 제목줄 한자 금지로 못 씀",
       "createdAt": "2026-12-12T06:27:15.828Z",
       "seq": 8449
+    },
+    {
+      "id": "885fc0a0",
+      "title": "walking-to-save-fare 보강: 문학, 2014 이전 파편",
+      "priority": 50,
+      "note": "2026-12-12 Gissing The Odd Women 1893 gutenberg 4313 'he could not disregard small economies' 대목 있으나 4313 은 이미 4개 문서가 씀(5개면 WARN). 다른 작품 필요. 예비: halls.lse.ac.uk story/29695671 2026-04-24 TFL 요금 보고 걷기(원문에 ...)",
+      "createdAt": "2026-12-12T09:40:41.106Z",
+      "seq": 8455
     },
     {
       "id": "f393ceb9",
@@ -291,6 +299,14 @@
       "note": "2026-12-12 myLot 2269947 같은 페이지 다른 댓글 'Another reason I would kick stones while walking is I can get bored' 와 'when I feel really bored I tend to hit the objects on the ground with my foot' 은 boredom 원인 근거가 되나 같은 URL 이 이미 [^3] 이라 한 문서 한 출처 규칙에 걸리고 boredom 문서에 같은 SNS URL 을 쓰면 validate WARN. 다른 출처 필요. able2know topic/292545-1 2015-09-10 스트레스 시기 돌 차기",
       "createdAt": "2026-12-12T06:23:51.703Z",
       "seq": 8447
+    },
+    {
+      "id": "661786f4",
+      "title": "hiding-guilty-pleasures 관계: concealing-stigma 상위",
+      "priority": 30,
+      "note": "2026-12-12 취향을 부끄러워 숨기기는 부끄러운 사실 숨기기의 특수한 경우 후보. 대안 파편: eurekalert 675172 2018 브랜드 숨기기 66%, lup.lub.lu.se 9231292 2026 한국 팬 취향 낙인",
+      "createdAt": "2026-12-12T09:36:40.880Z",
+      "seq": 8454
     },
     {
       "id": "9634edf0",
