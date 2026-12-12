@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "savedAt": "2026-12-12T03:35:39.923Z",
-  "nextSeq": 8439,
-  "stops": 485,
+  "savedAt": "2026-12-12T06:36:29.278Z",
+  "nextSeq": 8450,
+  "stops": 486,
   "items": [
     {
-      "id": "5334bd62",
-      "title": "crumbling-bread-at-table 보강: 현대 파편, shyness 원인",
+      "id": "f48e02ef",
+      "title": "crumbling-bread-at-table 보강: 현대 파편",
       "priority": 50,
-      "note": "2026-12-12 1990년 이후 매체나 SNS 파편 없음. The Bee 1883-07-07 archive.org sim_bee_the-bee_1883-07-07_2_6 'You crumble your bread, and that is an undeniable proof of shyness.' 는 실존 인물 일화라 원문 범위 주의. 수줍음 문서와 원인 간선 후보",
-      "createdAt": "2026-12-12T03:35:31.024Z",
-      "seq": 8438
+      "note": "2026-12-12 체호프 1887 ibiblio 125.htm 문학 파편 더함. 1990년 이후 매체·SNS·학술 여전히 없음. 영·한·불·독·서 검색 20여 회 실패. 미확인 후보: Cambridge Dictionary crumble 예문 'nervously crumbled the bread'(403), Rachel Dupont Plush substack 2025-11-04(유료 벽), centerfordiscovery.com ?p=1042 빵 뜯기 버릇(식이 맥락). Reddit fetch 막힘",
+      "createdAt": "2026-12-12T06:11:24.160Z",
+      "seq": 8446
     },
     {
-      "id": "3bfa6026",
-      "title": "drink-driving 와 driving-overconfidence 관계",
-      "priority": 30,
-      "note": "2026-12-10 unrealistic-optimism 원인 간선은 서울신문 1997 '별 탈 없겠지 요행 심리' 로 그음. driving-overconfidence 쪽 근거 없음. 후보: PMC5309158 2017 'DUI offenders systematically underestimate', PMC4814299 2016 'BAC underestimation can promote the decision to drive after drinking'",
-      "createdAt": "2026-12-10T03:33:56.441Z",
-      "seq": 8140
+      "id": "e1dbd41d",
+      "title": "eating-the-last-piece-to-end-awkwardness 보강: 2012 이전 비학술",
+      "priority": 50,
+      "note": "2026-12-12 JAIST 2012 遠慮のかたまり 논문 추가. 후보: spokesman.com/blogs/hbo/2010/nov/22/crump-no-really-i-must-insist 2010 'Nobody else in my family ever eats the last slice of pie either.'(남기기 쪽). 먹어 버리는 쪽의 오래된 출처 필요. 한자 별칭은 제목줄 한자 금지로 못 씀",
+      "createdAt": "2026-12-12T06:27:15.828Z",
+      "seq": 8449
     },
     {
       "id": "f393ceb9",
@@ -27,14 +27,6 @@
       "note": "2026-11-28 sleepless-before-exciting-day 와 같은 들뜸. '들떠서 때문에 못 먹는다' 를 원인으로 말하는 파편 필요. onefabday.com 은 불안이 섞임. 2026-12-05 후보: gutenberg 140 The Jungle 1906 'Little Ona is too excited to eat.'(두려움 섞임), gutenberg 45 Anne 1908 'much too excited to eat'(45번은 이미 여러 문서가 씀). 기대를 원인으로 말하는 문장은 아직 없음. 2026-12-10 손대지 않고 되돌림",
       "createdAt": "2026-12-10T03:34:02.056Z",
       "seq": 8141
-    },
-    {
-      "id": "406240db",
-      "title": "hurt-at-being-forgotten 관계: forgetting-acquaintances-names",
-      "priority": 30,
-      "note": "2026-12-10 hiding-hurt-over-forgotten-birthday 를 하위로 이음. 후보: abdn.ac.uk news 12245 2018-09-17 'Being forgotten affects the closeness of relationships because the forgotten person infers that they are less important to the forgetter.'",
-      "createdAt": "2026-12-10T03:34:25.136Z",
-      "seq": 8142
     },
     {
       "id": "0c73793e",
@@ -51,14 +43,6 @@
       "note": "2026-11-28 1981 csmonitor 072712 파편 추가. 후보: mt.co.kr 2023032012541368585, Kossek 외 2026 EXT_ID:42474984, csmonitor 1994/0802/02182 'fathers tend to restrict their time off'. 2026-12-10 원인 상대 후보 guilt-about-resting(휴가 관련 인과 파편 없음), [^4] 'guilt related to burdening peers' 는 인과 접속 없음",
       "createdAt": "2026-12-10T03:36:29.682Z",
       "seq": 8145
-    },
-    {
-      "id": "032b7d12",
-      "title": "kicking-stones-while-walking 관계: boredom, 스트레스 풀기",
-      "priority": 30,
-      "note": "회차 470: able2know topic/292545-1 2015-09-10 댓글 스트레스 쌓인 시기 매일 같은 자리에서 돌을 찼다, myLot 2269947 2010-03-09 답글 'I can get bored' 지루해서 찬다. 인과 문장이면 boredom 원인 간선 후보. 1866 Gaskell Wives and Daughters gutenberg 4274(이미 3문서 사용) 생각에 잠겨 조약돌 차기, 1923 Walpole Jeremy and Hamlet gutenberg.net.au 0400281h 외톨이 아이",
-      "createdAt": "2026-12-10T06:33:55.648Z",
-      "seq": 8147
     },
     {
       "id": "b89b8112",
@@ -299,6 +283,14 @@
       "note": "회차 481 신설(Hughes·Touron 2021 PMC8062800, 코메디닷컴 2026 수면). 2026-12-12 Daily Princetonian 2014-09-18 칼럼으로 다른 시기 파편 더함. 남은 것: feeling-younger-than-ones-age 관계. medicaldaily.co.kr/news/15284 (2023) 403. news.ncsu.edu 2021-07-27 SAD 후보. MIDUS 1차 조사 약 7% 가 더 늙게 느낌(Mock·Eibach 2011)",
       "createdAt": "2026-12-12T00:32:45.367Z",
       "seq": 8430
+    },
+    {
+      "id": "ff50aab5",
+      "title": "kicking-stones-while-walking 관계: boredom, 스트레스 풀기",
+      "priority": 30,
+      "note": "2026-12-12 myLot 2269947 같은 페이지 다른 댓글 'Another reason I would kick stones while walking is I can get bored' 와 'when I feel really bored I tend to hit the objects on the ground with my foot' 은 boredom 원인 근거가 되나 같은 URL 이 이미 [^3] 이라 한 문서 한 출처 규칙에 걸리고 boredom 문서에 같은 SNS URL 을 쓰면 validate WARN. 다른 출처 필요. able2know topic/292545-1 2015-09-10 스트레스 시기 돌 차기",
+      "createdAt": "2026-12-12T06:23:51.703Z",
+      "seq": 8447
     },
     {
       "id": "9634edf0",
@@ -2189,14 +2181,6 @@
       "seq": 2543
     },
     {
-      "id": "4a3d72a5",
-      "title": "skipping-holiday-homecoming 과 laughing-off-holiday-nagging 관계",
-      "priority": 10,
-      "note": "서울신문 2009-09-30 신입사원이 부모의 '시집' 타령에 이골이 나 업무 핑계로 귀성 안 함('이골이 났기 때문이다' 인과). laughing-off 와 직접 간선 근거 없음. 2026-10-29 skipping-holiday-gatherings 문서가 있어 잔소리 원인 간선은 그쪽과 먼저 맞춰 볼 것. 한국어 SNS 파편 필요",
-      "createdAt": "2026-10-29T15:45:59.036Z",
-      "seq": 2701
-    },
-    {
       "id": "97e5ebfd",
       "title": "imagining-others-sorry-at-own-death 와 sulking 관계",
       "priority": 10,
@@ -3971,6 +3955,14 @@
       "note": "2026-12-12 Jane Eyre gutenberg 1260 'you beat about the bush' 선물을 바라면서 자격 없다는 마음에 돌려 말함. ritual-refusal 와 경계 확인",
       "createdAt": "2026-12-12T03:35:30.953Z",
       "seq": 8437
+    },
+    {
+      "id": "c7295bed",
+      "title": "skipping-holiday-homecoming 과 laughing-off-holiday-nagging 관계",
+      "priority": 10,
+      "note": "서울신문 2009-09-30 은 이미 skipping-holiday-homecoming [^2] 로 pressuring-children-to-marry 원인 간선. laughing-off 와 직접 간선 근거 없음. 2026-12-12 skipping-holiday-gatherings 파편 9개 중 '잔소리 때문에 안 간다' 인과 문장 없음(nagging 원인 간선 후보 찾을 것)",
+      "createdAt": "2026-12-12T06:24:08.446Z",
+      "seq": 8448
     },
     {
       "id": "02b2f242",
