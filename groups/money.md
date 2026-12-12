@@ -125,6 +125,7 @@
 - [주전자에 물 넘치게 채워 끓이기](../docs/overfilling-the-kettle.md) 차나 커피를 타려는 사람이 마실 양보다 많은 물을 전기주전자에 채워 끓인다.
 - [중고 옷 사 입기](../docs/buying-secondhand-clothes.md) 사람들이 새 옷 대신 헌 옷 가게나 시장에서 남이 입던 옷을 사 입는다.
 - [지인 대신 대출로 돈 구하기](../docs/borrowing-to-avoid-asking-family.md) 돈이 급한 사람이 가족이나 친구에게 부탁하는 대신 빚을 지거나 이자가 높은 대출을 받는다.
+- [차비 아끼려 걷기](../docs/walking-to-save-fare.md) 대중교통 요금을 아끼려는 사람이 차를 탈 수 있는 거리를 걸어서 간다.
 - [책 사 두고 읽지 않기](../docs/buying-books-without-reading.md) 책을 사는 사람이 산 책을 읽지 않은 채 쌓아 두고 또 책을 산다.
 - [충동구매](../docs/impulse-buying.md) 살 계획이 없던 물건을 본 사람이 그 자리에서 사고 싶어져 산다.
   - [기분을 달래려는 소비](../docs/retail-therapy.md)

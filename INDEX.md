@@ -1251,6 +1251,7 @@
 - [차가 무서워 자전거 타지 않기](docs/not-cycling-for-fear-of-traffic.md) ([길과 운전](groups/roads-and-driving.md))
 - [차단기 내려오는 건널목 건너기](docs/crossing-while-barrier-lowering.md) ([길과 운전](groups/roads-and-driving.md))
 - [차로 끝까지 와서 합류하는 차를 새치기로 여기기](docs/resenting-late-mergers.md) ([길과 운전](groups/roads-and-driving.md))
+- [차비 아끼려 걷기](docs/walking-to-save-fare.md) ([돈과 소비](groups/money.md))
 - [착륙 박수](docs/clapping-on-landing.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [착륙하자마자 일어서기](docs/standing-up-right-after-landing.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [참아 온 불만의 폭발](docs/suppressed-anger-outburst.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
