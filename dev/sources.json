@@ -3381,20 +3381,20 @@
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4920136/": {
     "first": "2026-10-19",
-    "last": "2026-12-04",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-04"
+    "lastVerified": "2026-12-12"
   },
   "https://kormedi.com/1615792/": {
     "first": "2026-10-19",
-    "last": "2026-12-04",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-04"
+    "lastVerified": "2026-12-12"
   },
   "https://pure.ul.ie/en/publications/prolonged-unemployment-is-associated-with-control-loss-and-person/": {
     "first": "2026-10-19",
-    "last": "2026-12-04",
-    "result": "VERIFIED",
+    "last": "2026-12-12",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-12-04"
   },
   "https://www.nber.org/papers/w14228": {
@@ -42392,9 +42392,9 @@
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:1271223%20AND%20SRC:MED&resultType=core&format=xml": {
     "first": "2026-12-04",
-    "last": "2026-12-04",
+    "last": "2026-12-12",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-04"
+    "lastVerified": "2026-12-12"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:11115004%20AND%20SRC:MED&resultType=core&format=xml": {
     "first": "2026-12-04",
