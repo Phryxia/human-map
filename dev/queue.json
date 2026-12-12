@@ -1,9 +1,17 @@
 {
   "version": 1,
-  "savedAt": "2026-12-12T00:33:24.263Z",
-  "nextSeq": 8431,
-  "stops": 484,
+  "savedAt": "2026-12-12T03:35:39.923Z",
+  "nextSeq": 8439,
+  "stops": 485,
   "items": [
+    {
+      "id": "5334bd62",
+      "title": "crumbling-bread-at-table 보강: 현대 파편, shyness 원인",
+      "priority": 50,
+      "note": "2026-12-12 1990년 이후 매체나 SNS 파편 없음. The Bee 1883-07-07 archive.org sim_bee_the-bee_1883-07-07_2_6 'You crumble your bread, and that is an undeniable proof of shyness.' 는 실존 인물 일화라 원문 범위 주의. 수줍음 문서와 원인 간선 후보",
+      "createdAt": "2026-12-12T03:35:31.024Z",
+      "seq": 8438
+    },
     {
       "id": "3bfa6026",
       "title": "drink-driving 와 driving-overconfidence 관계",
@@ -3939,6 +3947,30 @@
       "note": "2026-11-20 Straight Dope 345236 page=2 (2006-02-20), 207231 (2003-10-13) 후보. 공통 상위(샤워 물 흘려보내기) 문서 없음. 2026-12-05, 12-09, 12-12 세 차례 되돌림. 공통 상위를 새로 쓸 출처를 먼저 찾을 것",
       "createdAt": "2026-12-12T00:27:12.834Z",
       "seq": 8424
+    },
+    {
+      "id": "ff991c55",
+      "title": "옷자락 매만지기",
+      "priority": 10,
+      "note": "2026-12-12 Dickens David Copperfield 1850 gutenberg 766(이미 4문서 사용) 'My aunt smoothed her dress and shook her head', War and Peace gutenberg 2600 'smoothing down her dress', Dubliners gutenberg 2814 'Eliza smoothed her dress over her knees.' 말을 맺거나 일어설 채비. primping-before-going-out 와 다름",
+      "createdAt": "2026-12-12T03:35:30.814Z",
+      "seq": 8435
+    },
+    {
+      "id": "d2a78975",
+      "title": "연인의 손이 닿은 자리에 입 맞추기",
+      "priority": 10,
+      "note": "2026-12-12 Anna Karenina gutenberg 1399 'He kissed the palm of his hand where she had touched it'. kissing-absent-loved-ones-letters 와 상하 관계 검토",
+      "createdAt": "2026-12-12T03:35:30.884Z",
+      "seq": 8436
+    },
+    {
+      "id": "ce01aa0c",
+      "title": "바라는 것을 직접 말하지 못하고 돌려 말하기",
+      "priority": 10,
+      "note": "2026-12-12 Jane Eyre gutenberg 1260 'you beat about the bush' 선물을 바라면서 자격 없다는 마음에 돌려 말함. ritual-refusal 와 경계 확인",
+      "createdAt": "2026-12-12T03:35:30.953Z",
+      "seq": 8437
     },
     {
       "id": "02b2f242",
