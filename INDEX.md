@@ -253,6 +253,7 @@
 - [남이 데워 놓은 자리 꺼리기](docs/aversion-to-warm-seats.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [남이 들으라고 소리 내어 울기](docs/crying-aloud-to-be-heard.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [남이 버린 꽁초 주워 피우기](docs/picking-up-cigarette-butts.md) ([돈과 소비](groups/money.md))
+- [남이 울면 따라 울기](docs/contagious-crying.md) ([남의 처지를 향한 감정](groups/feelings-toward-others.md))
 - [남이 일할 때 가만히 앉아 있지 못하기](docs/unable-to-sit-idle-while-others-work.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [낮은 자존감](docs/low-self-esteem.md) ([성향과 기질](groups/traits.md))
 - [낮잠](docs/daytime-napping.md) ([시간과 하루 습관](groups/daily-time.md))
