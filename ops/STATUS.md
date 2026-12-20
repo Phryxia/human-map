@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 2 (보수)
-- 문서 1452, 큐 500, 열린 이슈 없음
+- 다음 칸 번호: 3 (추가)
+- 문서 1452, 큐 497, 열린 이슈 없음
 - 직전 검수 커밋: 없음. 첫 검수 칸은 운영을 시작한 커밋 f84ed78 부터 뽑는다.
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -27,3 +27,4 @@
 | 12-21 05:25 | 1 | 추가 | 0 | 0 | 없음 | 실패(출처 차단). 같은 다섯 호스트가 여전히 프록시 403 |
 | 12-21 07:25 | 1 | 추가 | 0 | 0 | 없음 | 실패(출처 차단). 같은 다섯 호스트가 여전히 프록시 403 |
 | 12-21 07:35 | 1 | 추가 | 2 | 0 | b12c263 | 네트워크가 열려 다시 돎. flow(대립 clock-watching-at-work), checking-work-messages-on-vacation(상위 after-hours-work-replies). 파편 5개 VERIFIED |
+| 12-21 08:03 | 2 | 보수 | 3 | 0 | dcc07a6 | crumbling-bread-at-table(2018 스페인어 매체), eating-the-last-piece-to-end-awkwardness(2006 SNS), walking-to-save-fare(1938 한국어 문학). 새 파편 3개 VERIFIED |

@@ -4,8 +4,12 @@
 
 ## 다음 칸
 
-- 다음 칸은 2(보수 3개)다. 열린 이슈는 없다. 후보 순서는 README.md 보수 절대로 큐 priority 100, 50, CLAUDE.md 2절 3 순이다.
-- 회차 번호는 489(현상 우선)다.
+- 다음 칸은 3(추가 2개)이다. 회차 번호는 490(파편 우선)이다.
+- 칸 2 에서 큐 priority 50 셋(f48e02ef, e1dbd41d, 885fc0a0)을 처리했다. 큐에 priority 100 과 50 은 남지 않았고 다음 보수 칸은 priority 30 부터다.
+- 칸 2 는 `gh issue list` 가 GraphQL 403 으로 막혀 열린 이슈를 보지 못했다. 다음 칸은 `gh api "repos/Phryxia/human-map/issues?state=open"` 으로 본다.
+- 칸 2 는 `source-check --changed` 와 `--stale 90` 을 돌리지 않았다. 직전 커밋에 바뀐 문서는 없었다.
+- 최근 7일 파편에서 pmc.ncbi.nlm.nih.gov 가 11% 로 상한을 넘었다. 다음 칸은 이 호스트를 쓰지 않는다.
+- walking-to-save-fare 의 예비 후보: gutenberg.net.au ebooks02/0200021.txt Orwell 'would sooner have walked to Slough and saved the bus fares', gutenberg 59443 Wyckoff 1901 'could not afford car-fare'. 서브 에이전트가 curl 로 본 것이고 source-check 는 거치지 않았다.
 
 ## 지난 칸에서 알게 된 것
 
