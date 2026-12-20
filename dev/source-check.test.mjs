@@ -522,3 +522,29 @@ test('recheckText: 연결 실패가 두 번이면 길게 쉬고 세 번째로 �
   const gone = seq([{ok: false, reason: 'HTTP 404'}, {ok: false, reason: 'HTTP 404'}, ok])
   await recheckText('https://example.com/g', {quote, wasVerified: true, fetchText: gone.fetch, delay: 0}); assert.equal(gone.calls.length, 2)
 })
+
+// 2026-12-21 checking-work-messages-on-vacation [^2] mediahub.seoul.go.kr/archives/2019128 은 2026-11-15 VERIFIED 였는데,
+// 이 환경의 네트워크 승인 목록에 없던 날 프록시가 CONNECT 에 403 을 주자 fetch failed 만 남아 소멸로 바꾸라고 출력했다.
+// Node fetch 는 이때 cause.code 0, cause.message 'Request was cancelled.' 를 준다(www.clien.net 으로 재현).
+const proxyRejected = () => Object.assign(new TypeError('fetch failed'), {cause: Object.assign(new Error('Request was cancelled.'), {code: 0})})
+
+test('fetchText: 프록시가 거절하면 사유를 프록시 거절로 주고 다른 UA 로 다시 받지 않는다', async () => {
+  let calls = 0
+  const fetchImpl = async () => { calls++; throw proxyRejected() }
+  const page = await fetchText('https://mediahub.seoul.go.kr/archives/2019128', {fetchImpl, fallbackImpl: fetchImpl, quote: '휴가지', challengeDelay: 0})
+  assert.equal(page.reason, '프록시 거절')
+  assert.equal(calls, 1)
+})
+
+test('hostBlocked: 프록시 거절이면 / 를 받지 않고 true', async () => {
+  const fetchImpl = async () => { throw new Error('/ 를 받으면 안 된다') }
+  assert.equal(await hostBlocked('https://www.clien.net/service/board/park/17958085', '프록시 거절', {fetchImpl}), true)
+})
+
+test('recheckText: 프록시 거절이면 쉬었다가 다시 받지 않는다', async () => {
+  let calls = 0
+  const get = async () => { calls++; return {ok: false, reason: '프록시 거절'} }
+  const page = await recheckText('https://mediahub.seoul.go.kr/archives/2019128', {quote: '휴가지', wasVerified: true, fetchText: get, delay: 60000})
+  assert.equal(page.reason, '프록시 거절')
+  assert.equal(calls, 1)
+})

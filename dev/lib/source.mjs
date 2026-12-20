@@ -85,6 +85,8 @@ function sniffDecode(bytes) {
   return new TextDecoder('euc-kr').decode(bytes)
 }
 
+// 이 환경의 프록시는 네트워크 승인 목록에 없는 호스트의 CONNECT 에 403 을 준다. Node fetch 는 이것을 cause.code 0, cause.message 'Request was cancelled.' 로 준다(2026-12-21).
+const isProxyRejection = e => !e.cause?.code && e.cause?.message === 'Request was cancelled.'
 async function fetchOnce(url, ua, {timeout, fetchImpl}) {
   try {
     let res = await fetchImpl(url, {redirect: 'follow', signal: AbortSignal.timeout(timeout), headers: {'user-agent': ua, accept: 'text/html,text/plain,*/*'}})
@@ -103,7 +105,7 @@ async function fetchOnce(url, ua, {timeout, fetchImpl}) {
     if (MAINTENANCE_PATTERNS.some(re => re.test(body.slice(0, 10000)))) return {ok: false, reason: '점검 페이지'}
     const text = extractText(body, ct)
     return text === null ? {ok: false, reason: `텍스트가 아니다 (${ct})`} : {ok: true, text}
-  } catch (e) { return {ok: false, reason: e.name === 'TimeoutError' || e.cause?.code === 'UND_ERR_CONNECT_TIMEOUT' ? '타임아웃' : e.cause?.code ? `${e.message} (${e.cause.code})` : e.message} }
+  } catch (e) { return {ok: false, reason: e.name === 'TimeoutError' || e.cause?.code === 'UND_ERR_CONNECT_TIMEOUT' ? '타임아웃' : isProxyRejection(e) ? '프록시 거절' : e.cause?.code ? `${e.message} (${e.cause.code})` : e.message} }
 }
 
 // fetch 는 sec-fetch-mode, accept-language 같은 헤더를 덧붙여 Springer 가 UA 를 curl 로 바꿔도 Client Challenge 를 준다.
@@ -147,6 +149,7 @@ export async function fetchText(url, {timeout = 20000, fetchImpl = fetch, fallba
     blocked = undefined
     for (const ua of USER_AGENTS) {
       page = await fetchOnce(url, ua, {timeout, fetchImpl})
+      if (page.reason === '프록시 거절') return page
       if (quote === undefined || (page.ok && quoteIn(page.text, quote))) return page
       if (blockRank(page) > (blocked ? blockRank(blocked) : 0)) blocked = page
     }
@@ -165,7 +168,7 @@ export const quoteIn = (text, quote) => normalize(text).includes(normalize(quote
 // VERIFIED 기록이 있던 파편의 첫 결과에 원문이 없으면 delay 만큼 쉬고 한 번 더 받아 그 결과로 판정한다.
 export async function recheckText(url, {quote, wasVerified, fetchText: get = fetchText, delay = 10000} = {}) {
   const page = await get(url, {quote})
-  if (!wasVerified || (page.ok && quoteIn(page.text, quote))) return page
+  if (!wasVerified || (page.ok && quoteIn(page.text, quote)) || failureKind(page.reason) === 'proxy') return page
   await new Promise(r => setTimeout(r, delay))
   const again = await get(url, {quote})
   // korea.kr 은 같은 날 VERIFIED 였던 글을 한 실행에서 두 번 모두 타임아웃으로 주고 다음 실행에 다시 줬다(2026-12-11).
@@ -191,6 +194,7 @@ export function failureKind(reason = '') {
   if (/^HTTP 4\d\d$/.test(reason)) return '4xx'
   if (/^HTTP 5\d\d$/.test(reason)) return '5xx'
   if (reason === '타임아웃') return 'connect'
+  if (reason === '프록시 거절') return 'proxy'
   if (reason === '점검 페이지') return 'maintenance'
   if (TLS_CODE_RE.test(reason)) return 'tls'
   if (/\((?:UND_ERR_SOCKET|ECONNRESET)\)$/.test(reason)) return 'connect'
@@ -201,6 +205,7 @@ export function failureKind(reason = '') {
 export async function hostBlocked(url, reason, {fetchImpl = fetch, timeout = 20000, finalUrl} = {}) {
   const kind = failureKind(reason ?? '')
   if (!kind) return false
+  if (kind === 'proxy') return true
   const hosts = [url, ...(finalUrl && new URL(finalUrl).host !== new URL(url).host ? [finalUrl] : [])]
   for (const u of hosts) {
     const home = await fetchOnce(new URL('/', u).href, USER_AGENTS.at(-1), {timeout, fetchImpl})
