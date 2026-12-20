@@ -1,33 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-20T22:50:41.536Z",
+  "savedAt": "2026-12-20T23:03:58.461Z",
   "nextSeq": 8470,
-  "stops": 489,
+  "stops": 490,
   "items": [
-    {
-      "id": "f48e02ef",
-      "title": "crumbling-bread-at-table 보강: 현대 파편",
-      "priority": 50,
-      "note": "2026-12-12 체호프 1887 ibiblio 125.htm 문학 파편 더함. 1990년 이후 매체·SNS·학술 여전히 없음. 영·한·불·독·서 검색 20여 회 실패. 미확인 후보: Cambridge Dictionary crumble 예문 'nervously crumbled the bread'(403), Rachel Dupont Plush substack 2025-11-04(유료 벽), centerfordiscovery.com ?p=1042 빵 뜯기 버릇(식이 맥락). Reddit fetch 막힘",
-      "createdAt": "2026-12-12T06:11:24.160Z",
-      "seq": 8446
-    },
-    {
-      "id": "e1dbd41d",
-      "title": "eating-the-last-piece-to-end-awkwardness 보강: 2012 이전 비학술",
-      "priority": 50,
-      "note": "2026-12-12 JAIST 2012 遠慮のかたまり 논문 추가. 후보: spokesman.com/blogs/hbo/2010/nov/22/crump-no-really-i-must-insist 2010 'Nobody else in my family ever eats the last slice of pie either.'(남기기 쪽). 먹어 버리는 쪽의 오래된 출처 필요. 한자 별칭은 제목줄 한자 금지로 못 씀",
-      "createdAt": "2026-12-12T06:27:15.828Z",
-      "seq": 8449
-    },
-    {
-      "id": "885fc0a0",
-      "title": "walking-to-save-fare 보강: 문학, 2014 이전 파편",
-      "priority": 50,
-      "note": "2026-12-12 Gissing The Odd Women 1893 gutenberg 4313 'he could not disregard small economies' 대목 있으나 4313 은 이미 4개 문서가 씀(5개면 WARN). 다른 작품 필요. 예비: halls.lse.ac.uk story/29695671 2026-04-24 TFL 요금 보고 걷기(원문에 ...)",
-      "createdAt": "2026-12-12T09:40:41.106Z",
-      "seq": 8455
-    },
     {
       "id": "f393ceb9",
       "title": "too-excited-to-eat 관계: pleasure-of-anticipation 원인 간선",
