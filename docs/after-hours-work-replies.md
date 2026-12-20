@@ -24,7 +24,7 @@
 
 ## 하위
 
-없음.
+- [휴가 중 업무 연락 확인하기](checking-work-messages-on-vacation.md)
 
 ## 원인
 

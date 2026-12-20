@@ -28700,9 +28700,9 @@
   },
   "https://mediahub.seoul.go.kr/archives/2019128": {
     "first": "2026-11-15",
-    "last": "2026-11-15",
+    "last": "2026-12-20",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-15"
+    "lastVerified": "2026-12-20"
   },
   "https://www.healthywomen.org/real-women-real-stories/cpr-saved-my-husbands-life": {
     "first": "2026-11-15",
@@ -47550,5 +47550,29 @@
     "last": "2026-12-12",
     "result": "VERIFIED",
     "lastVerified": "2026-12-12"
+  },
+  "https://pressbooks.library.torontomu.ca/littlewomen/?p=52": {
+    "first": "2026-12-20",
+    "last": "2026-12-20",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-20"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5973526": {
+    "first": "2026-12-20",
+    "last": "2026-12-20",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-20"
+  },
+  "https://maily.so/kimsihyun/posts/vpzl68emzk9": {
+    "first": "2026-12-20",
+    "last": "2026-12-20",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-20"
+  },
+  "https://www.euronews.com/2025/05/14/annual-leave-misery-how-many-employees-fail-to-switch-off-on-holiday": {
+    "first": "2026-12-20",
+    "last": "2026-12-20",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-20"
   }
 }

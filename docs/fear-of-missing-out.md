@@ -37,6 +37,7 @@
 
 - [인플루언서 추천 보고 사기](buying-on-influencer-recommendation.md)[^6]
 - [스마트폰 확인 습관](smartphone-checking-habit.md)[^4]
+- [휴가 중 업무 연락 확인하기](checking-work-messages-on-vacation.md)
 - [출입 금지된 샛길 산행](hiking-closed-trails.md)
 
 ## 대립

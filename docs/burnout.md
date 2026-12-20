@@ -31,6 +31,7 @@
 ## 원인
 
 - [감정노동](emotional-labor.md)[^7]
+- [휴가 중 업무 연락 확인하기](checking-work-messages-on-vacation.md)[^8]
 
 ## 결과
 

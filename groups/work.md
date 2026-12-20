@@ -62,6 +62,7 @@
 - [직장에서 울기](../docs/crying-at-work.md) 일하는 사람이 일터에서 일로 생긴 답답함이나 상사와 동료 때문에 눈물을 흘린다.
 - [통근 피로](../docs/commute-fatigue.md) 긴 시간 출퇴근하는 직장인이 통근 때문에 지치고 스트레스를 느낀다.
 - [퇴근 뒤 업무 연락에 답하기](../docs/after-hours-work-replies.md) 일하는 사람이 퇴근 뒤나 휴일에도 업무 메시지와 이메일을 확인하고 답한다.
+  - [휴가 중 업무 연락 확인하기](../docs/checking-work-messages-on-vacation.md)
 - [퇴사 결심](../docs/deciding-to-quit-job.md) 직장인이 다니던 직장을 그만두기로 마음먹는다.
   - [첫 직장 일찍 그만두기](../docs/leaving-first-job-early.md)
 - [퇴직 대행 맡기기](../docs/using-resignation-agency.md) 직장을 그만두려는 사람이 회사에 직접 말하지 않고 돈을 내 대행 업체에 사직 통보를 맡긴다.
