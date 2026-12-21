@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-21T10:55:09.539Z",
-  "nextSeq": 8485,
-  "stops": 496,
+  "savedAt": "2026-12-21T12:53:40.483Z",
+  "nextSeq": 8491,
+  "stops": 497,
   "items": [
     {
       "id": "410e81d1",
@@ -35,6 +35,14 @@
       "note": "검수 2026-12-21 flow 에서 나온 지적",
       "createdAt": "2026-12-21T10:54:43.248Z",
       "seq": 8484
+    },
+    {
+      "id": "b16ddb8c",
+      "title": "secret-nicknames-for-superiors: 별명을 붙이지 않는 조건 보강",
+      "priority": 50,
+      "note": "예비 후보 boards.straightdope.com/t/what-do-you-call-your-boss/393132 2007 댓글. source-check 안 거침. 같은 호스트의 다른 글",
+      "createdAt": "2026-12-21T12:53:29.028Z",
+      "seq": 8490
     },
     {
       "id": "bffda60d",
@@ -3923,6 +3931,22 @@
       "note": "서울신문 2009-09-30 은 이미 skipping-holiday-homecoming [^2] 로 pressuring-children-to-marry 원인 간선. laughing-off 와 직접 간선 근거 없음. 2026-12-12 skipping-holiday-gatherings 파편 9개 중 '잔소리 때문에 안 간다' 인과 문장 없음(nagging 원인 간선 후보 찾을 것)",
       "createdAt": "2026-12-12T06:24:08.446Z",
       "seq": 8448
+    },
+    {
+      "id": "a57dd129",
+      "title": "월급날 기다리기",
+      "priority": 10,
+      "note": "칸 9 탐색에서 find 월급날, payday 없음. #일",
+      "createdAt": "2026-12-21T12:53:28.857Z",
+      "seq": 8488
+    },
+    {
+      "id": "cec506d3",
+      "title": "사직서 품고 다니기",
+      "priority": 10,
+      "note": "칸 9 탐색에서 find 사직서 없음. #일",
+      "createdAt": "2026-12-21T12:53:28.941Z",
+      "seq": 8489
     },
     {
       "id": "02b2f242",
