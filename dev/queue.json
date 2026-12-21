@@ -1,33 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-21T04:58:57.390Z",
+  "savedAt": "2026-12-21T06:52:05.737Z",
   "nextSeq": 8477,
-  "stops": 493,
+  "stops": 494,
   "items": [
-    {
-      "id": "b89b8112",
-      "title": "not-inviting-guests-during-bedbugs 관계: hiding-bedbug-infestation",
-      "priority": 30,
-      "note": "회차 471: Substack 댓글 2026-01-11 ronamaynard.substack.com/p/my-bedbug-war/comments 를 SNS 파편으로 더함. 같은 페이지 저자 답글 'you have to be careful who you tell' 은 숨김. 숨기려고 손님을 부르지 않는다는 한 문장 인과가 필요. Straight Dope 416135 2007-08-19 'Who would want to come over' 는 두려움일 뿐",
-      "createdAt": "2026-12-10T09:10:03.869Z",
-      "seq": 8150
-    },
-    {
-      "id": "a2740392",
-      "title": "prying-into-personal-matters 관계: unsolicited-advice·nagging",
-      "priority": 30,
-      "note": "2026-11-29 회차 381: 상위 curiosity 는 Iezzoni 외 2015. 회차 383~391: 서울신문 20240915500021, Above the Law 2016-11-23, 영어 명절 질문 기사 모두 한 문장 인과 없음. 회차 395·435·471: 손대지 않고 되돌림. laughing-off-holiday-nagging 원인 후보는 '질문 때문에 웃어넘긴다' 문장 필요",
-      "createdAt": "2026-12-10T09:10:13.084Z",
-      "seq": 8151
-    },
-    {
-      "id": "be7c7150",
-      "title": "snooping 보강: SNS, 문학 파편",
-      "priority": 30,
-      "note": "회차 473: 매체 4, 학술 1. 문학 후보 Plutarch De curiositate perseus(발행일 미상), cam.ac.uk 2016-02-25 Paul Pry 희곡 소개. SNS 후보 없음",
-      "createdAt": "2026-12-10T18:31:27.089Z",
-      "seq": 8170
-    },
     {
       "id": "bffda60d",
       "title": "asking-for-the-same-story-again 관계: rereading-favorite-books, reading-aloud-to-family",
