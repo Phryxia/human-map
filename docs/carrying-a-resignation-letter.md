@@ -16,7 +16,11 @@
 
 2014년 4월 기사[^4]에 나온 한 사람은 실적이 업무 평가에 들어간 뒤로 괴로워 사표를 가슴에 품고 다닌 지 오래였다.
 
-2025년 4월 게시판 댓글[^5]의 글쓴이는 날짜를 적지 않은 사직서를 만들어 서랍에 넣어 두었고 그것이 어려운 상황을 거리를 두고 보는 데 도움이 됐다고 썼다.
+2016년 2월 잡지 글[^5]에 나온 한 동료는 사직서라고 적힌 봉투를 키보드 아래에 부적처럼 깔아 두었고, 글은 그것을 진짜 사표를 내지 않기 위한 부적이라고 불렀다.
+
+2017년 3월 기사[^6]는 사표를 내자니 엄두가 나지 않고 사표를 내면 왠지 산 입에 거미줄을 칠 것 같다고 적었다.
+
+2025년 4월 게시판 댓글[^7]의 글쓴이는 날짜를 적지 않은 사직서를 만들어 서랍에 넣어 두었고 그것이 어려운 상황을 거리를 두고 보는 데 도움이 됐다고 썼다.
 
 # 관계
 
@@ -30,7 +34,7 @@
 
 ## 원인
 
-없음.
+- [돈 걱정](money-worry.md)[^6]
 
 ## 결과
 
@@ -46,4 +50,6 @@
 [^2]: [문학] "Then he rises slowly and goes around to his customary chair, into which he sinks. He again looks at his resignation, which he tears into fragments" (그러고는 천천히 일어나 늘 앉던 의자로 돌아가 주저앉는다. 그는 자기 사직서를 다시 들여다보고 그것을 조각조각 찢는다) — Lionel Shave, "The Resignation of Mr. Bagsworth: A Comedy in One Act", Five Proven One Act Plays, 1948, https://gutenberg.net.au/ebooks16/1600511h.html, 2026-12-22 접속
 [^3]: [매체] "그렇다면 직장인이 사표를 품고 있다가도 참게 되는 순간은 언제일까. 역시 월급날(29.6%)이 가장 많았고 ‘처자식 등 가족이 생각날 때’도 비중 있게(24.4%) 나타났다." — 「[굿 잡 굿 뉴스] 직장인의 고민 `사직서`」, 전자신문, 2009-11-27, https://www.etnews.com/200911260161, 2026-12-22 접속
 [^4]: [매체] "실적이 업무 평가에 포함되는 순간부터 동료들은 등돌리고 싸우고 줄줄이 그만뒀다. 괴로워 사표를 가슴에 품고 다닌 지 오래다." — 김여란, 「나는 매일 사표를 쓴다, 빨리 탈출하고 싶어서」, 경향신문, 2014-04-11, https://www.khan.co.kr/article/201404112132345, 2026-12-22 접속
-[^5]: [SNS] "In similar situations I made an undated resignation letter and kept it in a drawer. That helped me put difficult situations into perspective" (비슷한 상황에서 나는 날짜를 적지 않은 사직서를 만들어 서랍에 넣어 두었다. 그것이 어려운 상황을 거리를 두고 보는 데 도움이 됐다) — Hacker News 댓글, 2025-04-22, https://news.ycombinator.com/item?id=43759526, 2026-12-22 접속
+[^5]: [매체] "내 옆자리 동료 P는 키보드 아래 사직서라고 적힌 봉투를 마치 부적처럼 깔아둔다. 요즘 세상에 사표를 직접 적어 제출하는 경우는 없으니 진짜 사표는 될 수 없지만, 아이러니하게도 진짜 사표를 내지 않기 위한 아날로그적 감성의 부적인 셈이다." — 「사표 내기 10초 전」, 마리끌레르 코리아, 2016-02-08, https://www.marieclairekorea.com/?p=18942, 2026-12-22 접속
+[^6]: [매체] "그렇다고 사표내자니 엄두가 나지 않는다. ‘산입에 거미줄 치랴’ 말이 있지만, 사표 내면 왠지 거미줄 칠 것 같다." — 조동석, 「[사표 품은 샐러리맨①] 스트레스, 직장인 vs 실업자」, 뉴스핌, 2017-03-15, https://newspim.com/news/view/20170315000134, 2026-12-22 접속
+[^7]: [SNS] "In similar situations I made an undated resignation letter and kept it in a drawer. That helped me put difficult situations into perspective" (비슷한 상황에서 나는 날짜를 적지 않은 사직서를 만들어 서랍에 넣어 두었다. 그것이 어려운 상황을 거리를 두고 보는 데 도움이 됐다) — Hacker News 댓글, 2025-04-22, https://news.ycombinator.com/item?id=43759526, 2026-12-22 접속

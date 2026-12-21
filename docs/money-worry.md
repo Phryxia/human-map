@@ -49,6 +49,7 @@
 - [우편물 뜯지 않기](leaving-mail-unopened.md)[^10]
 - [잔액 확인 피하기](avoiding-checking-balance.md)[^10]
 - [월급날 기다리기](waiting-for-payday.md)
+- [사표 품고 다니기](carrying-a-resignation-letter.md)
 
 ## 대립
 
