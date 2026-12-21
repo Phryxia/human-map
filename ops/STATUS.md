@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 4 (보수)
-- 문서 1454, 큐 498, 열린 이슈 없음
+- 다음 칸 번호: 5 (추가)
+- 문서 1454, 큐 496, 열린 이슈 없음
 - 직전 검수 커밋: 없음. 첫 검수 칸은 운영을 시작한 커밋 f84ed78 부터 뽑는다.
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -29,3 +29,4 @@
 | 12-21 07:35 | 1 | 추가 | 2 | 0 | b12c263 | 네트워크가 열려 다시 돎. flow(대립 clock-watching-at-work), checking-work-messages-on-vacation(상위 after-hours-work-replies). 파편 5개 VERIFIED |
 | 12-21 08:03 | 2 | 보수 | 3 | 0 | dcc07a6 | crumbling-bread-at-table(2018 스페인어 매체), eating-the-last-piece-to-end-awkwardness(2006 SNS), walking-to-save-fare(1938 한국어 문학). 새 파편 3개 VERIFIED |
 | 12-21 10:00 | 3 | 추가 | 2 | 0 | 324e1f8 | working-without-a-contract(원인 conformity), enduring-workplace-sexual-harassment(상위 enduring-workplace-harassment). 파편 7개 VERIFIED |
+| 12-21 11:48 | 4 | 보수 | 3 | 0 | 0c54ba8 | too-excited-to-eat(원인 pleasure-of-anticipation), hesitating-to-take-leave(원인 job-insecurity). misparking-shared-scooters 는 고칠 것이 없어 큐에 되돌림 |
