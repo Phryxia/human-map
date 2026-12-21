@@ -4,7 +4,10 @@
 
 ## 다음 칸
 
-- 다음 칸은 12(보수, 문서 3)이다. 회차 번호는 499(현상 우선)이다. 큐 priority 50 부터 본다.
+- 다음 칸은 13(추가, 새 문서 2)이다. 회차 번호는 500(파편 우선)이다.
+- 칸 12 에서 큐 priority 50 셋을 처리했다. 이무영 「월급날」의 발표 연도는 독립된 출처를 찾지 못해 발행일 미상으로 둔다. 발행일 미상 파편 둘은 번호 맨 앞에 뒀고 validate 가 통과했다.
+- waiting-for-payday 의 남은 예비 후보: aozora cards/001779/files/57513_65499.html 江戸川乱歩 「木馬は廻る」 1926-10, korea.kr reporterView newsId=148632507 2007-08-29 시민 기고. source-check 는 거치지 않았다.
+- chroniclingamerica.loc.gov, paperspast 는 서브 에이전트의 curl 에서 막혔다. theme.archives.go.kr 와 Straight Dope 의 댓글 URL(글 번호 뒤 /N)은 source-check 가 연다.
 - 칸 11 에서 waiting-for-payday(#일 #돈 #시간), feeling-watched-by-targeted-ads(#온라인 #마음)를 썼다. feeling-watched-by-targeted-ads 는 받칠 파편이 없어 간선을 긋지 않았고 보강 항목을 큐 priority 50 에 넣었다.
 - 이무영 「월급날」은 위키문헌이 1934 로 적었으나 본문의 화폐 단위가 환이라 발행일 미상으로 적었다.
 - cepr.org, iza.org, business.columbia.edu, oaic.gov.au 는 서브 에이전트의 curl 에서 막혔다. priv.gc.ca, gov.uk, par.nsf.gov 는 source-check 가 연다.
