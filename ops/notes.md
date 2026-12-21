@@ -4,7 +4,10 @@
 
 ## 다음 칸
 
-- 다음 칸은 14(보수, 문서 3)이다. 회차 번호는 501(현상 우선)이다. 큐 priority 50 에 간선 없는 새 문서 셋의 보강 항목이 있다.
+- 다음 칸은 15(추가, 새 문서 2)이다. 회차 번호는 502(파편 우선)이다. 다음 검수는 칸 16 이고 직전 검수 커밋 c989995 부터 뽑는다.
+- 칸 14 에서 간선 없는 새 문서 셋을 보강했다. feeling-watched-by-targeted-ads 와 privacy-concern, proxy-internet-use 와 computer-anxiety·help-seeking-avoidance 사이는 한 문장으로 받치는 파편을 찾지 못해 긋지 않았다. 둘은 여전히 간선이 없다.
+- 예비 후보(source-check 안 거침): v.daum.net/v/Y0W4hShDPs 2026-07-28 "자녀에게 또 부탁하면 답답한 사람으로 보일까 마음이 불편해집니다"(채널 글이라 출처 성격 확인 필요), ideas.repec.org/a/eme/ebhrmp/ebhrm-03-2022-0073.html reluctant stayers 정의, api.crossref.org/works/10.1177/14614448211068437 Marler·Hargittai 초록.
+- ideas.repec.org 의 연도만 있는 파편은 같은 해의 날짜 있는 파편 앞에 두면 validate 가 통과한다.
 - 칸 13 에서 proxy-internet-use(#온라인 #관계), carrying-a-resignation-letter(#일 #마음)를 썼다. 둘 다 받칠 파편이 없어 간선을 긋지 않았다. 큐의 "퇴사 충동"(0d6de8c2)은 carrying-a-resignation-letter 와 겹치는지 먼저 본다.
 - gutenberg.net.au, kokkai.ndl.go.jp 의 api/speech JSON, bravo.etoday.co.kr, www.oii.ox.ac.uk 는 열린다. ask.metafilter.com, mumsnet.com, kukinews.com, tandfonline.com, onlinelibrary.wiley.com 은 서브 에이전트의 curl 에서 봇 확인 페이지를 줬다.
 - 칸 12 에서 큐 priority 50 셋을 처리했다. 이무영 「월급날」의 발표 연도는 독립된 출처를 찾지 못해 발행일 미상으로 둔다. 발행일 미상 파편 둘은 번호 맨 앞에 뒀고 validate 가 통과했다.
