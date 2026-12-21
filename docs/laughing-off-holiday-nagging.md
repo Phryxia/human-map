@@ -31,7 +31,6 @@
 ## 원인
 
 - [잔소리](nagging.md)[^3]
-- [남의 사정 캐묻기](prying-into-personal-matters.md)
 
 ## 결과
 

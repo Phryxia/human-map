@@ -38,7 +38,7 @@
 
 ## 결과
 
-- [부모가 자녀의 휴대폰 들여다보기](parents-checking-childrens-phones.md)
+없음.
 
 ## 대립
 

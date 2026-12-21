@@ -26,7 +26,7 @@
 
 ## 원인
 
-- [동조](conformity.md)[^3]
+- [고용 불안](job-insecurity.md)[^2]
 
 ## 결과
 
