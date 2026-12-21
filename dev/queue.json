@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-21T06:52:05.737Z",
+  "savedAt": "2026-12-21T08:54:00.123Z",
   "nextSeq": 8477,
-  "stops": 494,
+  "stops": 495,
   "items": [
     {
       "id": "bffda60d",
@@ -3891,14 +3891,6 @@
       "note": "서울신문 2009-09-30 은 이미 skipping-holiday-homecoming [^2] 로 pressuring-children-to-marry 원인 간선. laughing-off 와 직접 간선 근거 없음. 2026-12-12 skipping-holiday-gatherings 파편 9개 중 '잔소리 때문에 안 간다' 인과 문장 없음(nagging 원인 간선 후보 찾을 것)",
       "createdAt": "2026-12-12T06:24:08.446Z",
       "seq": 8448
-    },
-    {
-      "id": "ccfbb065",
-      "title": "부모가 자녀의 휴대폰과 메시지 들여다보기",
-      "priority": 10,
-      "note": "2026-12-21 칸 5. find 감시·위치 없음. first-phone-for-child-dilemma, snooping 과 가까움. 출처는 아직 찾지 않음",
-      "createdAt": "2026-12-21T04:58:47.229Z",
-      "seq": 8476
     },
     {
       "id": "02b2f242",
