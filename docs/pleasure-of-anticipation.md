@@ -39,6 +39,7 @@
 ## 결과
 
 - [설레는 날 전날 밤 잠 못 들기](sleepless-before-exciting-day.md)[^7]
+- [들떠서 입맛 잃기](too-excited-to-eat.md)
 
 ## 대립
 
