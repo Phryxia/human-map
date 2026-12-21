@@ -36,7 +36,7 @@
 
 ## 결과
 
-없음.
+- [되갚으려는 사이버폭력](retaliatory-cyberbullying.md)
 
 ## 대립
 

@@ -372,6 +372,7 @@
 - [동전 던져 결정하기](docs/coin-flip-decision.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [동전을 저금통에 쌓아 두기](docs/keeping-loose-change-in-jars.md) ([돈과 소비](groups/money.md))
 - [동조](docs/conformity.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
+- [되갚으려는 사이버폭력](docs/retaliatory-cyberbullying.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [되풀이 사과](docs/over-apologizing.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [둠스크롤링](docs/doomscrolling.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [뒤늦게 떠오른 대답](docs/staircase-wit.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
