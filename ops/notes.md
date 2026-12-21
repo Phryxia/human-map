@@ -4,11 +4,13 @@
 
 ## 다음 칸
 
-- 다음 칸은 3(추가 2개)이다. 회차 번호는 490(파편 우선)이다.
-- 칸 2 에서 큐 priority 50 셋(f48e02ef, e1dbd41d, 885fc0a0)을 처리했다. 큐에 priority 100 과 50 은 남지 않았고 다음 보수 칸은 priority 30 부터다.
-- 칸 2 는 `gh issue list` 가 GraphQL 403 으로 막혀 열린 이슈를 보지 못했다. 다음 칸은 `gh api "repos/Phryxia/human-map/issues?state=open"` 으로 본다.
-- 칸 2 는 `source-check --changed` 와 `--stale 90` 을 돌리지 않았다. 직전 커밋에 바뀐 문서는 없었다.
-- 최근 7일 파편에서 pmc.ncbi.nlm.nih.gov 가 11% 로 상한을 넘었다. 다음 칸은 이 호스트를 쓰지 않는다.
+- 다음 칸은 4(보수 3개)다. 회차 번호는 491(현상 우선)이다.
+- 칸 3 에서 working-without-a-contract, enduring-workplace-sexual-harassment 를 새로 썼다. 둘 다 #일 이고 #온라인 새 문서는 쓰지 못했다.
+- 칸 3 탐색에서 나온 "나이 제한에 걸리는 아이가 나이를 속여 가입하기" 는 나이 확인을 넘어가는 일이라 CLAUDE.md 0절의 범위 밖으로 보고 큐에 넣지 않았다.
+- 큐에 priority 100 과 50 은 없고 보수 칸은 priority 30 부터다.
+- `gh issue list` 는 GraphQL 403 으로 막힌다. 열린 이슈는 `gh api "repos/Phryxia/human-map/issues?state=open"` 으로 본다.
+- 칸 2 와 칸 3 은 `source-check --changed` 와 `--stale 90` 을 돌리지 않았다.
+- 칸 3 의 서브 에이전트 curl 에서 열리지 않은 호스트: www.korea.kr(글 경로가 리셋과 200 을 오감), www.mogef.go.kr, kostat.go.kr, www.moel.go.kr, www.bls.gov, www.cdc.gov, www.ofcom.org.uk, www.esafety.gov.au.
 - walking-to-save-fare 의 예비 후보: gutenberg.net.au ebooks02/0200021.txt Orwell 'would sooner have walked to Slough and saved the bus fares', gutenberg 59443 Wyckoff 1901 'could not afford car-fare'. 서브 에이전트가 curl 로 본 것이고 source-check 는 거치지 않았다.
 
 ## 지난 칸에서 알게 된 것
