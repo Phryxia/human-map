@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-21T14:51:27.713Z",
-  "nextSeq": 8491,
-  "stops": 498,
+  "savedAt": "2026-12-21T16:55:36.239Z",
+  "nextSeq": 8495,
+  "stops": 499,
   "items": [
     {
       "id": "24385bed",
@@ -19,6 +19,22 @@
       "note": "예비 후보 boards.straightdope.com/t/what-do-you-call-your-boss/393132 2007 댓글. source-check 안 거침. 같은 호스트의 다른 글",
       "createdAt": "2026-12-21T12:53:29.028Z",
       "seq": 8490
+    },
+    {
+      "id": "a1b99c3a",
+      "title": "waiting-for-payday: 월급날 소비와 이무영 「월급날」 발표 연도 보강",
+      "priority": 50,
+      "note": "예비 후보 ideas.repec.org/a/ecj/econjl/v116y2006i513p680-701.html Stephens 2006 급여 수령일 소비. 위키문헌은 1934 로 적었으나 본문 화폐가 환이라 발행일 미상으로 뒀다. 공공 파편 없음",
+      "createdAt": "2026-12-21T16:55:29.463Z",
+      "seq": 8493
+    },
+    {
+      "id": "383844ca",
+      "title": "feeling-watched-by-targeted-ads: privacy-concern 과의 관계를 받칠 파편 찾기",
+      "priority": 50,
+      "note": "칸 11 에서 간선 없이 묶음에만 뒀다. 예비 후보 psu.edu/news/research/story/consumers-oblivious-being-targeted-find-online-ads-helpful 2026-11-23, zdnet.co.kr/view/?no=20250722221202",
+      "createdAt": "2026-12-21T16:55:29.542Z",
+      "seq": 8494
     },
     {
       "id": "bffda60d",
@@ -3907,14 +3923,6 @@
       "note": "서울신문 2009-09-30 은 이미 skipping-holiday-homecoming [^2] 로 pressuring-children-to-marry 원인 간선. laughing-off 와 직접 간선 근거 없음. 2026-12-12 skipping-holiday-gatherings 파편 9개 중 '잔소리 때문에 안 간다' 인과 문장 없음(nagging 원인 간선 후보 찾을 것)",
       "createdAt": "2026-12-12T06:24:08.446Z",
       "seq": 8448
-    },
-    {
-      "id": "a57dd129",
-      "title": "월급날 기다리기",
-      "priority": 10,
-      "note": "칸 9 탐색에서 find 월급날, payday 없음. #일",
-      "createdAt": "2026-12-21T12:53:28.857Z",
-      "seq": 8488
     },
     {
       "id": "cec506d3",
