@@ -26,7 +26,7 @@
 
 ## 원인
 
-- [빈대 생긴 일 숨기기](hiding-bedbug-infestation.md)
+없음.
 
 ## 결과
 

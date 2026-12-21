@@ -30,7 +30,7 @@
 
 ## 결과
 
-- [빈대 옮길까 봐 손님 들이지 않기](not-inviting-guests-during-bedbugs.md)
+없음.
 
 ## 대립
 
