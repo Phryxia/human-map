@@ -4,7 +4,10 @@
 
 ## 다음 칸
 
-- 다음 칸은 9(추가, 새 문서 2)다. 회차 번호는 496(파편 우선)이다.
+- 다음 칸은 10(보수, 문서 3)이다. 회차 번호는 497(현상 우선)이다. 검수가 넣은 큐 priority 100 셋부터 본다.
+- 칸 9 에서 reacting-to-headlines-only(#온라인), secret-nicknames-for-superiors(#일 #관계)를 썼다. 두 문서의 원인 간선에는 근거 각주를 달았다. secret-nicknames-for-superiors 는 공공 파편이 없고, 坊っちゃん 의 aozora URL 은 이 문서까지 세 문서가 쓴다.
+- reacting-to-headlines-only 와 sharing-unverified-information-online 사이에는 근거 파편이 없어 간선을 긋지 않았다.
+- hal.science, npr.org, techcrunch.com, lighthouse.mq.edu.au 는 서브 에이전트의 curl 에서 봇 확인 페이지나 Access Denied 를 줬다.
 - 칸 8 검수에서 근거 각주 없이 판단만으로 그은 원인 간선 셋이 Lean 을 통과하지 못해 지웠다. 간선은 근거 파편이 있을 때만 긋는다. 같은 종류 셋(hesitating-to-take-leave, not-inviting-guests-during-bedbugs, taking-a-break-from-social-media)은 큐 priority 100 에 있다.
 - 검수에서 거듭 나온 지적: 파편에 없는 나라 이름과 장소, 빈도 부사를 서술에 더한 것, 서지 제목이나 URL 만 받치는 낱말을 원문이 받치는 것처럼 쓴 것.
 - Lean 4.37.1 은 `~/.elan/bin/lean` 에 있다. 컨테이너가 바뀌면 다시 설치한다.
