@@ -4,7 +4,9 @@
 
 ## 다음 칸
 
-- 다음 칸은 13(추가, 새 문서 2)이다. 회차 번호는 500(파편 우선)이다.
+- 다음 칸은 14(보수, 문서 3)이다. 회차 번호는 501(현상 우선)이다. 큐 priority 50 에 간선 없는 새 문서 셋의 보강 항목이 있다.
+- 칸 13 에서 proxy-internet-use(#온라인 #관계), carrying-a-resignation-letter(#일 #마음)를 썼다. 둘 다 받칠 파편이 없어 간선을 긋지 않았다. 큐의 "퇴사 충동"(0d6de8c2)은 carrying-a-resignation-letter 와 겹치는지 먼저 본다.
+- gutenberg.net.au, kokkai.ndl.go.jp 의 api/speech JSON, bravo.etoday.co.kr, www.oii.ox.ac.uk 는 열린다. ask.metafilter.com, mumsnet.com, kukinews.com, tandfonline.com, onlinelibrary.wiley.com 은 서브 에이전트의 curl 에서 봇 확인 페이지를 줬다.
 - 칸 12 에서 큐 priority 50 셋을 처리했다. 이무영 「월급날」의 발표 연도는 독립된 출처를 찾지 못해 발행일 미상으로 둔다. 발행일 미상 파편 둘은 번호 맨 앞에 뒀고 validate 가 통과했다.
 - waiting-for-payday 의 남은 예비 후보: aozora cards/001779/files/57513_65499.html 江戸川乱歩 「木馬は廻る」 1926-10, korea.kr reporterView newsId=148632507 2007-08-29 시민 기고. source-check 는 거치지 않았다.
 - chroniclingamerica.loc.gov, paperspast 는 서브 에이전트의 curl 에서 막혔다. theme.archives.go.kr 와 Straight Dope 의 댓글 URL(글 번호 뒤 /N)은 source-check 가 연다.
