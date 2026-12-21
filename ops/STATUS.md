@@ -40,3 +40,4 @@
 | 12-21 23:51 | 10 | 보수 | 3 | 0 | 57470d0 | hesitating-to-take-leave(원인 간선에 2023 Pew 파편), taking-a-break-from-social-media(원인 간선에 2023 매체 파편), not-inviting-guests-during-bedbugs(근거 없는 원인 간선 제거). 새 파편 2개 VERIFIED |
 | 12-22 01:55 | 11 | 추가 | 2 | 0 | 0cacaff | waiting-for-payday(상위 counting-down-the-days, 원인 money-worry), feeling-watched-by-targeted-ads(간선 없음). 파편 12개 VERIFIED |
 | 12-22 03:57 | 12 | 보수 | 3 | 0 | b98f20b | waiting-for-payday(1918 일본어 문학, 공공), secret-nicknames-for-superiors(2007 SNS, 별명을 붙이지 않는 경우), flow(묶음을 judgment-biases 로). 새 파편 3개 VERIFIED |
+| 12-22 06:00 | 13 | 추가 | 2 | 0 | aa85872 | proxy-internet-use(간선 없음), carrying-a-resignation-letter(간선 없음). 파편 10개 VERIFIED |
