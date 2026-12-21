@@ -109,6 +109,7 @@
     "title": "판단과 어림의 치우침",
     "summary": "사람이 가치, 확률, 시간을 어림할 때 한쪽으로 기우는 판단이다.",
     "roots": [
+      "flow",
       "age-heaping",
       "rounding-reported-weight",
       "underestimating-reach-out-appreciation",
@@ -1039,7 +1040,6 @@
       "avoiding-death-talk",
       "fear-of-the-dark",
       "boredom",
-      "flow",
       "counting-sheep",
       "guilt-about-resting",
       "fear-of-failure",

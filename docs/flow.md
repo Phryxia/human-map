@@ -4,7 +4,7 @@
 
 사람이 어떤 일에 깊이 빠져 시간이 빨리 지나간다고 느낀다.
 
-묶음: [걱정과 기분](../groups/worry-and-mood.md)
+묶음: [판단과 어림의 치우침](../groups/judgment-biases.md)
 
 # 서술
 
