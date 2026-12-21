@@ -1223,6 +1223,7 @@
 - [지체 높은 지인 내세우기](docs/name-dropping.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [지팡이와 보행보조기 거부](docs/refusing-mobility-aids.md) ([건강과 위험](groups/health-and-safety.md))
 - [직장 내 괴롭힘 참고 넘기기](docs/enduring-workplace-harassment.md) ([일터와 일자리](groups/work.md))
+- [직장 내 성희롱 참고 넘기기](docs/enduring-workplace-sexual-harassment.md) ([일터와 일자리](groups/work.md))
 - [직장 문제를 윗사람에게 말하지 않기](docs/employee-silence.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [직장 점심 따로 먹기](docs/eating-lunch-apart-from-coworkers.md) ([일터와 일자리](groups/work.md))
 - [직장에서 울기](docs/crying-at-work.md) ([일터와 일자리](groups/work.md))
