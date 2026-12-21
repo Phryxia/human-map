@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-21T18:57:24.986Z",
-  "nextSeq": 8495,
-  "stops": 500,
+  "savedAt": "2026-12-21T21:00:31.201Z",
+  "nextSeq": 8499,
+  "stops": 501,
   "items": [
     {
       "id": "383844ca",
@@ -11,6 +11,22 @@
       "note": "칸 11 에서 간선 없이 묶음에만 뒀다. 예비 후보 psu.edu/news/research/story/consumers-oblivious-being-targeted-find-online-ads-helpful 2026-11-23, zdnet.co.kr/view/?no=20250722221202",
       "createdAt": "2026-12-21T16:55:29.542Z",
       "seq": 8494
+    },
+    {
+      "id": "f2087551",
+      "title": "proxy-internet-use: 관계와 SNS 파편 보강",
+      "priority": 50,
+      "note": "칸 13 에서 간선 없이 묶음에만 뒀다. threat-in-receiving-help, computer-anxiety 가 가깝다. 예비 후보 researchonline.lse.ac.uk/id/eprint/83436 Selwyn 외 2016 초록은 메타 태그에만 있다",
+      "createdAt": "2026-12-21T21:00:20.050Z",
+      "seq": 8497
+    },
+    {
+      "id": "5540ce72",
+      "title": "carrying-a-resignation-letter: 학술이나 공공 파편과 관계 보강",
+      "priority": 50,
+      "note": "칸 13 에서 간선 없이 묶음에만 뒀다. 문학 2 매체 2 SNS 1. deciding-to-quit-job, waiting-for-payday 가 가깝다",
+      "createdAt": "2026-12-21T21:00:20.120Z",
+      "seq": 8498
     },
     {
       "id": "bffda60d",
@@ -3899,14 +3915,6 @@
       "note": "서울신문 2009-09-30 은 이미 skipping-holiday-homecoming [^2] 로 pressuring-children-to-marry 원인 간선. laughing-off 와 직접 간선 근거 없음. 2026-12-12 skipping-holiday-gatherings 파편 9개 중 '잔소리 때문에 안 간다' 인과 문장 없음(nagging 원인 간선 후보 찾을 것)",
       "createdAt": "2026-12-12T06:24:08.446Z",
       "seq": 8448
-    },
-    {
-      "id": "cec506d3",
-      "title": "사직서 품고 다니기",
-      "priority": 10,
-      "note": "칸 9 탐색에서 find 사직서 없음. #일",
-      "createdAt": "2026-12-21T12:53:28.941Z",
-      "seq": 8489
     },
     {
       "id": "02b2f242",
