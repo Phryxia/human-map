@@ -4,7 +4,9 @@
 
 ## 다음 칸
 
-- 다음 칸은 7(추가 2개)이다. 회차 번호는 494(파편 우선)다. 그다음 칸 8 은 첫 검수 칸이다.
+- 다음 칸은 8(검수 5개)이다. 첫 검수 칸이고 REVIEW.md 대로 한다. 회차 번호는 495 다.
+- 칸 7 에서 parents-checking-childrens-phones(#온라인), taking-work-home(#일)을 썼다. parents-checking-childrens-phones 의 원인 간선은 근거 각주 없이 이 세션의 판단으로 그었다. 이 문서에는 공공 파편이 없다.
+- 青空文庫 글은 루비가 낀 문장을 그대로 옮기면 원문과 맞지 않을 수 있다. 칸 7 은 루비가 든 夏目漱石 「道草」 후보를 쓰지 않았다.
 - 칸 6 의 관계 간선 둘은 근거 각주 없이 이 세션의 판단으로 그었다. prying-into-personal-matters 와 unsolicited-advice, nagging 사이에는 긋지 않았다.
 - 칸 6 의 서브 에이전트 curl 에서 ko.wikisource.org 와 en.wikisource.org 가 요청 제한(429)을 줬다. 青空文庫(www.aozora.gr.jp)는 source-check 가 연다.
 - snooping 의 예비 후보: aozora cards/000214/files/1669_8259.html 田山花袋 「蒲団」 '捜し出した二三通の男の手紙を走り読みに読んだ。', Straight Dope t/did-you-steal-as-a-teen/360718/52 2006-06-15 누이의 일기를 읽은 댓글. reading-others-private-writing 보강에 쓸 수 있다. source-check 는 거치지 않았다.

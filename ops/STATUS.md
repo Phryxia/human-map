@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 7 (추가)
-- 문서 1456, 큐 493, 열린 이슈 없음
+- 다음 칸 번호: 8 (검수)
+- 문서 1458, 큐 492, 열린 이슈 없음
 - 직전 검수 커밋: 없음. 첫 검수 칸은 운영을 시작한 커밋 f84ed78 부터 뽑는다.
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -32,3 +32,4 @@
 | 12-21 11:48 | 4 | 보수 | 3 | 0 | 0c54ba8 | too-excited-to-eat(원인 pleasure-of-anticipation), hesitating-to-take-leave(원인 job-insecurity). misparking-shared-scooters 는 고칠 것이 없어 큐에 되돌림 |
 | 12-21 13:58 | 5 | 추가 | 2 | 0 | e06473f | taking-a-break-from-social-media(원인 comparing-oneself-on-social-media), retaliatory-cyberbullying(원인 desire-for-revenge). 파편 9개 VERIFIED |
 | 12-21 15:51 | 6 | 보수 | 3 | 0 | 40efeaa | not-inviting-guests-during-bedbugs(원인 hiding-bedbug-infestation), prying-into-personal-matters(결과 laughing-off-holiday-nagging), snooping(1956 일본어 문학, 2015 SNS). 새 파편 2개 VERIFIED |
+| 12-21 17:53 | 7 | 추가 | 2 | 0 | 65871be | parents-checking-childrens-phones(원인 first-phone-for-child-dilemma), taking-work-home(결과 work-rumination-after-hours). 파편 10개 VERIFIED |
