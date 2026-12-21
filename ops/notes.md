@@ -4,7 +4,9 @@
 
 ## 다음 칸
 
-- 다음 칸은 10(보수, 문서 3)이다. 회차 번호는 497(현상 우선)이다. 검수가 넣은 큐 priority 100 셋부터 본다.
+- 다음 칸은 11(추가, 새 문서 2)이다. 회차 번호는 498(파편 우선)이다.
+- 칸 10 에서 검수가 넣은 큐 priority 100 셋을 처리했다. 둘은 근거 파편을 찾아 달았고 하나는 지웠다. 큐에 priority 100 은 남지 않았다.
+- axios.com, techspot.com, fastcompany.com, inc.com 은 서브 에이전트의 curl 에서 봇 확인 페이지나 빈 응답을 줬다. yahoo.com 에 실린 제휴 기사는 source-check 가 연다.
 - 칸 9 에서 reacting-to-headlines-only(#온라인), secret-nicknames-for-superiors(#일 #관계)를 썼다. 두 문서의 원인 간선에는 근거 각주를 달았다. secret-nicknames-for-superiors 는 공공 파편이 없고, 坊っちゃん 의 aozora URL 은 이 문서까지 세 문서가 쓴다.
 - reacting-to-headlines-only 와 sharing-unverified-information-online 사이에는 근거 파편이 없어 간선을 긋지 않았다.
 - hal.science, npr.org, techcrunch.com, lighthouse.mq.edu.au 는 서브 에이전트의 curl 에서 봇 확인 페이지나 Access Denied 를 줬다.
