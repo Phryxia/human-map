@@ -1,33 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-21T12:53:40.483Z",
+  "savedAt": "2026-12-21T14:51:27.713Z",
   "nextSeq": 8491,
-  "stops": 497,
+  "stops": 498,
   "items": [
-    {
-      "id": "410e81d1",
-      "title": "hesitating-to-take-leave: 원인 job-insecurity 간선의 근거 파편 찾기, 없으면 제거",
-      "priority": 100,
-      "note": "검수 2026-12-21 conformity 와 같은 종류. 칸 4 에서 근거 각주 없이 그은 간선",
-      "createdAt": "2026-12-21T10:54:43.022Z",
-      "seq": 8481
-    },
-    {
-      "id": "dce13cfa",
-      "title": "not-inviting-guests-during-bedbugs: 원인 hiding-bedbug-infestation 간선의 근거 파편 찾기, 없으면 제거",
-      "priority": 100,
-      "note": "검수 2026-12-21 prying-into-personal-matters 와 같은 종류. 칸 6 에서 근거 각주 없이 그은 간선",
-      "createdAt": "2026-12-21T10:54:43.087Z",
-      "seq": 8482
-    },
-    {
-      "id": "42ea8c4a",
-      "title": "taking-a-break-from-social-media: 원인 comparing-oneself-on-social-media 간선의 근거 파편 찾기, 없으면 제거",
-      "priority": 100,
-      "note": "검수 2026-12-21 parents-checking-childrens-phones 와 같은 종류. 칸 5 에서 근거 각주 없이 그은 간선",
-      "createdAt": "2026-12-21T10:54:43.176Z",
-      "seq": 8483
-    },
     {
       "id": "24385bed",
       "title": "flow: 묶음 걱정과 기분이 요약과 맞는지 보고 dev/groups.json 의 roots 옮기기",
