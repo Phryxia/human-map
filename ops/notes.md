@@ -4,7 +4,11 @@
 
 ## 다음 칸
 
-- 다음 칸은 8(검수 5개)이다. 첫 검수 칸이고 REVIEW.md 대로 한다. 회차 번호는 495 다.
+- 다음 칸은 9(추가, 새 문서 2)다. 회차 번호는 496(파편 우선)이다.
+- 칸 8 검수에서 근거 각주 없이 판단만으로 그은 원인 간선 셋이 Lean 을 통과하지 못해 지웠다. 간선은 근거 파편이 있을 때만 긋는다. 같은 종류 셋(hesitating-to-take-leave, not-inviting-guests-during-bedbugs, taking-a-break-from-social-media)은 큐 priority 100 에 있다.
+- 검수에서 거듭 나온 지적: 파편에 없는 나라 이름과 장소, 빈도 부사를 서술에 더한 것, 서지 제목이나 URL 만 받치는 낱말을 원문이 받치는 것처럼 쓴 것.
+- Lean 4.37.1 은 `~/.elan/bin/lean` 에 있다. 컨테이너가 바뀌면 다시 설치한다.
+- 관계 줄을 Edit 로 지울 때 앞 줄바꿈까지 지우면 다음 헤딩 앞 빈 줄이 사라진다. 지운 뒤 헤딩 앞을 grep 으로 본다.
 - 칸 7 에서 parents-checking-childrens-phones(#온라인), taking-work-home(#일)을 썼다. parents-checking-childrens-phones 의 원인 간선은 근거 각주 없이 이 세션의 판단으로 그었다. 이 문서에는 공공 파편이 없다.
 - 青空文庫 글은 루비가 낀 문장을 그대로 옮기면 원문과 맞지 않을 수 있다. 칸 7 은 루비가 든 夏目漱石 「道草」 후보를 쓰지 않았다.
 - 칸 6 의 관계 간선 둘은 근거 각주 없이 이 세션의 판단으로 그었다. prying-into-personal-matters 와 unsolicited-advice, nagging 사이에는 긋지 않았다.

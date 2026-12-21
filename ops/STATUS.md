@@ -1,14 +1,15 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 8 (검수)
-- 문서 1458, 큐 492, 열린 이슈 없음
-- 직전 검수 커밋: 없음. 첫 검수 칸은 운영을 시작한 커밋 f84ed78 부터 뽑는다.
+- 다음 칸 번호: 9 (추가)
+- 문서 1458, 큐 496, 열린 이슈 없음
+- 직전 검수 커밋: c989995
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
 ## 다양성 (7일)
 
 - 12-19: 인간 바뀐 문서의 파편 420개, 종류 매체 164 학술 107 문학 52 SNS 51 공공 46, 1990년 전 59개, 호스트 상한 넘음: 없음
+- 12-21: 인간 바뀐 문서의 파편 178개, 종류 매체 69 학술 47 SNS 26 공공 19 문학 17, 1990년 전 24개, 호스트 상한 넘음: 없음
 
 ## 검수 기록
 
@@ -16,6 +17,7 @@
 
 | 시각 (KST) | 문서 수 | 합격/고칠 것/불합격 | 인용 대조 다름 | Lean 실패 | Lean 대상 아님 |
 | --- | --- | --- | --- | --- | --- |
+| 12-21 19:54 | 5 | 0/1/4 | 4 | 3 | 2 |
 
 ## 칸 기록
 
@@ -33,3 +35,4 @@
 | 12-21 13:58 | 5 | 추가 | 2 | 0 | e06473f | taking-a-break-from-social-media(원인 comparing-oneself-on-social-media), retaliatory-cyberbullying(원인 desire-for-revenge). 파편 9개 VERIFIED |
 | 12-21 15:51 | 6 | 보수 | 3 | 0 | 40efeaa | not-inviting-guests-during-bedbugs(원인 hiding-bedbug-infestation), prying-into-personal-matters(결과 laughing-off-holiday-nagging), snooping(1956 일본어 문학, 2015 SNS). 새 파편 2개 VERIFIED |
 | 12-21 17:53 | 7 | 추가 | 2 | 0 | 65871be | parents-checking-childrens-phones(원인 first-phone-for-child-dilemma), taking-work-home(결과 work-rumination-after-hours). 파편 10개 VERIFIED |
+| 12-21 19:54 | 8 | 검수 | 5 | 4 | c989995 | 불합격 4(conformity, flow, parents-checking-childrens-phones, prying-into-personal-matters), 고칠 것 1(snooping). 근거 없는 간선 셋 제거, 같은 종류 셋을 큐에 넣음 |
