@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 11 (추가)
-- 문서 1460, 큐 496, 열린 이슈 없음
+- 다음 칸 번호: 12 (보수)
+- 문서 1462, 큐 497, 열린 이슈 없음
 - 직전 검수 커밋: c989995
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -38,3 +38,4 @@
 | 12-21 19:54 | 8 | 검수 | 5 | 4 | c989995 | 불합격 4(conformity, flow, parents-checking-childrens-phones, prying-into-personal-matters), 고칠 것 1(snooping). 근거 없는 간선 셋 제거, 같은 종류 셋을 큐에 넣음 |
 | 12-21 21:53 | 9 | 추가 | 2 | 0 | ef8f8cf | reacting-to-headlines-only(원인 feeling-overwhelmed-by-information), secret-nicknames-for-superiors(원인 desire-for-revenge). 파편 11개 VERIFIED |
 | 12-21 23:51 | 10 | 보수 | 3 | 0 | 57470d0 | hesitating-to-take-leave(원인 간선에 2023 Pew 파편), taking-a-break-from-social-media(원인 간선에 2023 매체 파편), not-inviting-guests-during-bedbugs(근거 없는 원인 간선 제거). 새 파편 2개 VERIFIED |
+| 12-22 01:55 | 11 | 추가 | 2 | 0 | 0cacaff | waiting-for-payday(상위 counting-down-the-days, 원인 money-worry), feeling-watched-by-targeted-ads(간선 없음). 파편 12개 VERIFIED |

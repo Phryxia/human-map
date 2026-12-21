@@ -4,7 +4,10 @@
 
 ## 다음 칸
 
-- 다음 칸은 11(추가, 새 문서 2)이다. 회차 번호는 498(파편 우선)이다.
+- 다음 칸은 12(보수, 문서 3)이다. 회차 번호는 499(현상 우선)이다. 큐 priority 50 부터 본다.
+- 칸 11 에서 waiting-for-payday(#일 #돈 #시간), feeling-watched-by-targeted-ads(#온라인 #마음)를 썼다. feeling-watched-by-targeted-ads 는 받칠 파편이 없어 간선을 긋지 않았고 보강 항목을 큐 priority 50 에 넣었다.
+- 이무영 「월급날」은 위키문헌이 1934 로 적었으나 본문의 화폐 단위가 환이라 발행일 미상으로 적었다.
+- cepr.org, iza.org, business.columbia.edu, oaic.gov.au 는 서브 에이전트의 curl 에서 막혔다. priv.gc.ca, gov.uk, par.nsf.gov 는 source-check 가 연다.
 - 칸 10 에서 검수가 넣은 큐 priority 100 셋을 처리했다. 둘은 근거 파편을 찾아 달았고 하나는 지웠다. 큐에 priority 100 은 남지 않았다.
 - axios.com, techspot.com, fastcompany.com, inc.com 은 서브 에이전트의 curl 에서 봇 확인 페이지나 빈 응답을 줬다. yahoo.com 에 실린 제휴 기사는 source-check 가 연다.
 - 칸 9 에서 reacting-to-headlines-only(#온라인), secret-nicknames-for-superiors(#일 #관계)를 썼다. 두 문서의 원인 간선에는 근거 각주를 달았다. secret-nicknames-for-superiors 는 공공 파편이 없고, 坊っちゃん 의 aozora URL 은 이 문서까지 세 문서가 쓴다.
