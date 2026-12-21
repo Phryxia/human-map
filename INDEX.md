@@ -731,6 +731,7 @@
 - [소라껍데기 귀에 대고 바다 소리 듣기](docs/listening-to-the-sea-in-a-seashell.md) ([시간과 하루 습관](groups/daily-time.md))
 - [소문 옮기기](docs/passing-on-rumors.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [소셜 미디어 속 남과 자기 견주기](docs/comparing-oneself-on-social-media.md) ([남의 시선과 창피함](groups/others-gaze.md))
+- [소셜 미디어 쉬기](docs/taking-a-break-from-social-media.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [소액 보험금 청구하지 않기](docs/not-claiming-small-insurance-payouts.md) ([돈과 소비](groups/money.md))
 - [소원 빌며 동전 던지기](docs/wishing-coin-toss.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [소원 빌며 풍등 날리기](docs/releasing-sky-lanterns.md) ([걱정과 기분](groups/worry-and-mood.md))

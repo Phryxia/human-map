@@ -31,6 +31,7 @@
 ## 결과
 
 - [인플루언서 추천 보고 사기](buying-on-influencer-recommendation.md)[^4]
+- [소셜 미디어 쉬기](taking-a-break-from-social-media.md)
 
 ## 대립
 
