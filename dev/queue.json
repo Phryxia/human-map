@@ -1,33 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-21T16:55:36.239Z",
+  "savedAt": "2026-12-21T18:57:24.986Z",
   "nextSeq": 8495,
-  "stops": 499,
+  "stops": 500,
   "items": [
-    {
-      "id": "24385bed",
-      "title": "flow: 묶음 걱정과 기분이 요약과 맞는지 보고 dev/groups.json 의 roots 옮기기",
-      "priority": 50,
-      "note": "검수 2026-12-21 flow 에서 나온 지적",
-      "createdAt": "2026-12-21T10:54:43.248Z",
-      "seq": 8484
-    },
-    {
-      "id": "b16ddb8c",
-      "title": "secret-nicknames-for-superiors: 별명을 붙이지 않는 조건 보강",
-      "priority": 50,
-      "note": "예비 후보 boards.straightdope.com/t/what-do-you-call-your-boss/393132 2007 댓글. source-check 안 거침. 같은 호스트의 다른 글",
-      "createdAt": "2026-12-21T12:53:29.028Z",
-      "seq": 8490
-    },
-    {
-      "id": "a1b99c3a",
-      "title": "waiting-for-payday: 월급날 소비와 이무영 「월급날」 발표 연도 보강",
-      "priority": 50,
-      "note": "예비 후보 ideas.repec.org/a/ecj/econjl/v116y2006i513p680-701.html Stephens 2006 급여 수령일 소비. 위키문헌은 1934 로 적었으나 본문 화폐가 환이라 발행일 미상으로 뒀다. 공공 파편 없음",
-      "createdAt": "2026-12-21T16:55:29.463Z",
-      "seq": 8493
-    },
     {
       "id": "383844ca",
       "title": "feeling-watched-by-targeted-ads: privacy-concern 과의 관계를 받칠 파편 찾기",
