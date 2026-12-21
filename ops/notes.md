@@ -4,7 +4,10 @@
 
 ## 다음 칸
 
-- 다음 칸은 6(보수 3개)이다. 회차 번호는 493(현상 우선)이다.
+- 다음 칸은 7(추가 2개)이다. 회차 번호는 494(파편 우선)다. 그다음 칸 8 은 첫 검수 칸이다.
+- 칸 6 의 관계 간선 둘은 근거 각주 없이 이 세션의 판단으로 그었다. prying-into-personal-matters 와 unsolicited-advice, nagging 사이에는 긋지 않았다.
+- 칸 6 의 서브 에이전트 curl 에서 ko.wikisource.org 와 en.wikisource.org 가 요청 제한(429)을 줬다. 青空文庫(www.aozora.gr.jp)는 source-check 가 연다.
+- snooping 의 예비 후보: aozora cards/000214/files/1669_8259.html 田山花袋 「蒲団」 '捜し出した二三通の男の手紙を走り読みに読んだ。', Straight Dope t/did-you-steal-as-a-teen/360718/52 2006-06-15 누이의 일기를 읽은 댓글. reading-others-private-writing 보강에 쓸 수 있다. source-check 는 거치지 않았다.
 - 칸 5 에서 #온라인 새 문서 둘(taking-a-break-from-social-media, retaliatory-cyberbullying)을 썼다. taking-a-break-from-social-media 의 원인 간선은 근거 각주 없이 이 세션의 판단으로 그었다.
 - m.korea.kr 의 보도자료는 본문이 HTML 에 있으면 source-check 가 연다(newsId=156502578 VERIFIED). www.korea.kr 의 같은 글은 서브 에이전트의 curl 에서 본문을 찾지 못했다.
 - 칸 4 는 큐 priority 30 셋을 봤다. 둘은 파편 없이 이 세션의 판단으로 원인 간선을 그었고(hesitating-to-take-leave 와 job-insecurity 사이에는 근거 각주가 없다), misparking-shared-scooters 는 상대 문서가 없어 큐에 되돌렸다(3929795b).
