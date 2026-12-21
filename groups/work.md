@@ -31,6 +31,7 @@
 - [사내 연애 숨기기](../docs/hiding-workplace-romance.md) 같은 직장 사람과 연애하는 사람이 동료들에게 연애 사실을 숨긴다.
 - [사무실 온도 다툼](../docs/office-thermostat-conflict.md) 같은 사무실에서 일하는 사람들이 실내 온도를 두고 덥다와 춥다로 갈려 말다툼하거나 몰래 온도 조절기를 바꾼다.
 - [사직 앞의 죄책감](../docs/guilt-about-resigning.md) 직장을 그만두려는 사람이 상사와 동료를 두고 떠나는 일에 죄책감과 불안을 느낀다.
+- [사표 품고 다니기](../docs/carrying-a-resignation-letter.md) 직장인이 사직서를 써 두거나 몸에 지닌 채 내지 않고 일터에 계속 다닌다.
 - [산재 신고 꺼리기](../docs/not-reporting-workplace-injury.md) 일하다 다친 노동자가 불이익이나 동료에게 돌아갈 피해를 걱정해 부상을 회사나 기관에 알리지 않거나 산재 신청을 하지 않는다.
 - [상사를 무서워하기](../docs/fear-of-the-boss.md) 직장인이 상사 앞에서 겁을 먹어 몸이 굳고 하고 싶은 말을 꺼내지 못한다.
 - [새 일터나 새 학교 첫날의 떨림](../docs/first-day-nerves.md) 새 일터나 새 학교에 처음 나가는 사람이 그날을 앞두거나 겪으며 겁나고 떨린다.
