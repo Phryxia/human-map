@@ -1,33 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-21T01:00:50.781Z",
-  "nextSeq": 8473,
-  "stops": 491,
+  "savedAt": "2026-12-21T02:49:04.712Z",
+  "nextSeq": 8475,
+  "stops": 492,
   "items": [
-    {
-      "id": "f393ceb9",
-      "title": "too-excited-to-eat 관계: pleasure-of-anticipation 원인 간선",
-      "priority": 30,
-      "note": "2026-11-28 sleepless-before-exciting-day 와 같은 들뜸. '들떠서 때문에 못 먹는다' 를 원인으로 말하는 파편 필요. onefabday.com 은 불안이 섞임. 2026-12-05 후보: gutenberg 140 The Jungle 1906 'Little Ona is too excited to eat.'(두려움 섞임), gutenberg 45 Anne 1908 'much too excited to eat'(45번은 이미 여러 문서가 씀). 기대를 원인으로 말하는 문장은 아직 없음. 2026-12-10 손대지 않고 되돌림",
-      "createdAt": "2026-12-10T03:34:02.056Z",
-      "seq": 8141
-    },
-    {
-      "id": "0c73793e",
-      "title": "misparking-shared-scooters 보강: 원인 간선",
-      "priority": 30,
-      "note": "2026-11-28 SNS 파편 더함(HN 20423751). 원인 후보: HN 16875942 '벌금 없어서 신경 안 씀', HN 33409068 dockless 반납, clien park/19107206 '아무데나 버리고 가도 되는 게 매력'. 상대 문서 후보 없음(남의 물건 함부로 쓰기 현상 문서 필요). 2026-12-10 되돌림",
-      "createdAt": "2026-12-10T03:34:33.476Z",
-      "seq": 8143
-    },
-    {
-      "id": "fae80447",
-      "title": "hesitating-to-take-leave 보강: 원인 간선",
-      "priority": 30,
-      "note": "2026-11-28 1981 csmonitor 072712 파편 추가. 후보: mt.co.kr 2023032012541368585, Kossek 외 2026 EXT_ID:42474984, csmonitor 1994/0802/02182 'fathers tend to restrict their time off'. 2026-12-10 원인 상대 후보 guilt-about-resting(휴가 관련 인과 파편 없음), [^4] 'guilt related to burdening peers' 는 인과 접속 없음",
-      "createdAt": "2026-12-10T03:36:29.682Z",
-      "seq": 8145
-    },
     {
       "id": "b89b8112",
       "title": "not-inviting-guests-during-bedbugs 관계: hiding-bedbug-infestation",
@@ -259,6 +235,14 @@
       "note": "회차 481 신설. 2026-12-12 회차 487: 한국어 검색 실패(다음 캣랩 둘, GQ코리아 2024-05-24, 노트펫 2018-01-10, 클리앙 cm_cat/16361788, 82cook 128555 해당 대목 없음). 다음 후보: 더쿠·다모앙·디시에서 '고양이 깨울까봐 화장실', instiz.net/name/61248288. catster 'cat paralysis' 는 Cloudflare. Anna Karenina 1399 는 4개 문서 사용 중",
       "createdAt": "2026-12-12T12:33:33.037Z",
       "seq": 8467
+    },
+    {
+      "id": "3929795b",
+      "title": "misparking-shared-scooters 보강: 원인 간선",
+      "priority": 30,
+      "note": "2026-11-28 SNS 파편 더함(HN 20423751). 원인 후보: HN 16875942 '벌금 없어서 신경 안 씀', HN 33409068 dockless 반납, clien park/19107206 '아무데나 버리고 가도 되는 게 매력'. 2026-12-21 칸 4: 서술을 파편과 대조해 고칠 것 없음. find 로 본 상대 후보 not-returning-shopping-carts, not-returning-shared-umbrellas, brief-illegal-parking 는 원인·상위가 아님. 남의 물건이나 공용 물건을 함부로 다루는 현상 문서를 새로 쓴 뒤에 간선을 긋는다",
+      "createdAt": "2026-12-21T02:48:53.722Z",
+      "seq": 8474
     },
     {
       "id": "9634edf0",
