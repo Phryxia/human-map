@@ -39,6 +39,7 @@
 ## 결과
 
 - [명절 친지 모임 피하기](skipping-holiday-gatherings.md)[^5]
+- [명절 잔소리를 웃음으로 넘기기](laughing-off-holiday-nagging.md)
 
 ## 대립
 
