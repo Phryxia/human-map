@@ -47,6 +47,7 @@
 - [은퇴 번복](../docs/unretirement.md) 은퇴한 사람이 일을 그만둔 뒤 다시 일자리로 돌아간다.
 - [일 맡기지 못하기](../docs/reluctance-to-delegate.md) 관리자나 직장인이 남에게 맡길 수 있는 일을 맡기지 않고 직접 한다.
 - [일 중독](../docs/workaholism.md) 일하는 사람이 일을 멈추지 못하고 일에서 떨어지면 일을 생각하거나 일하지 않는 데 죄책감을 느낀다.
+- [일거리 집에 가져가기](../docs/taking-work-home.md) 일하는 사람이 직장에서 끝내지 못한 일을 집에 가져가 저녁이나 주말에 한다.
 - [일요일 밤의 출근 걱정](../docs/sunday-night-dread.md) 주중에 일하는 사람이 일요일 저녁이나 밤에 다음 날 출근을 떠올리며 긴장하거나 우울해진다.
 - [일터에서 바쁜 척하기](../docs/pretending-to-be-busy.md) 직장인이 실제로 하는 일과 관계없이 일터에서 바빠 보이도록 행동한다.
   - [눈치 야근](../docs/staying-late-for-boss.md)

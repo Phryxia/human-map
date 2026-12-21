@@ -32,6 +32,7 @@
 
 - [끝내지 못한 일 계속 떠올리기](zeigarnik-effect.md)[^2]
 - [퇴근 뒤 업무 연락에 답하기](after-hours-work-replies.md)[^4]
+- [일거리 집에 가져가기](taking-work-home.md)
 
 ## 결과
 
