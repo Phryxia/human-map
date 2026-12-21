@@ -41,6 +41,7 @@
 ## 결과
 
 - [명절 친지 모임 피하기](skipping-holiday-gatherings.md)[^5]
+
 ## 대립
 
 없음.
