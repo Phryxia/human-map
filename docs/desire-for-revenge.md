@@ -37,6 +37,7 @@
 ## 결과
 
 - [되갚으려는 사이버폭력](retaliatory-cyberbullying.md)
+- [윗사람에게 몰래 별명 붙이기](secret-nicknames-for-superiors.md)
 
 ## 대립
 

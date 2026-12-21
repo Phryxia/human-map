@@ -35,6 +35,7 @@
 ## 결과
 
 - [뉴스 회피](news-avoidance.md)[^5]
+- [제목만 읽고 반응하기](reacting-to-headlines-only.md)
 
 ## 대립
 
