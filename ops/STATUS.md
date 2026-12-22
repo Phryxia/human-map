@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 25 (추가)
-- 문서 1474, 큐 508, 열린 이슈 없음
+- 다음 칸 번호: 26 (보수)
+- 문서 1476, 큐 510, 열린 이슈 없음
 - 직전 검수 커밋: 32bd114
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -56,3 +56,4 @@
 | 12-22 23:59 | 22 | 보수 | 3 | 0 | c080d77 | time-speeding-up-with-age(2010 학술, 2018 매체), refusing-to-give-personal-information(2024 공공), sharing-live-location(2026 매체, 학술). 새 파편 5개 VERIFIED, 새 간선 없음 |
 | 12-23 02:14 | 23 | 추가 | 2 | 0 | 2e6212c | sharing-streaming-accounts(간선 없음), handing-over-whole-pay(간선 없음). 파편 11개 VERIFIED |
 | 12-23 03:55 | 24 | 검수 | 5 | 0 | 32bd114 | 불합격 5. 요약에 파편이 받치지 않는 말 둘, 문장이 파편과 다른 것 다섯. fear-of-missing-out 간선의 근거 각주 [^8] 뗌. ops/review/2026-12-23.md |
+| 12-23 06:05 | 25 | 추가 | 2 | 0 | 61fb812 | ignoring-screen-time-limits(간선 없음), giving-extra-to-customers(원인 being-a-regular). 파편 8개 VERIFIED |
