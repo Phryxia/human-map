@@ -48210,5 +48210,47 @@
     "last": "2026-12-22",
     "result": "VERIFIED",
     "lastVerified": "2026-12-22"
+  },
+  "https://archive.org/download/ERIC_ED246301/ERIC_ED246301_djvu.txt": {
+    "first": "2026-12-22",
+    "last": "2026-12-22",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-22"
+  },
+  "http://www.yeojunews.co.kr/news/articleView.html?idxno=37050": {
+    "first": "2026-12-22",
+    "last": "2026-12-22",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-22"
+  },
+  "https://archive.org/download/ERIC_ED226310/ERIC_ED226310_djvu.txt": {
+    "first": "2026-12-22",
+    "last": "2026-12-22",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-22"
+  },
+  "https://www.army.mil/article/28475/commentary_coping_strategies_for_workplace_survivor_syndrome": {
+    "first": "2026-12-22",
+    "last": "2026-12-22",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-22"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?issueID=110804006X00219870521&speechNumber=13&recordPacking=json": {
+    "first": "2026-12-22",
+    "last": "2026-12-22",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-22"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39836131%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-22",
+    "last": "2026-12-22",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-22"
+  },
+  "https://www.mdpi.com/2076-328X/15/7/889": {
+    "first": "2026-12-22",
+    "last": "2026-12-22",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-22"
   }
 }
