@@ -5,6 +5,7 @@
 [문서 묶음](../README.md#문서-묶음), [전체 문서 목록](../INDEX.md)
 
 - [가면 증후군](../docs/impostor-phenomenon.md) 일을 잘 해낸 사람이 그 성과를 자기 능력이 아니라 운으로 돌리고 실력이 들통날까 두려워한다.
+- [감원에서 남은 사람의 죄책감](../docs/layoff-survivor-guilt.md) 감원으로 동료가 직장을 떠난 뒤 자리를 지킨 사람이 떠난 동료에게 미안해하고 죄책감을 느낀다.
 - [감정노동](../docs/emotional-labor.md) 고객을 응대하는 노동자가 일이 요구하는 표정과 말투를 지으려고 실제로 느끼는 감정을 누르거나 꾸민다.
 - [건강보험 때문에 직장에 남기](../docs/staying-in-job-for-health-insurance.md) 그만두거나 옮기고 싶은 직장인이 지금 직장을 통해 받는 건강보험을 잃을까 봐 그 직장에 남는다.
 - [경비원에게 업무 밖 일 시키기](../docs/asking-security-guards-for-errands.md) 아파트 입주민이 경비원에게 택배 배달, 대리주차, 장보기 심부름처럼 경비 밖의 일을 시킨다.
