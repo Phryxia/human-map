@@ -1,33 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-22T21:05:28.406Z",
+  "savedAt": "2026-12-22T22:49:05.988Z",
   "nextSeq": 8559,
-  "stops": 513,
+  "stops": 514,
   "items": [
-    {
-      "id": "c7494b12",
-      "title": "post-vacation-fatigue: 요약과 문장을 파편과 다시 견주기",
-      "priority": 100,
-      "note": "검수 2026-12-23 불합격 문서와 같은 커밋",
-      "createdAt": "2026-12-22T18:55:45.342Z",
-      "seq": 8546
-    },
-    {
-      "id": "d3c1b3a0",
-      "title": "taking-a-break-from-social-media: 요약과 문장을 파편과 다시 견주기",
-      "priority": 100,
-      "note": "검수 2026-12-23 불합격 문서와 같은 커밋",
-      "createdAt": "2026-12-22T18:55:45.418Z",
-      "seq": 8547
-    },
-    {
-      "id": "63d26196",
-      "title": "privacy-concern: 요약과 문장을 파편과 다시 견주기",
-      "priority": 100,
-      "note": "검수 2026-12-23 불합격 문서와 같은 커밋",
-      "createdAt": "2026-12-22T18:55:45.498Z",
-      "seq": 8548
-    },
     {
       "id": "94a59e03",
       "title": "sharing-live-location: 요약과 문장을 파편과 다시 견주기",
