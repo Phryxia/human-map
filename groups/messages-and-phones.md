@@ -38,7 +38,7 @@
 - [비밀번호 재사용](../docs/password-reuse.md) 여러 온라인 계정을 쓰는 사람이 사이트마다 다른 비밀번호를 만들지 않고 같은 비밀번호를 여러 곳에 쓴다.
 - [빨리 답해야 한다는 압박](../docs/pressure-to-reply-quickly.md) 메시지를 받은 사람이 되도록 빨리 답해야 한다는 압박을 느낀다.
 - [사적인 글 대신 쓰게 하기](../docs/ghostwriting-personal-messages.md) 연애편지나 사과문 같은 사적인 글을 보낼 사람이 그 글을 다른 사람이나 AI 에게 대신 쓰게 하고 자기 이름으로 보낸다.
-- [소셜 미디어 쉬기](../docs/taking-a-break-from-social-media.md) 소셜 미디어를 쓰던 사람이 앱을 지우거나 계정을 닫고 한동안 또는 아예 쓰지 않는다.
+- [소셜 미디어 쉬기](../docs/taking-a-break-from-social-media.md) 소셜 미디어를 쓰던 사람이 앱이나 계정을 지우고 한동안 또는 아예 쓰지 않는다.
 - [스마트폰 확인 습관](../docs/smartphone-checking-habit.md) 스마트폰 이용자가 화면을 짧게 자주 들여다보다가 다른 일로 넘어가 쓰는 시간이 늘고 그 시간을 조절하지 못한다.
   - [틈날 때마다 휴대폰 집기](../docs/picking-up-phone-in-idle-moments.md)
 - [스크린 타임 제한 무시하기](../docs/ignoring-screen-time-limits.md) 휴대전화에 사용 시간 제한을 걸어 둔 사람이 제한에 닿으면 제한 무시를 누르고 계속 쓴다.
