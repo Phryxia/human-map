@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-22T14:59:37.869Z",
-  "nextSeq": 8533,
-  "stops": 510,
+  "savedAt": "2026-12-22T17:14:38.884Z",
+  "nextSeq": 8539,
+  "stops": 511,
   "items": [
     {
       "id": "ca216050",
@@ -19,6 +19,22 @@
       "note": "2014 neurosciencenews psychology-virtual-human-patients-1177(가상 인간에게 더 털어놓음, fear-of-negative-evaluation 원인 후보), 결과 loneliness 후보 hai.stanford.edu. 1990년 전 파편 없음(ELIZA 는 2025 글로만)",
       "createdAt": "2026-12-22T13:01:27.377Z",
       "seq": 8525
+    },
+    {
+      "id": "12445d9f",
+      "title": "handing-over-whole-pay 보강",
+      "priority": 50,
+      "note": "간선 없음, 공공 없음. 결과 secret-stash-from-spouse 후보 hangyo.com article no=59018(월급봉투 새로 쓰기, 문장이 떨어져 있음). 학술 예비 archive.org publicschoolswom00wome 1914. 한국어 문학 없음",
+      "createdAt": "2026-12-22T17:14:26.647Z",
+      "seq": 8536
+    },
+    {
+      "id": "0534bf46",
+      "title": "sharing-streaming-accounts 보강",
+      "priority": 50,
+      "note": "간선 없음, 공공·문학 없음. 예비 arxiv 1208.1544(2012), asiae 2026032000181152827(60.3%), SDMB 963144/3(가족이 써서 못 끊는다, unused-subscription 후보)",
+      "createdAt": "2026-12-22T17:14:26.725Z",
+      "seq": 8537
     },
     {
       "id": "bffda60d",
@@ -3941,12 +3957,12 @@
       "seq": 8503
     },
     {
-      "id": "e6bab255",
-      "title": "스트리밍 계정 같이 쓰기",
+      "id": "e65b04ab",
+      "title": "스크린 타임 한도 알림 무시하기",
       "priority": 10,
-      "note": "칸 21 탐색에서 문서 없음 확인. 고인의 SNS 에 글 남기기, 스크린 타임 제한 무시도 문서 없음",
-      "createdAt": "2026-12-22T13:01:27.472Z",
-      "seq": 8526
+      "note": "칸 23 탐색에서 문서 없음 확인. 이웃 smartphone-checking-habit, bedtime-procrastination, psychological-reactance",
+      "createdAt": "2026-12-22T17:14:26.799Z",
+      "seq": 8538
     },
     {
       "id": "02b2f242",
