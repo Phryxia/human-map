@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 20 (보수)
-- 문서 1470, 큐 499, 열린 이슈 없음
+- 다음 칸 번호: 21 (추가)
+- 문서 1470, 큐 496, 열린 이슈 없음
 - 직전 검수 커밋: a1dcce2
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -49,3 +49,4 @@
 | 12-22 14:05 | 17 | 추가 | 2 | 0 | 3abb824 | refusing-to-give-personal-information(원인 privacy-concern), layoff-survivor-guilt(간선 없음). 파편 10개 VERIFIED |
 | 12-22 15:50 | 18 | 보수 | 3 | 0 | 1eeb710 | 검수가 넣은 큐 셋. post-vacation-fatigue(2014 공공, 요약에서 무기력·한동안 뺌), taking-a-break-from-social-media("미국" 뺌), not-inviting-guests-during-bedbugs("나이지리아", "빈대가 퍼진 동안" 뺌). 새 파편 1개 VERIFIED |
 | 12-22 17:56 | 19 | 추가 | 2 | 0 | 21d1212 | time-speeding-up-with-age(간선 없음), sharing-live-location(결과 fear-of-missing-out). 파편 13개 VERIFIED |
+| 12-22 20:21 | 20 | 보수 | 3 | 0 | 4262ba9 | not-lending-ones-tools(1982 공공, 2020 매체), layoff-survivor-guilt(1983 학술, 2009 공공), post-vacation-fatigue(1987 공공, 2025 학술 둘). 새 파편 7개 VERIFIED |

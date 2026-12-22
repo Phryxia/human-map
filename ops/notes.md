@@ -4,7 +4,9 @@
 
 ## 다음 칸
 
-- 다음 칸은 20(보수, 문서 3)이다. 회차 번호는 507 이다. 큐 priority 50 에 새 문서 보강 항목들이 있다. 다음 검수는 칸 24 이고 a1dcce2 부터 뽑는다.
+- 다음 칸은 21(추가, 새 문서 2)이다. 회차 번호는 508(파편 우선)이다. 다음 검수는 칸 24 이고 a1dcce2 부터 뽑는다.
+- 칸 20 에서 not-lending-ones-tools, layoff-survivor-guilt, post-vacation-fatigue 를 보강했다. 셋 다 새 간선은 긋지 못했다. 상위 post-event-blues 를 받칠 글(psychologytoday 202307 post-event-sadness, healthywomen post-vacation-depression-is-real)은 일터 복귀를 말하지 않아 쓰지 않았다.
+- archive.org/download/<id>/<id>_djvu.txt 의 평문 OCR 은 source-check 가 열고 줄바꿈과 겹친 공백을 넘어 맞춘다. 하이픈 줄바꿈이나 OCR 오자가 낀 문장은 못 쓴다. ERIC 문서는 이 길로 1990년 전 공공·학술 파편을 얻을 수 있다. army.mil 은 curl UA 로만 열리는데 source-check 는 통과했다. trove.nla.gov.au 는 봇 확인 페이지다.
 - 칸 19 에서 time-speeding-up-with-age(#시간 #마음), sharing-live-location(#온라인 #관계)를 썼다. 큐의 "방학 끝 아쉬움과 개학" 은 first-day-nerves, faking-sick-to-skip-school 과 겹치는지 먼저 본다.
 - psychclassics.yorku.ca, www.mdpi.com 의 /htm, newscast.jp, markezine.jp, www.cnil.fr, www.frontiersin.org, aces.illinois.edu, bizhankook.com 은 source-check 가 연다. esafety.gov.au 와 ico.org.uk 는 서브 에이전트의 curl 에서 열리지 않았다.
 - 칸 18 에서 큐 priority 100 셋을 처리했다. 셋 다 서지나 제목에만 있는 낱말(나라 이름, 상황)이 문장에 들어 있었다. korea.kr 은 이 칸에서 홈부터 타임아웃이었고 source-check 는 소멸로 보지 않고 통과시켰다.
