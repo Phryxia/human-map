@@ -1,33 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-22T05:06:09.802Z",
+  "savedAt": "2026-12-22T06:51:03.957Z",
   "nextSeq": 8517,
-  "stops": 505,
+  "stops": 506,
   "items": [
-    {
-      "id": "bf9fafb6",
-      "title": "post-vacation-fatigue: 서술이 파편을 넘지 않는지 보기",
-      "priority": 100,
-      "note": "검수 2026-12-22 jet-lag 와 같은 커밋 d3230f5",
-      "createdAt": "2026-12-22T02:52:59.279Z",
-      "seq": 8510
-    },
-    {
-      "id": "5bd39004",
-      "title": "taking-a-break-from-social-media: 서술이 파편을 넘지 않는지 보기",
-      "priority": 100,
-      "note": "검수 2026-12-22 hiding-bedbug-infestation 과 같은 커밋 57470d0",
-      "createdAt": "2026-12-22T02:52:59.355Z",
-      "seq": 8511
-    },
-    {
-      "id": "95fbbfdc",
-      "title": "not-inviting-guests-during-bedbugs: 서술이 파편을 넘지 않는지 보기",
-      "priority": 100,
-      "note": "검수 2026-12-22 hiding-bedbug-infestation 과 같은 커밋 57470d0",
-      "createdAt": "2026-12-22T02:52:59.424Z",
-      "seq": 8512
-    },
     {
       "id": "e46429c3",
       "title": "not-lending-ones-tools: buying-work-tools-with-own-money 와의 관계를 받칠 파편 찾기",
