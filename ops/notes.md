@@ -4,7 +4,9 @@
 
 ## 다음 칸
 
-- 다음 칸은 24(검수, 문서 5)이다. 회차 번호는 511 이다. `node ops/pick.mjs --from a1dcce2 --count 5` 로 뽑는다.
+- 다음 칸은 25(추가, 새 문서 2)이다. 회차 번호는 512(파편 우선)이다. 다음 검수는 칸 32 이고 32bd114 부터 뽑는다.
+- 칸 24 검수에서 다섯 문서가 모두 불합격이었다. 새로 본 꼴: 요약 문장에 파편이 받치지 않는 까닭("옮을까 봐")이나 받는 사람("아내나 어머니에게")을 적는 것, 보강 문단을 끼워 넣어 "같은 기관" 같은 가리킴말이 다른 출처로 읽히게 되는 것, who 절 안의 조건을 나란한 두 사실로 옮기는 것. 새 문서를 쓸 때 요약의 낱말 하나하나를 파편과 견주고, 문단을 끼울 때 앞뒤의 가리킴말을 본다. 서술 문단은 발행일 순으로 놓는 쪽이 순서 지적을 덜 받는다.
+- 큐 priority 100 에 같은 커밋 문서 여섯(post-vacation-fatigue, taking-a-break-from-social-media, privacy-concern, sharing-live-location, sharing-streaming-accounts, time-speeding-up-with-age)과 not-inviting-guests-during-bedbugs 제목 건이 있다. 칸 26 보수에서 먼저 본다.
 - 칸 23 에서 sharing-streaming-accounts(#온라인 #돈), handing-over-whole-pay(#돈 #관계)를 썼다. 둘 다 간선이 없다. 최근 새 문서 여섯 가운데 넷이 간선 없이 묶음에만 달려 있다. 추가 칸의 탐색 지시에서 간선 근거 문장을 먼저 찾게 순서를 바꿔 본다. 고인의 SNS 에 글 남기기는 talking-to-the-dead 와 겹쳐 쓰지 않았다. archive.org 의 잡지·JSTOR 초기 논문 평문, www.consumerreports.org, cylab.cmu.edu, www.dailian.co.kr, www.ajunews.com, financial-field.com 은 source-check 가 연다.
 - 칸 22 에서 time-speeding-up-with-age, refusing-to-give-personal-information, sharing-live-location 을 보강했다. 간선 근거는 셋 다 못 얻어 큐 priority 30 으로 남겼다. ec.europa.eu/eurostat 의 news 글, www.sciencetimes.co.kr, www.dutchnews.nl, mottpoll.org 는 source-check 가 연다. hansard.parliament.uk 검색은 봇 확인 페이지다.
 - 칸 21 에서 confiding-in-chatbots(#온라인 #마음), revisiting-former-workplace(#일 #관계)를 썼다. 뒤 문서는 문학·공공 파편과 간선이 없고, PLoS 파편[^2]은 돌아가지 않은 곳이 옛 일터라는 것이 앞 문장에만 있다. 검수에서 걸리면 문장을 좁히거나 바꾼다. www.aisi.gov.uk, www.cbc.ca, www.khan.co.kr, www.rand.org, seoul.co.kr, tractorbynet.com, journals.plos.org, president.jp, www.deccanherald.com 은 source-check 가 연다. ofcom.org.uk 는 봇 확인 페이지다.
