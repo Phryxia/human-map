@@ -30,7 +30,7 @@
 
 ## 결과
 
-없음.
+- [휴가 후유증](post-vacation-fatigue.md)
 
 ## 대립
 

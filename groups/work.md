@@ -59,6 +59,7 @@
 - [재직 중 이직 준비](../docs/job-hunting-while-employed.md) 직장인이 다니는 회사를 그만두지 않은 채 다른 일자리를 알아보며 회사 사람들이 눈치챌까 신경 쓴다.
 - [재택근무 중 더 오래 일하기](../docs/working-longer-at-home.md) 재택근무하는 사람이 집에서 일하면서 사업장에서 일할 때보다 더 오래 일한다.
 - [점심 휴식 거르고 일하기](../docs/skipping-lunch-break.md) 일하는 사람이 점심시간이나 휴게시간을 다 쓰지 않고 책상에서 먹거나 곧바로 일로 돌아간다.
+- [제 연장 빌려주지 않기](../docs/not-lending-ones-tools.md) 제 연장으로 일하는 사람이 그 연장을 동료나 남에게 빌려주지 않거나 손대지 못하게 한다.
 - [조용한 사직](../docs/quiet-quitting.md) 일하는 사람이 회사를 그만두지 않은 채 맡은 최소한의 일만 하고 그 이상은 애쓰지 않는다.
 - [좋은 말 뒤에 올 나쁜 말 미리 알아채기](../docs/sensing-the-but-after-praise.md) 좋은 말을 듣는 사람이 그 끝에 붙는 말이나 칭찬의 순서에서 뒤에 올 나쁜 말을 미리 알아채고 그 말을 기다린다.
 - [직장 내 괴롭힘 참고 넘기기](../docs/enduring-workplace-harassment.md) 직장에서 괴롭힘을 당한 사람이 회사나 기관에 알리지 않고 참거나 모르는 척한다.
@@ -76,6 +77,7 @@
 - [회식 참석 부담](../docs/company-dinner-pressure.md) 직장인이 회식을 부담스러워하면서도 빠졌을 때 상사나 동료가 어떻게 볼지 신경 쓰며 참석하거나 빠질 핑계를 찾는다.
 - [회식을 업무의 연장으로 느끼기](../docs/company-dinner-as-work.md) 회식에 나가는 직장인이 회식을 쉬는 자리가 아니라 근무 시간 밖으로 이어진 업무로 느낀다.
 - [회의 중 딴 일 하기](../docs/multitasking-in-meetings.md) 회의에 참석한 사람이 회의 도중 이메일 확인이나 다른 업무 같은 딴 일을 한다.
+- [휴가 후유증](../docs/post-vacation-fatigue.md) 휴가를 마치고 일터로 돌아온 사람이 한동안 피곤하고 무기력하며 울적해한다.
 - [휴가와 휴직 쓰기 망설이기](../docs/hesitating-to-take-leave.md) 휴가나 휴직을 쓸 수 있는 직장인이 동료에게 일이 넘어가는 부담과 직장의 눈치를 의식해 쓰기를 망설이거나 쓰지 않는다.
   - [아파도 출근하기](../docs/sickness-presenteeism.md)
   - [연차휴가 남기기](../docs/unused-annual-leave.md)
