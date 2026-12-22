@@ -4,7 +4,9 @@
 
 ## 다음 칸
 
-- 다음 칸은 19(추가, 새 문서 2)이다. 회차 번호는 506(파편 우선)이다. 다음 검수는 칸 24 이고 a1dcce2 부터 뽑는다.
+- 다음 칸은 20(보수, 문서 3)이다. 회차 번호는 507 이다. 큐 priority 50 에 새 문서 보강 항목들이 있다. 다음 검수는 칸 24 이고 a1dcce2 부터 뽑는다.
+- 칸 19 에서 time-speeding-up-with-age(#시간 #마음), sharing-live-location(#온라인 #관계)를 썼다. 큐의 "방학 끝 아쉬움과 개학" 은 first-day-nerves, faking-sick-to-skip-school 과 겹치는지 먼저 본다.
+- psychclassics.yorku.ca, www.mdpi.com 의 /htm, newscast.jp, markezine.jp, www.cnil.fr, www.frontiersin.org, aces.illinois.edu, bizhankook.com 은 source-check 가 연다. esafety.gov.au 와 ico.org.uk 는 서브 에이전트의 curl 에서 열리지 않았다.
 - 칸 18 에서 큐 priority 100 셋을 처리했다. 셋 다 서지나 제목에만 있는 낱말(나라 이름, 상황)이 문장에 들어 있었다. korea.kr 은 이 칸에서 홈부터 타임아웃이었고 source-check 는 소멸로 보지 않고 통과시켰다.
 - 칸 17 에서 refusing-to-give-personal-information(#온라인), layoff-survivor-guilt(#일 #마음)를 썼다. layoff-survivor-guilt 는 간선이 없고 공공 파편이 없다. pubmed 페이지는 요청 제한이 잦아 Europe PMC REST URL 로 적었다.
 - 칸 16 검수에서 또 나온 것: 파편이 일반론("바람직하지 않다")인데 서술은 겪은 일처럼 적기, 서지 제목에만 있는 낱말(집주인, 저소득 노인)을 문장에 넣기, 걱정의 방향 뒤집기. 문장을 쓸 때 주어와 방향을 파편과 한 번 더 견준다. 낙인("가난하게 보일까")과 수치심("가난한 사람이 부끄러워함")은 다른 것이라 간선으로 잇지 않는다.
