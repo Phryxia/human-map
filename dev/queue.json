@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-22T18:55:50.568Z",
-  "nextSeq": 8553,
-  "stops": 512,
+  "savedAt": "2026-12-22T21:05:28.406Z",
+  "nextSeq": 8559,
+  "stops": 513,
   "items": [
     {
       "id": "c7494b12",
@@ -91,6 +91,22 @@
       "note": "간선 없음, 공공·문학 없음. 예비 arxiv 1208.1544(2012), asiae 2026032000181152827(60.3%), SDMB 963144/3(가족이 써서 못 끊는다, unused-subscription 후보)",
       "createdAt": "2026-12-22T17:14:26.725Z",
       "seq": 8537
+    },
+    {
+      "id": "bfa4ea13",
+      "title": "ignoring-screen-time-limits 보강",
+      "priority": 50,
+      "note": "간선 없음, 공공 없음, 파편 4개가 2018~2025. 예비 europepmc PMC8132735 fullTextXML(Dennis 2021, guilt and shame), psychologicalscience.org observer screen-time-da(2026-08). bedtime-procrastination 관계 근거 약함",
+      "createdAt": "2026-12-22T21:05:16.604Z",
+      "seq": 8556
+    },
+    {
+      "id": "e888189d",
+      "title": "giving-extra-to-customers 보강",
+      "priority": 50,
+      "note": "학술·SNS 없음. 예비 knnews idxno=868956(2010), knnews idxno=1294403(2019, 손님마다 달리 줘서 싫다는 젊은이), springer s12571-023-01397-x(손님이 덤을 요구). haggling 관계 근거 약함",
+      "createdAt": "2026-12-22T21:05:16.695Z",
+      "seq": 8557
     },
     {
       "id": "bffda60d",
@@ -4013,12 +4029,12 @@
       "seq": 8503
     },
     {
-      "id": "e65b04ab",
-      "title": "스크린 타임 한도 알림 무시하기",
+      "id": "0d328740",
+      "title": "윗사람이 지나가면 하던 말 멈추기",
       "priority": 10,
-      "note": "칸 23 탐색에서 문서 없음 확인. 이웃 smartphone-checking-habit, bedtime-procrastination, psychological-reactance",
-      "createdAt": "2026-12-22T17:14:26.799Z",
-      "seq": 8538
+      "note": "칸 25 탐색에서 문서 없음 확인. 상대 후보 fear-of-the-boss, gossip, behaving-better-when-watched",
+      "createdAt": "2026-12-22T21:05:16.774Z",
+      "seq": 8558
     },
     {
       "id": "02b2f242",
