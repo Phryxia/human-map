@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 26(보수, 문서 3)이다. 회차 번호는 513 이다. 큐 priority 100 일곱(검수 2026-12-23 과 같은 커밋 문서 여섯, 빈대 문서 제목)부터 꺼낸다. 다음 검수는 칸 32 이고 32bd114 부터 뽑는다.
+- 다음 칸은 27(추가, 새 문서 2)이다. 회차 번호는 514(파편 우선)이다. 큐 priority 100 넷(sharing-live-location, sharing-streaming-accounts, time-speeding-up-with-age, 빈대 문서 제목)은 칸 28 보수에서 꺼낸다. 다음 검수는 칸 32 이고 32bd114 부터 뽑는다.
+- 칸 26 에서 세 문서를 이 세션이 직접 읽어 견줬다. 걸린 꼴은 "may", "かと思う" 같은 추정 어조를 단정으로 옮긴 것, 서지 제목에만 있는 수치를 문장에 넣은 것이다.
 - 칸 25 에서 ignoring-screen-time-limits(#온라인 #시간), giving-extra-to-customers(#일 #돈)를 썼다. 탐색 지시에서 간선 근거를 먼저 찾게 했더니 둘 가운데 하나가 간선을 얻었다. 요약은 파편에 글자로 있는 낱말만으로 썼다. m.dcinside.com 게시글, futurism.com, thetakeout.com, kyeonggi.com 은 source-check 가 연다. mediahub.seoul.go.kr 은 이번에 열렸다.
 - 칸 24 검수에서 다섯 문서가 모두 불합격이었다. 새로 본 꼴: 요약 문장에 파편이 받치지 않는 까닭("옮을까 봐")이나 받는 사람("아내나 어머니에게")을 적는 것, 보강 문단을 끼워 넣어 "같은 기관" 같은 가리킴말이 다른 출처로 읽히게 되는 것, who 절 안의 조건을 나란한 두 사실로 옮기는 것. 새 문서를 쓸 때 요약의 낱말 하나하나를 파편과 견주고, 문단을 끼울 때 앞뒤의 가리킴말을 본다. 서술 문단은 발행일 순으로 놓는 쪽이 순서 지적을 덜 받는다.
 - 큐 priority 100 에 같은 커밋 문서 여섯(post-vacation-fatigue, taking-a-break-from-social-media, privacy-concern, sharing-live-location, sharing-streaming-accounts, time-speeding-up-with-age)과 not-inviting-guests-during-bedbugs 제목 건이 있다. 칸 26 보수에서 먼저 본다.
