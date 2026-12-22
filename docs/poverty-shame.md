@@ -39,7 +39,6 @@
 - [가난 감추기](concealing-poverty.md)
 - [가난을 숨기려는 또래 관계 회피](poverty-peer-withdrawal.md)[^4]
 - [복지 급여 미신청](not-claiming-benefits.md)
-- [빈대 생긴 일 숨기기](hiding-bedbug-infestation.md)[^6]
 
 ## 대립
 
