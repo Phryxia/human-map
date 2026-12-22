@@ -8,7 +8,9 @@
 
 # 서술
 
-2025년 5월 캐나다 개인정보보호위원회 조사 보고[^5]에서 응답자의 78%는 프라이버시 걱정 때문에 기관이나 사업체에 개인정보를 내주기를 거부한 적이 있었다.
+2025년 5월 캐나다 개인정보보호위원회 조사 보고[^6]에서 응답자의 78%는 프라이버시 걱정 때문에 기관이나 사업체에 개인정보를 내주기를 거부한 적이 있었다.
+
+2024년 1월 유럽연합 통계청 글[^5]에 따르면 인터넷 이용자의 54%가 개인정보를 광고에 쓰도록 허락하기를 거부했고, 51%는 자기 지리적 위치에 접근하는 것을 제한하거나 거부했다.
 
 2017년 1월 같은 기관의 조사 보고[^4]에서는 82%가 요구받은 개인정보가 걱정되어 앱을 설치하지 않거나 지운 적이 있었고, 이 비율은 2012년 55%, 2014년 75%에서 올랐다.
 
@@ -30,7 +32,7 @@
 
 ## 원인
 
-- [개인정보 유출 걱정](privacy-concern.md)[^5]
+- [개인정보 유출 걱정](privacy-concern.md)[^6]
 
 ## 결과
 
@@ -46,4 +48,5 @@
 [^2]: [SNS] "I wanted to install Facebook on my Android device so I could share stuff on Facebook via the native "share" intent. Seeing the permission list made me reconsider." (나는 안드로이드 기기에 페이스북을 설치해 기본 "공유" 기능으로 페이스북에 이것저것 올리고 싶었다. 권한 목록을 보고 다시 생각하게 됐다.) — Hacker News 댓글, 2015-04-22, https://news.ycombinator.com/item?id=9422729, 2026-12-22 접속
 [^3]: [매체] "1일 한국정보화진흥원의 보고서에 따르면 미국 시장조사업체 퓨리서치센터가 성인 461명을 대상으로 실시한 조사에서 응답자의 60%가 모바일 앱을 설치하던 도중 개인정보에 대한 접근을 과도하게 요구해 설치를 중단한다고 답했다." — 김연지, 「무료 앱, 정말 공짜?…돈대신 개인정보 '줄줄'」, CBS노컷뉴스, 2015-12-02, https://www.nocutnews.co.kr/news/4512204, 2026-12-22 접속
 [^4]: [공공] "Eighty-two percent have not installed, or uninstalled, apps because they were concerned about the personal information they were asked to provide (up from 75% in 2014 and 55% in 2012)." (82퍼센트는 내놓으라고 요구받은 개인정보가 걱정되어 앱을 설치하지 않았거나 지웠다(2014년 75%, 2012년 55%에서 올랐다).) — Office of the Privacy Commissioner of Canada, "2016 Survey of Canadians on Privacy", 2017-01-26, https://www.priv.gc.ca/en/opc-actions-and-decisions/research/explore-privacy-research/2016/por_2016_12/, 2026-12-22 접속
-[^5]: [공공] "In terms of actions taken to protect their privacy, more than three-quarters (78%) have refused to provide an organization or business their personal information due to privacy concerns." (프라이버시를 지키려고 한 행동을 보면, 4분의 3이 넘는 사람(78%)이 프라이버시 걱정 때문에 기관이나 사업체에 개인정보를 내주기를 거부한 적이 있다.) — Office of the Privacy Commissioner of Canada, "2024-2025 Public Opinion Research on Privacy Issues", 2025-05-08, https://www.priv.gc.ca/en/opc-actions-and-decisions/research/explore-privacy-research/2025/por_ca_2024-25/, 2026-12-22 접속
+[^5]: [공공] "More than half (54%) of the internet users refused to allow the use of personal data for advertising, and just over half (51%) restricted or refused access to their geographical location." (인터넷 이용자의 절반 넘는 사람(54%)이 개인정보를 광고에 쓰도록 허락하기를 거부했고, 절반을 조금 넘는 사람(51%)이 자기 지리적 위치에 접근하는 것을 제한하거나 거부했다.) — Eurostat, "How internet users protected their data in 2023", 2024-01-26, https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20240126-1, 2026-12-22 접속
+[^6]: [공공] "In terms of actions taken to protect their privacy, more than three-quarters (78%) have refused to provide an organization or business their personal information due to privacy concerns." (프라이버시를 지키려고 한 행동을 보면, 4분의 3이 넘는 사람(78%)이 프라이버시 걱정 때문에 기관이나 사업체에 개인정보를 내주기를 거부한 적이 있다.) — Office of the Privacy Commissioner of Canada, "2024-2025 Public Opinion Research on Privacy Issues", 2025-05-08, https://www.priv.gc.ca/en/opc-actions-and-decisions/research/explore-privacy-research/2025/por_ca_2024-25/, 2026-12-22 접속

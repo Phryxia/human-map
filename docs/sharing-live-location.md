@@ -16,6 +16,10 @@
 
 2025년 9월 프랑스 개인정보 감독기관의 글[^5]은 위치 추적 장치와 스마트폰 앱이나 내장 기능이 때로 아이들을 따라가 보는 데 쓰인다고 적었다.
 
+2026년 6월 네덜란드 기사[^7]가 전한 시청자 패널 조사에서 6세에서 18세 사이 자녀를 둔 부모의 65%는 어떤 형태로든 위치 추적을 쓴다고 답했다.
+
+2026년 6월 미국의 조사 보고[^8]에서 부모의 절반쯤인 52%는 휴대전화나 비슷한 기기로 젊은 성인 자녀의 위치를 추적한다고 답했다.
+
 2025년 9월 논문[^4]은 연인에게 계속 켜 둔 위치 공유가 친밀함을 뜻하고, 이 설정이 바뀌면 의심을 낳는다고 적었다.
 
 2026년 5월 대학 기사[^6]에 따르면 친구 무리와 위치를 공유하는 사람은 다른 사람들이 자기 없이 모인 것을 알아차릴 때 놓칠까 두려운 마음을 느낄 수 있다.
@@ -50,3 +54,5 @@
 [^4]: [학술] "For couples, continuous location sharing represents intimacy and when this configuration changes, it leads to suspicion regarding questioning their motivations (Schneegass et al., 2021)." (연인에게 계속 이어지는 위치 공유는 친밀함을 나타내고, 이 설정이 바뀌면 상대의 동기를 묻는 의심으로 이어진다(Schneegass 외, 2021).) — Chia Shin Lin, "Privacy paradox among romantic couples: the use of location sharing apps", Frontiers in Human Dynamics, 2025-09-03, https://www.frontiersin.org/journals/human-dynamics/articles/10.3389/fhumd.2025.1553619/full, 2026-12-22 접속
 [^5]: [공공] "Les dispositifs de géolocalisation (Air Tags, traceurs GPS, montres ou jouets connectés, application ou fonction intégrée au smartphone etc.) sont parfois utilisés pour suivre les enfants." (위치 추적 장치(에어태그, GPS 추적기, 연결형 시계나 장난감, 스마트폰의 앱이나 내장 기능 등)는 때로 아이들을 따라가 보는 데 쓰인다.) — CNIL, "Géolocalisation des enfants : quels enjeux pour leur vie privée ?", 2025-09-22, https://www.cnil.fr/fr/geolocalisation-des-enfants-quels-enjeux-pour-leur-vie-privee, 2026-12-22 접속
 [^6]: [매체] "Location sharing with friend groups can also create a sense of FOMO, the fear of missing out, if you notice other people getting together without you." (친구 무리와 위치를 공유하면 다른 사람들이 당신 없이 모이는 것을 알아차릴 때 FOMO, 곧 놓칠까 하는 두려움이 생길 수도 있다.) — Marianne Stein, "How location sharing apps change the ways we communicate", University of Illinois College of ACES, 2026-05-18, https://aces.illinois.edu/node/2795, 2026-12-22 접속
+[^7]: [매체] "In the survey of RTL’s viewer panel, 65% of parents with children aged between 6 and 18 said they used some form of location tracking." (RTL 시청자 패널 조사에서 6세에서 18세 사이 자녀를 둔 부모의 65%가 어떤 형태로든 위치 추적을 쓴다고 답했다.) — Louis Gore-Langton, "Many Dutch parents track their children's location, survey finds", DutchNews.nl, 2026-06-02, https://www.dutchnews.nl/2026/06/many-dutch-parents-track-their-childrens-location-survey-finds/, 2026-12-22 접속
+[^8]: [학술] "About half (52%) of parents report tracking their young adult child’s location using a cell phone or similar device." (부모의 절반쯤(52%)은 휴대전화나 비슷한 기기로 젊은 성인 자녀의 위치를 추적한다고 답한다.) — Clark SJ, Gebremariam A, Schultz SL, Beel L, Woolford SJ, "Safety or surveillance: Tracking of young adults", C.S. Mott Children's Hospital National Poll on Children's Health, 2026-06-15, https://mottpoll.org/reports/safety-or-surveillance-tracking-young-adults, 2026-12-22 접속
