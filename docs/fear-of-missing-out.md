@@ -32,6 +32,7 @@
 
 - [나만 빼고 모인 것을 안 서운함](hurt-at-being-left-out.md)[^8]
 - [외로움](loneliness.md)[^9]
+- [가까운 사람과 실시간 위치 공유하기](sharing-live-location.md)
 
 ## 결과
 

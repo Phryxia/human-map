@@ -11,6 +11,7 @@
 - [걷기여행](../docs/walking-tours.md) 여가를 얻은 사람이 자연을 느끼거나 몸과 마음을 추스르려고 며칠씩 길을 걸으며 여행한다.
 - [굽는 중에 오븐 문 열어 보기](../docs/peeking-into-the-oven.md) 오븐으로 음식을 굽는 사람이 다 익기 전에 오븐 문을 열고 안을 들여다본다.
 - [김 서린 유리에 손가락으로 쓰기](../docs/writing-on-fogged-glass.md) 김이나 성에가 낀 유리창이나 거울 앞에 선 사람이 손가락으로 이름이나 글귀, 그림을 쓴다.
+- [나이 들수록 시간이 빨리 간다는 느낌](../docs/time-speeding-up-with-age.md) 나이를 먹은 사람이 지나간 한 해나 십 년을 어릴 때보다 훨씬 빨리 지나갔다고 느낀다.
 - [남은 날 세기](../docs/counting-down-the-days.md) 기다리는 날이 있는 사람이 그날까지 남은 날수를 세거나 지나간 날을 달력에서 하나씩 지운다.
   - [월급날 기다리기](../docs/waiting-for-payday.md)
 - [낮잠](../docs/daytime-napping.md) 낮에 졸리거나 지친 사람이 점심 뒤나 오후에 잠깐 잔다.
