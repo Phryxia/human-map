@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-22T06:51:03.957Z",
-  "nextSeq": 8517,
-  "stops": 506,
+  "savedAt": "2026-12-22T08:56:55.969Z",
+  "nextSeq": 8521,
+  "stops": 507,
   "items": [
     {
       "id": "e46429c3",
@@ -35,6 +35,22 @@
       "note": "칸 17. 공공 둘이 모두 priv.gc.ca 다. privacy-paradox 와의 대립 근거도 본다",
       "createdAt": "2026-12-22T05:05:59.820Z",
       "seq": 8516
+    },
+    {
+      "id": "96843096",
+      "title": "time-speeding-up-with-age: 공공 파편과 feeling-rushed 관계 근거 찾기",
+      "priority": 50,
+      "note": "칸 19 에서 간선 없이 묶음에만 뒀다. [^4] 는 related 라 간선으로 긋지 않았다. 예비 후보 sciencetimes.co.kr 2018-05-03 50세 이상 응답(나타나지 않는 조건)",
+      "createdAt": "2026-12-22T08:56:42.688Z",
+      "seq": 8519
+    },
+    {
+      "id": "e7ed9cb5",
+      "title": "sharing-live-location: 부모의 자녀 위치 확인 파편 보강",
+      "priority": 50,
+      "note": "칸 19. 예비 후보 dutchnews.nl 2026-06-02 62% almost never checked, news-medical 20260615 always on. waiting-up-for-family 관계도 본다",
+      "createdAt": "2026-12-22T08:56:42.772Z",
+      "seq": 8520
     },
     {
       "id": "bffda60d",
@@ -3931,14 +3947,6 @@
       "note": "칸 15 탐색에서 find 방학, 개학 없음. #시간",
       "createdAt": "2026-12-22T01:02:54.770Z",
       "seq": 8503
-    },
-    {
-      "id": "827145de",
-      "title": "나이 들수록 시간이 빨리 간다고 느끼기",
-      "priority": 10,
-      "note": "칸 15 탐색에서 find time flies 없음. grep 은 안 해 봄. #시간",
-      "createdAt": "2026-12-22T01:02:54.844Z",
-      "seq": 8504
     },
     {
       "id": "02b2f242",
