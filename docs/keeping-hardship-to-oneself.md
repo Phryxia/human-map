@@ -36,7 +36,7 @@
 
 ## 결과
 
-없음.
+- [챗봇에게 고민 털어놓기](confiding-in-chatbots.md)
 
 ## 대립
 
