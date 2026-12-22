@@ -32,7 +32,7 @@
 
 ## 결과
 
-없음.
+- [덤 얹어 주기](giving-extra-to-customers.md)
 
 ## 대립
 

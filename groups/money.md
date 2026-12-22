@@ -31,6 +31,7 @@
 - [낱개 담배 사 피우기](../docs/buying-single-cigarettes.md) 흡연자가 담배를 한 갑이 아니라 한 개비씩 사서 피운다.
 - [냉장고 속 남은 음식 잊고 버리기](../docs/forgotten-fridge-leftovers.md) 먹다 남은 음식을 나중에 먹으려고 냉장고에 넣어 둔 사람이 그것을 먹지 않고 있다가 버린다.
 - [더 받은 거스름돈 돌려주지 않기](../docs/keeping-excess-change.md) 가게에서 거스름돈을 더 받은 손님이 그것을 알고도 돌려주지 않는다.
+- [덤 얹어 주기](../docs/giving-extra-to-customers.md) 가게나 시장에서 물건을 파는 사람이 손님에게 산 것보다 조금 더 얹어 준다.
 - [돈 걱정](../docs/money-worry.md) 돈 사정을 생각하는 사람이 돈이 모자랄까 봐 걱정하고 불안해한다.
   - [소득 상실 우려](../docs/income-loss-worry.md)
 - [돈 쓰기 아까워하기](../docs/tightwad-spending.md) 돈을 낼 때의 괴로움을 미리 느끼는 사람이 스스로 바라는 것보다 적게 쓴다.

@@ -41,6 +41,7 @@
 - [소셜 미디어 쉬기](../docs/taking-a-break-from-social-media.md) 소셜 미디어를 쓰던 사람이 앱을 지우거나 계정을 닫고 한동안 또는 아예 쓰지 않는다.
 - [스마트폰 확인 습관](../docs/smartphone-checking-habit.md) 스마트폰 이용자가 화면을 짧게 자주 들여다보다가 다른 일로 넘어가 쓰는 시간이 늘고 그 시간을 조절하지 못한다.
   - [틈날 때마다 휴대폰 집기](../docs/picking-up-phone-in-idle-moments.md)
+- [스크린 타임 제한 무시하기](../docs/ignoring-screen-time-limits.md) 휴대전화에 사용 시간 제한을 걸어 둔 사람이 제한에 닿으면 제한 무시를 누르고 계속 쓴다.
 - [스트리밍 계정 같이 쓰기](../docs/sharing-streaming-accounts.md) 스트리밍 서비스에 가입한 사람이 로그인 정보를 다른 사람에게 알려 주어 한 계정을 여럿이 같이 쓴다.
 - [써 놓고 내보내지 않기](../docs/writing-without-sending.md) 메시지나 게시물을 쓴 사람이 보내거나 올리기 전에 그만두고 지우거나 남겨 둔다.
   - [게시 직전 자기검열](../docs/last-minute-self-censorship.md)
