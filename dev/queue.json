@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-22T11:21:25.706Z",
-  "nextSeq": 8521,
-  "stops": 508,
+  "savedAt": "2026-12-22T13:01:39.447Z",
+  "nextSeq": 8527,
+  "stops": 509,
   "items": [
     {
       "id": "de339fce",
@@ -27,6 +27,22 @@
       "note": "칸 19. 예비 후보 dutchnews.nl 2026-06-02 62% almost never checked, news-medical 20260615 always on. waiting-up-for-family 관계도 본다",
       "createdAt": "2026-12-22T08:56:42.772Z",
       "seq": 8520
+    },
+    {
+      "id": "ca216050",
+      "title": "revisiting-former-workplace 보강",
+      "priority": 50,
+      "note": "간선 없음. 문학·공공 파편 없음. 원인 retirement-emptiness 후보는 president.jp 114505 의 추정문뿐(문단 경계). Lamb Superannuated Man 은 이미 4개 문서가 써서 피함",
+      "createdAt": "2026-12-22T13:01:27.281Z",
+      "seq": 8524
+    },
+    {
+      "id": "42f2eaca",
+      "title": "confiding-in-chatbots 보강",
+      "priority": 50,
+      "note": "2014 neurosciencenews psychology-virtual-human-patients-1177(가상 인간에게 더 털어놓음, fear-of-negative-evaluation 원인 후보), 결과 loneliness 후보 hai.stanford.edu. 1990년 전 파편 없음(ELIZA 는 2025 글로만)",
+      "createdAt": "2026-12-22T13:01:27.377Z",
+      "seq": 8525
     },
     {
       "id": "bffda60d",
@@ -3923,6 +3939,14 @@
       "note": "칸 15 탐색에서 find 방학, 개학 없음. #시간",
       "createdAt": "2026-12-22T01:02:54.770Z",
       "seq": 8503
+    },
+    {
+      "id": "e6bab255",
+      "title": "스트리밍 계정 같이 쓰기",
+      "priority": 10,
+      "note": "칸 21 탐색에서 문서 없음 확인. 고인의 SNS 에 글 남기기, 스크린 타임 제한 무시도 문서 없음",
+      "createdAt": "2026-12-22T13:01:27.472Z",
+      "seq": 8526
     },
     {
       "id": "02b2f242",
