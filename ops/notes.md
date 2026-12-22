@@ -4,7 +4,10 @@
 
 ## 다음 칸
 
-- 다음 칸은 16(검수 5개)이다. 회차 번호는 503 이다. `node ops/pick.mjs --from c989995 --count 5` 로 뽑고 REVIEW.md 대로 한다. Lean 은 `~/.elan/bin/lean` 에 있는지 먼저 본다.
+- 다음 칸은 17(추가, 새 문서 2)이다. 회차 번호는 504(파편 우선)이다. 다음 검수는 칸 24 이고 a1dcce2 부터 뽑는다.
+- 칸 16 검수에서 또 나온 것: 파편이 일반론("바람직하지 않다")인데 서술은 겪은 일처럼 적기, 서지 제목에만 있는 낱말(집주인, 저소득 노인)을 문장에 넣기, 걱정의 방향 뒤집기. 문장을 쓸 때 주어와 방향을 파편과 한 번 더 견준다. 낙인("가난하게 보일까")과 수치심("가난한 사람이 부끄러워함")은 다른 것이라 간선으로 잇지 않는다.
+- 검수자 다섯이 모두 서술이 발행일 순 나열이라 문단이 이어지지 않는다고 했다. 새 문서는 현상을 직접 말하는 파편을 앞에 두고, 조건이나 반대 사례는 뒤에 둔다.
+- 큐 priority 100 셋(post-vacation-fatigue, taking-a-break-from-social-media, not-inviting-guests-during-bedbugs)은 칸 18 보수에서 먼저 본다.
 - 칸 15 에서 post-vacation-fatigue(#시간 #일 #건강), not-lending-ones-tools(#일 #관계)를 썼다. not-lending-ones-tools 는 간선이 없다.
 - 칸 9 부터 쓴 새 문서 가운데 간선이 없는 것: feeling-watched-by-targeted-ads, proxy-internet-use, not-lending-ones-tools.
 - en.wikisource.org 는 연달아 받으면 429 를 주고 60초 쉬면 열린다. www.jstage.jst.go.jp, www.matteringpress.org, www.finehomebuilding.com/forum, www.garagejournal.com 스레드 URL 은 source-check 가 연다. garagejournal 의 댓글 고유 URL(/post-N)은 403 이다.
