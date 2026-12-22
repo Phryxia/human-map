@@ -4,7 +4,10 @@
 
 ## 다음 칸
 
-- 다음 칸은 15(추가, 새 문서 2)이다. 회차 번호는 502(파편 우선)이다. 다음 검수는 칸 16 이고 직전 검수 커밋 c989995 부터 뽑는다.
+- 다음 칸은 16(검수 5개)이다. 회차 번호는 503 이다. `node ops/pick.mjs --from c989995 --count 5` 로 뽑고 REVIEW.md 대로 한다. Lean 은 `~/.elan/bin/lean` 에 있는지 먼저 본다.
+- 칸 15 에서 post-vacation-fatigue(#시간 #일 #건강), not-lending-ones-tools(#일 #관계)를 썼다. not-lending-ones-tools 는 간선이 없다.
+- 칸 9 부터 쓴 새 문서 가운데 간선이 없는 것: feeling-watched-by-targeted-ads, proxy-internet-use, not-lending-ones-tools.
+- en.wikisource.org 는 연달아 받으면 429 를 주고 60초 쉬면 열린다. www.jstage.jst.go.jp, www.matteringpress.org, www.finehomebuilding.com/forum, www.garagejournal.com 스레드 URL 은 source-check 가 연다. garagejournal 의 댓글 고유 URL(/post-N)은 403 이다.
 - 칸 14 에서 간선 없는 새 문서 셋을 보강했다. feeling-watched-by-targeted-ads 와 privacy-concern, proxy-internet-use 와 computer-anxiety·help-seeking-avoidance 사이는 한 문장으로 받치는 파편을 찾지 못해 긋지 않았다. 둘은 여전히 간선이 없다.
 - 예비 후보(source-check 안 거침): v.daum.net/v/Y0W4hShDPs 2026-07-28 "자녀에게 또 부탁하면 답답한 사람으로 보일까 마음이 불편해집니다"(채널 글이라 출처 성격 확인 필요), ideas.repec.org/a/eme/ebhrmp/ebhrm-03-2022-0073.html reluctant stayers 정의, api.crossref.org/works/10.1177/14614448211068437 Marler·Hargittai 초록.
 - ideas.repec.org 의 연도만 있는 파편은 같은 해의 날짜 있는 파편 앞에 두면 validate 가 통과한다.

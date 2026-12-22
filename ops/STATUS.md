@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 15 (추가)
-- 문서 1464, 큐 492, 열린 이슈 없음
+- 다음 칸 번호: 16 (검수)
+- 문서 1466, 큐 496, 열린 이슈 없음
 - 직전 검수 커밋: c989995
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -42,3 +42,4 @@
 | 12-22 03:57 | 12 | 보수 | 3 | 0 | b98f20b | waiting-for-payday(1918 일본어 문학, 공공), secret-nicknames-for-superiors(2007 SNS, 별명을 붙이지 않는 경우), flow(묶음을 judgment-biases 로). 새 파편 3개 VERIFIED |
 | 12-22 06:00 | 13 | 추가 | 2 | 0 | aa85872 | proxy-internet-use(간선 없음), carrying-a-resignation-letter(간선 없음). 파편 10개 VERIFIED |
 | 12-22 08:00 | 14 | 보수 | 3 | 0 | 41a9844 | carrying-a-resignation-letter(파편 2개, 원인 money-worry), feeling-watched-by-targeted-ads(2023 학술), proxy-internet-use(2025 SNS). 새 파편 4개 VERIFIED |
+| 12-22 10:02 | 15 | 추가 | 2 | 0 | d3230f5 | post-vacation-fatigue(원인 jet-lag), not-lending-ones-tools(간선 없음). 파편 10개 VERIFIED |
