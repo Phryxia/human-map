@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 22(보수, 문서 3)이다. 회차 번호는 509 이다. 다음 검수는 칸 24 이고 a1dcce2 부터 뽑는다.
+- 다음 칸은 23(추가, 새 문서 2)이다. 회차 번호는 510(파편 우선)이다. 다음 검수는 칸 24 이고 a1dcce2 부터 뽑는다.
+- 칸 22 에서 time-speeding-up-with-age, refusing-to-give-personal-information, sharing-live-location 을 보강했다. 간선 근거는 셋 다 못 얻어 큐 priority 30 으로 남겼다. ec.europa.eu/eurostat 의 news 글, www.sciencetimes.co.kr, www.dutchnews.nl, mottpoll.org 는 source-check 가 연다. hansard.parliament.uk 검색은 봇 확인 페이지다.
 - 칸 21 에서 confiding-in-chatbots(#온라인 #마음), revisiting-former-workplace(#일 #관계)를 썼다. 뒤 문서는 문학·공공 파편과 간선이 없고, PLoS 파편[^2]은 돌아가지 않은 곳이 옛 일터라는 것이 앞 문장에만 있다. 검수에서 걸리면 문장을 좁히거나 바꾼다. www.aisi.gov.uk, www.cbc.ca, www.khan.co.kr, www.rand.org, seoul.co.kr, tractorbynet.com, journals.plos.org, president.jp, www.deccanherald.com 은 source-check 가 연다. ofcom.org.uk 는 봇 확인 페이지다.
 - 칸 20 에서 not-lending-ones-tools, layoff-survivor-guilt, post-vacation-fatigue 를 보강했다. 셋 다 새 간선은 긋지 못했다. 상위 post-event-blues 를 받칠 글(psychologytoday 202307 post-event-sadness, healthywomen post-vacation-depression-is-real)은 일터 복귀를 말하지 않아 쓰지 않았다.
 - archive.org/download/<id>/<id>_djvu.txt 의 평문 OCR 은 source-check 가 열고 줄바꿈과 겹친 공백을 넘어 맞춘다. 하이픈 줄바꿈이나 OCR 오자가 낀 문장은 못 쓴다. ERIC 문서는 이 길로 1990년 전 공공·학술 파편을 얻을 수 있다. army.mil 은 curl UA 로만 열리는데 source-check 는 통과했다. trove.nla.gov.au 는 봇 확인 페이지다.
