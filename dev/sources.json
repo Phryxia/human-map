@@ -48028,7 +48028,7 @@
   "https://www.korea.kr/news/cultureView.do?newsId=148841746": {
     "first": "2026-12-22",
     "last": "2026-12-22",
-    "result": "VERIFIED",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-12-22"
   },
   "https://en.wikisource.org/wiki/Walden_(1854)_Thoreau/Economy": {
@@ -48122,6 +48122,12 @@
     "lastVerified": "2026-12-22"
   },
   "https://www.cbsnews.com/news/layoff-survivor-guilt-tech-layoffs/": {
+    "first": "2026-12-22",
+    "last": "2026-12-22",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-22"
+  },
+  "https://mediahub.seoul.go.kr/archives/590433": {
     "first": "2026-12-22",
     "last": "2026-12-22",
     "result": "VERIFIED",
