@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 23 (추가)
-- 문서 1472, 큐 499, 열린 이슈 없음
+- 다음 칸 번호: 24 (검수)
+- 문서 1474, 큐 501, 열린 이슈 없음
 - 직전 검수 커밋: a1dcce2
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -52,3 +52,4 @@
 | 12-22 20:21 | 20 | 보수 | 3 | 0 | 4262ba9 | not-lending-ones-tools(1982 공공, 2020 매체), layoff-survivor-guilt(1983 학술, 2009 공공), post-vacation-fatigue(1987 공공, 2025 학술 둘). 새 파편 7개 VERIFIED |
 | 12-22 22:01 | 21 | 추가 | 2 | 0 | a46b497 | confiding-in-chatbots(원인 keeping-hardship-to-oneself), revisiting-former-workplace(간선 없음). 파편 11개 VERIFIED |
 | 12-22 23:59 | 22 | 보수 | 3 | 0 | c080d77 | time-speeding-up-with-age(2010 학술, 2018 매체), refusing-to-give-personal-information(2024 공공), sharing-live-location(2026 매체, 학술). 새 파편 5개 VERIFIED, 새 간선 없음 |
+| 12-23 02:14 | 23 | 추가 | 2 | 0 | 2e6212c | sharing-streaming-accounts(간선 없음), handing-over-whole-pay(간선 없음). 파편 11개 VERIFIED |
