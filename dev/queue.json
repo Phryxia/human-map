@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-22T22:49:05.988Z",
-  "nextSeq": 8559,
-  "stops": 514,
+  "savedAt": "2026-12-23T01:11:46.297Z",
+  "nextSeq": 8565,
+  "stops": 515,
   "items": [
     {
       "id": "94a59e03",
@@ -83,6 +83,22 @@
       "note": "학술·SNS 없음. 예비 knnews idxno=868956(2010), knnews idxno=1294403(2019, 손님마다 달리 줘서 싫다는 젊은이), springer s12571-023-01397-x(손님이 덤을 요구). haggling 관계 근거 약함",
       "createdAt": "2026-12-22T21:05:16.695Z",
       "seq": 8557
+    },
+    {
+      "id": "7071e5f5",
+      "title": "deleting-old-posts 보강",
+      "priority": 50,
+      "note": "공공 없음, 파편 4개가 2020~2026. 예비 newsis NISX20240522_0002744839(2024 지우개 서비스 후기), EC 보도자료 IP/11/742 JSON(2011, 지우고 싶어 한다 75%)",
+      "createdAt": "2026-12-23T01:11:31.596Z",
+      "seq": 8562
+    },
+    {
+      "id": "279ffb81",
+      "title": "admiring-ones-finished-work 보강",
+      "priority": 50,
+      "note": "간선 없음, 공공 없음. 상대 후보 vegetable-gardening, flow. 예비 v.daum.net/v/20130505163406736(2013 벽화, 실명 붙은 문장이라 따옴표 안만), HN 36551684(step back and admire)",
+      "createdAt": "2026-12-23T01:11:31.695Z",
+      "seq": 8563
     },
     {
       "id": "bffda60d",
@@ -4011,6 +4027,14 @@
       "note": "칸 25 탐색에서 문서 없음 확인. 상대 후보 fear-of-the-boss, gossip, behaving-better-when-watched",
       "createdAt": "2026-12-22T21:05:16.774Z",
       "seq": 8558
+    },
+    {
+      "id": "8117e138",
+      "title": "인터넷 방문 기록 지우기",
+      "priority": 10,
+      "note": "칸 27 탐색에서 문서 없음 확인. statcan dq191029a(2019, 61% deleting browser history, 200자 세어 볼 것), livescience 21156(2012), HN 44691846. 한국어 파편과 간선 근거 못 찾음",
+      "createdAt": "2026-12-23T01:11:31.775Z",
+      "seq": 8564
     },
     {
       "id": "02b2f242",
