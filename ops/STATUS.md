@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 31 (추가)
-- 문서 1480, 큐 507, 열린 이슈 없음
+- 다음 칸 번호: 32 (검수)
+- 문서 1482, 큐 509, 열린 이슈 없음
 - 직전 검수 커밋: 32bd114
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -62,3 +62,4 @@
 | 12-23 11:49 | 28 | 보수 | 3 | 0 | 2c4be6f | 검수가 넣은 큐 셋. sharing-live-location(파편에 없는 나라 이름 셋, [^4], [^6]), sharing-streaming-accounts([^2] most likely), time-speeding-up-with-age(나라 이름, [^2], [^5]). 세 문서 문단을 발행일 순으로 |
 | 12-23 13:59 | 29 | 추가 | 2 | 0 | 3f210e8 | dozing-off-at-work(원인 boredom), clearing-browser-history(원인 privacy-concern, 근거 각주 없음). 파편 12개 VERIFIED |
 | 12-23 15:57 | 30 | 보수 | 3 | 0 | 9547a15 | not-inviting-guests-during-bedbugs(제목), confiding-in-chatbots(2016 매체), revisiting-former-workplace(2014 매체, 2023 공공). 새 파편 3개 VERIFIED, 새 간선 없음 |
+| 12-23 18:12 | 31 | 추가 | 2 | 0 | e8836d3 | denying-location-access(원인 privacy-concern), collecting-for-leaving-gifts(원인 difficulty-saying-no). 파편 10개 VERIFIED. 커밋 둘(3780b26, e8836d3) |
