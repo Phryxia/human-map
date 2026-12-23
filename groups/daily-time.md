@@ -29,6 +29,7 @@
 - [따뜻한 물 나올 때까지 물 틀어 두기](../docs/running-water-until-it-warms.md) 샤워하거나 설거지하려는 사람이 따뜻한 물이 나올 때까지 수도나 샤워기를 틀어 두고 기다린다.
 - [뜨거운 음식 불어 식히기](../docs/blowing-on-hot-food.md) 뜨거운 음식이나 음료를 먹으려는 사람이 입으로 불어 식힌다.
 - [뜨거운 탕에 오래 몸 담그기](../docs/soaking-long-in-hot-baths.md) 추운 계절에 집에서 욕조에 드는 사람이 뜨거운 물에 오래 몸을 담근다.
+- [막차 시간에 맞춰 자리 뜨기](../docs/leaving-early-for-the-last-train.md) 밖에 있는 사람이 막차를 놓치지 않으려고 자리를 일찍 뜨거나 일을 접고 서둘러 돌아간다.
 - [먹기 시작하면 도는 입맛](../docs/appetite-comes-with-eating.md) 음식을 몇 입 먹은 사람이 먹기 전보다 허기와 먹고 싶은 마음을 더 크게 느낀다.
 - [먹방 시청](../docs/watching-mukbang.md) 사람들이 남이 음식을 먹는 방송을 찾아 보며 대리 만족을 느끼거나 외로움을 덜어 낸다.
 - [멍때리기](../docs/zoning-out.md) 사람이 불이나 물, 풍경 같은 한곳을 바라보며 아무 생각도 행동도 하지 않고 멍하니 있다.

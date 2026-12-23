@@ -35,6 +35,7 @@
 ## 결과
 
 - [지어낸 핑계로 약속 빠지기](making-excuses-to-skip-plans.md)[^5]
+- [막차 시간에 맞춰 자리 뜨기](leaving-early-for-the-last-train.md)
 
 ## 대립
 

@@ -48725,5 +48725,83 @@
     "last": "2026-12-23",
     "result": "VERIFIED",
     "lastVerified": "2026-12-23"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:11035893%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:11929503%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:22137465%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37051735%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://www.cdc.gov/nchs/products/databriefs/db482.htm": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://news.ycombinator.com/item?id=38063290": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://n.news.naver.com/article/081/0003623648": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://www.aozora.gr.jp/cards/001311/files/49827_36892.html": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://www.aozora.gr.jp/cards/001562/files/55264_50698.html": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=120114319X00920200407_096&recordPacking=json": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://n.news.naver.com/article/016/0001980171": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://boards.straightdope.com/t/if-you-live-in-the-suburbs-of-a-major-city-how-often-do-you-go-to-the-city-except-for-work/1030078/122": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://m.dcinside.com/board/electricguitar/4446293": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
   }
 }

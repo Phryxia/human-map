@@ -32,7 +32,7 @@
 
 ## 원인
 
-없음.
+- [인터넷에서 건강 정보 찾아보기](seeking-health-information-online.md)
 
 ## 결과
 

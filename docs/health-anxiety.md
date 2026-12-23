@@ -41,6 +41,7 @@
 ## 결과
 
 - [여러 병원 전전하기](doctor-shopping.md)[^4]
+- [인터넷에서 건강 정보 찾아보기](seeking-health-information-online.md)
 
 ## 대립
 
