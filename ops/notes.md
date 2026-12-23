@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 35(추가, 새 문서 2)이다. 회차 번호는 522(파편 우선)이다. 큐 priority 100 은 없다. 다음 검수는 칸 40 이고 f85e762 부터 뽑는다.
+- 다음 칸은 36(보수, 문서 3)이다. 회차 번호는 523 이다. 큐 priority 100 은 없으니 priority 50 에서 셋을 고른다. 다음 검수는 칸 40 이고 f85e762 부터 뽑는다.
+- 칸 35 에서 seeking-health-information-online(#온라인 #건강), leaving-early-for-the-last-train(#시간 #일)을 썼다. 탐색 지시에 현상을 미리 정해 주고 간선 근거를 첫 순서로 적으니 둘 다 간선을 얻었다. 青空文庫 본문은 Shift_JIS 인데 source-check 가 열었다. 일본 국회 회의록 speechID 주소, cdc.gov/nchs databriefs(대시가 엔티티), n.news.naver.com 도 VERIFIED 였다.
 - 칸 34 에서 큐 p100 둘은 이 세션이 직접 파편과 견줬고 고칠 것이 한 자리씩뿐이었다. 요즘 새 문서는 간선 없이 서는 일이 잦다(칸 33 의 둘, 칸 27 의 하나). 추가 칸의 탐색 지시에서 간선 근거를 먼저 찾게 한 것이 지켜지지 않을 때가 있다.
 - 칸 33 에서 video-calling-distant-family(#온라인 #관계), slacking-when-boss-is-away(#일 #관계)를 썼다. 둘 다 간선이 없다. bostonglobe.com 은 curl 로는 문장이 보이나 source-check 는 NOT_FOUND 였다. n.news.naver.com/article 주소는 source-check 가 연다. m.search.naver.com 뉴스 검색(iPhone UA)이 Daum 검색 캡차의 우회로가 된다.
 - 칸 32 검수에서 걸린 꼴은 초록의 다른 문장에 있던 수치를 한 문장짜리 파편에 기대어 적은 것(boredom [^6]), 조건 이름을 자극 이름으로 바꿔 적은 것(같은 문서 [^5]), 대명사 them 의 대상을 정해 옮긴 것(빈대 문서 [^3])이다. 검수자는 파편에 없어서 뺀 나라 이름을 손실로 적는다. 손실로 치지 않았다.
