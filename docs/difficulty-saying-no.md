@@ -33,7 +33,7 @@
 
 ## 결과
 
-없음.
+- [떠나는 사람 선물 값 걷기](collecting-for-leaving-gifts.md)
 
 ## 대립
 

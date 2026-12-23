@@ -393,6 +393,7 @@
 - [따뜻한 물 나올 때까지 물 틀어 두기](docs/running-water-until-it-warms.md) ([시간과 하루 습관](groups/daily-time.md))
 - [딴생각](docs/mind-wandering.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [딸꾹질 멈추려고 민간요법 써 보기](docs/trying-hiccup-remedies.md) ([건강과 위험](groups/health-and-safety.md))
+- [떠나는 사람 선물 값 걷기](docs/collecting-for-leaving-gifts.md) ([일터와 일자리](groups/work.md))
 - [떠난 사람과 다니던 장소 피하기](docs/avoiding-places-of-the-lost.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
 - [또래 유행 따라 사기](docs/following-peer-fashion.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [또래 음주량 과대 추정](docs/overestimating-peer-drinking.md) ([시민 참여와 공공의 일](groups/civic-life.md))

@@ -24,6 +24,7 @@
 - [노년의 계속 일하기 희망](../docs/wanting-to-keep-working-in-old-age.md) 나이가 든 사람이 은퇴할 나이가 지나도 일을 이어 가기를 바란다.
 - [노인의 폐지 줍기](../docs/collecting-scrap-paper-in-old-age.md) 나이 든 사람이 길에서 폐지를 주워 고물상에 팔아 돈을 번다.
 - [동료의 냄새 거슬려 하기](../docs/coworker-odor-annoyance.md) 직장인이 함께 일하는 사람의 몸 냄새나 담배 냄새를 견디기 힘들어한다.
+- [떠나는 사람 선물 값 걷기](../docs/collecting-for-leaving-gifts.md) 직장 사람들이 일터를 떠나는 사람에게 줄 선물 값을 걷는다.
 - [면접 불안](../docs/job-interview-anxiety.md) 채용 면접을 앞두거나 면접을 보는 구직자가 불안해하고 몸이 떨린다.
 - [무급 초과근무](../docs/unpaid-overtime.md) 피고용자가 정해진 근무 시간을 넘겨 일하고 그 시간의 임금을 받지 않는다.
 - [문 열고 냉방 영업](../docs/open-door-air-conditioning.md) 가게 주인이 냉방을 켠 채 손님이 들어오기 쉽도록 출입문을 열어 두고 영업한다.
