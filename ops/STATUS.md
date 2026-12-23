@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 29 (추가)
-- 문서 1478, 큐 507, 열린 이슈 없음
+- 다음 칸 번호: 30 (보수)
+- 문서 1480, 큐 508, 열린 이슈 없음
 - 직전 검수 커밋: 32bd114
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -60,3 +60,4 @@
 | 12-23 07:48 | 26 | 보수 | 3 | 0 | 61439b9 | 검수가 넣은 큐 셋. post-vacation-fatigue([^1] 추정 어조), taking-a-break-from-social-media(요약, [^5]), privacy-concern([^4] 제목에만 있던 수치, [^7], [^9]) |
 | 12-23 10:11 | 27 | 추가 | 2 | 0 | 56ef826 | deleting-old-posts(원인 online-self-disclosure, 하위 deleting-posts-with-few-reactions), admiring-ones-finished-work(간선 없음). 파편 9개 VERIFIED |
 | 12-23 11:49 | 28 | 보수 | 3 | 0 | 2c4be6f | 검수가 넣은 큐 셋. sharing-live-location(파편에 없는 나라 이름 셋, [^4], [^6]), sharing-streaming-accounts([^2] most likely), time-speeding-up-with-age(나라 이름, [^2], [^5]). 세 문서 문단을 발행일 순으로 |
+| 12-23 13:59 | 29 | 추가 | 2 | 0 | 3f210e8 | dozing-off-at-work(원인 boredom), clearing-browser-history(원인 privacy-concern, 근거 각주 없음). 파편 12개 VERIFIED |
