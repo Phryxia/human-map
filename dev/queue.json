@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-23T17:03:34.144Z",
-  "nextSeq": 8593,
-  "stops": 523,
+  "savedAt": "2026-12-23T18:49:16.704Z",
+  "nextSeq": 8599,
+  "stops": 524,
   "items": [
     {
       "id": "12445d9f",
@@ -69,14 +69,6 @@
       "seq": 8568
     },
     {
-      "id": "ff3268d3",
-      "title": "collecting-for-leaving-gifts 보강",
-      "priority": 50,
-      "note": "종류가 SNS·매체 둘뿐. 1990년 전 파편 없음. 예비 straightdope 600249/6(2011, they usually collect for a going away gift), instantprint workplace-collections(2023, 자사 설문), kokkai speechID=115314601X00520011108_074(2001, 餞別金 徴収, 우편국장회라 어긋남), archive.org the-telegraphist-vol-2-5(1880년대, 실명 없는 문장 못 찾음)",
-      "createdAt": "2026-12-23T09:12:44.304Z",
-      "seq": 8575
-    },
-    {
       "id": "6c2ded53",
       "title": "denying-location-access 보강",
       "priority": 50,
@@ -93,28 +85,12 @@
       "seq": 8582
     },
     {
-      "id": "df71908c",
-      "title": "video-calling-distant-family 보강",
-      "priority": 50,
-      "note": "간선 없음, 한국어 파편 없음. 예비: eurostat ddn-20210126-2(2021, telephone or video calls 60%), JMIR Aging EXT_ID:37191951(대면 방문의 부실한 대용), bostonglobe 2012 는 source-check NOT_FOUND. skipping-holiday-homecoming, loneliness 와 관계 볼 것",
-      "createdAt": "2026-12-23T12:57:17.506Z",
-      "seq": 8586
-    },
-    {
       "id": "0f954001",
       "title": "leaving-early-for-the-last-train 보강",
       "priority": 50,
       "note": "학술 파편 없음, 원인 간선 company-dinner-pressure 에 근거 각주 없음. 예비: hpp.tbzmed.ac.ir/FullHtml/hpp-32449(2021, 막차로 돌아가면 운이 좋다), kokkai speechID 108404199X00819780420_045(1978), HN 37845608, 머니투데이 n.news.naver.com/article/008/0004856641(막차 낱말 없음). accepting-long-commute, unpaid-overtime 과 관계 볼 것",
       "createdAt": "2026-12-23T17:03:21.669Z",
       "seq": 8591
-    },
-    {
-      "id": "820af7c9",
-      "title": "seeking-health-information-online 보강",
-      "priority": 50,
-      "note": "문학 없음. 예비: CDC databrief db66(2011), eurostat edn-20210406-1(2021), EXT_ID:21548797, EXT_ID:21990571, HN 41426666. withholding-information-from-doctors(검색한 것을 의사에게 말하지 않음, 예비 EXT_ID:41912172), medical-care-avoidance 와 관계 볼 것",
-      "createdAt": "2026-12-23T17:03:21.745Z",
-      "seq": 8592
     },
     {
       "id": "bffda60d",
@@ -379,6 +355,30 @@
       "note": "간선 없음. behaving-better-when-watched, pretending-to-be-busy 와 관계를 받칠 파편. 예비 AER 2002 Nagin 외 감시 빈도 실험(aeaweb 10.1257/00028280260344498)",
       "createdAt": "2026-12-23T14:48:29.964Z",
       "seq": 8588
+    },
+    {
+      "id": "9f3ea03c",
+      "title": "video-calling-distant-family 관계",
+      "priority": 30,
+      "note": "간선 없음, 한국어 파편 없음. skipping-holiday-homecoming, loneliness 와 관계를 받칠 파편",
+      "createdAt": "2026-12-23T18:49:05.280Z",
+      "seq": 8596
+    },
+    {
+      "id": "ae501803",
+      "title": "collecting-for-leaving-gifts 보강",
+      "priority": 30,
+      "note": "종류가 SNS·매체 둘뿐. 학술이나 공공, 1990년 전 파편. 예비 archive.org the-telegraphist-vol-2-5(실명 없는 문장 못 찾음)",
+      "createdAt": "2026-12-23T18:49:05.343Z",
+      "seq": 8597
+    },
+    {
+      "id": "574637cf",
+      "title": "seeking-health-information-online 관계",
+      "priority": 30,
+      "note": "withholding-information-from-doctors(예비 EXT_ID:41912172, 본문 [^2]), medical-care-avoidance(본문 [^6]) 와 관계 판단",
+      "createdAt": "2026-12-23T18:49:05.410Z",
+      "seq": 8598
     },
     {
       "id": "9634edf0",
