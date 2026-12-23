@@ -29,6 +29,7 @@
 ## 원인
 
 - [전화 통화 두려움](phone-call-fear.md)[^3]
+- [스팸에 짜증 내며 지우고 차단하기](annoyance-at-spam.md)
 
 ## 결과
 

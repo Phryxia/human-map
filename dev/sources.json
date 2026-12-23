@@ -48827,5 +48827,95 @@
     "last": "2026-12-23",
     "result": "VERIFIED",
     "lastVerified": "2026-12-23"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=115404080X00520020329_010&recordPacking=json": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://boards.straightdope.com/t/blocking-sender-in-outlook-express/217111/18": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://api.crossref.org/works/10.4018/978-1-59140-249-7.ch008": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=116914080X01520080610_065&recordPacking=json": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://n.news.naver.com/article/029/0002229287": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://n.news.naver.com/article/016/0002252084": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://news.ycombinator.com/item?id=39305943": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://www.aozora.gr.jp/cards/001779/files/57186_60204.html": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://www.aozora.gr.jp/cards/000303/files/2706_22440.html": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://boards.straightdope.com/t/do-you-bring-your-lunch-or-supper-to-work-or-do-you-eat-out/120964/2": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://n.news.naver.com/article/008/0002110145": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:20513270%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://n.news.naver.com/article/018/0002949425": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://n.news.naver.com/article/421/0007550687": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=122115007X01020260519_033&recordPacking=json": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
   }
 }

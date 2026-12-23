@@ -41,6 +41,7 @@
 ## 결과
 
 - [혼자 먹는 식사의 감정](eating-alone-feelings.md)[^4]
+- [일터에 도시락 싸 가기](bringing-lunch-to-work.md)
 
 ## 대립
 

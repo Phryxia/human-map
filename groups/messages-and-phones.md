@@ -43,6 +43,7 @@
   - [틈날 때마다 휴대폰 집기](../docs/picking-up-phone-in-idle-moments.md)
 - [스크린 타임 제한 무시하기](../docs/ignoring-screen-time-limits.md) 휴대전화에 사용 시간 제한을 걸어 둔 사람이 정한 시간을 다 쓰면 제한 무시를 누르고 계속 쓴다.
 - [스트리밍 계정 같이 쓰기](../docs/sharing-streaming-accounts.md) 스트리밍 서비스에 가입한 사람이 로그인 정보를 다른 사람에게 알려 주어 한 계정을 여럿이 같이 쓴다.
+- [스팸에 짜증 내며 지우고 차단하기](../docs/annoyance-at-spam.md) 원치 않는 광고 메일이나 문자를 받은 사람이 짜증을 내며 그것을 지우거나 보낸 쪽을 막는다.
 - [써 놓고 내보내지 않기](../docs/writing-without-sending.md) 메시지나 게시물을 쓴 사람이 보내거나 올리기 전에 그만두고 지우거나 남겨 둔다.
   - [게시 직전 자기검열](../docs/last-minute-self-censorship.md)
   - [보내지 않는 편지 쓰기](../docs/unsent-letters.md)
