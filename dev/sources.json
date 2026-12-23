@@ -8450,15 +8450,15 @@
   },
   "https://www.gutenberg.org/cache/epub/2413/pg2413-images.html": {
     "first": "2026-10-23",
-    "last": "2026-11-20",
-    "result": "UNREACHABLE",
-    "lastVerified": "2026-11-07"
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
   },
   "https://www.psychologytoday.com/us/blog/media-spotlight/201703/bored-in-the-usa/amp": {
     "first": "2026-10-23",
-    "last": "2026-11-20",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-20"
+    "lastVerified": "2026-12-23"
   },
   "https://www.gutenberg.org/cache/epub/503/pg503-images.html": {
     "first": "2026-10-23",
@@ -9212,9 +9212,9 @@
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=27775405&rettype=abstract&retmode=text": {
     "first": "2026-10-24",
-    "last": "2026-11-20",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-20"
+    "lastVerified": "2026-12-23"
   },
   "https://www.casenews.co.kr/news/articleView.html?idxno=3971": {
     "first": "2026-10-24",
@@ -9602,9 +9602,9 @@
   },
   "https://news.ycombinator.com/item?id=5091017": {
     "first": "2026-10-24",
-    "last": "2026-11-20",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-20"
+    "lastVerified": "2026-12-23"
   },
   "https://www.cctimes.kr/news/articleView.html?idxno=539611": {
     "first": "2026-10-24",
@@ -10502,9 +10502,9 @@
   },
   "https://lady.khan.co.kr/education/article/202503190920001": {
     "first": "2026-10-25",
-    "last": "2026-11-20",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-20"
+    "lastVerified": "2026-12-23"
   },
   "https://www.bravotv.com/kandi-koated-nights/personal-space/people-invade-their-partners-privacy": {
     "first": "2026-10-25",
@@ -11144,9 +11144,9 @@
   },
   "https://www.clien.net/service/board/park/18457951": {
     "first": "2026-10-26",
-    "last": "2026-11-20",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-20"
+    "lastVerified": "2026-12-23"
   },
   "https://www.paychex.com/articles/human-resources/retirees-rejoining-the-workforce": {
     "first": "2026-10-26",
@@ -12385,9 +12385,9 @@
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25447018&rettype=abstract&retmode=text": {
     "first": "2026-10-28",
-    "last": "2026-11-20",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-20"
+    "lastVerified": "2026-12-23"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30115003&rettype=abstract&retmode=text": {
     "first": "2026-10-28",
@@ -13261,9 +13261,9 @@
   },
   "https://paulspector.com/why-do-employees-cyberloaf/": {
     "first": "2026-10-29",
-    "last": "2026-11-20",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-20"
+    "lastVerified": "2026-12-23"
   },
   "https://news.ycombinator.com/item?id=39469981": {
     "first": "2026-10-29",
@@ -13416,15 +13416,15 @@
   },
   "https://vindyarchives.com/news/2014/jul/04/study-being-alone-with-your-thoughts-is-": {
     "first": "2026-10-29",
-    "last": "2026-11-20",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-20"
+    "lastVerified": "2026-12-23"
   },
   "https://www.psychologytoday.com/us/blog/the-engaged-mind/202308/the-boredom-of-solitude": {
     "first": "2026-10-29",
-    "last": "2026-12-01",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-23"
   },
   "https://archive.seattletimes.com/archive/?date=19921101&slug=1522133": {
     "first": "2026-10-29",
@@ -14189,9 +14189,9 @@
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=26847946&rettype=abstract&retmode=text": {
     "first": "2026-10-30",
-    "last": "2026-11-20",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-20"
+    "lastVerified": "2026-12-23"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13298037/": {
     "first": "2026-10-30",
@@ -14752,9 +14752,9 @@
   },
   "https://www.khan.co.kr/article/201512221705341": {
     "first": "2026-10-31",
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-22"
+    "lastVerified": "2026-12-23"
   },
   "https://www.govexec.com/management/2020/03/why-some-americans-dont-trust-census/163649/": {
     "first": "2026-10-31",
@@ -16166,9 +16166,9 @@
   },
   "https://news.dorsetcouncil.gov.uk/dorset-history-centre-blog/2026/02/06/doodles-through-time/": {
     "first": "2026-11-01",
-    "last": "2026-11-20",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-20"
+    "lastVerified": "2026-12-23"
   },
   "https://www.gutenberg.org/cache/epub/2870/pg2870.txt": {
     "first": "2026-11-01",
@@ -16238,7 +16238,7 @@
   },
   "https://pubmed.ncbi.nlm.nih.gov/29631194/": {
     "first": "2026-11-01",
-    "last": "2026-11-20",
+    "last": "2026-12-23",
     "result": "UNREACHABLE",
     "lastVerified": "2026-11-03"
   },
@@ -18343,9 +18343,9 @@
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11295400/": {
     "first": "2026-11-03",
-    "last": "2026-11-20",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-20"
+    "lastVerified": "2026-12-23"
   },
   "https://kops.uni-konstanz.de/handle/123456789/45672": {
     "first": "2026-11-03",
@@ -18559,39 +18559,39 @@
   },
   "https://arxiv.org/html/cs/9904010/report.htm": {
     "first": "2026-11-03",
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-22"
+    "lastVerified": "2026-12-23"
   },
   "https://news.ycombinator.com/item?id=6110214": {
     "first": "2026-11-03",
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-22"
+    "lastVerified": "2026-12-23"
   },
   "https://biz.newdaily.co.kr/site/data/html/2014/02/28/2014022810023.html": {
     "first": "2026-11-03",
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-22"
+    "lastVerified": "2026-12-23"
   },
   "https://www.ntia.doc.gov/blog/most-americans-continue-have-privacy-and-security-concerns-ntia-survey-finds": {
     "first": "2026-11-03",
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-22"
+    "lastVerified": "2026-12-23"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7394042/": {
     "first": "2026-11-03",
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-22"
+    "lastVerified": "2026-12-23"
   },
   "https://www.khan.co.kr/article/202112211520011": {
     "first": "2026-11-03",
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-22"
+    "lastVerified": "2026-12-23"
   },
   "https://shelburnefreepress.ca/ask-a-psychotherapist-9/": {
     "first": "2026-11-03",
@@ -18757,9 +18757,9 @@
   },
   "https://news.gallup.com/poll/3004/very-few-americans-personal-objections-filling-census-form.aspx": {
     "first": "2026-11-04",
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-22"
+    "lastVerified": "2026-12-23"
   },
   "https://ko.wikisource.org/wiki/%EC%A0%88%EC%98%81%EB%8F%84_%EC%84%AC_%EB%84%88%EB%A8%B8": {
     "first": "2026-11-04",
@@ -20552,9 +20552,9 @@
   },
   "https://cyberpsychology.eu/article/view/15411": {
     "first": "2026-11-06",
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-22"
+    "lastVerified": "2026-12-23"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=21442007&rettype=abstract&retmode=text": {
     "first": "2026-11-06",
@@ -48417,27 +48417,27 @@
   },
   "https://futurism.com/screen-time-smartphone-obsession": {
     "first": "2026-12-22",
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-22"
+    "lastVerified": "2026-12-23"
   },
   "https://news.ycombinator.com/item?id=22565417": {
     "first": "2026-12-22",
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-22"
+    "lastVerified": "2026-12-23"
   },
   "https://m.dcinside.com/board/ipad1/181808": {
     "first": "2026-12-22",
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-22"
+    "lastVerified": "2026-12-23"
   },
   "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1602997/full": {
     "first": "2026-12-22",
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-22"
+    "lastVerified": "2026-12-23"
   },
   "https://standardebooks.org/ebooks/frances-hodgson-burnett/a-little-princess/text/single-page": {
     "first": "2026-12-22",
