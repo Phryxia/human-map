@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 37 (추가)
-- 문서 1486, 큐 514, 열린 이슈 없음
+- 다음 칸 번호: 38 (보수)
+- 문서 1488, 큐 516, 열린 이슈 없음
 - 직전 검수 커밋: f85e762
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -69,3 +69,4 @@
 | 12-23 23:48 | 34 | 보수 | 3 | 0 | ee75476 | 큐 p100 둘(clearing-browser-history [^5] 순서, dozing-off-at-work [^1] 낱말)과 slacking-when-boss-is-away 보강(2001 SNS, 2018 매체). 새 파편 2개 VERIFIED, 새 간선 없음 |
 | 12-24 02:03 | 35 | 추가 | 2 | 0 | 17bba4c | seeking-health-information-online(원인 health-anxiety, 결과 reading-symptoms-and-suspecting-illness), leaving-early-for-the-last-train(원인 company-dinner-pressure, 근거 각주 없음). 파편 13개 VERIFIED |
 | 12-24 03:49 | 36 | 보수 | 3 | 0 | 3691ac2 | 큐 p50 셋. seeking-health-information-online(2011 공공, 2011 학술), video-calling-distant-family(2023 학술), collecting-for-leaving-gifts(2011 SNS). 새 파편 4개 VERIFIED, 새 간선 없음 |
+| 12-24 05:55 | 37 | 추가 | 2 | 0 | cb8baa3 | annoyance-at-spam(결과 privacy-concern, not-answering-unknown-numbers), bringing-lunch-to-work(원인 eating-lunch-apart-from-coworkers, 근거 각주 없음). 파편 15개 VERIFIED |
