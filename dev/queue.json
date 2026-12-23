@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-23T18:49:16.704Z",
-  "nextSeq": 8599,
-  "stops": 524,
+  "savedAt": "2026-12-23T20:55:59.775Z",
+  "nextSeq": 8605,
+  "stops": 525,
   "items": [
     {
       "id": "12445d9f",
@@ -91,6 +91,22 @@
       "note": "학술 파편 없음, 원인 간선 company-dinner-pressure 에 근거 각주 없음. 예비: hpp.tbzmed.ac.ir/FullHtml/hpp-32449(2021, 막차로 돌아가면 운이 좋다), kokkai speechID 108404199X00819780420_045(1978), HN 37845608, 머니투데이 n.news.naver.com/article/008/0004856641(막차 낱말 없음). accepting-long-commute, unpaid-overtime 과 관계 볼 것",
       "createdAt": "2026-12-23T17:03:21.669Z",
       "seq": 8591
+    },
+    {
+      "id": "73cac870",
+      "title": "bringing-lunch-to-work 보강",
+      "priority": 50,
+      "note": "원인 간선 eating-lunch-apart-from-coworkers 에 근거 각주 없음(본문 [^7] 은 식사가 불편해서). 예비 헤럴드 n.news.naver.com/article/016/0002150662(2023, 점심값 부담), straightdope 120964/1(eat at my desk, skipping-lunch-break 관계). 영어 문학 dinner-pail 미탐색",
+      "createdAt": "2026-12-23T20:55:45.795Z",
+      "seq": 8602
+    },
+    {
+      "id": "6f26a009",
+      "title": "annoyance-at-spam 보강",
+      "priority": 50,
+      "note": "통계형 공공과 문학 없음. 예비 straightdope 104737/9(2002, 주소 제공 칸 체크 풀기, refusing-to-give-personal-information 관계), 머니투데이 n.news.naver.com/article/008/0000707297(2006). ignoring-emergency-alerts 와 관계 볼 것",
+      "createdAt": "2026-12-23T20:55:45.873Z",
+      "seq": 8603
     },
     {
       "id": "bffda60d",
@@ -4067,6 +4083,14 @@
       "note": "칸 25 탐색에서 문서 없음 확인. 상대 후보 fear-of-the-boss, gossip, behaving-better-when-watched",
       "createdAt": "2026-12-22T21:05:16.774Z",
       "seq": 8558
+    },
+    {
+      "id": "19ede49b",
+      "title": "물가 부담에 씀씀이 줄이기",
+      "priority": 10,
+      "note": "bringing-lunch-to-work [^4][^6][^8], walking-to-save-fare, heat-or-eat 의 공통 원인 후보. find 절약·외식 없음",
+      "createdAt": "2026-12-23T20:55:58.061Z",
+      "seq": 8604
     },
     {
       "id": "02b2f242",
