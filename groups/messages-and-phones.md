@@ -23,7 +23,6 @@
 - [메신저 알림 꺼 두기](../docs/muting-chat-notifications.md) 메신저를 쓰는 사람이 대화방에서 나가지 않고 그 방이나 상대의 알림만 꺼 둔다.
 - [모르는 번호의 전화 받지 않기](../docs/not-answering-unknown-numbers.md) 휴대전화를 쓰는 사람이 저장되지 않은 번호로 걸려 온 전화를 받지 않는다.
 - [모르는 번호의 전화를 받고 먼저 말하지 않기](../docs/answering-unknown-calls-silently.md) 모르는 번호의 전화를 받은 사람이 인사하지 않고 상대가 먼저 말할 때까지 기다린다.
-- [반응 없는 게시물 지우기](../docs/deleting-posts-with-few-reactions.md) 소셜 미디어에 글이나 사진을 올린 사람이 반응이 적으면 그 게시물을 지운다.
 - [반응 표시로 답 대신하기](../docs/reacting-instead-of-replying.md) 메신저나 업무 채팅에서 메시지를 받은 사람이 글로 답하지 않고 엄지나 하트 같은 반응 표시만 단다.
 - [받은 편지와 메시지 되풀이해 읽기](../docs/rereading-received-messages.md) 사람이 가까운 사람에게서 받은 편지나 메시지를 몇 번이고 다시 읽는다.
 - [배송 조회 되풀이하기](../docs/checking-parcel-tracking.md) 온라인으로 주문한 물건을 기다리는 사람이 배송 조회 페이지를 되풀이해 확인한다.
@@ -57,6 +56,8 @@
 - [온라인 정치 논쟁의 피로](../docs/online-political-argument-fatigue.md) 소셜 미디어나 커뮤니티에서 의견이 다른 사람과 정치 이야기를 주고받는 사람이 스트레스와 지침을 느낀다.
 - [온라인 커뮤니티 옮겨 가기](../docs/moving-to-another-online-community.md) 온라인 커뮤니티나 플랫폼을 쓰던 사람이 그곳의 운영이나 분위기가 맞지 않게 되자 다른 곳으로 옮겨 간다.
 - [온라인 탈억제](../docs/online-disinhibition.md) 사람들이 온라인에서 얼굴을 맞댄 자리에서보다 자기 이야기를 더 드러내거나 더 거칠게 말하고 행동한다.
+- [올렸던 게시물 지우기](../docs/deleting-old-posts.md) 소셜 미디어에 글을 올렸던 사람이 나중에 그 게시물을 지운다.
+  - [반응 없는 게시물 지우기](../docs/deleting-posts-with-few-reactions.md)
 - [올린 글의 반응 자꾸 확인하기](../docs/checking-likes-after-posting.md) 소셜 미디어에 글이나 사진을 올린 사람이 좋아요나 점수가 얼마나 늘었는지 보려고 자꾸 다시 확인한다.
 - [울리지 않은 휴대전화 진동 느끼기](../docs/phantom-phone-vibration.md) 휴대전화를 가지고 다니는 사람이 전화가 울리지 않았는데도 진동이 왔다고 느낀다.
 - [음성 메시지 듣지 않기](../docs/ignoring-voicemail.md) 받지 못한 전화에 음성 메시지가 남은 사람이 그 메시지를 듣지 않고 두거나 듣지 않은 채 전화를 되건다.

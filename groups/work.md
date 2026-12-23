@@ -19,6 +19,7 @@
 - [꾀병 부리기](../docs/feigning-illness.md) 사람이 공부나 일처럼 해야 할 일을 피하려고 아프지 않은데 아프다고 말하거나 아픈 척한다.
   - [꾀병 결근](../docs/calling-in-sick-when-not-sick.md)
   - [학교 가기 싫어 꾀병 부리기](../docs/faking-sick-to-skip-school.md)
+- [끝낸 일 바라보며 흐뭇해하기](../docs/admiring-ones-finished-work.md) 일을 마친 사람이 제가 해 놓은 것을 바라보며 흐뭇해한다.
 - [냉방 사무실에서 추위 타기](../docs/feeling-cold-in-air-conditioned-office.md) 여름에 냉방하는 사무실에서 일하는 사람이 춥다고 느껴 담요를 덮거나 옷을 껴입는다.
 - [노년의 계속 일하기 희망](../docs/wanting-to-keep-working-in-old-age.md) 나이가 든 사람이 은퇴할 나이가 지나도 일을 이어 가기를 바란다.
 - [노인의 폐지 줍기](../docs/collecting-scrap-paper-in-old-age.md) 나이 든 사람이 길에서 폐지를 주워 고물상에 팔아 돈을 번다.
