@@ -1003,6 +1003,7 @@
 - [위기 때 생필품 사재기](docs/panic-buying.md) ([돈과 소비](groups/money.md))
 - [위기 때 신에게 약속을 걸고 빌기](docs/bargaining-prayer-in-crisis.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [위조품인 줄 알고 사기](docs/buying-counterfeits-knowingly.md) ([돈과 소비](groups/money.md))
+- [위치 접근 거부하기](docs/denying-location-access.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [위험 운전](docs/risky-driving.md) ([길과 운전](groups/roads-and-driving.md))
 - [위험한 곳에서 셀카 찍기](docs/risky-selfies.md) ([건강과 위험](groups/health-and-safety.md))
 - [윗사람에게 몰래 별명 붙이기](docs/secret-nicknames-for-superiors.md) ([일터와 일자리](groups/work.md))

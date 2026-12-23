@@ -541,6 +541,7 @@
       "sharing-streaming-accounts",
       "ignoring-screen-time-limits",
       "clearing-browser-history",
+      "denying-location-access",
       "agreeing-without-reading-terms",
       "avoiding-read-receipts",
       "checking-parcel-tracking",

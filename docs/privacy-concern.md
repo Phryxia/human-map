@@ -38,6 +38,7 @@
 - [통계 조사 응답 거부](refusing-statistical-surveys.md)[^5]
 - [개인정보 요구에 가입이나 설치 그만두기](refusing-to-give-personal-information.md)
 - [인터넷 방문 기록 지우기](clearing-browser-history.md)
+- [위치 접근 거부하기](denying-location-access.md)
 
 ## 대립
 

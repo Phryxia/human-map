@@ -60,6 +60,7 @@
   - [반응 없는 게시물 지우기](../docs/deleting-posts-with-few-reactions.md)
 - [올린 글의 반응 자꾸 확인하기](../docs/checking-likes-after-posting.md) 소셜 미디어에 글이나 사진을 올린 사람이 좋아요나 점수가 얼마나 늘었는지 보려고 자꾸 다시 확인한다.
 - [울리지 않은 휴대전화 진동 느끼기](../docs/phantom-phone-vibration.md) 휴대전화를 가지고 다니는 사람이 전화가 울리지 않았는데도 진동이 왔다고 느낀다.
+- [위치 접근 거부하기](../docs/denying-location-access.md) 휴대전화나 인터넷을 쓰는 사람이 자기 위치에 접근하는 것을 거부하거나 위치 추적 기능을 꺼 둔다.
 - [음성 메시지 듣지 않기](../docs/ignoring-voicemail.md) 받지 못한 전화에 음성 메시지가 남은 사람이 그 메시지를 듣지 않고 두거나 듣지 않은 채 전화를 되건다.
 - [의미심장한 글 올리기](../docs/vaguebooking.md) 소셜 미디어 이용자가 무슨 일인지 밝히지 않는 모호한 글이나 상태 메시지를 올려 다른 사람이 묻거나 관심을 보이게 한다.
 - [인터넷 방문 기록 지우기](../docs/clearing-browser-history.md) 인터넷을 쓰는 사람이 브라우저의 방문 기록을 지운다.
