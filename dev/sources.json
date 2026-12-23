@@ -48660,5 +48660,58 @@
     "last": "2026-12-23",
     "result": "VERIFIED",
     "lastVerified": "2026-12-23"
+  },
+  "https://www.army.mil/article/1804": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://www.bostonglobe.com/lifestyle/2012/10/26/look-who-skyping-grandparents-and-grandkids/3Qm4x1XloIT3RDVEMoQ3hP/story.html": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "NOT_FOUND"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28510266%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://news.ycombinator.com/item?id=30884842": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35932232%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://en.wikisource.org/wiki/Ragged_Trousered_Philanthropists/Chapter_2": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://news.ycombinator.com/item?id=22222535": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://n.news.naver.com/article/023/0003898868": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://news.ycombinator.com/item?id=4373934": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
   }
 }

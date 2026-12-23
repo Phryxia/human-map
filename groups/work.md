@@ -46,6 +46,7 @@
 - [업무 도구를 제 돈으로 사기](../docs/buying-work-tools-with-own-money.md) 직장에서 일하는 사람이 일에 쓰는 장비나 도구를 회사 돈이 아닌 제 돈으로 산다.
   - [교사가 수업 물품을 제 돈으로 사기](../docs/teachers-buying-classroom-supplies.md)
 - [연봉 협상하지 않기](../docs/not-negotiating-salary.md) 일자리 제안을 받은 사람이 돈을 더 달라고 하기가 불편하거나 제안이 철회될까 걱정해 연봉을 협상하지 않고 처음 제시된 금액을 받아들인다.
+- [윗사람 없을 때 느슨해지기](../docs/slacking-when-boss-is-away.md) 일터 사람들이 윗사람이 자리를 비우면 편해하며 일손을 놓거나 쉰다.
 - [윗사람에게 몰래 별명 붙이기](../docs/secret-nicknames-for-superiors.md) 아랫사람이 상사나 교사에게 당사자 앞에서는 쓰지 않는 별명을 붙여 혼자서나 자기들끼리 부른다.
 - [윗사람에게 아첨하기](../docs/flattering-superiors.md) 아랫사람이 상사나 힘 있는 사람의 호감을 사려고 그를 추어올리거나 낮은 자세를 보인다.
   - [윗사람에게 일부러 져 주기](../docs/letting-superiors-win.md)

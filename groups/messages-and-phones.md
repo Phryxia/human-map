@@ -16,6 +16,7 @@
 - [답하지 않은 뒤의 수치감](../docs/shame-after-unanswered-message.md) 받은 연락에 답하지 않거나 늦게 답하는 사람이 그 일로 부끄러움이나 죄책감을 느낀다.
 - [대화 캡처해 보여 주기](../docs/screenshotting-conversations-for-advice.md) 메신저나 문자로 누군가와 대화하던 사람이 그 대화를 화면 캡처해 친구에게 보내고 무슨 뜻인지, 어떻게 답할지 묻는다.
 - [되갚으려는 사이버폭력](../docs/retaliatory-cyberbullying.md) 온라인에서 욕설이나 괴롭힘을 당했거나 상대에게 화가 난 사람이 되갚으려고 온라인에서 남을 공격한다.
+- [떨어져 사는 가족과 화상 통화하기](../docs/video-calling-distant-family.md) 떨어져 사는 가족이 화상 통화로 얼굴을 보며 이야기한다.
 - [맞춤형 광고에 감시당하는 느낌](../docs/feeling-watched-by-targeted-ads.md) 사람이 자기가 검색하거나 둘러본 것이 광고로 따라 나오면 누가 자기를 지켜본다고 느끼고 꺼림칙해한다.
 - [먹기 전에 음식 사진 찍기](../docs/photographing-food-before-eating.md) 식당에서 음식을 받은 사람이 먹기 전에 먼저 그 음식을 카메라나 휴대전화로 찍는다.
 - [메시지에 웃음 표시 붙이기](../docs/softening-messages-with-laughter.md) 문자나 메신저로 글을 보내는 사람이 우습지 않은 말 끝에도 lol, haha 같은 웃음 표시를 붙여 말을 누그러뜨린다.
