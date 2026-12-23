@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-23T20:55:59.775Z",
-  "nextSeq": 8605,
-  "stops": 525,
+  "savedAt": "2026-12-23T22:50:30.240Z",
+  "nextSeq": 8613,
+  "stops": 526,
   "items": [
     {
       "id": "12445d9f",
@@ -11,14 +11,6 @@
       "note": "간선 없음, 공공 없음. 결과 secret-stash-from-spouse 후보 hangyo.com article no=59018(월급봉투 새로 쓰기, 문장이 떨어져 있음). 학술 예비 archive.org publicschoolswom00wome 1914. 한국어 문학 없음",
       "createdAt": "2026-12-22T17:14:26.647Z",
       "seq": 8536
-    },
-    {
-      "id": "0534bf46",
-      "title": "sharing-streaming-accounts 보강",
-      "priority": 50,
-      "note": "간선 없음, 공공·문학 없음. 예비 arxiv 1208.1544(2012), asiae 2026032000181152827(60.3%), SDMB 963144/3(가족이 써서 못 끊는다, unused-subscription 후보)",
-      "createdAt": "2026-12-22T17:14:26.725Z",
-      "seq": 8537
     },
     {
       "id": "bfa4ea13",
@@ -83,30 +75,6 @@
       "note": "검수 칸 32 에서 [^6] 파편에 없는 3,867명, 열흘, 63%, 일·공부 상황을 서술에서 뺐다. 그 수치를 담은 문장을 다른 출처에서 파편으로 얻으면 되살린다",
       "createdAt": "2026-12-23T10:51:37.238Z",
       "seq": 8582
-    },
-    {
-      "id": "0f954001",
-      "title": "leaving-early-for-the-last-train 보강",
-      "priority": 50,
-      "note": "학술 파편 없음, 원인 간선 company-dinner-pressure 에 근거 각주 없음. 예비: hpp.tbzmed.ac.ir/FullHtml/hpp-32449(2021, 막차로 돌아가면 운이 좋다), kokkai speechID 108404199X00819780420_045(1978), HN 37845608, 머니투데이 n.news.naver.com/article/008/0004856641(막차 낱말 없음). accepting-long-commute, unpaid-overtime 과 관계 볼 것",
-      "createdAt": "2026-12-23T17:03:21.669Z",
-      "seq": 8591
-    },
-    {
-      "id": "73cac870",
-      "title": "bringing-lunch-to-work 보강",
-      "priority": 50,
-      "note": "원인 간선 eating-lunch-apart-from-coworkers 에 근거 각주 없음(본문 [^7] 은 식사가 불편해서). 예비 헤럴드 n.news.naver.com/article/016/0002150662(2023, 점심값 부담), straightdope 120964/1(eat at my desk, skipping-lunch-break 관계). 영어 문학 dinner-pail 미탐색",
-      "createdAt": "2026-12-23T20:55:45.795Z",
-      "seq": 8602
-    },
-    {
-      "id": "6f26a009",
-      "title": "annoyance-at-spam 보강",
-      "priority": 50,
-      "note": "통계형 공공과 문학 없음. 예비 straightdope 104737/9(2002, 주소 제공 칸 체크 풀기, refusing-to-give-personal-information 관계), 머니투데이 n.news.naver.com/article/008/0000707297(2006). ignoring-emergency-alerts 와 관계 볼 것",
-      "createdAt": "2026-12-23T20:55:45.873Z",
-      "seq": 8603
     },
     {
       "id": "bffda60d",
@@ -395,6 +363,38 @@
       "note": "withholding-information-from-doctors(예비 EXT_ID:41912172, 본문 [^2]), medical-care-avoidance(본문 [^6]) 와 관계 판단",
       "createdAt": "2026-12-23T18:49:05.410Z",
       "seq": 8598
+    },
+    {
+      "id": "8bdb88a2",
+      "title": "bringing-lunch-to-work 관계",
+      "priority": 30,
+      "note": "원인 간선 eating-lunch-apart-from-coworkers 에 근거 각주 없음. 예비 straightdope 120964/1(eat at my desk, skipping-lunch-break 관계, 같은 스레드의 /2 를 이미 씀). 영어 문학 dinner-pail 미탐색",
+      "createdAt": "2026-12-23T22:50:18.182Z",
+      "seq": 8609
+    },
+    {
+      "id": "cd81dc00",
+      "title": "annoyance-at-spam 보강",
+      "priority": 30,
+      "note": "통계형 공공과 문학 없음. 예비 straightdope 104737/9(2002, 주소 제공 칸 체크 풀기, refusing-to-give-personal-information 관계). ignoring-emergency-alerts 와 관계 볼 것",
+      "createdAt": "2026-12-23T22:50:18.246Z",
+      "seq": 8610
+    },
+    {
+      "id": "37fd76d7",
+      "title": "sharing-streaming-accounts 관계",
+      "priority": 30,
+      "note": "간선 없음, 공공·문학 없음. 예비 arxiv 1208.1544(2012), SDMB 963144/3(가족이 써서 못 끊는다, unused-subscription 후보. 같은 스레드의 /33 을 이미 씀)",
+      "createdAt": "2026-12-23T22:50:18.305Z",
+      "seq": 8611
+    },
+    {
+      "id": "d40f0b7c",
+      "title": "leaving-early-for-the-last-train 보강",
+      "priority": 30,
+      "note": "학술 없음, 원인 간선 company-dinner-pressure 에 근거 각주 없음. 칸 38 에서 본 예비 둘은 맞지 않았다: hpp-32449 는 과로 이야기, kokkai 1978 은 終バス에서 終電 사이 귀가(서두름 없음). 남은 예비 HN 37845608(막차 확인하려고 시간표를 본다)",
+      "createdAt": "2026-12-23T22:50:18.366Z",
+      "seq": 8612
     },
     {
       "id": "9634edf0",
