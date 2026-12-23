@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-23T10:52:09.954Z",
-  "nextSeq": 8583,
-  "stops": 520,
+  "savedAt": "2026-12-23T12:57:30.803Z",
+  "nextSeq": 8587,
+  "stops": 521,
   "items": [
     {
       "id": "ef5fe499",
@@ -107,6 +107,22 @@
       "note": "검수 칸 32 에서 [^6] 파편에 없는 3,867명, 열흘, 63%, 일·공부 상황을 서술에서 뺐다. 그 수치를 담은 문장을 다른 출처에서 파편으로 얻으면 되살린다",
       "createdAt": "2026-12-23T10:51:37.238Z",
       "seq": 8582
+    },
+    {
+      "id": "e0719087",
+      "title": "slacking-when-boss-is-away 보강",
+      "priority": 50,
+      "note": "파편 셋뿐이고 간선 없음. 예비: 서울신문 2018 n.news.naver.com/article/081/0002909742(무두절이 꼭 좋지만은 않다는 과장의 말, 나타나지 않는 조건), straightdope 77152/77(2001), AER 2002 Nagin 외 감시 빈도 실험(aeaweb 10.1257/00028280260344498), Fortune 2024-05-29(문장 240자). behaving-better-when-watched, pretending-to-be-busy 와 관계 볼 것",
+      "createdAt": "2026-12-23T12:57:17.429Z",
+      "seq": 8585
+    },
+    {
+      "id": "df71908c",
+      "title": "video-calling-distant-family 보강",
+      "priority": 50,
+      "note": "간선 없음, 한국어 파편 없음. 예비: eurostat ddn-20210126-2(2021, telephone or video calls 60%), JMIR Aging EXT_ID:37191951(대면 방문의 부실한 대용), bostonglobe 2012 는 source-check NOT_FOUND. skipping-holiday-homecoming, loneliness 와 관계 볼 것",
+      "createdAt": "2026-12-23T12:57:17.506Z",
+      "seq": 8586
     },
     {
       "id": "bffda60d",
