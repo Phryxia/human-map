@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-23T06:57:28.793Z",
-  "nextSeq": 8573,
-  "stops": 518,
+  "savedAt": "2026-12-23T09:12:57.053Z",
+  "nextSeq": 8577,
+  "stops": 519,
   "items": [
     {
       "id": "12445d9f",
@@ -67,6 +67,22 @@
       "note": "원인 privacy-concern 간선에 근거 각주 없음. 한국어 매체·공공 없음. 예비 cbc.ca/1.3851498(2016, 81%), livescience 21156(2012), dare.uva.nl Boerman 외(문장 219자)",
       "createdAt": "2026-12-23T04:59:58.659Z",
       "seq": 8568
+    },
+    {
+      "id": "ff3268d3",
+      "title": "collecting-for-leaving-gifts 보강",
+      "priority": 50,
+      "note": "종류가 SNS·매체 둘뿐. 1990년 전 파편 없음. 예비 straightdope 600249/6(2011, they usually collect for a going away gift), instantprint workplace-collections(2023, 자사 설문), kokkai speechID=115314601X00520011108_074(2001, 餞別金 徴収, 우편국장회라 어긋남), archive.org the-telegraphist-vol-2-5(1880년대, 실명 없는 문장 못 찾음)",
+      "createdAt": "2026-12-23T09:12:44.304Z",
+      "seq": 8575
+    },
+    {
+      "id": "6c2ded53",
+      "title": "denying-location-access 보강",
+      "priority": 50,
+      "note": "학술 파편이 대명사 주어로 약함. 예비 eurostat edn-20210128-1(2021, 46%), HN 36489315. refusing-to-give-personal-information 이 같은 수치(Eurostat 2024)를 적고 있어 관계 볼 것",
+      "createdAt": "2026-12-23T09:12:44.375Z",
+      "seq": 8576
     },
     {
       "id": "bffda60d",
