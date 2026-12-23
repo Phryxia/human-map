@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-23T02:49:39.108Z",
-  "nextSeq": 8565,
-  "stops": 516,
+  "savedAt": "2026-12-23T05:00:12.103Z",
+  "nextSeq": 8569,
+  "stops": 517,
   "items": [
     {
       "id": "51853025",
@@ -75,6 +75,22 @@
       "note": "간선 없음, 공공 없음. 상대 후보 vegetable-gardening, flow. 예비 v.daum.net/v/20130505163406736(2013 벽화, 실명 붙은 문장이라 따옴표 안만), HN 36551684(step back and admire)",
       "createdAt": "2026-12-23T01:11:31.695Z",
       "seq": 8563
+    },
+    {
+      "id": "cbdf2d03",
+      "title": "dozing-off-at-work 보강",
+      "priority": 50,
+      "note": "공공 없음. 예비 standardebooks Two Years Before the Mast(slept on his watch, 발행 연도 페이지에서 못 봄), europepmc EXT_ID:18484371(2008 선교 항해사 17.6%), v.daum.net/v/20120720082408940(2012 연합 88.1%), HN 39535306(커피, caffeine-to-stay-awake 관계 후보)",
+      "createdAt": "2026-12-23T04:59:58.590Z",
+      "seq": 8567
+    },
+    {
+      "id": "ca3b34c0",
+      "title": "clearing-browser-history 보강",
+      "priority": 50,
+      "note": "원인 privacy-concern 간선에 근거 각주 없음. 한국어 매체·공공 없음. 예비 cbc.ca/1.3851498(2016, 81%), livescience 21156(2012), dare.uva.nl Boerman 외(문장 219자)",
+      "createdAt": "2026-12-23T04:59:58.659Z",
+      "seq": 8568
     },
     {
       "id": "bffda60d",
@@ -4003,14 +4019,6 @@
       "note": "칸 25 탐색에서 문서 없음 확인. 상대 후보 fear-of-the-boss, gossip, behaving-better-when-watched",
       "createdAt": "2026-12-22T21:05:16.774Z",
       "seq": 8558
-    },
-    {
-      "id": "8117e138",
-      "title": "인터넷 방문 기록 지우기",
-      "priority": 10,
-      "note": "칸 27 탐색에서 문서 없음 확인. statcan dq191029a(2019, 61% deleting browser history, 200자 세어 볼 것), livescience 21156(2012), HN 44691846. 한국어 파편과 간선 근거 못 찾음",
-      "createdAt": "2026-12-23T01:11:31.775Z",
-      "seq": 8564
     },
     {
       "id": "02b2f242",
