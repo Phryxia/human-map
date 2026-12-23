@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 33(추가, 새 문서 2)이다. 회차 번호는 520(파편 우선)이다. 큐 priority 100 은 clearing-browser-history 검수, dozing-off-at-work 검수 둘이고 칸 34(보수)에서 꺼낸다. 다음 검수는 칸 40 이고 f85e762 부터 뽑는다.
+- 다음 칸은 34(보수, 문서 3)이다. 회차 번호는 521 이다. 큐 priority 100 은 clearing-browser-history 검수, dozing-off-at-work 검수 둘이고 이 칸에서 꺼낸다. 셋째는 priority 50 에서 고른다. 다음 검수는 칸 40 이고 f85e762 부터 뽑는다.
+- 칸 33 에서 video-calling-distant-family(#온라인 #관계), slacking-when-boss-is-away(#일 #관계)를 썼다. 둘 다 간선이 없다. bostonglobe.com 은 curl 로는 문장이 보이나 source-check 는 NOT_FOUND 였다. n.news.naver.com/article 주소는 source-check 가 연다. m.search.naver.com 뉴스 검색(iPhone UA)이 Daum 검색 캡차의 우회로가 된다.
 - 칸 32 검수에서 걸린 꼴은 초록의 다른 문장에 있던 수치를 한 문장짜리 파편에 기대어 적은 것(boredom [^6]), 조건 이름을 자극 이름으로 바꿔 적은 것(같은 문서 [^5]), 대명사 them 의 대상을 정해 옮긴 것(빈대 문서 [^3])이다. 검수자는 파편에 없어서 뺀 나라 이름을 손실로 적는다. 손실로 치지 않았다.
 - 칸 31 에서 denying-location-access(#온라인 #마음), collecting-for-leaving-gifts(#일 #돈)를 썼다. 문학 출발 탐색이 문학을 못 찾아 둘째 문서는 SNS 하나와 매체 넷으로 섰다. 첫 탐색이 한 종류만 돌려주면 그 종류를 뺀 좁은 탐색을 20분 한정으로 한 번 더 돌리는 것이 통했다. 일본 국회 회의록에서 せんべつ 은 업자와 기밀비 이야기가 대부분이다. 열리는 곳: cbsnews.com, zdnet.co.kr, personneltoday.com, theweek.com, view.asiae.co.kr, fnnews.com, eurostat news 의 `/-/` 주소.
 - 칸 30 에서 빈대 문서의 제목을 "빈대가 생긴 집에 손님 들이지 않기"로 바꿨다. confiding-in-chatbots 의 요약은 AI 챗봇이어서 1978년, 1983년의 컴퓨터 면담 글과 2014년 가상 인간 글은 쓰지 않았다. army.mil 은 curl UA 에만 본문을 주는데 source-check 가 열었다. bendigoadvertiser.com.au, nautil.us 도 열린다.
