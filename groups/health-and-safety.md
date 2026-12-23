@@ -79,7 +79,7 @@
 - [불이 나면 직접 끄려 하기](../docs/fighting-fire-oneself.md) 집이나 일터에서 불이 난 것을 본 사람이 신고나 대피보다 먼저 스스로 불을 끄려 한다.
   - [기름 불에 물 붓기](../docs/pouring-water-on-oil-fire.md)
 - [비상 탈출 때 짐 챙기기](../docs/taking-bags-during-evacuation.md) 항공기에서 비상 탈출하는 승객이 승무원의 지시에도 기내 가방과 소지품을 챙겨 나가려 한다.
-- [빈대 옮길까 봐 손님 들이지 않기](../docs/not-inviting-guests-during-bedbugs.md) 집에 빈대가 생긴 사람이 친구나 가족을 집에 부르거나 들이지 않는다.
+- [빈대가 생긴 집에 손님 들이지 않기](../docs/not-inviting-guests-during-bedbugs.md) 집에 빈대가 생긴 사람이 친구나 가족을 집에 부르거나 들이지 않는다.
 - [사용설명서 읽지 않기](../docs/not-reading-instruction-manuals.md) 새 제품이나 약을 산 사람이 함께 든 사용설명서를 읽지 않고 바로 쓴다.
 - [산불 때 남아 집 지키기](../docs/staying-to-defend-home-from-wildfire.md) 산불이 다가오는 지역의 주민이 대피하지 않고 집에 남아 불길로부터 집을 지키려 한다.
 - [생우유 마시기](../docs/drinking-raw-milk.md) 일부 사람이 저온살균한 우유 대신 저온살균하지 않은 생우유를 골라 마신다.

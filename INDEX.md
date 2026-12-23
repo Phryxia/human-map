@@ -635,7 +635,7 @@
 - [빈 그릇으로 돌려주지 않기](docs/never-returning-a-dish-empty.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [빈 방에 불 켜 두기](docs/leaving-lights-on-in-empty-rooms.md) ([돈과 소비](groups/money.md))
 - [빈대 생긴 일 숨기기](docs/hiding-bedbug-infestation.md) ([남의 시선과 창피함](groups/others-gaze.md))
-- [빈대 옮길까 봐 손님 들이지 않기](docs/not-inviting-guests-during-bedbugs.md) ([건강과 위험](groups/health-and-safety.md))
+- [빈대가 생긴 집에 손님 들이지 않기](docs/not-inviting-guests-during-bedbugs.md) ([건강과 위험](groups/health-and-safety.md))
 - [빈말 약속](docs/empty-invitations.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [빈손으로 나가기 미안해 물건 사기](docs/buying-out-of-guilt-to-salespeople.md) ([돈과 소비](groups/money.md))
 - [빌려준 돈 돌려 달라고 못 하기](docs/not-asking-for-loan-back.md) ([돈과 소비](groups/money.md))
