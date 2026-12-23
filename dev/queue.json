@@ -1,33 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-23T01:11:46.297Z",
+  "savedAt": "2026-12-23T02:49:39.108Z",
   "nextSeq": 8565,
-  "stops": 515,
+  "stops": 516,
   "items": [
-    {
-      "id": "94a59e03",
-      "title": "sharing-live-location: 요약과 문장을 파편과 다시 견주기",
-      "priority": 100,
-      "note": "검수 2026-12-23 불합격 문서와 같은 커밋",
-      "createdAt": "2026-12-22T18:55:45.574Z",
-      "seq": 8549
-    },
-    {
-      "id": "199140c3",
-      "title": "sharing-streaming-accounts: 요약과 문장을 파편과 다시 견주기",
-      "priority": 100,
-      "note": "검수 2026-12-23 불합격 문서와 같은 커밋",
-      "createdAt": "2026-12-22T18:55:45.650Z",
-      "seq": 8550
-    },
-    {
-      "id": "25cedd39",
-      "title": "time-speeding-up-with-age: 요약과 문장을 파편과 다시 견주기",
-      "priority": 100,
-      "note": "검수 2026-12-23 불합격 문서와 같은 커밋",
-      "createdAt": "2026-12-22T18:55:45.725Z",
-      "seq": 8551
-    },
     {
       "id": "51853025",
       "title": "not-inviting-guests-during-bedbugs: 제목의 옮길까 봐",
