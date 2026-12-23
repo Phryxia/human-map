@@ -1,9 +1,25 @@
 {
   "version": 1,
-  "savedAt": "2026-12-23T09:12:57.053Z",
-  "nextSeq": 8577,
-  "stops": 519,
+  "savedAt": "2026-12-23T10:52:09.954Z",
+  "nextSeq": 8583,
+  "stops": 520,
   "items": [
+    {
+      "id": "ef5fe499",
+      "title": "clearing-browser-history 검수",
+      "priority": 100,
+      "note": "검수 2026-12-23 boredom 과 같은 커밋 3f210e8. 서술 수치와 낱말이 파편에 있는지, 원인 간선 privacy-concern 근거",
+      "createdAt": "2026-12-23T10:51:37.100Z",
+      "seq": 8580
+    },
+    {
+      "id": "ad638b61",
+      "title": "dozing-off-at-work 검수",
+      "priority": 100,
+      "note": "검수 2026-12-23 boredom 과 같은 커밋 3f210e8. 서술 수치와 낱말이 파편에 있는지",
+      "createdAt": "2026-12-23T10:51:37.172Z",
+      "seq": 8581
+    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
@@ -83,6 +99,14 @@
       "note": "학술 파편이 대명사 주어로 약함. 예비 eurostat edn-20210128-1(2021, 46%), HN 36489315. refusing-to-give-personal-information 이 같은 수치(Eurostat 2024)를 적고 있어 관계 볼 것",
       "createdAt": "2026-12-23T09:12:44.375Z",
       "seq": 8576
+    },
+    {
+      "id": "72010217",
+      "title": "boredom 보강: Bored in the USA 수치",
+      "priority": 50,
+      "note": "검수 칸 32 에서 [^6] 파편에 없는 3,867명, 열흘, 63%, 일·공부 상황을 서술에서 뺐다. 그 수치를 담은 문장을 다른 출처에서 파편으로 얻으면 되살린다",
+      "createdAt": "2026-12-23T10:51:37.238Z",
+      "seq": 8582
     },
     {
       "id": "bffda60d",
