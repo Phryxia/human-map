@@ -10364,9 +10364,9 @@
   },
   "https://www150.statcan.gc.ca/n1/daily-quotidien/131028/dq131028a-eng.htm": {
     "first": "2026-10-25",
-    "last": "2026-10-28",
+    "last": "2026-12-23",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-28"
+    "lastVerified": "2026-12-23"
   },
   "https://news.ycombinator.com/item?id=41380131": {
     "first": "2026-10-25",
@@ -48512,6 +48512,72 @@
     "lastVerified": "2026-12-23"
   },
   "https://www.goodmorningcc.com/news/articleView.html?idxno=456446": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://en.wikisource.org/wiki/The_Poetical_Works_of_Thomas_Hood/The_Song_of_the_Shirt": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:12205231%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://v.daum.net/v/20070809100908029": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://news.ycombinator.com/item?id=11011214": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://v.daum.net/v/20180907164235324": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://boards.straightdope.com/t/why-do-i-get-logged-out-between-pages/481197/2": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://internet.watch.impress.co.jp/docs/news/332629.html": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://api.crossref.org/works/10.1108/09685221111115863": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://www.computerworld.com/article/1512636/most-internet-users-take-steps-to-avoid-surveillance.html": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://m.dcinside.com/board/intp_mbti/430921": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://news.ycombinator.com/item?id=44691846": {
     "first": "2026-12-23",
     "last": "2026-12-23",
     "result": "VERIFIED",

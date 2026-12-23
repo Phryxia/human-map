@@ -37,6 +37,7 @@
 - [의사에게 증상과 습관 줄여 말하기](withholding-information-from-doctors.md)[^7]
 - [통계 조사 응답 거부](refusing-statistical-surveys.md)[^5]
 - [개인정보 요구에 가입이나 설치 그만두기](refusing-to-give-personal-information.md)
+- [인터넷 방문 기록 지우기](clearing-browser-history.md)
 
 ## 대립
 
