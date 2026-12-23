@@ -1,25 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-23T12:57:30.803Z",
-  "nextSeq": 8587,
-  "stops": 521,
+  "savedAt": "2026-12-23T14:48:42.395Z",
+  "nextSeq": 8589,
+  "stops": 522,
   "items": [
-    {
-      "id": "ef5fe499",
-      "title": "clearing-browser-history 검수",
-      "priority": 100,
-      "note": "검수 2026-12-23 boredom 과 같은 커밋 3f210e8. 서술 수치와 낱말이 파편에 있는지, 원인 간선 privacy-concern 근거",
-      "createdAt": "2026-12-23T10:51:37.100Z",
-      "seq": 8580
-    },
-    {
-      "id": "ad638b61",
-      "title": "dozing-off-at-work 검수",
-      "priority": 100,
-      "note": "검수 2026-12-23 boredom 과 같은 커밋 3f210e8. 서술 수치와 낱말이 파편에 있는지",
-      "createdAt": "2026-12-23T10:51:37.172Z",
-      "seq": 8581
-    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
@@ -107,14 +91,6 @@
       "note": "검수 칸 32 에서 [^6] 파편에 없는 3,867명, 열흘, 63%, 일·공부 상황을 서술에서 뺐다. 그 수치를 담은 문장을 다른 출처에서 파편으로 얻으면 되살린다",
       "createdAt": "2026-12-23T10:51:37.238Z",
       "seq": 8582
-    },
-    {
-      "id": "e0719087",
-      "title": "slacking-when-boss-is-away 보강",
-      "priority": 50,
-      "note": "파편 셋뿐이고 간선 없음. 예비: 서울신문 2018 n.news.naver.com/article/081/0002909742(무두절이 꼭 좋지만은 않다는 과장의 말, 나타나지 않는 조건), straightdope 77152/77(2001), AER 2002 Nagin 외 감시 빈도 실험(aeaweb 10.1257/00028280260344498), Fortune 2024-05-29(문장 240자). behaving-better-when-watched, pretending-to-be-busy 와 관계 볼 것",
-      "createdAt": "2026-12-23T12:57:17.429Z",
-      "seq": 8585
     },
     {
       "id": "df71908c",
@@ -379,6 +355,14 @@
       "note": "칸 30 에서 문학을 못 찾음. 예비 gutenberg.net.au 0500111h Goodbye Mr Chips(1934, could visit the School, 대명사 주어), bendigoadvertiser 글의 다른 문장은 retirement-emptiness 쪽",
       "createdAt": "2026-12-23T06:57:16.423Z",
       "seq": 8572
+    },
+    {
+      "id": "f86bfc1a",
+      "title": "slacking-when-boss-is-away 관계",
+      "priority": 30,
+      "note": "간선 없음. behaving-better-when-watched, pretending-to-be-busy 와 관계를 받칠 파편. 예비 AER 2002 Nagin 외 감시 빈도 실험(aeaweb 10.1257/00028280260344498)",
+      "createdAt": "2026-12-23T14:48:29.964Z",
+      "seq": 8588
     },
     {
       "id": "9634edf0",
