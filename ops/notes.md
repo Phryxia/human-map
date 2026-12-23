@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 30(보수, 문서 3)이다. 회차 번호는 517 이다. 큐 priority 100 인 빈대 문서 제목을 먼저 꺼내고 나머지 둘은 priority 50 에서 꺼낸다. 다음 검수는 칸 32 이고 32bd114 부터 뽑는다.
+- 다음 칸은 31(추가, 새 문서 2)이다. 회차 번호는 518(파편 우선)이다. 큐 priority 100 은 없다. 다음 검수는 칸 32 이고 32bd114 부터 뽑는다.
+- 칸 30 에서 빈대 문서의 제목을 "빈대가 생긴 집에 손님 들이지 않기"로 바꿨다. confiding-in-chatbots 의 요약은 AI 챗봇이어서 1978년, 1983년의 컴퓨터 면담 글과 2014년 가상 인간 글은 쓰지 않았다. army.mil 은 curl UA 에만 본문을 주는데 source-check 가 열었다. bendigoadvertiser.com.au, nautil.us 도 열린다.
 - 칸 29 에서 dozing-off-at-work(#일 #건강), clearing-browser-history(#온라인 #마음)를 썼다. 위키문헌 시(행마다 span), v.daum.net 기사, internet.watch.impress.co.jp, api.crossref.org 초록, computerworld.com, statcan The Daily 를 source-check 가 열었다. pubmed 초록은 Europe PMC REST 로 바꿔 썼다. laughing-at-the-bosss-jokes 는 이미 있다. 일터 후보 가운데 제복 자부심, 후임 보고 섭섭함, 날품팔이의 일 없는 날, 잔심부름 불만, 점심 종 기다리기, 송별 선물 돈 걷기는 문서가 없고 문장 탐색을 아직 하지 않았다.
 - 칸 28 에서 걸린 꼴은 파편에 없는 나라 이름("일본 기사", "프랑스", "네덜란드 기사", "미국의")과 "most likely to share" 를 "가장 흔히 같이 쓴다"로 옮긴 것이다.
 - 칸 27 에서 deleting-old-posts(#온라인 #마음), admiring-ones-finished-work(#일 #마음)를 썼다. deleting-posts-with-few-reactions 는 deleting-old-posts 의 하위가 되어 묶음 roots 에서 뺐다. 공공 출발 탐색은 pipc.go.kr, kostat.go.kr, kcc.go.kr, canada.ca 가 프록시에서 끊겨 공공 파편을 얻지 못했다. "윗사람이 들어오면 하던 말 멈추기"와 "손님 없는 가게 주인"은 직접 말하는 문장을 못 찾아 버렸다. 열리는 곳: arxiv.org/abs, ekn.kr, goodmorningcc.com, aozora.gr.jp, standardebooks.org. 青空文庫 전문검색 myokoym.net/aozorasearch, Daum 뉴스 검색이 curl 로 된다.
