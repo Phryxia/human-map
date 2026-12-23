@@ -18,6 +18,8 @@
 
 2022년 8월 논문[^5]은 조부모가 나이 때문에 코로나19 위험이 더 높아서 많은 조부모가 아기 손주를 직접 만나는 대신 화상 통화를 썼다고 적었다.
 
+2023년 6월 논문[^6]은 화상 통화를 직접 찾아가는 방문의 부실한 대용으로 여기는 사람도 있을 수 있다고 적었다.
+
 # 관계
 
 ## 상위
@@ -47,3 +49,4 @@
 [^3]: [학술] "Although many relatives use video chat to keep in touch with toddlers, key features of adult-toddler interaction like joint visual attention (JVA) may be compromised in this context." (많은 친척이 걸음마 아기와 연락을 이어 가려고 화상 통화를 쓰지만, 함께 보기(JVA) 같은 어른과 아기 사이 상호작용의 핵심 특징은 이 자리에서 약해질 수 있다.) — McClure ER, Chentsova-Dutton YE, Holochwost SJ, Parrott WG, Barr R, "Look At That! Video Chat and Joint Visual Attention Development Among Babies and Toddlers", Child Development 89, 2017-05-16, https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28510266%20AND%20SRC:MED&resultType=core&format=json, 2026-12-23 접속
 [^4]: [SNS] "FaceTime means that my kids have way more frequent “face to face” conversations with their grandparents who live across the country than I did as a kid." (페이스타임 덕분에 내 아이들은 나라 반대편에 사는 조부모와 내가 어릴 때보다 훨씬 자주 "얼굴을 맞대고" 이야기한다.) — Hacker News 댓글, 2022-04-02, https://news.ycombinator.com/item?id=30884842, 2026-12-23 접속
 [^5]: [학술] "Because grandparents faced higher COVID-19 risks due to age, many used video chat instead of interacting with their infant grandchildren in person." (조부모는 나이 때문에 코로나19 위험이 더 높았기에 많은 조부모가 아기 손주를 직접 만나는 대신 화상 통화를 썼다.) — Roche E, Rocha-Hidalgo J, Piper D, Strouse GA, Neely LI, Ryu J, Myers LJ, McClure E, Troseth GL, Zosh JM, Barr R, "Presence at a distance: Video chat supports intergenerational sensitivity and positive infant affect during COVID-19", Infancy 27, 2022-08-06, https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35932232%20AND%20SRC:MED&resultType=core&format=json, 2026-12-23 접속
+[^6]: [학술] "However, video calls can be considered by some as a poor substitute for in-person visits." (그러나 화상 통화를 직접 찾아가는 방문의 부실한 대용으로 여기는 사람도 있을 수 있다.) — Kelly RM, Xing Y, Baker S, Waycott J, "Video Calls as a Replacement for Family Visits During Lockdowns in Aged Care: Interview Study With Family Members", JMIR Aging 6, 2023-06-12, https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37191951%20AND%20SRC:MED&resultType=core&format=json, 2026-12-24 접속

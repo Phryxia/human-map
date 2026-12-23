@@ -48803,5 +48803,29 @@
     "last": "2026-12-23",
     "result": "VERIFIED",
     "lastVerified": "2026-12-23"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37191951%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://www.cdc.gov/nchs/products/databriefs/db66.htm": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:21990571%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
+  },
+  "https://boards.straightdope.com/t/does-your-workplace-celebrate-when-someone-quits/600249/6": {
+    "first": "2026-12-23",
+    "last": "2026-12-23",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-23"
   }
 }
