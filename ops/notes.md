@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 47(추가, 새 문서 2)이다. 회차 번호는 534(파편 우선)이다. 큐 priority 100 은 없다. 다음 검수는 칸 48 이고 80da08d 부터 뽑는다. 접속일은 KST 로 2026-12-25 부터다.
+- 다음 칸은 48(검수, 문서 5)이다. 회차 번호는 535 이다. `node ops/pick.mjs --from 80da08d --count 5` 로 뽑는다. source-check 는 timeout 없이 문서마다 따로 돌린다. 접속일은 KST 로 2026-12-25 다.
+- 칸 47 에서 sending-new-years-cards(#관계 #시간), belief-in-santa-claus(#관계 #마음)를 썼다. belief-in-santa-claus 의 결과 간선(feigning-ignorance)은 댓글 한 문장에만 기대서 약하다. 검수에서 뽑히면 먼저 본다. 발행 연도가 범위로만 적힌 단편집(standardebooks 의 O. Henry)은 쓰지 않았다.
 - 칸 46 에서 standardebooks 책의 발행 연도는 소개 페이지가 아니라 single-page 본문의 `<time>` 태그(판권면)에서 읽었다. 네이버 기사 본문을 여러 건 받아 한글 정규식으로 거르면 120초를 넘긴다. 탐색 지시에 기사 수를 다섯 건으로 묶어 준다.
 - 칸 45 에서 resenting-unequal-housework(#관계 #마음), work-family-conflict(#일 #관계 #시간)를 썼다. 탐색에 15분 한도를 주니 칸이 70분쯤에 끝났으나 문학은 둘 다 못 찾았다. 青空文庫 전문검색(myokoym.net)은 연결이 자주 끊긴다. 보수 칸에서 문학을 찾을 때는 standardebooks 를 먼저 본다.
 - 칸 44 는 칸 43 탐색이 남긴 예비로 세 문서를 보강했다. after-hours-work-replies 의 [^5](redalyc.org)는 호스트가 403 을 줘서 source-check 가 호스트 전체 막힘으로 통과시켰다.

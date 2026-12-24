@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 47 (추가)
-- 문서 1496, 큐 524, 열린 이슈 없음
+- 다음 칸 번호: 48 (검수)
+- 문서 1498, 큐 527, 열린 이슈 없음
 - 직전 검수 커밋: 80da08d
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -81,3 +81,4 @@
 | 12-24 19:50 | 44 | 보수 | 3 | 0 | 057c84a | 큐 p50 셋. after-hours-work-replies(2017 매체, 2020 SNS, 2021 학술, 결과 burnout), dozing-off-on-trains(1972 공공), keeping-a-separate-work-phone(2026 매체). 새 파편 5개 VERIFIED |
 | 12-24 21:57 | 45 | 추가 | 2 | 0 | a71d20f | resenting-unequal-housework(결과 partner-conflict), work-family-conflict(원인 after-hours-work-replies, 결과 burnout·deciding-to-quit-job). 파편 11개 VERIFIED. 두 문서 모두 문학과 1인칭 파편 없음 |
 | 12-25 00:00 | 46 | 보수 | 3 | 0 | 8f9cf20 | 큐 p50 셋. work-family-conflict(1906 문학, 2012 SNS), weekday-sleep-shortage(결과 dozing-off-on-trains·caffeine-to-stay-awake), dozing-off-on-trains(원인 간선). resenting-unequal-housework 는 문학·매체를 못 찾아 큐에 되돌림. 새 파편 2개 VERIFIED |
+| 12-25 01:57 | 47 | 추가 | 2 | 0 | dc6b824 | sending-new-years-cards(원인 indebtedness), belief-in-santa-claus(결과 feigning-ignorance). 파편 13개 VERIFIED. 서울신문 파편은 첫 대조가 타임아웃이었고 다시 돌려 통과 |
