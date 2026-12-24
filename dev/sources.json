@@ -49085,5 +49085,71 @@
     "last": "2026-12-24",
     "result": "VERIFIED",
     "lastVerified": "2026-12-24"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=107515261X01719750327_318&recordPacking=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6116a2.htm": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://n.news.naver.com/article/014/0004365200": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=121715363X00120250205_008&recordPacking=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40412461%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://news.ycombinator.com/item?id=1224266": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://n.news.naver.com/article/015/0003409269": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://boards.straightdope.com/t/how-do-you-juggle-your-work-cellphone-and-private-cellphone/739930/1": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://n.news.naver.com/article/020/0003448823": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://n.news.naver.com/article/015/0005065917": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://api.crossref.org/works/10.2196/preprints.94371": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
   }
 }

@@ -30,7 +30,7 @@
 
 ## 원인
 
-없음.
+- [평일 수면 부족](weekday-sleep-shortage.md)
 
 ## 결과
 

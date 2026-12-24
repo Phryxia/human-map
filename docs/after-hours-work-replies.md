@@ -33,6 +33,7 @@
 ## 결과
 
 - [퇴근 뒤 일 생각 곱씹기](work-rumination-after-hours.md)[^5]
+- [업무용 전화 따로 두기](keeping-a-separate-work-phone.md)
 
 ## 대립
 
