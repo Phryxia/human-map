@@ -1,33 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-24T20:54:59.397Z",
+  "savedAt": "2026-12-24T22:48:52.797Z",
   "nextSeq": 8667,
-  "stops": 537,
+  "stops": 538,
   "items": [
-    {
-      "id": "ea6065fe",
-      "title": "work-rumination-after-hours 검수",
-      "priority": 100,
-      "note": "검수 2026-12-25 after-hours-work-replies, caffeine-to-stay-awake 와 같은 출처",
-      "createdAt": "2026-12-24T18:51:35.035Z",
-      "seq": 8659
-    },
-    {
-      "id": "d6eb3bfa",
-      "title": "pulling-an-all-nighter 검수",
-      "priority": 100,
-      "note": "검수 2026-12-25 after-hours-work-replies, caffeine-to-stay-awake 와 같은 출처",
-      "createdAt": "2026-12-24T18:51:35.106Z",
-      "seq": 8660
-    },
-    {
-      "id": "d6309ad0",
-      "title": "work-family-conflict 검수",
-      "priority": 100,
-      "note": "검수 2026-12-25 caffeine-to-stay-awake 와 같은 커밋 8f9cf20",
-      "createdAt": "2026-12-24T18:51:35.169Z",
-      "seq": 8661
-    },
     {
       "id": "e9c9de8b",
       "title": "weekday-sleep-shortage 검수",
