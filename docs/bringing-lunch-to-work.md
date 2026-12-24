@@ -40,6 +40,7 @@
 
 - [직장 점심 따로 먹기](eating-lunch-apart-from-coworkers.md)
 - [살림이 빠듯해져 씀씀이 줄이기](cutting-back-spending.md)[^9]
+- [끼니 메뉴 고민](deciding-what-to-eat.md)
 
 ## 결과
 

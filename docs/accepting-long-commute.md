@@ -36,6 +36,7 @@
 
 - [통근 피로](commute-fatigue.md)
 - [통근길 차 안에서 읽기](reading-on-the-commute.md)
+- [전철과 버스에서 졸기](dozing-off-on-trains.md)
 
 ## 대립
 
