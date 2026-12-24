@@ -37,6 +37,7 @@
 ## 원인
 
 - [긴 통근 감수](accepting-long-commute.md)[^7]
+- [평일 수면 부족](weekday-sleep-shortage.md)[^6]
 
 ## 결과
 

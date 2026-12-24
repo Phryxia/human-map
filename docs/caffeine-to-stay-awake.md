@@ -28,6 +28,7 @@
 
 - [졸음운전](driving-while-drowsy.md)[^6]
 - [밤새우기](pulling-an-all-nighter.md)[^3]
+- [평일 수면 부족](weekday-sleep-shortage.md)[^2]
 
 ## 결과
 

@@ -35,6 +35,8 @@
 ## 결과
 
 - [주말 몰아 자기](weekend-catch-up-sleep.md)[^5]
+- [전철과 버스에서 졸기](dozing-off-on-trains.md)
+- [잠을 쫓으려고 카페인 마시기](caffeine-to-stay-awake.md)
 
 ## 대립
 
