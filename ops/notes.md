@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 42(보수, 문서 3)이다. 회차 번호는 529 이다. 큐 priority 100 이 넷 있고(leaving-early-for-the-last-train, video-calling-distant-family, reading-on-the-commute, cutting-back-spending 검수) 그 가운데 셋을 본다. 다음 검수는 칸 48 이고 80da08d 부터 뽑는다.
+- 다음 칸은 43(추가, 새 문서 2)이다. 회차 번호는 530(파편 우선)이다. 큐 priority 100 은 없다. 다음 검수는 칸 48 이고 80da08d 부터 뽑는다.
+- 칸 42 는 큐 priority 100 넷을 이 세션이 직접 파편과 견줬다. 탐색 서브 에이전트는 쓰지 않았다. 다음 보수 칸(44)은 priority 50 에서 공공이나 문학, 간선 근거가 없는 문서를 골라 탐색한다.
 - 칸 41 에서 deciding-what-to-eat(#일 #마음), dozing-off-on-trains(#시간 #건강)를 썼다. 坂口安吾 1939 파편은 reading-on-the-commute 와 dozing-off-on-trains 두 문서가 같이 쓴다. Hacker News 페이지에서 글쓴이를 뽑지 못해 한 문서에 HN 댓글은 하나만 썼다. 탐색 서브 에이전트가 15분을 넘기는 일이 잦아 칸이 80분쯤 걸린다.
 - 칸 40 검수에서 불합격 셋의 꼴: 괄호 안 분수 "25% (61/242)" 를 옮기며 모수가 바뀜, 기사 다른 문장에만 있는 기관 이름을 서술에 넣음, 요약은 한쪽(걷는 쪽)만 적고 간선 근거는 다른 쪽(내는 쪽)의 말임. 새 문서를 쓸 때 요약의 주어가 파편들의 주어를 다 덮는지 본다. source-check 는 문서 하나에 110초를 넘길 때가 있어 검수 칸에서는 timeout 없이 문서마다 따로 돌린다.
 - 칸 39 에서 cutting-back-spending(#돈), reading-on-the-commute(#시간 #일)를 썼다. 태그는 dev/tags.json 의 여덟뿐이다(#일상 은 없다. 쓰기 전에 `node dev/graph.mjs tags` 로 본다). Cranford 의 발행 연도 1853 은 standardebooks 소개 글의 "between 1851 and 1853" 에서 뒤쪽을 잡은 것이다.

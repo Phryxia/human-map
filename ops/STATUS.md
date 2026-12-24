@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 42 (보수)
-- 문서 1492, 큐 524, 열린 이슈 없음
+- 다음 칸 번호: 43 (추가)
+- 문서 1492, 큐 520, 열린 이슈 없음
 - 직전 검수 커밋: 80da08d
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -76,3 +76,4 @@
 | 12-24 09:59 | 39 | 추가 | 2 | 0 | b00c85c | cutting-back-spending(결과 bringing-lunch-to-work), reading-on-the-commute(원인 accepting-long-commute). 파편 11개 VERIFIED |
 | 12-24 11:56 | 40 | 검수 | 5 | 0 | 80da08d | 불합격 3(seeking-health-information-online, accepting-long-commute, collecting-for-leaving-gifts), 고칠 것 2. 모두 이 칸에서 고침. Lean 통과. 같은 커밋 문서 넷을 큐 p100 |
 | 12-24 14:06 | 41 | 추가 | 2 | 0 | cc3cc05 | deciding-what-to-eat(결과 bringing-lunch-to-work, 근거 각주 없음), dozing-off-on-trains(원인 accepting-long-commute). 파편 13개 VERIFIED |
+| 12-24 15:48 | 42 | 보수 | 4 | 0 | d24fa25 | 큐 p100 넷을 파편과 견줌. cutting-back-spending [^6] 문장 고침, reading-on-the-commute 에 2017 매체와 2022 공공 추가. leaving-early-for-the-last-train, video-calling-distant-family 는 고칠 것 없음. 새 파편 2개 VERIFIED |
