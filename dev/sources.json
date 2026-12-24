@@ -1078,27 +1078,27 @@
   },
   "https://www.pewresearch.org/internet/2008/09/24/networked-workers/": {
     "first": "2026-10-18",
-    "last": "2026-10-21",
+    "last": "2026-12-24",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-12-24"
   },
   "https://www.redalyc.org/journal/2313/231360290002/html": {
     "first": "2026-10-18",
-    "last": "2026-10-21",
-    "result": "VERIFIED",
+    "last": "2026-12-24",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-10-21"
   },
   "https://www.mynewsdesk.com/eurofound/news/eurofound-commissioned-survey-indicates-over-80-percent-of-workers-receive-work-related-communications-outside-of-normal-working-hours-476196": {
     "first": "2026-10-18",
-    "last": "2026-10-21",
+    "last": "2026-12-24",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-12-24"
   },
   "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2202335/detailRP": {
     "first": "2026-10-18",
-    "last": "2026-10-21",
+    "last": "2026-12-24",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-12-24"
   },
   "https://www.sciencedaily.com/releases/2012/08/120801093615.htm": {
     "first": "2026-10-18",
@@ -1168,9 +1168,9 @@
   },
   "https://www.segye.com/newsView/20160211000875": {
     "first": "2026-10-18",
-    "last": "2026-10-21",
+    "last": "2026-12-24",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-12-24"
   },
   "https://www.gutenberg.org/cache/epub/161/pg161-images.html": {
     "first": "2026-10-18",
@@ -4293,15 +4293,15 @@
   },
   "https://wtop.com/national/2014/12/telepressure-could-be-making-you-sick/": {
     "first": "2026-10-19",
-    "last": "2026-10-21",
+    "last": "2026-12-24",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-12-24"
   },
   "https://par.nsf.gov/biblio/10199879": {
     "first": "2026-10-19",
-    "last": "2026-11-13",
+    "last": "2026-12-24",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-24"
   },
   "https://www.newsweek.com/science-evening-ritual-cut-stress-unless-workaholic-2128888": {
     "first": "2026-10-19",
@@ -49147,6 +49147,36 @@
     "lastVerified": "2026-12-24"
   },
   "https://api.crossref.org/works/10.2196/preprints.94371": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=106813841X00119720610_256&recordPacking=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://n.news.naver.com/article/277/0005709185": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://n.news.naver.com/article/310/0000056811": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://news.ycombinator.com/item?id=25305429": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34288355%20AND%20SRC:MED&resultType=core&format=json": {
     "first": "2026-12-24",
     "last": "2026-12-24",
     "result": "VERIFIED",

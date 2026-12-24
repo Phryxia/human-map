@@ -18,7 +18,9 @@
 
 2024년 12월 기고[^5]는 MZ세대들이 퇴근 이후 상사로부터 연락받는 것을 사생활 침해로 생각하여 업무용 휴대폰을 별도로 구매하거나 업무용 전화번호를 별도로 사용하는 경우도 늘어나고 있다고 적었다.
 
-2026년 2월 프리프린트[^6]에서 크리에이터들은 업무용 전화를 따로 쓰는 것 같은 물리적 경계를 세웠다.
+2026년 1월 기사[^6]는 한 직장인이 개인용과 업무용 휴대전화 2대를 들고 다니는 데서 더 나아가 최근 기기 하나에 2개의 번호를 쓰는 서비스까지 가입했다고 적었다.
+
+2026년 2월 프리프린트[^7]에서 크리에이터들은 업무용 전화를 따로 쓰는 것 같은 물리적 경계를 세웠다.
 
 # 관계
 
@@ -49,4 +51,5 @@
 [^3]: [SNS] "Many of my co-workers always carry two phones. Their work phones and their private phones." (내 동료 가운데 많은 이가 늘 전화 두 대를 들고 다닌다. 업무용 전화와 개인 전화다.) — Straight Dope Message Board 게시글, 2015-12-09, https://boards.straightdope.com/t/how-do-you-juggle-your-work-cellphone-and-private-cellphone/739930/1, 2026-12-24 접속
 [^4]: [매체] "과도한 업무 연락에 시달리거나 공적으로 노출돼 있는 인사들 상당수가 업무폰 외에 개인폰을 따로 갖고 다닌다." — 이정은, 「[횡설수설/이정은]‘1폰 2번호’ 시대」, 동아일보, 2022-09-02, https://n.news.naver.com/article/020/0003448823, 2026-12-24 접속
 [^5]: [매체] "MZ세대들은 퇴근 후 개인의 삶을 중시하면서 퇴근 이후 상사로부터 연락받는 것을 사생활 침해로 생각하여 업무용 휴대폰을 별도로 구매하거나 한 대의 휴대전화로 2개의 전화번호를 이용할 수 있는 듀얼 넘버 서비스로 업무용 전화번호를 별도로 사용하는 경우도 늘어나고 있다." — 이광선, 「"이 대리! 퇴근했다고 카톡 확인도 안하냐?"」, 한국경제, 2024-12-05, https://n.news.naver.com/article/015/0005065917, 2026-12-24 접속
-[^6]: [학술] "To survive the attention economy, creators enacted physical boundaries, such as using separate work phones and avoiding highly critical platforms like Reddit and Twitter." (주의 경제에서 살아남으려고 크리에이터들은 업무용 전화를 따로 쓰고 Reddit 과 Twitter 처럼 비판이 심한 플랫폼을 피하는 것 같은 물리적 경계를 세웠다.) — Dias, Curran, "Digital Identity and Psychological Well-Being: A Thematic Examination of Primary Influencers' Online Experiences (Preprint)", JMIR Publications, 2026-02-28, https://api.crossref.org/works/10.2196/preprints.94371, 2026-12-24 접속
+[^6]: [매체] "직장인 박모씨(30)는 개인용과 업무용 휴대전화 2대를 들고 다니는 것에 모자라 최근 기기 하나에 2개의 번호를 쓰는 '이심(eSIM)' 서비스까지 가입했다." — 「"개인폰·업무폰 따로 써요"…번호 2개로 공과 사 구분」, 아시아경제, 2026-01-20, https://n.news.naver.com/article/277/0005709185, 2026-12-24 접속
+[^7]: [학술] "To survive the attention economy, creators enacted physical boundaries, such as using separate work phones and avoiding highly critical platforms like Reddit and Twitter." (주의 경제에서 살아남으려고 크리에이터들은 업무용 전화를 따로 쓰고 Reddit 과 Twitter 처럼 비판이 심한 플랫폼을 피하는 것 같은 물리적 경계를 세웠다.) — Dias, Curran, "Digital Identity and Psychological Well-Being: A Thematic Examination of Primary Influencers' Online Experiences (Preprint)", JMIR Publications, 2026-02-28, https://api.crossref.org/works/10.2196/preprints.94371, 2026-12-24 접속
