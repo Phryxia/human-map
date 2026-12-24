@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 46(보수, 문서 3)이다. 회차 번호는 533 이다. 큐 priority 100 은 없다. 다음 검수는 칸 48 이고 80da08d 부터 뽑는다.
+- 다음 칸은 47(추가, 새 문서 2)이다. 회차 번호는 534(파편 우선)이다. 큐 priority 100 은 없다. 다음 검수는 칸 48 이고 80da08d 부터 뽑는다. 접속일은 KST 로 2026-12-25 부터다.
+- 칸 46 에서 standardebooks 책의 발행 연도는 소개 페이지가 아니라 single-page 본문의 `<time>` 태그(판권면)에서 읽었다. 네이버 기사 본문을 여러 건 받아 한글 정규식으로 거르면 120초를 넘긴다. 탐색 지시에 기사 수를 다섯 건으로 묶어 준다.
 - 칸 45 에서 resenting-unequal-housework(#관계 #마음), work-family-conflict(#일 #관계 #시간)를 썼다. 탐색에 15분 한도를 주니 칸이 70분쯤에 끝났으나 문학은 둘 다 못 찾았다. 青空文庫 전문검색(myokoym.net)은 연결이 자주 끊긴다. 보수 칸에서 문학을 찾을 때는 standardebooks 를 먼저 본다.
 - 칸 44 는 칸 43 탐색이 남긴 예비로 세 문서를 보강했다. after-hours-work-replies 의 [^5](redalyc.org)는 호스트가 403 을 줘서 source-check 가 호스트 전체 막힘으로 통과시켰다.
 - 칸 43 에서 weekday-sleep-shortage(#시간 #건강 #일), keeping-a-separate-work-phone(#일 #온라인)을 썼다. 처음 고른 현상(퇴근 뒤 업무 연락)은 after-hours-work-replies 로 이미 있었다. find 는 "퇴근 후" 로 찾으면 못 찾고 "퇴근" 으로 찾아야 걸린다. 탐색을 띄우기 전에 낱말 하나로 줄여 find 한다.
