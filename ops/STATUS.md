@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 50 (보수)
-- 문서 1500, 큐 533, 열린 이슈 없음
+- 다음 칸 번호: 51 (추가)
+- 문서 1500, 큐 530, 열린 이슈 없음
 - 직전 검수 커밋: 0921285
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -86,3 +86,4 @@
 | 12-25 01:57 | 47 | 추가 | 2 | 0 | dc6b824 | sending-new-years-cards(원인 indebtedness), belief-in-santa-claus(결과 feigning-ignorance). 파편 13개 VERIFIED. 서울신문 파편은 첫 대조가 타임아웃이었고 다시 돌려 통과 |
 | 12-25 03:51 | 48 | 검수 | 5 | 3 | 0921285 | 불합격 셋(after-hours-work-replies, caffeine-to-stay-awake, dozing-off-on-trains), 고칠 것 둘. 모두 이 칸에서 고침. 큐 p100 넷 추가 |
 | 12-25 05:54 | 49 | 추가 | 2 | 0 | 22c3361 | staying-up-to-see-the-new-year-in(결과 watching-new-years-first-sunrise), giving-new-years-money(간선 없음, 공공 2·매체 2 뿐). 파편 10개 VERIFIED |
+| 12-25 07:48 | 50 | 보수 | 3 | 0 | 62410df | 큐 p100 셋. work-rumination-after-hours("취침 무렵의" 뺌), pulling-an-all-nighter("기말시험", "중간고사" 뺌), work-family-conflict(고칠 것 없음) |
