@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-24T15:00:22.280Z",
-  "nextSeq": 8649,
-  "stops": 534,
+  "savedAt": "2026-12-24T16:58:01.616Z",
+  "nextSeq": 8655,
+  "stops": 535,
   "items": [
     {
       "id": "12445d9f",
@@ -107,6 +107,22 @@
       "note": "매체·문학 없음, 학술 셋에 쏠림. 칸 46 탐색에서 standardebooks 9권(Main Street, Little Women, Herland 등)과 네이버 기사 4건에 맞는 문장 없었음. 안 본 곳: Gilman 의 Women and Economics(standardebooks), 오마이뉴스 n.news.naver.com/article/047/0002357005, 청공문고. 예비 Europe PMC 10331320(1999)",
       "createdAt": "2026-12-24T15:00:08.975Z",
       "seq": 8647
+    },
+    {
+      "id": "529c042c",
+      "title": "sending-new-years-cards 보강",
+      "priority": 50,
+      "note": "학술·SNS 없음. 예비: 뉴시스 n.news.naver.com/article/003/0008356686(2017 77.9% 는 연하장을 쓰겠다는 직장인 가운데), 중앙SUNDAY 353/0000046793(2023), kokkai 122204601X00420261119_109(2026 年賀状じまい), aozora 000042/files/4390_13842(寺田寅彦 1929, 짐스러워함). returning-christmas-cards, simplifying-holiday-ancestral-rites 와 관계 볼 것",
+      "createdAt": "2026-12-24T16:57:49.174Z",
+      "seq": 8652
+    },
+    {
+      "id": "66cacccb",
+      "title": "belief-in-santa-claus 보강",
+      "priority": 50,
+      "note": "문학·공공 없음, 결과 간선 feigning-ignorance 는 약함. 예비: standardebooks o-henry short-fiction 의 Christmas by Injunction(There ain't any Santa Claus. 단편 연도 확인 필요), YTN n.news.naver.com/article/052/0001976471(2023)",
+      "createdAt": "2026-12-24T16:57:49.274Z",
+      "seq": 8653
     },
     {
       "id": "bffda60d",
@@ -4147,6 +4163,14 @@
       "note": "칸 25 탐색에서 문서 없음 확인. 상대 후보 fear-of-the-boss, gossip, behaving-better-when-watched",
       "createdAt": "2026-12-22T21:05:16.774Z",
       "seq": 8558
+    },
+    {
+      "id": "2cd99486",
+      "title": "부모가 아이에게 산타가 있다고 말해 주기",
+      "priority": 10,
+      "note": "belief-in-santa-claus 의 원인. 근거 후보 동아사이언스 584/0000002713 의 31% 문장(그 문서가 이미 쓰는 출처라 다른 출처 필요), Europe PMC 7842832 의 Parental encouragement 문장",
+      "createdAt": "2026-12-24T16:57:49.353Z",
+      "seq": 8654
     },
     {
       "id": "02b2f242",
