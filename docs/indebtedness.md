@@ -35,6 +35,7 @@
 - [도움 요청 회피](help-seeking-avoidance.md)
 - [도움받을 때의 자존감 위협](threat-in-receiving-help.md)
 - [감사 선물](thank-you-gift.md)[^8]
+- [연하장 보내기](sending-new-years-cards.md)
 - [여행 기념품 사 오기](buying-souvenirs-for-others.md)[^3]
 - [얹혀사는 대가로 집안일 거들기](doing-chores-while-staying.md)
 - [빈손으로 나가기 미안해 물건 사기](buying-out-of-guilt-to-salespeople.md)

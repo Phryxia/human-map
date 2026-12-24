@@ -26,7 +26,7 @@
 
 ## 원인
 
-없음.
+- [산타클로스 믿기](belief-in-santa-claus.md)
 
 ## 결과
 

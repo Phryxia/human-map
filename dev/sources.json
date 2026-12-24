@@ -49259,5 +49259,83 @@
     "last": "2026-12-24",
     "result": "VERIFIED",
     "lastVerified": "2026-12-24"
+  },
+  "https://www.aozora.gr.jp/cards/000214/files/1668_26031.html": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://www.aozora.gr.jp/cards/001095/files/45935_50960.html": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=115414601X02320020723_082&recordPacking=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://n.news.naver.com/article/018/0004002493": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://n.news.naver.com/article/009/0004282481": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=121705254X00220250127_017&recordPacking=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=122104601X01220260528_130&recordPacking=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:707613%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:7842832%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://boards.straightdope.com/t/how-does-this-santa-claus-business-work/645370/26": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://n.news.naver.com/article/081/0002644072": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://n.news.naver.com/article/584/0000002713": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37956037%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
   }
 }
