@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-24T09:06:09.072Z",
-  "nextSeq": 8635,
-  "stops": 531,
+  "savedAt": "2026-12-24T10:50:55.773Z",
+  "nextSeq": 8641,
+  "stops": 532,
   "items": [
     {
       "id": "12445d9f",
@@ -101,36 +101,12 @@
       "seq": 8627
     },
     {
-      "id": "7413fa6a",
-      "title": "dozing-off-on-trains 보강",
-      "priority": 50,
-      "note": "내릴 역 지나치기 파편 없음(예비 kokkai 119314319X01420170516_077, 2017 乗り過ごし). 예비 kokkai 106813841X00119720610_256(1972 책도 읽고 졸 수도, reading-on-the-commute 관계), HN 42983578(2025 긴 통근), 한국일보 n.news.naver.com/article/469/0000049229(2015 통근버스). 문학 aozora 000906/files/42454_30597(초출 연도 미상). bedtime-procrastination, daytime-napping 과 관계 볼 것",
-      "createdAt": "2026-12-24T05:06:26.218Z",
-      "seq": 8628
-    },
-    {
-      "id": "e260ce89",
-      "title": "after-hours-work-replies 보강",
-      "priority": 50,
-      "note": "SNS·문학 없음, 상위·원인 없음. 예비: HN 25305429(2020 동료가 답하는 사람과 견준다, 원인 fear-of-negative-evaluation), 여성신문 n.news.naver.com/article/310/0000056811(2017 무시하기 어렵다, pressure-to-reply-quickly), Europe PMC 34288355(2021 연결 규범→정서적 소진, burnout), 한국일보 n.news.naver.com/article/469/0000915581(2026 66.0% 모수 직장인 1,000명, 단체명 든 문장), kokkai 110715077X00319861211_172(1986 호출기, 답한다가 글자로 없음)",
-      "createdAt": "2026-12-24T08:58:33.111Z",
-      "seq": 8632
-    },
-    {
       "id": "93972eb8",
       "title": "weekday-sleep-shortage 보강",
       "priority": 50,
       "note": "SNS·문학 없음, 학생 파편 없음. 예비: kokkai 112315289X00719920514_017(1992 毎日睡眠不足と闘っている, 주어 없음), kokkai 118614319X00320140317_085(2014 수면 부족과 졸음운전, driving-while-drowsy 관계), aozora 000158/files/1509_40739(島崎藤村 家, 초출 연도 페이지에 없음). dozing-off-on-trains, caffeine-to-stay-awake, bedtime-procrastination 과 관계 볼 것",
       "createdAt": "2026-12-24T09:05:55.762Z",
       "seq": 8633
-    },
-    {
-      "id": "6afdb64c",
-      "title": "keeping-a-separate-work-phone 보강",
-      "priority": 50,
-      "note": "공공 없음, 학술은 크리에이터 프리프린트뿐. 예비: 아시아경제 n.news.naver.com/article/277/0005709185(2026 eSIM), 뉴시스 003/0012707064(2024 투폰 고민, 퇴근 뒤 상사 메시지), Straight Dope /t/blackberry-cell-phone-holsters-hilarious/491428/54(2009, 본문 확인 안 됨). 별칭 투폰 근거 찾을 것",
-      "createdAt": "2026-12-24T09:05:55.831Z",
-      "seq": 8634
     },
     {
       "id": "bffda60d",
@@ -451,6 +427,30 @@
       "note": "학술 없음, 원인 간선 company-dinner-pressure 에 근거 각주 없음. 칸 38 에서 본 예비 둘은 맞지 않았다: hpp-32449 는 과로 이야기, kokkai 1978 은 終バス에서 終電 사이 귀가(서두름 없음). 남은 예비 HN 37845608(막차 확인하려고 시간표를 본다)",
       "createdAt": "2026-12-23T22:50:18.366Z",
       "seq": 8612
+    },
+    {
+      "id": "80b01042",
+      "title": "after-hours-work-replies 관계",
+      "priority": 30,
+      "note": "원인 없음. pressure-to-reply-quickly, fear-of-negative-evaluation 을 원인으로 그을지 볼 것(근거 후보 [^5] telepressure, [^7] 동료의 비교). 문학 없음. 예비 한국일보 n.news.naver.com/article/469/0000915581(2026), kokkai 110715077X00319861211_172(1986 호출기)",
+      "createdAt": "2026-12-24T10:50:43.911Z",
+      "seq": 8638
+    },
+    {
+      "id": "04f66572",
+      "title": "dozing-off-on-trains 관계",
+      "priority": 30,
+      "note": "내릴 역 지나치기 파편 없음(예비 kokkai 119314319X01420170516_077). weekday-sleep-shortage 를 원인으로 그을지 볼 것(근거 후보 [^6] 잠이 부족하면 출근길에 존다). 예비 HN 은 한 문서 하나라 쓰지 않음, 한국일보 469/0000049229(2015 통근버스)",
+      "createdAt": "2026-12-24T10:50:43.987Z",
+      "seq": 8639
+    },
+    {
+      "id": "3cca4e62",
+      "title": "keeping-a-separate-work-phone 보강",
+      "priority": 30,
+      "note": "공공 없음, 학술은 크리에이터 프리프린트뿐. 예비 뉴시스 n.news.naver.com/article/003/0012707064(2024 투폰 고민). 별칭 투폰 근거 찾을 것",
+      "createdAt": "2026-12-24T10:50:44.058Z",
+      "seq": 8640
     },
     {
       "id": "9634edf0",
