@@ -1,41 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-24T05:06:39.502Z",
+  "savedAt": "2026-12-24T06:48:54.539Z",
   "nextSeq": 8629,
-  "stops": 529,
+  "stops": 530,
   "items": [
-    {
-      "id": "c42c5003",
-      "title": "leaving-early-for-the-last-train 검수",
-      "priority": 100,
-      "note": "검수 2026-12-24 불합격 문서와 같은 커밋에서 바뀜. 파편과 서술 문장을 견주고 간선 근거를 본다",
-      "createdAt": "2026-12-24T02:57:08.108Z",
-      "seq": 8621
-    },
-    {
-      "id": "62da9655",
-      "title": "video-calling-distant-family 검수",
-      "priority": 100,
-      "note": "검수 2026-12-24 불합격 문서와 같은 커밋에서 바뀜. 파편과 서술 문장을 견주고 간선 근거를 본다",
-      "createdAt": "2026-12-24T02:57:08.166Z",
-      "seq": 8622
-    },
-    {
-      "id": "fbcc4911",
-      "title": "reading-on-the-commute 검수",
-      "priority": 100,
-      "note": "검수 2026-12-24 불합격 문서와 같은 커밋에서 바뀜. 파편과 서술 문장을 견주고 간선 근거를 본다",
-      "createdAt": "2026-12-24T02:57:08.229Z",
-      "seq": 8623
-    },
-    {
-      "id": "6fe19a9c",
-      "title": "cutting-back-spending 검수",
-      "priority": 100,
-      "note": "검수 2026-12-24 불합격 문서와 같은 커밋에서 바뀜. 파편과 서술 문장을 견주고 간선 근거를 본다",
-      "createdAt": "2026-12-24T02:57:08.290Z",
-      "seq": 8624
-    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
