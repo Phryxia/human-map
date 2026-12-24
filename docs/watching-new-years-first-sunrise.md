@@ -30,7 +30,7 @@
 
 ## 원인
 
-없음.
+- [새해 맞으려고 자정까지 깨어 있기](staying-up-to-see-the-new-year-in.md)
 
 ## 결과
 

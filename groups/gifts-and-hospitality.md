@@ -34,6 +34,7 @@
 - [선물 포장지 모아 두기](../docs/saving-gift-wrap.md) 선물을 받은 사람이 포장지를 찢지 않고 벗겨 접어 두었다가 다음 선물에 다시 쓰려 한다.
 - [선물보다 상자 가지고 놀기](../docs/playing-with-the-box-instead-of-the-toy.md) 선물을 받은 어린아이가 장난감보다 그것이 담겨 온 상자나 포장지를 가지고 논다.
 - [선물하는 책에 글 적기](../docs/inscribing-gift-books.md) 책을 선물하는 사람이 속표지나 첫 장에 받는 사람 이름과 날짜, 짧은 글을 손으로 적어 준다.
+- [세뱃돈 주기](../docs/giving-new-years-money.md) 어른이 설이나 새해에 세배하러 온 아이와 손아랫사람에게 세뱃돈을 주고 그 지출을 부담스러워하기도 한다.
 - [손님 오기 전에 집 치우기](../docs/tidying-before-guests.md) 손님이 집에 온다는 것을 안 사람이 손님이 오기 직전에 집을 서둘러 치운다.
 - [손님으로 너무 오래 머물까 걱정하기](../docs/fear-of-overstaying-welcome.md) 남의 집에 묵는 손님이 머문 날이 길어지면 집주인에게 폐가 되거나 불편을 준다고 여겨 떠날 때를 걱정한다.
 - [식대를 의식해 결혼식 참석 가리기](../docs/choosing-weddings-to-attend-over-meal-costs.md) 결혼식에 초대받은 사람이 오른 식대와 축의금 부담을 의식해 참석할지를 가리거나 축의금만 보내고 식사를 하지 않는다.

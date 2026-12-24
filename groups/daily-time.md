@@ -50,6 +50,7 @@
 - [상습 지각](../docs/chronic-lateness.md) 약속이나 정해진 시간에 번번이 늦는 사람이 스스로는 제시간에 올 수 있다고 여긴다.
 - [새 학용품에 설레기](../docs/excitement-over-new-school-supplies.md) 학교에 들어가거나 새 학기를 앞둔 아이가 새 공책과 연필과 책을 장만하며 설레고 그 새것을 즐긴다.
 - [새해 결심 세우기](../docs/making-new-years-resolutions.md) 새해를 맞는 사람이 그해에 고치거나 이룰 일을 결심으로 정한다.
+- [새해 맞으려고 자정까지 깨어 있기](../docs/staying-up-to-see-the-new-year-in.md) 사람이 한 해의 마지막 날 밤에 자지 않고 자정까지 깨어 있다가 새해가 오는 순간을 맞는다.
 - [새해 해돋이 보기](../docs/watching-new-years-first-sunrise.md) 새해 첫날 새벽에 사람들이 해돋이 명소를 찾아가 첫 해를 보며 소원을 빈다.
 - [샤워 오래 하기](../docs/taking-long-showers.md) 샤워하는 사람이 따뜻한 물을 틀어 둔 채 샤워 부스 안에 오래 머문다.
 - [서머타임 전환 뒤의 피로](../docs/tiredness-after-daylight-saving-shift.md) 서머타임이 시작되어 시계를 한 시간 앞당긴 뒤 며칠 동안 사람들이 잠이 모자라고 피곤하다고 느낀다.
