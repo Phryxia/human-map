@@ -1,9 +1,9 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 40 (검수)
-- 문서 1490, 큐 518, 열린 이슈 없음
-- 직전 검수 커밋: f85e762
+- 다음 칸 번호: 41 (추가)
+- 문서 1490, 큐 522, 열린 이슈 없음
+- 직전 검수 커밋: 80da08d
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
 ## 다양성 (7일)
@@ -12,6 +12,7 @@
 - 12-21: 인간 바뀐 문서의 파편 178개, 종류 매체 69 학술 47 SNS 26 공공 19 문학 17, 1990년 전 24개, 호스트 상한 넘음: 없음
 - 12-22: 인간 바뀐 문서의 파편 264개, 종류 매체 107 학술 61 SNS 39 문학 29 공공 28, 1990년 전 34개, 호스트 상한 넘음: 없음
 - 12-23: 인간 바뀐 문서의 파편 415개, 종류 매체 166 학술 97 SNS 65 공공 45 문학 42, 1990년 전 51개, 호스트 상한 넘음: 없음
+- 12-24: 인간 바뀐 문서의 파편 508개, 종류 매체 199 학술 117 SNS 84 공공 57 문학 51, 1990년 전 63개, 호스트 상한 넘음: 없음
 
 ## 검수 기록
 
@@ -23,6 +24,7 @@
 | 12-22 11:52 | 5 | 0/3/2 | 4 | 1 | 1 |
 | 12-23 03:55 | 5 | 0/0/5 | 7 | 0 | 3 |
 | 12-23 19:51 | 5 | 0/4/1 | 3 | 0 | 2 |
+| 12-24 11:56 | 5 | 0/2/3 | 3 | 0 | 1 |
 
 ## 칸 기록
 
@@ -72,3 +74,4 @@
 | 12-24 05:55 | 37 | 추가 | 2 | 0 | cb8baa3 | annoyance-at-spam(결과 privacy-concern, not-answering-unknown-numbers), bringing-lunch-to-work(원인 eating-lunch-apart-from-coworkers, 근거 각주 없음). 파편 15개 VERIFIED |
 | 12-24 07:50 | 38 | 보수 | 3 | 0 | b2edd16 | 큐 p50 셋. annoyance-at-spam(2006 매체), bringing-lunch-to-work(2023 매체), sharing-streaming-accounts(2026 매체). 새 파편 3개 VERIFIED, 새 간선 없음. leaving-early-for-the-last-train 은 예비 둘이 맞지 않아 넘김 |
 | 12-24 09:59 | 39 | 추가 | 2 | 0 | b00c85c | cutting-back-spending(결과 bringing-lunch-to-work), reading-on-the-commute(원인 accepting-long-commute). 파편 11개 VERIFIED |
+| 12-24 11:56 | 40 | 검수 | 5 | 0 | 80da08d | 불합격 3(seeking-health-information-online, accepting-long-commute, collecting-for-leaving-gifts), 고칠 것 2. 모두 이 칸에서 고침. Lean 통과. 같은 커밋 문서 넷을 큐 p100 |
