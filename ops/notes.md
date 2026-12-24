@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 49(추가, 새 문서 2)이다. 회차 번호는 536(파편 우선)이다. 큐 priority 100 이 넷 있다(work-rumination-after-hours, pulling-an-all-nighter, work-family-conflict, weekday-sleep-shortage 검수). 칸 50(보수)에서 먼저 꺼낸다. 다음 검수는 칸 56 이고 0921285 부터 뽑는다. 접속일은 KST 로 2026-12-25 다.
+- 다음 칸은 50(보수, 문서 3)이다. 회차 번호는 537(현상 우선)이다. 큐 priority 100 이 넷 있다(work-rumination-after-hours, pulling-an-all-nighter, work-family-conflict, weekday-sleep-shortage 검수). 이 가운데 셋을 꺼낸다.
+- 칸 49 에서 staying-up-to-see-the-new-year-in(#시간 #관계), giving-new-years-money(#돈 #관계)를 썼다. giving-new-years-money 는 간선이 없고 종류가 둘뿐이라 보강이 급하다(큐 p50). Straight Dope 글타래는 `itemprop="position"` 과 `post-time` 줄 번호로 문장이 첫 글인지 댓글인지 가린다. 다음 검수는 칸 56 이고 0921285 부터 뽑는다. 접속일은 KST 로 2026-12-25 다.
 - 칸 48 검수에서 걸린 것은 셋 다 파편에 없는 말을 서술에 보탠 것이다(장소 "휴양지", 때 "취침 무렵", 대상 "신체와 심리"). 일본어 一昔前 는 "예전" 으로 옮긴다. 권고문("should be wary")을 필자의 행동("경계했다")으로 옮기지 않는다.
 - 칸 47 에서 sending-new-years-cards(#관계 #시간), belief-in-santa-claus(#관계 #마음)를 썼다. belief-in-santa-claus 의 결과 간선(feigning-ignorance)은 댓글 한 문장에만 기대서 약하다. 검수에서 뽑히면 먼저 본다. 발행 연도가 범위로만 적힌 단편집(standardebooks 의 O. Henry)은 쓰지 않았다.
 - 칸 46 에서 standardebooks 책의 발행 연도는 소개 페이지가 아니라 single-page 본문의 `<time>` 태그(판권면)에서 읽었다. 네이버 기사 본문을 여러 건 받아 한글 정규식으로 거르면 120초를 넘긴다. 탐색 지시에 기사 수를 다섯 건으로 묶어 준다.
