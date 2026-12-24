@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-24T10:50:55.773Z",
-  "nextSeq": 8641,
-  "stops": 532,
+  "savedAt": "2026-12-24T12:57:22.951Z",
+  "nextSeq": 8645,
+  "stops": 533,
   "items": [
     {
       "id": "12445d9f",
@@ -107,6 +107,22 @@
       "note": "SNS·문학 없음, 학생 파편 없음. 예비: kokkai 112315289X00719920514_017(1992 毎日睡眠不足と闘っている, 주어 없음), kokkai 118614319X00320140317_085(2014 수면 부족과 졸음운전, driving-while-drowsy 관계), aozora 000158/files/1509_40739(島崎藤村 家, 초출 연도 페이지에 없음). dozing-off-on-trains, caffeine-to-stay-awake, bedtime-procrastination 과 관계 볼 것",
       "createdAt": "2026-12-24T09:05:55.762Z",
       "seq": 8633
+    },
+    {
+      "id": "85390039",
+      "title": "resenting-unequal-housework 보강",
+      "priority": 50,
+      "note": "매체·문학 없음, 학술 셋에 쏠림, 동거인(룸메이트) 파편 없음. 예비: Europe PMC 10331320(1999 불공평이 고통에 더 큰 영향), 이데일리 n.news.naver.com/article/018/0004209022(2018 명절 한정). feeling-rushed, self-silencing 과 관계 볼 것",
+      "createdAt": "2026-12-24T12:57:10.155Z",
+      "seq": 8643
+    },
+    {
+      "id": "58f2b029",
+      "title": "work-family-conflict 보강",
+      "priority": 50,
+      "note": "SNS·문학 없음, 1990년 전 파편 없음, 당사자 1인칭 없음. 예비: HN 27103963(2021 소망의 말), Europe PMC 40443754(2025 간호사 이직 의도), kokkai 114514601X00819990513_202(1999 94.4% 재취업 여성). feeling-rushed 와 경계, unpaid-overtime 원인 여부 볼 것",
+      "createdAt": "2026-12-24T12:57:10.250Z",
+      "seq": 8644
     },
     {
       "id": "bffda60d",
