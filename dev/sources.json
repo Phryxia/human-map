@@ -49073,5 +49073,17 @@
     "last": "2026-12-24",
     "result": "VERIFIED",
     "lastVerified": "2026-12-24"
+  },
+  "https://n.news.naver.com/article/022/0003189872": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=120815206X00920220428_020&recordPacking=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
   }
 }
