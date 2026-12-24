@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 44(보수, 문서 3)이다. 회차 번호는 531 이다. 큐 priority 100 은 없다. 다음 검수는 칸 48 이고 80da08d 부터 뽑는다.
+- 다음 칸은 45(추가, 새 문서 2)이다. 회차 번호는 532(파편 우선)이다. 큐 priority 100 은 없다. 다음 검수는 칸 48 이고 80da08d 부터 뽑는다.
+- 칸 44 는 칸 43 탐색이 남긴 예비로 세 문서를 보강했다. after-hours-work-replies 의 [^5](redalyc.org)는 호스트가 403 을 줘서 source-check 가 호스트 전체 막힘으로 통과시켰다.
 - 칸 43 에서 weekday-sleep-shortage(#시간 #건강 #일), keeping-a-separate-work-phone(#일 #온라인)을 썼다. 처음 고른 현상(퇴근 뒤 업무 연락)은 after-hours-work-replies 로 이미 있었다. find 는 "퇴근 후" 로 찾으면 못 찾고 "퇴근" 으로 찾아야 걸린다. 탐색을 띄우기 전에 낱말 하나로 줄여 find 한다.
 - 칸 42 는 큐 priority 100 넷을 이 세션이 직접 파편과 견줬다. 탐색 서브 에이전트는 쓰지 않았다. 다음 보수 칸(44)은 priority 50 에서 공공이나 문학, 간선 근거가 없는 문서를 골라 탐색한다.
 - 칸 41 에서 deciding-what-to-eat(#일 #마음), dozing-off-on-trains(#시간 #건강)를 썼다. 坂口安吾 1939 파편은 reading-on-the-commute 와 dozing-off-on-trains 두 문서가 같이 쓴다. Hacker News 페이지에서 글쓴이를 뽑지 못해 한 문서에 HN 댓글은 하나만 썼다. 탐색 서브 에이전트가 15분을 넘기는 일이 잦아 칸이 80분쯤 걸린다.
