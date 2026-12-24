@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-24T02:57:35.114Z",
-  "nextSeq": 8625,
-  "stops": 528,
+  "savedAt": "2026-12-24T05:06:39.502Z",
+  "nextSeq": 8629,
+  "stops": 529,
   "items": [
     {
       "id": "c42c5003",
@@ -123,6 +123,22 @@
       "note": "학술 없음. 예비 springer s11116-024-10522-4(2024, 읽기가 인쇄물에서 전자기기로, 문장에 train 낱말 없음), HN 2924474(2011 덜 버려진 시간), 세계일보 n.news.naver.com/article/022/0003189872(2017 스포츠 신문 회상), kokkai 120815206X00920220428_020(2022 책 읽는 사람 거의 안 보임, not-reading-books 관계). picking-up-phone-in-idle-moments 와 관계 볼 것",
       "createdAt": "2026-12-24T00:59:53.752Z",
       "seq": 8616
+    },
+    {
+      "id": "dcbd8cae",
+      "title": "deciding-what-to-eat 보강",
+      "priority": 50,
+      "note": "학술 없음, 공공 [^3] 은 추정 어조, 결과 간선 bringing-lunch-to-work 에 근거 각주 없음. 예비 HN 48172053(같은 것을 먹어 정하는 수고를 던다, ordering-the-same-dish·eating-the-same-breakfast 관계. 계정이 [^5] 와 다른지 확인 못 함), HN 45419371(부부), 서울신문 n.news.naver.com/article/081/0002637595(2015 배달앱 아무거나). choice-deferral 상위 여부 판단",
+      "createdAt": "2026-12-24T05:06:26.145Z",
+      "seq": 8627
+    },
+    {
+      "id": "7413fa6a",
+      "title": "dozing-off-on-trains 보강",
+      "priority": 50,
+      "note": "내릴 역 지나치기 파편 없음(예비 kokkai 119314319X01420170516_077, 2017 乗り過ごし). 예비 kokkai 106813841X00119720610_256(1972 책도 읽고 졸 수도, reading-on-the-commute 관계), HN 42983578(2025 긴 통근), 한국일보 n.news.naver.com/article/469/0000049229(2015 통근버스). 문학 aozora 000906/files/42454_30597(초출 연도 미상). bedtime-procrastination, daytime-napping 과 관계 볼 것",
+      "createdAt": "2026-12-24T05:06:26.218Z",
+      "seq": 8628
     },
     {
       "id": "bffda60d",
