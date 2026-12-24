@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-23T22:50:30.240Z",
-  "nextSeq": 8613,
-  "stops": 526,
+  "savedAt": "2026-12-24T01:00:09.563Z",
+  "nextSeq": 8617,
+  "stops": 527,
   "items": [
     {
       "id": "12445d9f",
@@ -75,6 +75,22 @@
       "note": "검수 칸 32 에서 [^6] 파편에 없는 3,867명, 열흘, 63%, 일·공부 상황을 서술에서 뺐다. 그 수치를 담은 문장을 다른 출처에서 파편으로 얻으면 되살린다",
       "createdAt": "2026-12-23T10:51:37.238Z",
       "seq": 8582
+    },
+    {
+      "id": "08eb97fb",
+      "title": "cutting-back-spending 보강",
+      "priority": 50,
+      "note": "2008년 무렵 매체 없음, 한국어·일본어 문학 없음. 간선 후보 rationing-energy-use(예비 ONS whatactionsarepeopletakingbecauseoftherisingcostofliving/2022-08-05, 24 million reducing energy use), precautionary-saving(kokkai 107505254X03319750701_018), heat-or-eat, walking-to-save-fare. 예비 kokkai 107704816X01319760804_064(1976 식비 39%)",
+      "createdAt": "2026-12-24T00:59:53.681Z",
+      "seq": 8615
+    },
+    {
+      "id": "38757640",
+      "title": "reading-on-the-commute 보강",
+      "priority": 50,
+      "note": "학술 없음. 예비 springer s11116-024-10522-4(2024, 읽기가 인쇄물에서 전자기기로, 문장에 train 낱말 없음), HN 2924474(2011 덜 버려진 시간), 세계일보 n.news.naver.com/article/022/0003189872(2017 스포츠 신문 회상), kokkai 120815206X00920220428_020(2022 책 읽는 사람 거의 안 보임, not-reading-books 관계). picking-up-phone-in-idle-moments 와 관계 볼 것",
+      "createdAt": "2026-12-24T00:59:53.752Z",
+      "seq": 8616
     },
     {
       "id": "bffda60d",
@@ -4083,14 +4099,6 @@
       "note": "칸 25 탐색에서 문서 없음 확인. 상대 후보 fear-of-the-boss, gossip, behaving-better-when-watched",
       "createdAt": "2026-12-22T21:05:16.774Z",
       "seq": 8558
-    },
-    {
-      "id": "19ede49b",
-      "title": "물가 부담에 씀씀이 줄이기",
-      "priority": 10,
-      "note": "bringing-lunch-to-work [^4][^6][^8], walking-to-save-fare, heat-or-eat 의 공통 원인 후보. find 절약·외식 없음",
-      "createdAt": "2026-12-23T20:55:58.061Z",
-      "seq": 8604
     },
     {
       "id": "02b2f242",
