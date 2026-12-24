@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-24T06:48:54.539Z",
-  "nextSeq": 8629,
-  "stops": 530,
+  "savedAt": "2026-12-24T09:06:09.072Z",
+  "nextSeq": 8635,
+  "stops": 531,
   "items": [
     {
       "id": "12445d9f",
@@ -107,6 +107,30 @@
       "note": "내릴 역 지나치기 파편 없음(예비 kokkai 119314319X01420170516_077, 2017 乗り過ごし). 예비 kokkai 106813841X00119720610_256(1972 책도 읽고 졸 수도, reading-on-the-commute 관계), HN 42983578(2025 긴 통근), 한국일보 n.news.naver.com/article/469/0000049229(2015 통근버스). 문학 aozora 000906/files/42454_30597(초출 연도 미상). bedtime-procrastination, daytime-napping 과 관계 볼 것",
       "createdAt": "2026-12-24T05:06:26.218Z",
       "seq": 8628
+    },
+    {
+      "id": "e260ce89",
+      "title": "after-hours-work-replies 보강",
+      "priority": 50,
+      "note": "SNS·문학 없음, 상위·원인 없음. 예비: HN 25305429(2020 동료가 답하는 사람과 견준다, 원인 fear-of-negative-evaluation), 여성신문 n.news.naver.com/article/310/0000056811(2017 무시하기 어렵다, pressure-to-reply-quickly), Europe PMC 34288355(2021 연결 규범→정서적 소진, burnout), 한국일보 n.news.naver.com/article/469/0000915581(2026 66.0% 모수 직장인 1,000명, 단체명 든 문장), kokkai 110715077X00319861211_172(1986 호출기, 답한다가 글자로 없음)",
+      "createdAt": "2026-12-24T08:58:33.111Z",
+      "seq": 8632
+    },
+    {
+      "id": "93972eb8",
+      "title": "weekday-sleep-shortage 보강",
+      "priority": 50,
+      "note": "SNS·문학 없음, 학생 파편 없음. 예비: kokkai 112315289X00719920514_017(1992 毎日睡眠不足と闘っている, 주어 없음), kokkai 118614319X00320140317_085(2014 수면 부족과 졸음운전, driving-while-drowsy 관계), aozora 000158/files/1509_40739(島崎藤村 家, 초출 연도 페이지에 없음). dozing-off-on-trains, caffeine-to-stay-awake, bedtime-procrastination 과 관계 볼 것",
+      "createdAt": "2026-12-24T09:05:55.762Z",
+      "seq": 8633
+    },
+    {
+      "id": "6afdb64c",
+      "title": "keeping-a-separate-work-phone 보강",
+      "priority": 50,
+      "note": "공공 없음, 학술은 크리에이터 프리프린트뿐. 예비: 아시아경제 n.news.naver.com/article/277/0005709185(2026 eSIM), 뉴시스 003/0012707064(2024 투폰 고민, 퇴근 뒤 상사 메시지), Straight Dope /t/blackberry-cell-phone-holsters-hilarious/491428/54(2009, 본문 확인 안 됨). 별칭 투폰 근거 찾을 것",
+      "createdAt": "2026-12-24T09:05:55.831Z",
+      "seq": 8634
     },
     {
       "id": "bffda60d",
