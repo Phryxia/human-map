@@ -31,6 +31,7 @@
 ## 원인
 
 - [모임 뒤 참석자 품평하기](post-party-debrief.md)[^9]
+- [집안일 분담 불만](resenting-unequal-housework.md)
 - [커플 사이의 성욕 차이](sexual-desire-discrepancy.md)[^6]
 - [연인의 휴대폰 몰래 보기](snooping-on-partners-phone.md)[^8]
 

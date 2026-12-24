@@ -34,6 +34,7 @@
 
 - [성과를 가로채였을 때의 분함](credit-stolen-resentment.md)[^2]
 - [번아웃](burnout.md)[^7]
+- [일과 가정의 갈등](work-family-conflict.md)
 - [승진에서 밀린 뒤의 분함](passed-over-for-promotion.md)[^4]
 
 ## 결과

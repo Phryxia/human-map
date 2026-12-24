@@ -49181,5 +49181,71 @@
     "last": "2026-12-24",
     "result": "VERIFIED",
     "lastVerified": "2026-12-24"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:8064124%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://boards.straightdope.com/t/is-it-unfair-to-expect-your-wife-to-do-a-larger-share-of-chores/49666/1": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:12561295%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:PPR328269%20AND%20SRC:PPR&resultType=core&format=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=120404260X02320210528_049&recordPacking=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=114205289X01619980518_012&recordPacking=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:15143741%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://n.news.naver.com/article/020/0002684844": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=121104260X00920230419_084&recordPacking=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39078844%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41486363%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-24",
+    "last": "2026-12-24",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-24"
   }
 }

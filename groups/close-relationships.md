@@ -195,6 +195,7 @@
     - [연인의 지난 연애 질투하기](../docs/retroactive-jealousy.md)
   - [편애받는 형제에 대한 질투](../docs/sibling-jealousy-over-favoritism.md)
 - [짐이 되기 싫은 마음](../docs/self-perceived-burden.md) 나이 들거나 아픈 사람이 가족과 돌보는 사람에게 짐이 된다고 느끼고 그 짐을 덜려고 도움을 줄이거나 따로 살거나 치료를 그만두기를 바란다.
+- [집안일 분담 불만](../docs/resenting-unequal-housework.md) 함께 사는 부부 가운데 한 사람이 집안일 분담이 공평하지 않다고 느끼고 상대에게 불만을 품는다.
 - [짝사랑](../docs/unrequited-love.md) 어떤 사람을 사랑하는 사람이 상대가 같은 마음을 주지 않거나 그 마음을 모르는 채로 혼자 마음을 품는다.
   - [사랑 고백 망설이기](../docs/hesitating-to-confess-love.md)
 - [참아 온 불만의 폭발](../docs/suppressed-anger-outburst.md) 오래 불만이나 분노를 드러내지 않던 사람이 사소한 계기에 쌓인 감정을 한꺼번에 쏟아 낸다.
