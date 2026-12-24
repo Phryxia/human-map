@@ -1,9 +1,9 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 48 (검수)
-- 문서 1498, 큐 527, 열린 이슈 없음
-- 직전 검수 커밋: 80da08d
+- 다음 칸 번호: 49 (추가)
+- 문서 1498, 큐 531, 열린 이슈 없음
+- 직전 검수 커밋: 0921285
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
 ## 다양성 (7일)
@@ -13,6 +13,7 @@
 - 12-22: 인간 바뀐 문서의 파편 264개, 종류 매체 107 학술 61 SNS 39 문학 29 공공 28, 1990년 전 34개, 호스트 상한 넘음: 없음
 - 12-23: 인간 바뀐 문서의 파편 415개, 종류 매체 166 학술 97 SNS 65 공공 45 문학 42, 1990년 전 51개, 호스트 상한 넘음: 없음
 - 12-24: 인간 바뀐 문서의 파편 508개, 종류 매체 199 학술 117 SNS 84 공공 57 문학 51, 1990년 전 63개, 호스트 상한 넘음: 없음
+- 12-25: 인간 바뀐 문서의 파편 608개, 종류 매체 232 학술 144 SNS 95 공공 76 문학 61, 1990년 전 77개, 호스트 상한 넘음: 없음
 
 ## 검수 기록
 
@@ -25,6 +26,7 @@
 | 12-23 03:55 | 5 | 0/0/5 | 7 | 0 | 3 |
 | 12-23 19:51 | 5 | 0/4/1 | 3 | 0 | 2 |
 | 12-24 11:56 | 5 | 0/2/3 | 3 | 0 | 1 |
+| 12-25 03:51 | 5 | 0/2/3 | 5 | 0 | 1 |
 
 ## 칸 기록
 
@@ -82,3 +84,4 @@
 | 12-24 21:57 | 45 | 추가 | 2 | 0 | a71d20f | resenting-unequal-housework(결과 partner-conflict), work-family-conflict(원인 after-hours-work-replies, 결과 burnout·deciding-to-quit-job). 파편 11개 VERIFIED. 두 문서 모두 문학과 1인칭 파편 없음 |
 | 12-25 00:00 | 46 | 보수 | 3 | 0 | 8f9cf20 | 큐 p50 셋. work-family-conflict(1906 문학, 2012 SNS), weekday-sleep-shortage(결과 dozing-off-on-trains·caffeine-to-stay-awake), dozing-off-on-trains(원인 간선). resenting-unequal-housework 는 문학·매체를 못 찾아 큐에 되돌림. 새 파편 2개 VERIFIED |
 | 12-25 01:57 | 47 | 추가 | 2 | 0 | dc6b824 | sending-new-years-cards(원인 indebtedness), belief-in-santa-claus(결과 feigning-ignorance). 파편 13개 VERIFIED. 서울신문 파편은 첫 대조가 타임아웃이었고 다시 돌려 통과 |
+| 12-25 03:51 | 48 | 검수 | 5 | 3 | 0921285 | 불합격 셋(after-hours-work-replies, caffeine-to-stay-awake, dozing-off-on-trains), 고칠 것 둘. 모두 이 칸에서 고침. 큐 p100 넷 추가 |
