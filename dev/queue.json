@@ -1,9 +1,25 @@
 {
   "version": 1,
-  "savedAt": "2026-12-25T08:56:09.456Z",
-  "nextSeq": 8687,
-  "stops": 543,
+  "savedAt": "2026-12-25T10:51:36.833Z",
+  "nextSeq": 8693,
+  "stops": 544,
   "items": [
+    {
+      "id": "5f7ed538",
+      "title": "skipping-holiday-gatherings 검수",
+      "priority": 100,
+      "note": "검수 2026-12-25 giving-new-years-money 와 같은 커밋",
+      "createdAt": "2026-12-25T10:51:03.907Z",
+      "seq": 8690
+    },
+    {
+      "id": "421a0fae",
+      "title": "work-rumination-after-hours 검수",
+      "priority": 100,
+      "note": "검수 2026-12-25 pulling-an-all-nighter 와 같은 커밋",
+      "createdAt": "2026-12-25T10:51:03.962Z",
+      "seq": 8691
+    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
@@ -123,6 +139,14 @@
       "note": "문학·공공 없음, 결과 간선 feigning-ignorance 는 약함. 예비: standardebooks o-henry short-fiction 의 Christmas by Injunction(There ain't any Santa Claus. 단편 연도 확인 필요), YTN n.news.naver.com/article/052/0001976471(2023)",
       "createdAt": "2026-12-24T16:57:49.274Z",
       "seq": 8653
+    },
+    {
+      "id": "97de3901",
+      "title": "giving-children-pocket-money 간선",
+      "priority": 50,
+      "note": "검수에서 결과 keeping-household-accounts 를 거둬 간선이 없다. 파편은 용돈기입장을 쓴다는 데까지였다",
+      "createdAt": "2026-12-25T10:51:04.016Z",
+      "seq": 8692
     },
     {
       "id": "bffda60d",
