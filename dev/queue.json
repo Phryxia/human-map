@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-25T02:59:01.748Z",
-  "nextSeq": 8675,
-  "stops": 540,
+  "savedAt": "2026-12-25T04:56:21.859Z",
+  "nextSeq": 8679,
+  "stops": 541,
   "items": [
     {
       "id": "12445d9f",
@@ -139,6 +139,14 @@
       "note": "문학 [^1] 은 문장에 나무가 없다(it). 트리를 글자로 말하는 문학과 해마다 같은 장식을 꺼낸다는 파편 필요. 예비: Straight Dope t/337683, CDC mm5348a1 은 이미 쓴 출처",
       "createdAt": "2026-12-25T00:54:41.023Z",
       "seq": 8670
+    },
+    {
+      "id": "bf4d667c",
+      "title": "snowball-fights 보강",
+      "priority": 50,
+      "note": "간선 없음, 문학 [^1] 발행일 미상(Aldrich The Story of a Bad Boy 원간 연도 확인). 간선 후보 building-snowmen(나란히 놓는 문장뿐). 예비: kokkai 121704889X00320250212_186 과 111215077X00319880328_027 은 200자 넘음, HN 29523765(이미 HN 하나 씀), Straight Dope 안 봄",
+      "createdAt": "2026-12-25T04:56:09.734Z",
+      "seq": 8677
     },
     {
       "id": "bffda60d",
@@ -507,6 +515,14 @@
       "note": "학술 없음. 간선 후보 weighing-gift-money 는 근거 못 찾음. 예비 오마이뉴스 047/0001950392(2009, 시민기자 글이라 계정 규칙 확인), 青空文庫 岡本綺堂 正月の思い出",
       "createdAt": "2026-12-25T02:58:47.796Z",
       "seq": 8674
+    },
+    {
+      "id": "722352d8",
+      "title": "sledding 보강",
+      "priority": 30,
+      "note": "간선 후보 safety-gear-nonuse(Europe PMC 26438101 의 50% 문장은 thin space 가 낌). 예비 Europe PMC 33323755, 20732939, HN 50874752",
+      "createdAt": "2026-12-25T04:56:09.793Z",
+      "seq": 8678
     },
     {
       "id": "9634edf0",
