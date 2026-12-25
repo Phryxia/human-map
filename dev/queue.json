@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-25T06:53:25.906Z",
-  "nextSeq": 8683,
-  "stops": 542,
+  "savedAt": "2026-12-25T08:56:09.456Z",
+  "nextSeq": 8687,
+  "stops": 543,
   "items": [
     {
       "id": "12445d9f",
@@ -515,6 +515,22 @@
       "note": "[^1] 문장에 나무가 없음. standardebooks 에서 못 찾음(Ambersons 300자, Buddenbrooks 연도 둘). 한국어 SNS, 트리 걷는 때는 안 봄",
       "createdAt": "2026-12-25T06:53:23.945Z",
       "seq": 8682
+    },
+    {
+      "id": "8a3cb8e0",
+      "title": "year-end-parties 보강",
+      "priority": 30,
+      "note": "간선 후보 company-dinner-pressure(연합 001/0001910411 의 81% 부담감 문장, 이미 쓴 출처), making-excuses-to-skip-plans(Straight Dope 927198 excuse 문장). 예비 위키문헌 이상 지주회시(1936), 임노월 위선자(1920)",
+      "createdAt": "2026-12-25T08:55:57.656Z",
+      "seq": 8685
+    },
+    {
+      "id": "ccb37f20",
+      "title": "ice-skating 보강",
+      "priority": 30,
+      "note": "간선 후보 covering-up-embarrassment(Pickwick 문장만으로 약함). 예비 Europe PMC 25985973(헬멧 6%), 국민일보 005/0000539792(2013 임시 스케이트장), Walden 문장은 204자",
+      "createdAt": "2026-12-25T08:55:57.728Z",
+      "seq": 8686
     },
     {
       "id": "9634edf0",
