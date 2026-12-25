@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 62 (보수)
-- 문서 1512, 큐 542, 열린 이슈 없음
+- 다음 칸 번호: 63 (추가)
+- 문서 1512, 큐 540, 열린 이슈 없음
 - 직전 검수 커밋: 44efc37
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -35,7 +35,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-24 07:50 | 38 | 보수 | 3 | 0 | b2edd16 | 큐 p50 셋. annoyance-at-spam(2006 매체), bringing-lunch-to-work(2023 매체), sharing-streaming-accounts(2026 매체). 새 파편 3개 VERIFIED, 새 간선 없음. leaving-early-for-the-last-train 은 예비 둘이 맞지 않아 넘김 |
 | 12-24 09:59 | 39 | 추가 | 2 | 0 | b00c85c | cutting-back-spending(결과 bringing-lunch-to-work), reading-on-the-commute(원인 accepting-long-commute). 파편 11개 VERIFIED |
 | 12-24 11:56 | 40 | 검수 | 5 | 0 | 80da08d | 불합격 3(seeking-health-information-online, accepting-long-commute, collecting-for-leaving-gifts), 고칠 것 2. 모두 이 칸에서 고침. Lean 통과. 같은 커밋 문서 넷을 큐 p100 |
 | 12-24 14:06 | 41 | 추가 | 2 | 0 | cc3cc05 | deciding-what-to-eat(결과 bringing-lunch-to-work, 근거 각주 없음), dozing-off-on-trains(원인 accepting-long-commute). 파편 13개 VERIFIED |
@@ -59,3 +58,4 @@
 | 12-26 01:52 | 59 | 추가 | 2 | 0 | 7606cec | changing-profile-pictures(간선 없음), bonus-dissatisfaction(상위 reference-dependence). 파편 9개 VERIFIED. 커밋 둘(2e72ddf, 7606cec) |
 | 12-26 03:52 | 60 | 보수 | 3 | 0 | bb5d9b0 | mass-new-year-greeting-messages(2014 매체), changing-profile-pictures(2014 매체, 2022 SNS), bonus-dissatisfaction(2018 학술, 2021 SNS, 결과 deciding-to-quit-job). 새 파편 5개 VERIFIED. 커밋 둘(f3ca780, bb5d9b0) |
 | 12-26 05:56 | 61 | 추가 | 2 | 0 | 3380fbd | profile-picture-support-display(상위 changing-profile-pictures), reality-shock(결과 deciding-to-quit-job). 조기 퇴사는 leaving-first-job-early 와 겹쳐 보강 큐로. 파편 8개 VERIFIED. 커밋 둘(266ee90, 3380fbd) |
+| 12-26 07:52 | 62 | 보수 | 3 | 0 | b270d53 | leaving-first-job-early(2015 공공, 2025 매체, 별칭 둘, 파편 밖 나라 이름 뺌), profile-picture-support-display(2022 SNS), reality-shock(2013 학술, 2018 매체). 새 파편 5개 VERIFIED, 새 간선 없음. 커밋 둘(7975715, b270d53) |

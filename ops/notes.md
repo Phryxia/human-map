@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 62(보수, 문서 3)이다. 회차 번호는 549(현상 우선)이다. 큐 priority 100 은 없다. p50 인 reality-shock 보강, leaving-first-job-early 보강을 먼저 본다. 다음 검수는 칸 64 이고 44efc37 부터 뽑는다.
+- 다음 칸은 63(추가, 새 문서 2)이다. 회차 번호는 550(파편 우선)이다. 큐 priority 100 은 없다. 다음 검수는 칸 64 이고 44efc37 부터 뽑는다.
+- 칸 62 에서 leaving-first-job-early, profile-picture-support-display, reality-shock 를 보강했다. leaving-first-job-early 의 옛 서술에 파편에 없는 "미국", "일본", "한국" 과 [^2] 밖의 문장이 있어 뺐다. 보강할 때 옛 문장도 파편과 견준다. HN 댓글 둘이 같은 계정인지는 firebase API 의 by 값을 해시로 견줘 이름을 보지 않고 가렸다. bosa.co.kr 처럼 공백을 nbsp 로 적은 페이지도 source-check 는 VERIFIED 를 준다.
 - 칸 61 에서 profile-picture-support-display(#온라인 #공공), reality-shock(#일 #마음)를 썼다. find 를 "조기", "퇴사" 로만 돌려 leaving-first-job-early(첫 직장 일찍 그만두기)를 놓쳤다. 탐색을 띄우기 전에 현상의 핵심 명사를 서너 가지 다른 말(첫 직장, 그만두기)로도 찾는다. 일본 국회 회의록 JSON 은 14KB 쯤이면 범위를 묶은 grep -o 가 바로 끝난다.
 - 칸 60 에서 mass-new-year-greeting-messages, changing-profile-pictures, bonus-dissatisfaction 을 보강했다. 탐색을 기다리는 동안 셋째 문서는 앞 칸 보고에 남은 예비 후보를 직접 curl 로 확인해 넣었다. 특정 참사 보도는 사건 이름이 없는 문장만 쓰고 커뮤니티 이름이 든 제목의 기사는 골라내지 않았다.
 - 칸 59 에서 changing-profile-pictures(#온라인 #관계), bonus-dissatisfaction(#일 #돈)을 썼다. 둘 다 처음 잡은 요약의 절반(근황 짐작, 기대보다 적다·일할 마음을 잃는다)은 파편이 없어 요약에서 뺐다. 접속일은 KST 2026-12-26 이다.
