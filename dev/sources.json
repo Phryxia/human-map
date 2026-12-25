@@ -35531,9 +35531,9 @@
   },
   "https://standardebooks.org/ebooks/edith-wharton/ethan-frome/text/single-page": {
     "first": "2026-11-24",
-    "last": "2026-11-29",
+    "last": "2026-12-25",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-29"
+    "lastVerified": "2026-12-25"
   },
   "https://bodylanguageproject.com/nonverbal-dictionary/body-language-of-removing-eye-glasses-body-language": {
     "first": "2026-11-24",
@@ -49501,6 +49501,78 @@
     "lastVerified": "2026-12-25"
   },
   "https://n.news.naver.com/article/082/0001323520": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:3704588%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://n.news.naver.com/article/014/0000268599": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:20938309%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:26438101%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://boards.straightdope.com/t/lets-go-sledding-what-do-you-choose/848184": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://health-infobase.canada.ca/winter-sport-injuries/sledding-and-tobogganing.html": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://n.news.naver.com/article/437/0000372424": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://gutenberg.pglaf.org/cache/epub/1948/pg1948-images.html": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=109414339X00319810223_264&recordPacking=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://n.news.naver.com/article/001/0005973754": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28248123%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://news.ycombinator.com/item?id=47227287": {
     "first": "2026-12-25",
     "last": "2026-12-25",
     "result": "VERIFIED",
