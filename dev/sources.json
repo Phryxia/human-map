@@ -49865,5 +49865,29 @@
     "last": "2026-12-25",
     "result": "VERIFIED",
     "lastVerified": "2026-12-25"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=116314260X00720051027_009&recordPacking=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=118005124X00220120316_138&recordPacking=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29498034%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33301519%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
   }
 }

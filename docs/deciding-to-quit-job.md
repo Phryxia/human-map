@@ -37,6 +37,7 @@
 - [일과 가정의 갈등](work-family-conflict.md)
 - [승진에서 밀린 뒤의 분함](passed-over-for-promotion.md)[^4]
 - [성과급 불만](bonus-dissatisfaction.md)
+- [새 일터의 현실 충격](reality-shock.md)
 
 ## 결과
 
