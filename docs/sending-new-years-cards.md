@@ -42,7 +42,7 @@
 
 ## 대립
 
-없음.
+- [새해 인사 단체 메시지 보내기](mass-new-year-greeting-messages.md)
 
 #관계 #시간
 

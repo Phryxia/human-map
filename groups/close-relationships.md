@@ -100,6 +100,7 @@
 - [산타클로스 믿기](../docs/belief-in-santa-claus.md) 어린아이가 산타클로스가 정말 있다고 믿다가 자라면서 그렇지 않다는 것을 알게 된다.
 - [상상 속 연애](../docs/imagined-romance.md) 사람이 실제로 사귀지 않는 상대와 연애하는 장면을 혼자 머릿속으로 그리거나 소리 내어 해 본다.
 - [새 머리를 알아봐 주지 않아 서운해하기](../docs/hurt-when-new-look-goes-unnoticed.md) 머리를 자르거나 모습을 바꾼 사람이 함께 지내는 연인이나 가족이 그 변화를 알아채지 못하면 서운해한다.
+- [새해 첫날 떡국 먹기](../docs/eating-rice-cake-soup-at-new-year.md) 설날이나 새해 첫날에 사람들이 떡국처럼 떡으로 만든 음식을 먹고, 떡국을 먹어야 나이를 한 살 더 먹는다고 말하기도 한다.
 - [성관계 뒤의 슬픔](../docs/postcoital-dysphoria.md) 합의한 성관계를 마친 사람이 뚜렷한 이유 없이 슬픔, 눈물, 불안, 짜증을 느낀다.
 - [성관계 수행 불안](../docs/sexual-performance-anxiety.md) 성관계를 앞두거나 하는 중인 사람이 자기가 잘하지 못하거나 기대에 못 미칠까 걱정한다.
   - [첫 성경험 앞의 불안](../docs/first-time-sex-anxiety.md)
