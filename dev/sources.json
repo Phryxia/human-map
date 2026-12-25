@@ -49757,5 +49757,35 @@
     "last": "2026-12-25",
     "result": "VERIFIED",
     "lastVerified": "2026-12-25"
+  },
+  "https://boards.straightdope.com/t/break-up-etiquette-in-the-age-of-facebook/542886/1": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23249240%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://n.news.naver.com/article/310/0000025819": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30212249%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://n.news.naver.com/article/015/0004202572": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
   }
 }
