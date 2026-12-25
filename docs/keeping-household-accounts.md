@@ -35,6 +35,7 @@
 ## 원인
 
 - [돈 걱정](money-worry.md)[^3]
+- [아이에게 용돈 주기](giving-children-pocket-money.md)
 
 ## 결과
 
