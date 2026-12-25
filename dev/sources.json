@@ -36633,27 +36633,27 @@
   },
   "https://www.nber.org/papers/w2649": {
     "first": "2026-11-26",
-    "last": "2026-11-26",
+    "last": "2026-12-25",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-26"
+    "lastVerified": "2026-12-25"
   },
   "https://jinjibu.jp/article/detl/hr-survey/2382/": {
     "first": "2026-11-26",
-    "last": "2026-11-26",
+    "last": "2026-12-25",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-26"
+    "lastVerified": "2026-12-25"
   },
   "https://www.korea.kr/news/policyNewsView.do?newsId=156771847": {
     "first": "2026-11-26",
-    "last": "2026-11-26",
+    "last": "2026-12-25",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-26"
+    "lastVerified": "2026-12-25"
   },
   "https://www.mhlw.go.jp/stf/houdou/0000177553_00011.html": {
     "first": "2026-11-26",
-    "last": "2026-11-26",
+    "last": "2026-12-25",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-26"
+    "lastVerified": "2026-12-25"
   },
   "https://ko.wikisource.org/wiki/%EA%B7%B8%EB%82%A0%EC%9D%B4_%EC%98%A4%EB%A9%B4/%EA%B3%A0%ED%96%A5%EC%9D%80_%EA%B7%B8%EB%A6%AC%EC%9B%8C%EB%8F%84": {
     "first": "2026-11-26",
@@ -49885,6 +49885,24 @@
     "lastVerified": "2026-12-25"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33301519%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=118914260X00720150416_202&recordPacking=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://n.news.naver.com/article/001/0015384151": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://news.ycombinator.com/item?id=30729687": {
     "first": "2026-12-25",
     "last": "2026-12-25",
     "result": "VERIFIED",
