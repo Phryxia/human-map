@@ -81,4 +81,5 @@
 - [친구 끊기를 상대가 알아챌까 봐 망설이기](../docs/hesitating-to-unfriend.md) 온라인에서 누군가와 친구 관계를 끊고 싶은 사람이 상대가 그것을 알아챌까 봐 망설인다.
 - [텔레비전 보며 다른 기기 쓰기](../docs/second-screening.md) 텔레비전 프로그램이나 영화를 보는 사람이 그동안 휴대전화나 인터넷 같은 다른 기기를 함께 쓴다.
 - [프로필 사진으로 심경과 처지 드러내기](../docs/changing-profile-pictures.md) 사람이 메신저나 SNS 의 프로필 사진을 골라 올리거나 바꿔 자기 심경이나 처지를 드러낸다.
+  - [프로필 사진으로 지지나 추모 표시하기](../docs/profile-picture-support-display.md)
 - [휴대전화 없이 연락이 끊길 두려움](../docs/nomophobia.md) 사람이 휴대전화를 쓸 수 없어 남과 연락이 끊길까 봐 두려워한다.

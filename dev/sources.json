@@ -49841,5 +49841,29 @@
     "last": "2026-12-25",
     "result": "VERIFIED",
     "lastVerified": "2026-12-25"
+  },
+  "https://n.news.naver.com/article/008/0002314988": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://n.news.naver.com/article/022/0003619250": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://news.ycombinator.com/item?id=30480380": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10794763/fullTextXML": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
   }
 }

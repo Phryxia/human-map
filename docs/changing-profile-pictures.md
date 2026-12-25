@@ -30,7 +30,7 @@
 
 ## 하위
 
-없음.
+- [프로필 사진으로 지지나 추모 표시하기](profile-picture-support-display.md)
 
 ## 원인
 
