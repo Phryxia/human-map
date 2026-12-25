@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 56(검수, 문서 5)이다. 회차 번호는 543(현상 우선)이다. `node ops/pick.mjs --from 0921285 --count 5` 로 뽑는다. 검수 기록은 ops/review/2026-12-25.md 에 절을 더한다.
+- 다음 칸은 57(추가, 새 문서 2)이다. 회차 번호는 544(파편 우선)이다. 큐 priority 100 이 둘 있다(skipping-holiday-gatherings, work-rumination-after-hours 검수). 칸 58(보수)에서 먼저 꺼낸다. 다음 검수는 칸 64 이고 44efc37 부터 뽑는다.
+- 칸 56 검수에서 내가 칸 52 에 그은 간선(용돈 주기 → 가계부 쓰기)이 거둬졌다. 파편은 용돈기입장을 쓴다는 말뿐이었다. 간선 근거는 파편이 "이것 때문에 저것을 한다" 를 말할 때만 단다. 파편에 없는 "설문", "정부가 벌인", "시험" 같은 덧말이 또 나왔다. 서술을 쓴 뒤 문장의 명사마다 파편에 그 낱말이 있는지 견준다.
 - 칸 55 에서 ice-skating(#건강 #시간), year-end-parties(#일 #관계)를 썼다. 서브 에이전트가 어림한 글자 수는 믿지 않는다(Walden 문장이 196자라 했으나 validate 는 204자로 쟀다). 원글이 줄임표로 끝나는 문장은 끝까지 옮기면 VERIFIED 뒤 경고가 없다.
 - 칸 54 에서 snowball-fights 와 staying-up-to-see-the-new-year-in 을 보강했다. snowball-fights 는 아직 간선이 없다. standardebooks 번역서는 콜로폰 연도가 원작과 번역 둘이라 쓰지 못한다. 네이버 기사 제목과 매체명은 og:title, og:article:author 에서 읽는다.
 - 칸 53 에서 sledding(#건강 #시간), snowball-fights(#시간 #관계)를 썼다. Gutenberg 미러 페이지에는 원간 연도가 없어 `발행일 미상` 으로 적었고 validate 는 그 파편을 맨 앞 번호로 두어도 통과시켰다. Europe PMC 초록의 숫자와 % 사이에 thin space(U+2009)가 끼는 일이 있다.
