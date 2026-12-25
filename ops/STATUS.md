@@ -1,7 +1,7 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 60 (보수)
+- 다음 칸 번호: 61 (추가)
 - 문서 1510, 큐 540, 열린 이슈 없음
 - 직전 검수 커밋: 44efc37
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
@@ -35,7 +35,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-24 03:49 | 36 | 보수 | 3 | 0 | 3691ac2 | 큐 p50 셋. seeking-health-information-online(2011 공공, 2011 학술), video-calling-distant-family(2023 학술), collecting-for-leaving-gifts(2011 SNS). 새 파편 4개 VERIFIED, 새 간선 없음 |
 | 12-24 05:55 | 37 | 추가 | 2 | 0 | cb8baa3 | annoyance-at-spam(결과 privacy-concern, not-answering-unknown-numbers), bringing-lunch-to-work(원인 eating-lunch-apart-from-coworkers, 근거 각주 없음). 파편 15개 VERIFIED |
 | 12-24 07:50 | 38 | 보수 | 3 | 0 | b2edd16 | 큐 p50 셋. annoyance-at-spam(2006 매체), bringing-lunch-to-work(2023 매체), sharing-streaming-accounts(2026 매체). 새 파편 3개 VERIFIED, 새 간선 없음. leaving-early-for-the-last-train 은 예비 둘이 맞지 않아 넘김 |
 | 12-24 09:59 | 39 | 추가 | 2 | 0 | b00c85c | cutting-back-spending(결과 bringing-lunch-to-work), reading-on-the-commute(원인 accepting-long-commute). 파편 11개 VERIFIED |
@@ -59,3 +58,4 @@
 | 12-25 21:58 | 57 | 추가 | 2 | 0 | 051a09a | mass-new-year-greeting-messages(대립 sending-new-years-cards), eating-rice-cake-soup-at-new-year(간선 없음). 새 다이어리 장만하기는 파편이 모자라 큐로. 파편 13개 VERIFIED |
 | 12-25 23:53 | 58 | 보수 | 3 | 0 | 7eebac1 | 큐 p100 둘(skipping-holiday-gatherings [^2][^5][^6][^7][^8] 문장, work-rumination-after-hours [^4] 낱말)과 eating-rice-cake-soup-at-new-year 보강(2017 매체, 2022 SNS). 칸 1\~34 기록을 ops/log/2026-12.md 로 옮김 |
 | 12-26 01:52 | 59 | 추가 | 2 | 0 | 7606cec | changing-profile-pictures(간선 없음), bonus-dissatisfaction(상위 reference-dependence). 파편 9개 VERIFIED. 커밋 둘(2e72ddf, 7606cec) |
+| 12-26 03:52 | 60 | 보수 | 3 | 0 | bb5d9b0 | mass-new-year-greeting-messages(2014 매체), changing-profile-pictures(2014 매체, 2022 SNS), bonus-dissatisfaction(2018 학술, 2021 SNS, 결과 deciding-to-quit-job). 새 파편 5개 VERIFIED. 커밋 둘(f3ca780, bb5d9b0) |

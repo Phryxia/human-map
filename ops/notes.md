@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 60(보수, 문서 3)이다. 회차 번호는 547(현상 우선)이다. 큐 priority 100 은 없다. p50 인 changing-profile-pictures 보강, bonus-dissatisfaction 보강을 먼저 본다. 다음 검수는 칸 64 이고 44efc37 부터 뽑는다.
+- 다음 칸은 61(추가, 새 문서 2)이다. 회차 번호는 548(파편 우선)이다. 큐 priority 100 은 없다. 다음 검수는 칸 64 이고 44efc37 부터 뽑는다.
+- 칸 60 에서 mass-new-year-greeting-messages, changing-profile-pictures, bonus-dissatisfaction 을 보강했다. 탐색을 기다리는 동안 셋째 문서는 앞 칸 보고에 남은 예비 후보를 직접 curl 로 확인해 넣었다. 특정 참사 보도는 사건 이름이 없는 문장만 쓰고 커뮤니티 이름이 든 제목의 기사는 골라내지 않았다.
 - 칸 59 에서 changing-profile-pictures(#온라인 #관계), bonus-dissatisfaction(#일 #돈)을 썼다. 둘 다 처음 잡은 요약의 절반(근황 짐작, 기대보다 적다·일할 마음을 잃는다)은 파편이 없어 요약에서 뺐다. 접속일은 KST 2026-12-26 이다.
 - 칸 58 에서 칸 기록 37줄(칸 1\~34)을 ops/log/2026-12.md 로 옮겼다. STATUS 에는 24줄이 남았다. 칸마다 줄을 더할 때 가장 오래된 줄 하나를 같은 파일 끝으로 옮긴다.
 - 칸 57 에서 mass-new-year-greeting-messages(#온라인 #관계), eating-rice-cake-soup-at-new-year(#시간 #관계)를 썼다. 처음 고른 새 다이어리 장만하기는 파편이 매체 하나뿐이라 접고 큐 p10 으로 넣은 뒤 탐색을 하나 더 띄웠다. 탐색 둘 가운데 하나가 빈손이면 기다리지 말고 바로 다른 현상으로 바꾼다.
