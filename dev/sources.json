@@ -38904,9 +38904,9 @@
   },
   "https://ko.wikisource.org/wiki/%EC%A0%9C%EC%84%9D": {
     "first": "2026-11-30",
-    "last": "2026-11-30",
+    "last": "2026-12-25",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-30"
+    "lastVerified": "2026-12-25"
   },
   "https://boards.straightdope.com/t/and-so-now-its-christmas-and-what-have-you-done/47207": {
     "first": "2026-11-30",
@@ -49340,39 +49340,39 @@
   },
   "https://standardebooks.org/ebooks/george-eliot/silas-marner/text/single-page": {
     "first": "2026-12-24",
-    "last": "2026-12-24",
+    "last": "2026-12-25",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-25"
   },
   "https://kokkai.ndl.go.jp/api/speech?speechID=110305261X00319851030_186&recordPacking=json": {
     "first": "2026-12-24",
-    "last": "2026-12-24",
+    "last": "2026-12-25",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-25"
   },
   "https://boards.straightdope.com/t/how-late-did-you-stay-up-on-new-years-eve/645770": {
     "first": "2026-12-24",
-    "last": "2026-12-24",
+    "last": "2026-12-25",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-25"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35899022%20AND%20SRC:MED&resultType=core&format=json": {
     "first": "2026-12-24",
-    "last": "2026-12-24",
+    "last": "2026-12-25",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-25"
   },
   "https://kokkai.ndl.go.jp/api/speech?speechID=121005206X00220221026_248&recordPacking=json": {
     "first": "2026-12-24",
-    "last": "2026-12-24",
+    "last": "2026-12-25",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-25"
   },
   "https://www.newsis.com/view/NISX20230101_0002143534": {
     "first": "2026-12-24",
-    "last": "2026-12-24",
+    "last": "2026-12-25",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-25"
   },
   "https://kokkai.ndl.go.jp/api/speech?speechID=107204410X00419731220_336&recordPacking=json": {
     "first": "2026-12-24",
@@ -49573,6 +49573,30 @@
     "lastVerified": "2026-12-25"
   },
   "https://news.ycombinator.com/item?id=47227287": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://standardebooks.org/ebooks/sinclair-lewis/main-street/text/single-page": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://boards.straightdope.com/t/did-the-israelis-riot-gas-children/165168": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://n.news.naver.com/article/056/0010647562": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://n.news.naver.com/article/052/0001383748": {
     "first": "2026-12-25",
     "last": "2026-12-25",
     "result": "VERIFIED",
