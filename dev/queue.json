@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-25T14:54:08.877Z",
-  "nextSeq": 8701,
-  "stops": 546,
+  "savedAt": "2026-12-25T16:52:27.677Z",
+  "nextSeq": 8705,
+  "stops": 547,
   "items": [
     {
       "id": "12445d9f",
@@ -131,6 +131,22 @@
       "note": "검수에서 결과 keeping-household-accounts 를 거둬 간선이 없다. 파편은 용돈기입장을 쓴다는 데까지였다",
       "createdAt": "2026-12-25T10:51:04.016Z",
       "seq": 8692
+    },
+    {
+      "id": "4e3c4ea1",
+      "title": "changing-profile-pictures 보강",
+      "priority": 50,
+      "note": "간선 없음. 후보 removing-photos-with-an-ex(상위로 삼을지), checking-an-exs-social-media, vaguebooking. 바뀐 프로필 사진으로 근황을 짐작한다는 일반 진술, 공공·문학 없음. 예비 뉴스1 421/0007057755(사건 보도라 안 씀), Europe PMC 21988733(문장 200자 넘음)",
+      "createdAt": "2026-12-25T16:52:11.582Z",
+      "seq": 8703
+    },
+    {
+      "id": "86f833fc",
+      "title": "bonus-dissatisfaction 보강",
+      "priority": 50,
+      "note": "기대보다 적다, 일할 마음을 잃는다를 받치는 파편 없음. SNS·공공·문학 없음. 후보 간선 quiet-quitting, comparing-pay-with-coworkers. 같은 학술 출처(27884185)의 perceived unfairness affected work motivation 문장은 한 출처 한 파편이라 못 씀",
+      "createdAt": "2026-12-25T16:52:11.651Z",
+      "seq": 8704
     },
     {
       "id": "bffda60d",
