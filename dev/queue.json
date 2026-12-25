@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-25T04:56:21.859Z",
-  "nextSeq": 8679,
-  "stops": 541,
+  "savedAt": "2026-12-25T06:53:25.906Z",
+  "nextSeq": 8683,
+  "stops": 542,
   "items": [
     {
       "id": "12445d9f",
@@ -123,30 +123,6 @@
       "note": "문학·공공 없음, 결과 간선 feigning-ignorance 는 약함. 예비: standardebooks o-henry short-fiction 의 Christmas by Injunction(There ain't any Santa Claus. 단편 연도 확인 필요), YTN n.news.naver.com/article/052/0001976471(2023)",
       "createdAt": "2026-12-24T16:57:49.274Z",
       "seq": 8653
-    },
-    {
-      "id": "318d13cc",
-      "title": "staying-up-to-see-the-new-year-in 보강",
-      "priority": 50,
-      "note": "문학은 1861 하나, 결과 간선에 근거 각주 없음. 예비: Straight Dope t/1-1-11-new-years-eve-plans/563128(2010), 뉴시스 기사의 소망 비는 문장은 이미 쓴 출처. 青空文庫 除夜の鐘, 네이버 뉴스, 간선 후보 superstitious-rituals, bedtime-procrastination",
-      "createdAt": "2026-12-24T20:54:46.613Z",
-      "seq": 8666
-    },
-    {
-      "id": "603b7c92",
-      "title": "decorating-the-christmas-tree 보강",
-      "priority": 50,
-      "note": "문학 [^1] 은 문장에 나무가 없다(it). 트리를 글자로 말하는 문학과 해마다 같은 장식을 꺼낸다는 파편 필요. 예비: Straight Dope t/337683, CDC mm5348a1 은 이미 쓴 출처",
-      "createdAt": "2026-12-25T00:54:41.023Z",
-      "seq": 8670
-    },
-    {
-      "id": "bf4d667c",
-      "title": "snowball-fights 보강",
-      "priority": 50,
-      "note": "간선 없음, 문학 [^1] 발행일 미상(Aldrich The Story of a Bad Boy 원간 연도 확인). 간선 후보 building-snowmen(나란히 놓는 문장뿐). 예비: kokkai 121704889X00320250212_186 과 111215077X00319880328_027 은 200자 넘음, HN 29523765(이미 HN 하나 씀), Straight Dope 안 봄",
-      "createdAt": "2026-12-25T04:56:09.734Z",
-      "seq": 8677
     },
     {
       "id": "bffda60d",
@@ -523,6 +499,22 @@
       "note": "간선 후보 safety-gear-nonuse(Europe PMC 26438101 의 50% 문장은 thin space 가 낌). 예비 Europe PMC 33323755, 20732939, HN 50874752",
       "createdAt": "2026-12-25T04:56:09.793Z",
       "seq": 8678
+    },
+    {
+      "id": "7dd3b834",
+      "title": "snowball-fights 보강",
+      "priority": 30,
+      "note": "간선 없음, [^1] 발행일 미상. 눈사람과 잇는 문장은 나란히 놓은 것뿐. 예비 Straight Dope 검색(/search.json?q=) blurb 의 팔 탈구 글, 학교의 눈싸움 금지(bbc, guardian 안 봄)",
+      "createdAt": "2026-12-25T06:53:23.890Z",
+      "seq": 8681
+    },
+    {
+      "id": "2e4fc1c9",
+      "title": "decorating-the-christmas-tree 보강",
+      "priority": 30,
+      "note": "[^1] 문장에 나무가 없음. standardebooks 에서 못 찾음(Ambersons 300자, Buddenbrooks 연도 둘). 한국어 SNS, 트리 걷는 때는 안 봄",
+      "createdAt": "2026-12-25T06:53:23.945Z",
+      "seq": 8682
     },
     {
       "id": "9634edf0",
