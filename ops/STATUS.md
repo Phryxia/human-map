@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 57 (추가)
-- 문서 1506, 큐 537, 열린 이슈 없음
+- 다음 칸 번호: 58 (보수)
+- 문서 1508, 큐 540, 열린 이슈 없음
 - 직전 검수 커밋: 44efc37
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -94,3 +94,4 @@
 | 12-25 15:53 | 54 | 보수 | 3 | 0 | d766e84 | 큐 p50 셋. snowball-fights(1920 문학, 2003 SNS, 2018 매체), staying-up-to-see-the-new-year-in(1929 문학, 2020 매체, 결과 간선에 근거 각주), decorating-the-christmas-tree(고칠 것 없음, 문학 못 찾음). 새 파편 5개 VERIFIED |
 | 12-25 17:55 | 55 | 추가 | 2 | 0 | 28f6772 | ice-skating(결과 walking-on-frozen-water), year-end-parties(결과 heavy-drinking). 파편 13개 VERIFIED |
 | 12-25 19:51 | 56 | 검수 | 5 | 4 | 44efc37 | 불합격 셋(keeping-household-accounts, giving-children-pocket-money, pulling-an-all-nighter), 고칠 것 둘. 용돈과 가계부 사이 간선을 거뒀다. 기록은 ops/review/2026-12-25.md |
+| 12-25 21:58 | 57 | 추가 | 2 | 0 | 051a09a | mass-new-year-greeting-messages(대립 sending-new-years-cards), eating-rice-cake-soup-at-new-year(간선 없음). 새 다이어리 장만하기는 파편이 모자라 큐로. 파편 13개 VERIFIED |

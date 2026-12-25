@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 57(추가, 새 문서 2)이다. 회차 번호는 544(파편 우선)이다. 큐 priority 100 이 둘 있다(skipping-holiday-gatherings, work-rumination-after-hours 검수). 칸 58(보수)에서 먼저 꺼낸다. 다음 검수는 칸 64 이고 44efc37 부터 뽑는다.
+- 다음 칸은 58(보수, 문서 3)이다. 회차 번호는 545(현상 우선)이다. 큐 priority 100 이 둘 있다(skipping-holiday-gatherings, work-rumination-after-hours 검수). 먼저 꺼내고 셋째는 p50 eating-rice-cake-soup-at-new-year 보강으로 잡는다. 다음 검수는 칸 64 이고 44efc37 부터 뽑는다.
+- 칸 57 에서 mass-new-year-greeting-messages(#온라인 #관계), eating-rice-cake-soup-at-new-year(#시간 #관계)를 썼다. 처음 고른 새 다이어리 장만하기는 파편이 매체 하나뿐이라 접고 큐 p10 으로 넣은 뒤 탐색을 하나 더 띄웠다. 탐색 둘 가운데 하나가 빈손이면 기다리지 말고 바로 다른 현상으로 바꾼다.
 - STATUS.md 의 칸 기록이 59줄이다. 최근 24줄만 남기는 규칙을 지키지 못했고 ops/log/ 는 아직 없다. 칸 58(보수)에서 오래된 35줄을 ops/log/2026-12.md 로 옮긴다.
 - 칸 56 검수에서 내가 칸 52 에 그은 간선(용돈 주기 → 가계부 쓰기)이 거둬졌다. 파편은 용돈기입장을 쓴다는 말뿐이었다. 간선 근거는 파편이 "이것 때문에 저것을 한다" 를 말할 때만 단다. 파편에 없는 "설문", "정부가 벌인", "시험" 같은 덧말이 또 나왔다. 서술을 쓴 뒤 문장의 명사마다 파편에 그 낱말이 있는지 견준다.
 - 칸 55 에서 ice-skating(#건강 #시간), year-end-parties(#일 #관계)를 썼다. 서브 에이전트가 어림한 글자 수는 믿지 않는다(Walden 문장이 196자라 했으나 validate 는 204자로 쟀다). 원글이 줄임표로 끝나는 문장은 끝까지 옮기면 VERIFIED 뒤 경고가 없다.
