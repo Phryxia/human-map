@@ -1,17 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-25T00:54:53.111Z",
-  "nextSeq": 8671,
-  "stops": 539,
+  "savedAt": "2026-12-25T02:59:01.748Z",
+  "nextSeq": 8675,
+  "stops": 540,
   "items": [
-    {
-      "id": "e9c9de8b",
-      "title": "weekday-sleep-shortage 검수",
-      "priority": 100,
-      "note": "검수 2026-12-25 caffeine-to-stay-awake 와 같은 커밋 8f9cf20",
-      "createdAt": "2026-12-24T18:51:35.230Z",
-      "seq": 8662
-    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
@@ -133,28 +125,12 @@
       "seq": 8653
     },
     {
-      "id": "ca1ffbce",
-      "title": "giving-new-years-money 보강",
-      "priority": 50,
-      "note": "문학·학술·SNS 없고 간선 없음. 간선 후보 weighing-gift-money, skipping-holiday-gatherings, skipping-holiday-homecoming. 예비: kokkai 118015261X01820120404_008(2012 조부모가 손주에게), 네이버 008/0002472225, 296/0000001566, 047/0001950392, Europe PMC 40166116. 문학은 standardebooks, 위키문헌을 안 봤다",
-      "createdAt": "2026-12-24T20:54:46.541Z",
-      "seq": 8665
-    },
-    {
       "id": "318d13cc",
       "title": "staying-up-to-see-the-new-year-in 보강",
       "priority": 50,
       "note": "문학은 1861 하나, 결과 간선에 근거 각주 없음. 예비: Straight Dope t/1-1-11-new-years-eve-plans/563128(2010), 뉴시스 기사의 소망 비는 문장은 이미 쓴 출처. 青空文庫 除夜の鐘, 네이버 뉴스, 간선 후보 superstitious-rituals, bedtime-procrastination",
       "createdAt": "2026-12-24T20:54:46.613Z",
       "seq": 8666
-    },
-    {
-      "id": "d163de24",
-      "title": "giving-children-pocket-money 보강",
-      "priority": 50,
-      "note": "공공·매체 없고 간선 없음. 간선 후보 giving-new-years-money, following-peer-fashion. 집안일 조건: 같은 Straight Dope 글타래는 이미 쓴 출처라 다른 출처 필요. 네이버 뉴스, 青空文庫 小遣い 를 안 봤다",
-      "createdAt": "2026-12-25T00:54:40.954Z",
-      "seq": 8669
     },
     {
       "id": "603b7c92",
@@ -515,6 +491,22 @@
       "note": "SNS·문학 없음, 학생 파편 없음. 예비 kokkai 112315289X00719920514_017(1992, 주어 없음). kokkai 118614319X00320140317_085 의 수면 부족 문장은 200자를 넘는다",
       "createdAt": "2026-12-24T15:00:09.054Z",
       "seq": 8648
+    },
+    {
+      "id": "43c52f5a",
+      "title": "giving-children-pocket-money 보강",
+      "priority": 30,
+      "note": "공공 없음(kokkai 는 비유뿐). korea.kr, 통계청, ons.gov.uk 를 안 봤다. 또래와 용돈 견주기: 한겨레 028/0002489512 는 이미 쓴 출처",
+      "createdAt": "2026-12-25T02:58:47.700Z",
+      "seq": 8673
+    },
+    {
+      "id": "d50b8394",
+      "title": "giving-new-years-money 보강",
+      "priority": 30,
+      "note": "학술 없음. 간선 후보 weighing-gift-money 는 근거 못 찾음. 예비 오마이뉴스 047/0001950392(2009, 시민기자 글이라 계정 규칙 확인), 青空文庫 岡本綺堂 正月の思い出",
+      "createdAt": "2026-12-25T02:58:47.796Z",
+      "seq": 8674
     },
     {
       "id": "9634edf0",
