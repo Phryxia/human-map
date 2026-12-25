@@ -49397,5 +49397,71 @@
     "last": "2026-12-24",
     "result": "VERIFIED",
     "lastVerified": "2026-12-24"
+  },
+  "https://standardebooks.org/ebooks/willa-cather/my-antonia/text/single-page": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:15628192%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5348a1.htm": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://boards.straightdope.com/t/have-you-taken-down-your-christmas-tree-yet/742959": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30735061%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://n.news.naver.com/article/032/0003191983": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://standardebooks.org/ebooks/e-nesbit/the-story-of-the-treasure-seekers/text/single-page": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://standardebooks.org/ebooks/richmal-crompton/just-william/text/single-page": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://boards.straightdope.com/t/allowance-or-paid-chores-for-kids/25358": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28465131%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36974703%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
   }
 }

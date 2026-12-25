@@ -63,6 +63,7 @@
 - [리베이트 받지 않기](rebate-slippage.md)
 - [쓰던 업체 바꾸지 않기](not-switching-providers.md)
 - [글 막힘](writers-block.md)[^1]
+- [크리스마스트리 꾸미기](decorating-the-christmas-tree.md)
 
 ## 대립
 

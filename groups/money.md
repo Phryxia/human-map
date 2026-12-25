@@ -87,6 +87,7 @@
 - [쓰지 않는 가전 플러그 꽂아 두기](../docs/leaving-appliances-plugged-in.md) 집에 있는 사람이 쓰지 않는 가전제품의 플러그를 콘센트에서 뽑지 않고 꽂아 둔다.
 - [쓰지 않는 구독 유지](../docs/unused-subscription.md) 정기 결제 서비스에 가입한 사람이 그 서비스를 거의 쓰지 않으면서 해지하지 않고 돈을 계속 낸다.
   - [헬스장 등록하고 안 가기](../docs/gym-membership-nonuse.md)
+- [아이에게 용돈 주기](../docs/giving-children-pocket-money.md) 부모가 아이에게 주마다 또는 달마다 정해 둔 용돈을 준다.
 - [아주 좋거나 아주 나쁠 때 후기 쓰기](../docs/reviewing-after-extreme-experiences.md) 물건이나 가게를 이용한 사람이 아주 만족했거나 아주 불만스러울 때 온라인 후기를 쓴다.
 - [압박에 못 이겨 팁 주기](../docs/guilt-tipping.md) 손님이 팁을 주지 않으면 받을 눈총이나 어색함이 싫어 내키는 것보다 팁을 주거나 더 많이 준다.
 - [앱 대신 은행 창구 찾기](../docs/visiting-bank-tellers-instead-of-apps.md) 은행 고객이 모바일뱅킹이나 인터넷뱅킹 대신 지점에 찾아가 창구 직원과 얼굴을 맞대고 업무를 본다.
