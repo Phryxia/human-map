@@ -49817,5 +49817,29 @@
     "last": "2026-12-25",
     "result": "VERIFIED",
     "lastVerified": "2026-12-25"
+  },
+  "https://n.news.naver.com/article/028/0002229238": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://news.ycombinator.com/item?id=31819674": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30024209%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://news.ycombinator.com/item?id=26866990": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
   }
 }
