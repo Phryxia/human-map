@@ -1,25 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-25T12:58:56.263Z",
-  "nextSeq": 8699,
-  "stops": 545,
+  "savedAt": "2026-12-25T14:54:08.877Z",
+  "nextSeq": 8701,
+  "stops": 546,
   "items": [
-    {
-      "id": "5f7ed538",
-      "title": "skipping-holiday-gatherings 검수",
-      "priority": 100,
-      "note": "검수 2026-12-25 giving-new-years-money 와 같은 커밋",
-      "createdAt": "2026-12-25T10:51:03.907Z",
-      "seq": 8690
-    },
-    {
-      "id": "421a0fae",
-      "title": "work-rumination-after-hours 검수",
-      "priority": 100,
-      "note": "검수 2026-12-25 pulling-an-all-nighter 와 같은 커밋",
-      "createdAt": "2026-12-25T10:51:03.962Z",
-      "seq": 8691
-    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
@@ -147,14 +131,6 @@
       "note": "검수에서 결과 keeping-household-accounts 를 거둬 간선이 없다. 파편은 용돈기입장을 쓴다는 데까지였다",
       "createdAt": "2026-12-25T10:51:04.016Z",
       "seq": 8692
-    },
-    {
-      "id": "0ae8c381",
-      "title": "eating-rice-cake-soup-at-new-year 보강",
-      "priority": 50,
-      "note": "간선 없음, SNS 없음. 간선 후보 giving-new-years-money(오마이뉴스 047/0001977075 는 이미 쓴 출처), simplifying-holiday-ancestral-rites. 예비 Europe PMC 29093354(2017 떡 질식 25% 가 정월 사흘), 위키문헌 한글 맞춤법 예문, 이광수 개척자, 青空文庫 雑煮 안 봄",
-      "createdAt": "2026-12-25T12:58:42.380Z",
-      "seq": 8697
     },
     {
       "id": "bffda60d",
@@ -571,6 +547,14 @@
       "note": "학술·문학 없음. 간선 후보 annoyance-at-spam, delaying-message-replies(머니투데이 008/0001942057 의 19.7% 문장은 이미 쓴 출처). 예비 이데일리 018/0002921926(2014 단체문자 받기 싫다), kokkai 121305272X00120240227_333",
       "createdAt": "2026-12-25T12:58:42.447Z",
       "seq": 8698
+    },
+    {
+      "id": "c1202c97",
+      "title": "eating-rice-cake-soup-at-new-year 보강",
+      "priority": 30,
+      "note": "간선 없음. 세뱃돈과 나열만 하는 오마이뉴스 047/0002529762(2026-09, 같은 매체 다른 글), 뉴스1 421/0008046145 는 원인 근거로 약함. 공공 한국어, 青空文庫 雑煮 안 봄",
+      "createdAt": "2026-12-25T14:54:07.156Z",
+      "seq": 8700
     },
     {
       "id": "9634edf0",
