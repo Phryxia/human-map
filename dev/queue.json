@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-24T22:48:52.797Z",
-  "nextSeq": 8667,
-  "stops": 538,
+  "savedAt": "2026-12-25T00:54:53.111Z",
+  "nextSeq": 8671,
+  "stops": 539,
   "items": [
     {
       "id": "e9c9de8b",
@@ -147,6 +147,22 @@
       "note": "문학은 1861 하나, 결과 간선에 근거 각주 없음. 예비: Straight Dope t/1-1-11-new-years-eve-plans/563128(2010), 뉴시스 기사의 소망 비는 문장은 이미 쓴 출처. 青空文庫 除夜の鐘, 네이버 뉴스, 간선 후보 superstitious-rituals, bedtime-procrastination",
       "createdAt": "2026-12-24T20:54:46.613Z",
       "seq": 8666
+    },
+    {
+      "id": "d163de24",
+      "title": "giving-children-pocket-money 보강",
+      "priority": 50,
+      "note": "공공·매체 없고 간선 없음. 간선 후보 giving-new-years-money, following-peer-fashion. 집안일 조건: 같은 Straight Dope 글타래는 이미 쓴 출처라 다른 출처 필요. 네이버 뉴스, 青空文庫 小遣い 를 안 봤다",
+      "createdAt": "2026-12-25T00:54:40.954Z",
+      "seq": 8669
+    },
+    {
+      "id": "603b7c92",
+      "title": "decorating-the-christmas-tree 보강",
+      "priority": 50,
+      "note": "문학 [^1] 은 문장에 나무가 없다(it). 트리를 글자로 말하는 문학과 해마다 같은 장식을 꺼낸다는 파편 필요. 예비: Straight Dope t/337683, CDC mm5348a1 은 이미 쓴 출처",
+      "createdAt": "2026-12-25T00:54:41.023Z",
+      "seq": 8670
     },
     {
       "id": "bffda60d",
