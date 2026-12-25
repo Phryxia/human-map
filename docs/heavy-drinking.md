@@ -44,6 +44,7 @@
 
 - [외로움](loneliness.md)[^7]
 - [감정노동](emotional-labor.md)[^9]
+- [송년회](year-end-parties.md)
 - [또래 음주량 과대 추정](overestimating-peer-drinking.md)[^2][^11]
 - [시름을 술로 달래기](drinking-to-cope.md)[^3]
 - [술을 거듭 권하기](pressing-drinks-on-others.md)[^10]

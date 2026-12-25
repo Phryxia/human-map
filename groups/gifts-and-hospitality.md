@@ -37,6 +37,7 @@
 - [세뱃돈 주기](../docs/giving-new-years-money.md) 어른이 설이나 새해에 세배하러 온 아이와 손아랫사람에게 세뱃돈을 주고 그 지출을 부담스러워하기도 한다.
 - [손님 오기 전에 집 치우기](../docs/tidying-before-guests.md) 손님이 집에 온다는 것을 안 사람이 손님이 오기 직전에 집을 서둘러 치운다.
 - [손님으로 너무 오래 머물까 걱정하기](../docs/fear-of-overstaying-welcome.md) 남의 집에 묵는 손님이 머문 날이 길어지면 집주인에게 폐가 되거나 불편을 준다고 여겨 떠날 때를 걱정한다.
+- [송년회](../docs/year-end-parties.md) 한 해가 끝날 무렵 직장 동료나 친구들이 모여 함께 먹고 마시며 그해를 보낸다.
 - [식대를 의식해 결혼식 참석 가리기](../docs/choosing-weddings-to-attend-over-meal-costs.md) 결혼식에 초대받은 사람이 오른 식대와 축의금 부담을 의식해 참석할지를 가리거나 축의금만 보내고 식사를 하지 않는다.
 - [식사 뒤 설거지 거들겠다고 나서기](../docs/offering-to-help-with-dishes.md) 남의 집에서 대접받은 손님이 식사가 끝나면 집주인에게 설거지나 상 치우기를 거들겠다고 나선다.
 - [약속 취소 충동](../docs/urge-to-cancel-plans.md) 약속 직전에 나가기 싫어진 사람이 약속을 취소할 방법을 찾고 취소하면 안도를 느낀다.

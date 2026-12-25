@@ -31498,9 +31498,9 @@
   },
   "https://standardebooks.org/ebooks/charles-dickens/the-pickwick-papers/text/single-page": {
     "first": "2026-11-19",
-    "last": "2026-11-19",
+    "last": "2026-12-25",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-19"
+    "lastVerified": "2026-12-25"
   },
   "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett/text/single-page": {
     "first": "2026-11-19",
@@ -49597,6 +49597,78 @@
     "lastVerified": "2026-12-25"
   },
   "https://n.news.naver.com/article/052/0001383748": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://standardebooks.org/ebooks/henry-david-thoreau/walden/text/single-page": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=105104607X01319660608_041&recordPacking=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:3248897%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://boards.straightdope.com/t/am-i-crazy-for-trying-this-ice-skating-rookie/522940": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:21811901%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://n.news.naver.com/article/032/0003196775": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://ko.wikisource.org/wiki/%EB%83%89%EB%8F%99%EC%96%B4": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=104214226X00319621219_034&recordPacking=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://boards.straightdope.com/t/what-have-you-got-planned-for-your-office-christmas-party/137972": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://n.news.naver.com/article/001/0001910411": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36611051%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "https://n.news.naver.com/article/015/0004929003": {
     "first": "2026-12-25",
     "last": "2026-12-25",
     "result": "VERIFIED",

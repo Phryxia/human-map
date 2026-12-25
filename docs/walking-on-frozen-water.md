@@ -35,6 +35,7 @@
 ## 원인
 
 - [썰매 타기](sledding.md)
+- [스케이트 타기](ice-skating.md)
 
 ## 결과
 
