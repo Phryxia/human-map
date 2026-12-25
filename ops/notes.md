@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 51(추가, 새 문서 2)이다. 회차 번호는 538(파편 우선)이다. 큐 priority 100 이 하나 남았다(weekday-sleep-shortage 검수). 칸 52(보수)에서 먼저 꺼낸다.
+- 다음 칸은 52(보수, 문서 3)이다. 회차 번호는 539(현상 우선)이다. 큐 priority 100 이 하나 남았다(weekday-sleep-shortage 검수). 먼저 꺼내고, 나머지 둘은 간선 없는 새 문서(giving-new-years-money, giving-children-pocket-money) 보강으로 잡는다.
+- 칸 51 에서 decorating-the-christmas-tree(#시간 #관계), giving-children-pocket-money(#돈 #관계)를 썼다. 최근 세 추가 칸의 새 문서 여섯 가운데 둘이 간선 없이 묶음에만 달려 있다. 탐색 지시에 간선 근거를 먼저 찾으라고 적어도 못 찾는 일이 잦다.
 - 칸 50 은 검수 뒤 큐 p100 셋을 서브 에이전트 없이 직접 읽고 고쳤다. 같은 파편(par.nsf.gov 10199879)을 옮긴 두 문서에 같은 덧말("취침 무렵의")이 있었다. 파편을 다른 문서에서 다시 쓸 때 서술 문장을 베끼지 말고 원문에서 다시 옮긴다.
 - 칸 49 에서 staying-up-to-see-the-new-year-in(#시간 #관계), giving-new-years-money(#돈 #관계)를 썼다. giving-new-years-money 는 간선이 없고 종류가 둘뿐이라 보강이 급하다(큐 p50). Straight Dope 글타래는 `itemprop="position"` 과 `post-time` 줄 번호로 문장이 첫 글인지 댓글인지 가린다. 다음 검수는 칸 56 이고 0921285 부터 뽑는다. 접속일은 KST 로 2026-12-25 다.
 - 칸 48 검수에서 걸린 것은 셋 다 파편에 없는 말을 서술에 보탠 것이다(장소 "휴양지", 때 "취침 무렵", 대상 "신체와 심리"). 일본어 一昔前 는 "예전" 으로 옮긴다. 권고문("should be wary")을 필자의 행동("경계했다")으로 옮기지 않는다.
