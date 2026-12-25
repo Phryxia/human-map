@@ -49907,5 +49907,17 @@
     "last": "2026-12-25",
     "result": "VERIFIED",
     "lastVerified": "2026-12-25"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:22976165%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
+  },
+  "http://m.bosa.co.kr/news/articleView.html?idxno=2096912": {
+    "first": "2026-12-25",
+    "last": "2026-12-25",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-25"
   }
 }
