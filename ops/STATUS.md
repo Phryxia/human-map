@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 54 (보수)
-- 문서 1504, 큐 533, 열린 이슈 없음
+- 다음 칸 번호: 55 (추가)
+- 문서 1504, 큐 532, 열린 이슈 없음
 - 직전 검수 커밋: 0921285
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -90,3 +90,4 @@
 | 12-25 09:54 | 51 | 추가 | 2 | 0 | 40da55e | decorating-the-christmas-tree(원인 procrastination), giving-children-pocket-money(간선 없음). 파편 11개 VERIFIED |
 | 12-25 11:58 | 52 | 보수 | 3 | 0 | cdfd5e6 | 큐 p100 하나와 p50 둘. weekday-sleep-shortage(고칠 것 없음), giving-new-years-money(1928 문학, 2020 SNS, 2026 매체, 결과 skipping-holiday-gatherings), giving-children-pocket-money(매체 넷, 결과 keeping-household-accounts). 새 파편 7개 VERIFIED |
 | 12-25 13:56 | 53 | 추가 | 2 | 0 | e016985 | sledding(결과 walking-on-frozen-water), snowball-fights(간선 없음, 문학 발행일 미상). 파편 13개 VERIFIED |
+| 12-25 15:53 | 54 | 보수 | 3 | 0 | d766e84 | 큐 p50 셋. snowball-fights(1920 문학, 2003 SNS, 2018 매체), staying-up-to-see-the-new-year-in(1929 문학, 2020 매체, 결과 간선에 근거 각주), decorating-the-christmas-tree(고칠 것 없음, 문학 못 찾음). 새 파편 5개 VERIFIED |
