@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-25T10:51:36.833Z",
-  "nextSeq": 8693,
-  "stops": 544,
+  "savedAt": "2026-12-25T12:58:56.263Z",
+  "nextSeq": 8699,
+  "stops": 545,
   "items": [
     {
       "id": "5f7ed538",
@@ -147,6 +147,14 @@
       "note": "검수에서 결과 keeping-household-accounts 를 거둬 간선이 없다. 파편은 용돈기입장을 쓴다는 데까지였다",
       "createdAt": "2026-12-25T10:51:04.016Z",
       "seq": 8692
+    },
+    {
+      "id": "0ae8c381",
+      "title": "eating-rice-cake-soup-at-new-year 보강",
+      "priority": 50,
+      "note": "간선 없음, SNS 없음. 간선 후보 giving-new-years-money(오마이뉴스 047/0001977075 는 이미 쓴 출처), simplifying-holiday-ancestral-rites. 예비 Europe PMC 29093354(2017 떡 질식 25% 가 정월 사흘), 위키문헌 한글 맞춤법 예문, 이광수 개척자, 青空文庫 雑煮 안 봄",
+      "createdAt": "2026-12-25T12:58:42.380Z",
+      "seq": 8697
     },
     {
       "id": "bffda60d",
@@ -555,6 +563,14 @@
       "note": "간선 후보 covering-up-embarrassment(Pickwick 문장만으로 약함). 예비 Europe PMC 25985973(헬멧 6%), 국민일보 005/0000539792(2013 임시 스케이트장), Walden 문장은 204자",
       "createdAt": "2026-12-25T08:55:57.728Z",
       "seq": 8686
+    },
+    {
+      "id": "e8eee4bb",
+      "title": "mass-new-year-greeting-messages 보강",
+      "priority": 30,
+      "note": "학술·문학 없음. 간선 후보 annoyance-at-spam, delaying-message-replies(머니투데이 008/0001942057 의 19.7% 문장은 이미 쓴 출처). 예비 이데일리 018/0002921926(2014 단체문자 받기 싫다), kokkai 121305272X00120240227_333",
+      "createdAt": "2026-12-25T12:58:42.447Z",
+      "seq": 8698
     },
     {
       "id": "9634edf0",
@@ -4251,6 +4267,14 @@
       "note": "belief-in-santa-claus 의 원인. 근거 후보 동아사이언스 584/0000002713 의 31% 문장(그 문서가 이미 쓰는 출처라 다른 출처 필요), Europe PMC 7842832 의 Parental encouragement 문장",
       "createdAt": "2026-12-24T16:57:49.353Z",
       "seq": 8654
+    },
+    {
+      "id": "02b937bb",
+      "title": "새 다이어리 장만하기",
+      "priority": 10,
+      "note": "칸 57 에서 파편이 매체 하나뿐이라 접음. 연합 001/0012115790(2021, 새해 각오와 다이어리 수요, 원인 making-new-years-resolutions 근거), 오마이뉴스 047/0002418027(2024, 같은 해 다이어리 서너 개). 문학·SNS·공공 못 찾음(kokkai 手帳 은 다른 뜻뿐)",
+      "createdAt": "2026-12-25T12:54:23.649Z",
+      "seq": 8696
     },
     {
       "id": "02b2f242",
