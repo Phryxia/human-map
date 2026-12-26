@@ -50201,5 +50201,17 @@
     "last": "2026-12-26",
     "result": "VERIFIED",
     "lastVerified": "2026-12-26"
+  },
+  "https://n.news.naver.com/article/008/0000619353": {
+    "first": "2026-12-26",
+    "last": "2026-12-26",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-26"
+  },
+  "https://n.news.naver.com/article/088/0000425355": {
+    "first": "2026-12-26",
+    "last": "2026-12-26",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-26"
   }
 }
