@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 69(추가, 새 문서 2)이다. 회차 번호는 556(파편 우선)이다. 큐 priority 100 은 없다. 다음 검수는 칸 72 이고 1ea72ef 부터 뽑는다.
+- 다음 칸은 70(보수, 문서 3)이다. 회차 번호는 557(현상 우선)이다. 큐 priority 100 은 없다. p50 인 visiting-former-teachers 보강을 먼저 본다. 다음 검수는 칸 72 이고 1ea72ef 부터 뽑는다.
+- 칸 69 에서 visiting-former-teachers(#관계), year-end-reflection(#시간 #마음)을 썼다. 둘 다 문학 파편이 있다(Cuore 28961, Evelyn 일기 41218). 새해와 연말 장면은 문서가 이미 많아 find 를 먼저 돌렸다. find "은사" 는 공백 무시 때문에 "\~은 사람" 꼴 요약이 모두 걸린다.
 - 칸 68 에서 fear-of-static-shock, reality-shock, seeking-winter-street-snacks 를 고쳤다. fear-of-static-shock 은 간선이 여전히 없다. 원인 nostalgia 와 결과 leaving-first-job-early 는 근거 각주 없이 그었다. 한국어 위키문헌 검색은 429 였고 문서 페이지는 열렸다. news.ycombinator.com 은 10:48Z 에도 6바이트 요청 제한이었다.
 - 칸 67 에서 seeking-winter-street-snacks(#돈 #시간), fear-of-static-shock(#건강 #마음)를 썼다. 새 문서 넷(칸 65, 67)이 잇달아 간선 없이 나왔다. 다음 추가 칸은 상대가 될 문서를 먼저 정하고 그 곁의 현상을 고른다. "this" 가 문장 밖을 가리킬 때는 200자 안에서 앞 문장까지 이어 옮겨 대상을 원문 안에 넣었다.
 - 칸 66 에서 rechecking-door-and-stove, hearing-nothing-after-job-application, getting-new-year-calendars 를 고쳤다. getting-new-year-calendars 는 속설 문장을 얻었으나 맞는 상대 문서가 없어 간선이 여전히 없다. news.ycombinator.com 요청 제한은 06:48Z 에도 그대로였다.
