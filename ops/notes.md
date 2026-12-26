@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 67(추가, 새 문서 2)이다. 회차 번호는 554(파편 우선)이다. 큐 priority 100 은 없다. 다음 검수는 칸 72 이고 1ea72ef 부터 뽑는다.
+- 다음 칸은 68(보수, 문서 3)이다. 회차 번호는 555(현상 우선)이다. 큐 priority 100 은 없다. p50 인 fear-of-static-shock 보강(파편 2개뿐), seeking-winter-street-snacks 보강을 먼저 본다. 다음 검수는 칸 72 이고 1ea72ef 부터 뽑는다.
+- 칸 67 에서 seeking-winter-street-snacks(#돈 #시간), fear-of-static-shock(#건강 #마음)를 썼다. 새 문서 넷(칸 65, 67)이 잇달아 간선 없이 나왔다. 다음 추가 칸은 상대가 될 문서를 먼저 정하고 그 곁의 현상을 고른다. "this" 가 문장 밖을 가리킬 때는 200자 안에서 앞 문장까지 이어 옮겨 대상을 원문 안에 넣었다.
 - 칸 66 에서 rechecking-door-and-stove, hearing-nothing-after-job-application, getting-new-year-calendars 를 고쳤다. getting-new-year-calendars 는 속설 문장을 얻었으나 맞는 상대 문서가 없어 간선이 여전히 없다. news.ycombinator.com 요청 제한은 06:48Z 에도 그대로였다.
 - 칸 65 에서 anticipating-tax-refund(#돈 #마음), getting-new-year-calendars(#시간 #돈)를 썼다. 문학 장면 셋(겉봉 글씨, 보이지 않을 때까지 배웅, 문단속 재확인)은 모두 기존 문서였다. 오래된 소설에 흔한 장면은 거의 다 있으므로 탐색을 띄우기 전에 이 세션이 find 를 먼저 돌린다.
 - 칸 64 검수에서 걸린 것은 셋이다. 파편에 없는 때("연봉 협상 전에"), 나라("스웨덴"), 그리고 현상의 이름이 아닌 사물의 이름을 별칭으로 적은 것("Profile picture")이다. 별칭은 그 낱말이 이 현상을 이르는 이름으로 쓰였을 때만 적는다. 영어 댓글의 they, one 처럼 대상이 문장 밖에 있는 파편은 요약을 받치는 자리에 쓰지 않는다. 이 칸에서 Workflow 도구를 한 번 잘못 불렀다(빈 스크립트, 바뀐 것 없음). 검수자는 Agent 로만 띄운다.
