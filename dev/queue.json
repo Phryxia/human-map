@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-26T06:52:42.813Z",
-  "nextSeq": 8731,
-  "stops": 554,
+  "savedAt": "2026-12-26T08:55:18.166Z",
+  "nextSeq": 8735,
+  "stops": 555,
   "items": [
     {
       "id": "12445d9f",
@@ -131,6 +131,22 @@
       "note": "검수에서 결과 keeping-household-accounts 를 거둬 간선이 없다. 파편은 용돈기입장을 쓴다는 데까지였다",
       "createdAt": "2026-12-25T10:51:04.016Z",
       "seq": 8692
+    },
+    {
+      "id": "d098e0f7",
+      "title": "fear-of-static-shock 보강",
+      "priority": 50,
+      "note": "파편 2개뿐(SNS 2003, 매체 2016), 간선 없음. 예비 헤럴드경제 016/0000617259(2015 불쾌함을 넘어 공포감, 따옴표 엔티티 확인 필요), Straight Dope 1002793(2024). 관계 후보 avoiding-touching-door-handles",
+      "createdAt": "2026-12-26T08:55:01.457Z",
+      "seq": 8733
+    },
+    {
+      "id": "cfd0d851",
+      "title": "seeking-winter-street-snacks 보강",
+      "priority": 50,
+      "note": "간선 없음, 학술·공공·문학 없음. 예비 이데일리 018/0004791608(2020 현금 들고 다닐 이유), 헤럴드경제 016/0001770531(2020-12-25). 관계 후보 nostalgia, keeping-cash-at-home. 붕세권은 지역 이름이라 별칭으로 적지 않음",
+      "createdAt": "2026-12-26T08:55:01.529Z",
+      "seq": 8734
     },
     {
       "id": "bffda60d",
