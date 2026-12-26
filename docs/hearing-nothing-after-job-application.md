@@ -18,6 +18,8 @@
 
 2016년 12월 기사[^5]가 다룬 사람들은 합격 통보가 없어서 탈락했겠거니 생각하거나 직접 연락을 취해 당락을 확인했다.
 
+2023년 11월 글[^6]의 저자는 간호 채용에서 지원자를 고스팅하는 일을 무례한 행동으로 볼 수 있다고 적었다.
+
 # 관계
 
 ## 상위
@@ -47,3 +49,4 @@
 [^3]: [SNS] "The only way I knew I hadn't been hired was once the new hire was announced on the company blog." (내가 뽑히지 않았다는 것을 안 유일한 길은 새로 뽑힌 사람이 회사 블로그에 발표된 때였다.) — Hacker News 댓글, 2012-11-11, https://news.ycombinator.com/item?id=4769019, 2026-12-26 접속
 [^4]: [공공] "お祈りメールと呼ばれる不採用通知、お祈りメールというのが届くそうですけれども、不採用通知を何通も受け取ったり、サイレントお祈りといって不採用通知さえ送られてこないケースも経験するなど、長い消耗戦の結果ようやく勝ち取った内定を取り消されるなどして、そういう中で就活うつ、就活自殺に追い込まれる若者もいます。" (오이노리 메일이라 불리는 불채용 통지, 오이노리 메일이라는 것이 온다고 합니다만, 불채용 통지를 여러 통 받거나, 사일런트 오이노리라고 해서 불채용 통지조차 오지 않는 경우도 겪는 등, 긴 소모전 끝에 겨우 따낸 내정을 취소당하거나 해서, 그런 가운데 취업 활동 우울, 취업 활동 자살로 몰리는 젊은이도 있습니다.) — 第189回国会 参議院 厚生労働委員会 第7号 会議録, 2015-04-16, https://kokkai.ndl.go.jp/api/speech?speechID=118914260X00720150416_111&recordPacking=json, 2026-12-26 접속
 [^5]: [매체] "이들은 '합격 통보가 없어서 탈락했겠거니 생각'하거나 '직접 연락을 취해 당락을 확인'하는 식으로 자신의 처지를 확인하고 있었다." — 「"○○기업 발표났나요?"…무성의한 기업에 애타는 취준생」, 연합뉴스, 2016-12-04, https://n.news.naver.com/article/001/0008866197, 2026-12-26 접속
+[^6]: [학술] "Ghosting of applicants in nursing recruitment can be considered uncivil behavior." (간호 채용에서 지원자를 고스팅하는 일은 무례한 행동으로 볼 수 있다.) — Todt K, "Recognizing and Addressing Ghosting of Nursing Candidates", The Journal of Nursing Administration, 2023-11-01, https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37874872%20AND%20SRC:MED&resultType=core&format=json, 2026-12-26 접속

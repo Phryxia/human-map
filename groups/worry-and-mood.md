@@ -77,7 +77,7 @@
   - [피부와 딱지 뜯기](../docs/skin-picking.md)
 - [무서운 장면 앞에서 눈 가리기](../docs/covering-eyes-at-frightening-sights.md) 사람이 보기 두렵거나 끔찍한 장면 앞에서 손으로 눈을 가리거나 고개를 돌린다.
 - [무서움 즐기기](../docs/recreational-fear.md) 사람들이 공포 영화나 귀신의 집처럼 안전한 자리에서 일부러 무서운 것을 찾아 겪으며 즐거워한다.
-- [문과 전기 기구 다시 확인하기](../docs/rechecking-door-and-stove.md) 집을 나서는 사람이 문을 잠갔는지나 기구를 껐는지 이미 확인하고도 그것을 다시 확인한다.
+- [문과 전기 기구 다시 확인하기](../docs/rechecking-door-and-stove.md) 집을 나서거나 잠자리에 드는 사람이 문을 잠갔는지나 기구를 껐는지 이미 확인하고도 그것을 다시 확인한다.
 - [물건 잃어버릴까 하는 불안](../docs/fear-of-losing-things.md) 사람이 지갑, 휴대폰, 카드 같은 소지품을 지니고 다니며 그것을 떨어뜨리거나 두고 와서 잃어버릴까 걱정한다.
 - [미래 불안](../docs/future-anxiety.md) 앞날을 생각하는 사람이 아직 일어나지 않은 나쁜 일이 일어날까 봐 오래 걱정한다.
 - [미칠까 두려워하기](../docs/fear-of-going-mad.md) 어떤 사람은 자기가 정신을 잃고 미쳐 갈까 두려워한다.
