@@ -45,6 +45,7 @@
 - [수조와 전시장 유리 두드리기](../docs/tapping-on-animal-enclosure-glass.md) 동물원, 수족관, 어항 앞의 사람이 안에 있는 동물이 반응하게 하려고 유리를 두드린다.
 - [양치하며 물 틀어 두기](../docs/leaving-tap-running-while-brushing.md) 이를 닦거나 설거지를 하는 사람이 그동안 수도꼭지를 잠그지 않고 물을 계속 틀어 둔다.
 - [연말 기부 몰림](../docs/year-end-giving.md) 사람들이 한 해의 기부를 12월과 연말 무렵에 몰아서 한다.
+- [온라인 청원 서명하기](../docs/signing-online-petitions.md) 사람이 인터넷으로 도는 청원에 손쉽게 서명하고 그것으로 무언가를 하고 있다고 느낀다.
 - [요리 기름 싱크대에 붓기](../docs/pouring-cooking-oil-down-the-sink.md) 요리하고 남은 기름을 버리는 사람이 기름을 쓰레기통 대신 부엌 싱크대에 부어 흘려보낸다.
 - [자원봉사 하지 않기](../docs/not-volunteering.md) 자원봉사를 떠올린 사람이 시간이 없다는 이유로 봉사하지 않는다.
 - [장바구니와 텀블러 챙기지 않기](../docs/forgetting-reusable-bags.md) 장바구니나 텀블러를 가진 사람이 집을 나설 때 그것을 챙기지 않아 일회용 봉투나 컵을 쓴다.

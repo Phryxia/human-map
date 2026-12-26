@@ -30,7 +30,7 @@
 
 ## 원인
 
-없음.
+- [온라인 청원 서명하기](signing-online-petitions.md)
 
 ## 결과
 
