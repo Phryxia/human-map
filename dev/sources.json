@@ -49868,27 +49868,27 @@
   },
   "https://kokkai.ndl.go.jp/api/speech?speechID=116314260X00720051027_009&recordPacking=json": {
     "first": "2026-12-25",
-    "last": "2026-12-25",
+    "last": "2026-12-26",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-25"
+    "lastVerified": "2026-12-26"
   },
   "https://kokkai.ndl.go.jp/api/speech?speechID=118005124X00220120316_138&recordPacking=json": {
     "first": "2026-12-25",
-    "last": "2026-12-25",
+    "last": "2026-12-26",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-25"
+    "lastVerified": "2026-12-26"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29498034%20AND%20SRC:MED&resultType=core&format=json": {
     "first": "2026-12-25",
-    "last": "2026-12-25",
+    "last": "2026-12-26",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-25"
+    "lastVerified": "2026-12-26"
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33301519%20AND%20SRC:MED&resultType=core&format=json": {
     "first": "2026-12-25",
-    "last": "2026-12-25",
+    "last": "2026-12-26",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-25"
+    "lastVerified": "2026-12-26"
   },
   "https://kokkai.ndl.go.jp/api/speech?speechID=118914260X00720150416_202&recordPacking=json": {
     "first": "2026-12-25",
@@ -49910,15 +49910,15 @@
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:22976165%20AND%20SRC:MED&resultType=core&format=json": {
     "first": "2026-12-25",
-    "last": "2026-12-25",
+    "last": "2026-12-26",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-25"
+    "lastVerified": "2026-12-26"
   },
   "http://m.bosa.co.kr/news/articleView.html?idxno=2096912": {
     "first": "2026-12-25",
-    "last": "2026-12-25",
+    "last": "2026-12-26",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-25"
+    "lastVerified": "2026-12-26"
   },
   "https://n.news.naver.com/article/014/0000359453": {
     "first": "2026-12-26",
@@ -50059,6 +50059,18 @@
     "lastVerified": "2026-12-26"
   },
   "https://n.news.naver.com/article/374/0000088999": {
+    "first": "2026-12-26",
+    "last": "2026-12-26",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-26"
+  },
+  "https://n.news.naver.com/article/016/0000617259": {
+    "first": "2026-12-26",
+    "last": "2026-12-26",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-26"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39332113%20AND%20SRC:MED&resultType=core&format=json": {
     "first": "2026-12-26",
     "last": "2026-12-26",
     "result": "VERIFIED",
