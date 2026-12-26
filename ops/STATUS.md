@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 66 (보수)
-- 문서 1516, 큐 545, 열린 이슈 없음
+- 다음 칸 번호: 67 (추가)
+- 문서 1516, 큐 544, 열린 이슈 없음
 - 직전 검수 커밋: 1ea72ef
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -36,7 +36,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-24 15:48 | 42 | 보수 | 4 | 0 | d24fa25 | 큐 p100 넷을 파편과 견줌. cutting-back-spending [^6] 문장 고침, reading-on-the-commute 에 2017 매체와 2022 공공 추가. leaving-early-for-the-last-train, video-calling-distant-family 는 고칠 것 없음. 새 파편 2개 VERIFIED |
 | 12-24 18:05 | 43 | 추가 | 2 | 0 | f9165d7 | weekday-sleep-shortage(원인 accepting-long-commute, 결과 weekend-catch-up-sleep), keeping-a-separate-work-phone(원인 after-hours-work-replies). 파편 11개 VERIFIED. 퇴근 뒤 업무 연락은 이미 문서가 있어 보강 항목으로 큐에 넣음 |
 | 12-24 19:50 | 44 | 보수 | 3 | 0 | 057c84a | 큐 p50 셋. after-hours-work-replies(2017 매체, 2020 SNS, 2021 학술, 결과 burnout), dozing-off-on-trains(1972 공공), keeping-a-separate-work-phone(2026 매체). 새 파편 5개 VERIFIED |
 | 12-24 21:57 | 45 | 추가 | 2 | 0 | a71d20f | resenting-unequal-housework(결과 partner-conflict), work-family-conflict(원인 after-hours-work-replies, 결과 burnout·deciding-to-quit-job). 파편 11개 VERIFIED. 두 문서 모두 문학과 1인칭 파편 없음 |
@@ -60,3 +59,4 @@
 | 12-26 09:57 | 63 | 추가 | 2 | 0 | 90ab1fd | hearing-nothing-after-job-application(상위 awaiting-uncertain-news), signing-online-petitions(결과 disliking-fundraising-solicitation, 근거 각주 없음). 파편 9개 VERIFIED. 커밋 둘(8874fe6, 90ab1fd) |
 | 12-26 11:51 | 64 | 검수 | 5 | 0 | 1ea72ef | 불합격 2(changing-profile-pictures, reference-dependence), 고칠 것 3. 모두 이 칸에서 고침. Lean 통과. 같은 출처·같은 커밋의 다른 문서 없음 |
 | 12-26 13:59 | 65 | 추가 | 2 | 0 | 61e2f5c | anticipating-tax-refund(원인 mental-accounting, 근거 각주 없음), getting-new-year-calendars(간선 없음, 보강 큐 p50). 문학 장면 셋은 모두 기존 문서와 겹침. 파편 7개 VERIFIED. 커밋 둘(c4384c4, 61e2f5c) |
+| 12-26 15:52 | 66 | 보수 | 3 | 0 | 72d0c6c | rechecking-door-and-stove(요약에 잠자리 장면 더함, 대립 leaving-home-unlocked), hearing-nothing-after-job-application(2023 학술), getting-new-year-calendars(2024 매체, 간선은 못 그음). 새 파편 2개 VERIFIED. 커밋 둘(94614f8, 72d0c6c) |
