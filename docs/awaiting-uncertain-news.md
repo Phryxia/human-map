@@ -23,6 +23,7 @@ Frances Burney 의 1778년 서간체 소설[^1]에서 Evelina 는 그토록 애�
 ## 하위
 
 - [답장 기다리며 초조해하기](waiting-for-a-reply.md)
+- [채용 결과 연락 없이 기다리기](hearing-nothing-after-job-application.md)
 
 ## 원인
 

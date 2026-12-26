@@ -90,6 +90,7 @@
 - [불확실한 소식을 기다리는 불안](../docs/awaiting-uncertain-news.md) 결과를 모르는 소식을 기다리는 사람이 소식이 올 때까지 불안해한다.
   - [답장 기다리며 초조해하기](../docs/waiting-for-a-reply.md)
     - [입력 중 표시를 보며 애태우기](../docs/typing-indicator-anxiety.md)
+  - [채용 결과 연락 없이 기다리기](../docs/hearing-nothing-after-job-application.md)
 - [빗소리에 마음 놓이기](../docs/rain-sounds-comfort.md) 실내에 있는 사람이 지붕이나 창에 떨어지는 빗소리를 들으며 편안함을 느끼고 잠들 때 빗소리를 일부러 틀기도 한다.
 - [빗속 걷기](../docs/walking-in-the-rain.md) 비가 오는 날 어떤 사람은 우산을 쓰지 않거나 비를 피하지 않고 빗속을 걸으며 비 맞는 일을 즐긴다.
 - [빠진 젖니 던지며 새 이 빌기](../docs/throwing-lost-baby-teeth.md) 아이의 젖니가 빠지면 아이나 식구가 그 이를 지붕이나 정해진 곳에 던지며 새 이가 나기를 빈다.
