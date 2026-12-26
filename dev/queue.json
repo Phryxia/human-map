@@ -1,9 +1,25 @@
 {
   "version": 1,
-  "savedAt": "2026-12-26T16:57:44.394Z",
-  "nextSeq": 8749,
-  "stops": 559,
+  "savedAt": "2026-12-26T18:51:22.959Z",
+  "nextSeq": 8753,
+  "stops": 560,
   "items": [
+    {
+      "id": "8594838b",
+      "title": "abandoning-a-diary: 서술을 파편과 견주기",
+      "priority": 100,
+      "note": "검수 2026-12-27 keeping-a-diary 와 같은 커밋",
+      "createdAt": "2026-12-26T18:51:07.929Z",
+      "seq": 8751
+    },
+    {
+      "id": "a0440de0",
+      "title": "buying-a-new-diary: 서술을 파편과 견주기",
+      "priority": 100,
+      "note": "검수 2026-12-27 keeping-a-diary 와 같은 커밋",
+      "createdAt": "2026-12-26T18:51:07.981Z",
+      "seq": 8752
+    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
