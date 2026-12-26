@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 63(추가, 새 문서 2)이다. 회차 번호는 550(파편 우선)이다. 큐 priority 100 은 없다. 다음 검수는 칸 64 이고 44efc37 부터 뽑는다.
+- 다음 칸은 64(검수, 문서 5)이다. 회차 번호는 551(현상 우선)이다. 큐 priority 100 은 없다. 검수는 44efc37 부터 뽑는다.
+- 칸 63 에서 hearing-nothing-after-job-application(#일 #마음), signing-online-petitions(#공공 #온라인)를 썼다. news.ycombinator.com 이 글 페이지에 6바이트 "Sorry" 를 주는 요청 제한이 20초 뒤에도 풀리지 않아 HN 후보는 보강 큐로 넘겼다. Straight Dope 글쓴이가 서로 다른지는 `posts/by_number/<topic>/<번호>.json` 의 username 을 해시로 견줬다.
 - 칸 62 에서 leaving-first-job-early, profile-picture-support-display, reality-shock 를 보강했다. leaving-first-job-early 의 옛 서술에 파편에 없는 "미국", "일본", "한국" 과 [^2] 밖의 문장이 있어 뺐다. 보강할 때 옛 문장도 파편과 견준다. HN 댓글 둘이 같은 계정인지는 firebase API 의 by 값을 해시로 견줘 이름을 보지 않고 가렸다. bosa.co.kr 처럼 공백을 nbsp 로 적은 페이지도 source-check 는 VERIFIED 를 준다.
 - 칸 61 에서 profile-picture-support-display(#온라인 #공공), reality-shock(#일 #마음)를 썼다. find 를 "조기", "퇴사" 로만 돌려 leaving-first-job-early(첫 직장 일찍 그만두기)를 놓쳤다. 탐색을 띄우기 전에 현상의 핵심 명사를 서너 가지 다른 말(첫 직장, 그만두기)로도 찾는다. 일본 국회 회의록 JSON 은 14KB 쯤이면 범위를 묶은 grep -o 가 바로 끝난다.
 - 칸 60 에서 mass-new-year-greeting-messages, changing-profile-pictures, bonus-dissatisfaction 을 보강했다. 탐색을 기다리는 동안 셋째 문서는 앞 칸 보고에 남은 예비 후보를 직접 curl 로 확인해 넣었다. 특정 참사 보도는 사건 이름이 없는 문장만 쓰고 커뮤니티 이름이 든 제목의 기사는 골라내지 않았다.
