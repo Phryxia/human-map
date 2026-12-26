@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-26T18:51:22.959Z",
-  "nextSeq": 8753,
-  "stops": 560,
+  "savedAt": "2026-12-26T20:54:46.189Z",
+  "nextSeq": 8757,
+  "stops": 561,
   "items": [
     {
       "id": "8594838b",
@@ -155,6 +155,14 @@
       "note": "파편 2개뿐(SNS 2003, 매체 2021). 문학·공공·학술 없음. 예비 오마이뉴스 047/0002418027(2024, 시민기자 글), Milne Not That It Matters 5803 은 장만하는 문장 없음",
       "createdAt": "2026-12-26T16:57:36.571Z",
       "seq": 8747
+    },
+    {
+      "id": "ffccc6b8",
+      "title": "skipping-class-reunions 보강",
+      "priority": 50,
+      "note": "파편 2개뿐(SNS 2002, 매체 2013). SNS 의 there 가 동창회인지는 문장 밖. 학술·문학·공공 없음. 같은 머니투데이 글에 나이 들수록 편해진다는 대목. 예비 Straight Dope 303500, 185391, 412298 미열람. 대립 후보 accepting-unwanted-invitations",
+      "createdAt": "2026-12-26T20:54:29.134Z",
+      "seq": 8755
     },
     {
       "id": "bffda60d",
@@ -651,6 +659,14 @@
       "note": "파편 3(문학 1869, SNS 2019, 매체 2026). 학술 없음. Europe PMC 23587561 은 식사 기록이라 쓰지 않음. 상위 후보 abandoning-resolutions 는 결심이 드러난 파편이 없어 긋지 않음",
       "createdAt": "2026-12-26T16:57:36.631Z",
       "seq": 8748
+    },
+    {
+      "id": "f6b6a9e8",
+      "title": "catching-up-on-diary-entries 보강",
+      "priority": 30,
+      "note": "파편 4(문학 1827, 매체 2006·2021·2023). 학술·SNS 없음. 예비 Europe PMC 12689739(2003 종이 일기 바인더, 몰아 쓴다는 말은 없음). Scott Journal 14860 의 1829년 1월 문장은 abandoning-a-diary 쪽",
+      "createdAt": "2026-12-26T20:54:29.188Z",
+      "seq": 8756
     },
     {
       "id": "9634edf0",
