@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-25T22:52:31.413Z",
-  "nextSeq": 8717,
-  "stops": 550,
+  "savedAt": "2026-12-26T00:57:21.174Z",
+  "nextSeq": 8721,
+  "stops": 551,
   "items": [
     {
       "id": "12445d9f",
@@ -571,6 +571,22 @@
       "note": "SNS·문학 없음. 간선 후보 leaving-first-job-early(원인 쪽): Europe PMC 39332113(2024 reality shock and leave the career early, 인과가 아니라 and). 메디파나 NewsNum=270552 는 열리지 않음",
       "createdAt": "2026-12-25T22:52:13.426Z",
       "seq": 8716
+    },
+    {
+      "id": "0a593814",
+      "title": "signing-online-petitions 보강",
+      "priority": 30,
+      "note": "매체·공공·한국어 없음. HN 44715910(2025-07-28 done their bit by signing an online petition), 5923031(2013) 은 요청 제한으로 미확인. 중앙SUNDAY 353/0000042666 은 문장이 200자 넘음. 간선 후보 profile-picture-support-display",
+      "createdAt": "2026-12-26T00:57:05.662Z",
+      "seq": 8719
+    },
+    {
+      "id": "4ef6cd2c",
+      "title": "hearing-nothing-after-job-application 보강",
+      "priority": 30,
+      "note": "학술·문학 없음. 예비 Europe PMC 37874872(2023 Ghosting of applicants). 간선 후보 giving-up-job-search, waiting-for-a-reply",
+      "createdAt": "2026-12-26T00:57:05.728Z",
+      "seq": 8720
     },
     {
       "id": "9634edf0",
