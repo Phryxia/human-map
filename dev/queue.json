@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-26T05:00:02.943Z",
-  "nextSeq": 8727,
-  "stops": 553,
+  "savedAt": "2026-12-26T06:52:42.813Z",
+  "nextSeq": 8731,
+  "stops": 554,
   "items": [
     {
       "id": "12445d9f",
@@ -131,22 +131,6 @@
       "note": "검수에서 결과 keeping-household-accounts 를 거둬 간선이 없다. 파편은 용돈기입장을 쓴다는 데까지였다",
       "createdAt": "2026-12-25T10:51:04.016Z",
       "seq": 8692
-    },
-    {
-      "id": "d0bfefb6",
-      "title": "getting-new-year-calendars 보강",
-      "priority": 50,
-      "note": "간선 없음, 학술·공공·문학 없음. 예비 kokkai 105105262X00219660222_009(1966 은행이 주는 달력, 주어가 문장 밖), 한겨레 제목의 돈 부른다 속설. 관계 후보 carrying-lucky-charms",
-      "createdAt": "2026-12-26T04:59:47.177Z",
-      "seq": 8724
-    },
-    {
-      "id": "c4d288d8",
-      "title": "rechecking-door-and-stove 관계와 요약",
-      "priority": 50,
-      "note": "칸 65 탐색: 요약은 집을 나서는 사람인데 [^1][^5] 는 잠들기 전 장면. 간선 후보 imagining-intruders-at-night(원인), leaving-home-unlocked(대립)",
-      "createdAt": "2026-12-26T04:59:47.312Z",
-      "seq": 8726
     },
     {
       "id": "bffda60d",
@@ -597,20 +581,28 @@
       "seq": 8719
     },
     {
-      "id": "4ef6cd2c",
-      "title": "hearing-nothing-after-job-application 보강",
-      "priority": 30,
-      "note": "학술·문학 없음. 예비 Europe PMC 37874872(2023 Ghosting of applicants). 간선 후보 giving-up-job-search, waiting-for-a-reply",
-      "createdAt": "2026-12-26T00:57:05.728Z",
-      "seq": 8720
-    },
-    {
       "id": "416df4de",
       "title": "anticipating-tax-refund 보강",
       "priority": 30,
       "note": "학술·문학 없음. 예비 Europe PMC 37468839(2023 EITC 환급 쓰임), 32735990(2020), 파이낸셜뉴스 014/0004571342(2021 13월의 월급 제목). 간선 후보 waiting-for-payday, unclaimed-money",
       "createdAt": "2026-12-26T04:59:47.244Z",
       "seq": 8725
+    },
+    {
+      "id": "3f56099a",
+      "title": "getting-new-year-calendars 보강",
+      "priority": 30,
+      "note": "간선 없음(속설 쪽 상대 superstitious-rituals 는 요약이 맞지 않아 긋지 않음), 학술·공공·문학 없음. 예비 gutenberg 52356 Leopardi 1882 영역 'Almanacs for the New Year?'(대화체), 아시아경제 277/0005352727(2023 젊은 사람까지 달력을 찾고)",
+      "createdAt": "2026-12-26T06:52:26.911Z",
+      "seq": 8729
+    },
+    {
+      "id": "6fa34934",
+      "title": "hearing-nothing-after-job-application 보강",
+      "priority": 30,
+      "note": "문학 없음. 간선 후보 giving-up-job-search, waiting-for-a-reply",
+      "createdAt": "2026-12-26T06:52:26.965Z",
+      "seq": 8730
     },
     {
       "id": "9634edf0",
