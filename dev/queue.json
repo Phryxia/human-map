@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-26T10:52:12.959Z",
-  "nextSeq": 8739,
-  "stops": 556,
+  "savedAt": "2026-12-26T12:53:05.325Z",
+  "nextSeq": 8743,
+  "stops": 557,
   "items": [
     {
       "id": "12445d9f",
@@ -131,6 +131,14 @@
       "note": "검수에서 결과 keeping-household-accounts 를 거둬 간선이 없다. 파편은 용돈기입장을 쓴다는 데까지였다",
       "createdAt": "2026-12-25T10:51:04.016Z",
       "seq": 8692
+    },
+    {
+      "id": "d1ebcad6",
+      "title": "visiting-former-teachers 보강",
+      "priority": 50,
+      "note": "파편 3(문학 1887, SNS 2002, 매체 2026), 간선 없음. 고마움을 전한다는 파편 없음. 같은 머니투데이 기사에 2023년 뒤 교사가 연락을 꺼린다는 대목. 관계 후보 gratitude, revisiting-former-workplace",
+      "createdAt": "2026-12-26T12:52:49.704Z",
+      "seq": 8741
     },
     {
       "id": "bffda60d",
@@ -611,6 +619,14 @@
       "note": "파편 6 가운데 매체 5, SNS 1. 문학·공공·학술 없음. 위키문헌 검색은 429. 예비 오마이뉴스 047/0002495881(2025 붕어빵 먹으러 왕복 두 시간)",
       "createdAt": "2026-12-26T10:52:06.832Z",
       "seq": 8738
+    },
+    {
+      "id": "de73f563",
+      "title": "year-end-reflection 보강",
+      "priority": 30,
+      "note": "파편 3, 학술·공공 없음. 예비 Evelyn 2권 42081(1685), Scott Journal 14860, Europe PMC 38392476. 관계 후보 making-new-years-resolutions(한겨레 028/0002573688 에 잇는 문장, 이미 쓴 출처), keeping-household-accounts",
+      "createdAt": "2026-12-26T12:52:49.764Z",
+      "seq": 8742
     },
     {
       "id": "9634edf0",
