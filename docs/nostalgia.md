@@ -45,6 +45,7 @@
 ## 결과
 
 - [어린 시절 살던 집 찾아가기](revisiting-childhood-home.md)
+- [겨울 길거리 간식 찾아다니기](seeking-winter-street-snacks.md)
 
 ## 대립
 

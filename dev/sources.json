@@ -50075,5 +50075,17 @@
     "last": "2026-12-26",
     "result": "VERIFIED",
     "lastVerified": "2026-12-26"
+  },
+  "https://n.news.naver.com/article/021/0002140456": {
+    "first": "2026-12-26",
+    "last": "2026-12-26",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-26"
+  },
+  "https://n.news.naver.com/article/022/0003530113": {
+    "first": "2026-12-26",
+    "last": "2026-12-26",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-26"
   }
 }
