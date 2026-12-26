@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-26T14:53:20.191Z",
-  "nextSeq": 8745,
-  "stops": 558,
+  "savedAt": "2026-12-26T16:57:44.394Z",
+  "nextSeq": 8749,
+  "stops": 559,
   "items": [
     {
       "id": "12445d9f",
@@ -131,6 +131,14 @@
       "note": "검수에서 결과 keeping-household-accounts 를 거둬 간선이 없다. 파편은 용돈기입장을 쓴다는 데까지였다",
       "createdAt": "2026-12-25T10:51:04.016Z",
       "seq": 8692
+    },
+    {
+      "id": "835ef3ef",
+      "title": "buying-a-new-diary 보강",
+      "priority": 50,
+      "note": "파편 2개뿐(SNS 2003, 매체 2021). 문학·공공·학술 없음. 예비 오마이뉴스 047/0002418027(2024, 시민기자 글), Milne Not That It Matters 5803 은 장만하는 문장 없음",
+      "createdAt": "2026-12-26T16:57:36.571Z",
+      "seq": 8747
     },
     {
       "id": "bffda60d",
@@ -619,6 +627,14 @@
       "note": "파편 4(문학 1887, SNS 2002, 매체 2007·2026), 간선 없음. 고마움을 전한다는 문장은 Europe PMC, Straight Dope 에서 못 찾음. 국회 회의록 恩師 는 발언자 가족 사례라 쓰지 않음. 예비 Straight Dope 399276(2007 find my HS English teacher)",
       "createdAt": "2026-12-26T14:53:13.450Z",
       "seq": 8744
+    },
+    {
+      "id": "df58989c",
+      "title": "abandoning-a-diary 보강",
+      "priority": 30,
+      "note": "파편 3(문학 1869, SNS 2019, 매체 2026). 학술 없음. Europe PMC 23587561 은 식사 기록이라 쓰지 않음. 상위 후보 abandoning-resolutions 는 결심이 드러난 파편이 없어 긋지 않음",
+      "createdAt": "2026-12-26T16:57:36.631Z",
+      "seq": 8748
     },
     {
       "id": "9634edf0",
@@ -4307,14 +4323,6 @@
       "note": "belief-in-santa-claus 의 원인. 근거 후보 동아사이언스 584/0000002713 의 31% 문장(그 문서가 이미 쓰는 출처라 다른 출처 필요), Europe PMC 7842832 의 Parental encouragement 문장",
       "createdAt": "2026-12-24T16:57:49.353Z",
       "seq": 8654
-    },
-    {
-      "id": "02b937bb",
-      "title": "새 다이어리 장만하기",
-      "priority": 10,
-      "note": "칸 57 에서 파편이 매체 하나뿐이라 접음. 연합 001/0012115790(2021, 새해 각오와 다이어리 수요, 원인 making-new-years-resolutions 근거), 오마이뉴스 047/0002418027(2024, 같은 해 다이어리 서너 개). 문학·SNS·공공 못 찾음(kokkai 手帳 은 다른 뜻뿐)",
-      "createdAt": "2026-12-25T12:54:23.649Z",
-      "seq": 8696
     },
     {
       "id": "02b2f242",
