@@ -39,6 +39,7 @@
 ## 결과
 
 - [작심삼일](abandoning-resolutions.md)[^7]
+- [새 다이어리 장만하기](buying-a-new-diary.md)
 
 ## 대립
 
