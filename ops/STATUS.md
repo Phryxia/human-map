@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 68 (보수)
-- 문서 1518, 큐 546, 열린 이슈 없음
+- 다음 칸 번호: 69 (추가)
+- 문서 1518, 큐 545, 열린 이슈 없음
 - 직전 검수 커밋: 1ea72ef
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -36,7 +36,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-24 19:50 | 44 | 보수 | 3 | 0 | 057c84a | 큐 p50 셋. after-hours-work-replies(2017 매체, 2020 SNS, 2021 학술, 결과 burnout), dozing-off-on-trains(1972 공공), keeping-a-separate-work-phone(2026 매체). 새 파편 5개 VERIFIED |
 | 12-24 21:57 | 45 | 추가 | 2 | 0 | a71d20f | resenting-unequal-housework(결과 partner-conflict), work-family-conflict(원인 after-hours-work-replies, 결과 burnout·deciding-to-quit-job). 파편 11개 VERIFIED. 두 문서 모두 문학과 1인칭 파편 없음 |
 | 12-25 00:00 | 46 | 보수 | 3 | 0 | 8f9cf20 | 큐 p50 셋. work-family-conflict(1906 문학, 2012 SNS), weekday-sleep-shortage(결과 dozing-off-on-trains·caffeine-to-stay-awake), dozing-off-on-trains(원인 간선). resenting-unequal-housework 는 문학·매체를 못 찾아 큐에 되돌림. 새 파편 2개 VERIFIED |
 | 12-25 01:57 | 47 | 추가 | 2 | 0 | dc6b824 | sending-new-years-cards(원인 indebtedness), belief-in-santa-claus(결과 feigning-ignorance). 파편 13개 VERIFIED. 서울신문 파편은 첫 대조가 타임아웃이었고 다시 돌려 통과 |
@@ -60,3 +59,4 @@
 | 12-26 13:59 | 65 | 추가 | 2 | 0 | 61e2f5c | anticipating-tax-refund(원인 mental-accounting, 근거 각주 없음), getting-new-year-calendars(간선 없음, 보강 큐 p50). 문학 장면 셋은 모두 기존 문서와 겹침. 파편 7개 VERIFIED. 커밋 둘(c4384c4, 61e2f5c) |
 | 12-26 15:52 | 66 | 보수 | 3 | 0 | 72d0c6c | rechecking-door-and-stove(요약에 잠자리 장면 더함, 대립 leaving-home-unlocked), hearing-nothing-after-job-application(2023 학술), getting-new-year-calendars(2024 매체, 간선은 못 그음). 새 파편 2개 VERIFIED. 커밋 둘(94614f8, 72d0c6c) |
 | 12-26 17:55 | 67 | 추가 | 2 | 0 | 3530658 | seeking-winter-street-snacks(파편 4), fear-of-static-shock(파편 2). 둘 다 간선 없어 보강 큐 p50. 파편 6개 VERIFIED. 커밋 둘(1b52fd2, 3530658) |
+| 12-26 19:51 | 68 | 보수 | 3 | 0 | 7f5d5ea | fear-of-static-shock(2015 매체), reality-shock(2024 학술, 결과 leaving-first-job-early), seeking-winter-street-snacks(2013·2020 매체, 원인 nostalgia). 새 파편 4개 VERIFIED. 커밋 둘(166653b, 7f5d5ea) |
