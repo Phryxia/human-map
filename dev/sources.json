@@ -497,8 +497,8 @@
   },
   "https://scholars.hkbu.edu.hk/en/publications/social-isolation-as-stigma-management-explaining-long-term-unempl/": {
     "first": "2026-10-17",
-    "last": "2026-10-21",
-    "result": "VERIFIED",
+    "last": "2026-12-26",
+    "result": "UNREACHABLE",
     "lastVerified": "2026-10-21"
   },
   "https://uhra.herts.ac.uk/id/eprint/23751/": {
@@ -2919,9 +2919,9 @@
   },
   "https://www.nbcnews.com/news/amp/wbna32382572": {
     "first": "2026-10-18",
-    "last": "2026-10-21",
+    "last": "2026-12-26",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-12-26"
   },
   "https://ideas.repec.org/a/cup/apsrev/v76y1982i03p502-521_18.html": {
     "first": "2026-10-18",
@@ -3039,9 +3039,9 @@
   },
   "https://brunch.co.kr/@9e37fea367c240a/66": {
     "first": "2026-10-18",
-    "last": "2026-10-21",
+    "last": "2026-12-26",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-21"
+    "lastVerified": "2026-12-26"
   },
   "https://boards.straightdope.com/t/im-pee-shy/268962": {
     "first": "2026-10-18",
@@ -50209,6 +50209,12 @@
     "lastVerified": "2026-12-26"
   },
   "https://n.news.naver.com/article/088/0000425355": {
+    "first": "2026-12-26",
+    "last": "2026-12-26",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-26"
+  },
+  "https://n.news.naver.com/article/277/0003469306": {
     "first": "2026-12-26",
     "last": "2026-12-26",
     "result": "VERIFIED",
