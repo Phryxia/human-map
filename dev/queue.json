@@ -1,25 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-26T20:54:46.189Z",
-  "nextSeq": 8757,
-  "stops": 561,
+  "savedAt": "2026-12-26T23:02:49.317Z",
+  "nextSeq": 8759,
+  "stops": 562,
   "items": [
-    {
-      "id": "8594838b",
-      "title": "abandoning-a-diary: 서술을 파편과 견주기",
-      "priority": 100,
-      "note": "검수 2026-12-27 keeping-a-diary 와 같은 커밋",
-      "createdAt": "2026-12-26T18:51:07.929Z",
-      "seq": 8751
-    },
-    {
-      "id": "a0440de0",
-      "title": "buying-a-new-diary: 서술을 파편과 견주기",
-      "priority": 100,
-      "note": "검수 2026-12-27 keeping-a-diary 와 같은 커밋",
-      "createdAt": "2026-12-26T18:51:07.981Z",
-      "seq": 8752
-    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
@@ -147,14 +131,6 @@
       "note": "검수에서 결과 keeping-household-accounts 를 거둬 간선이 없다. 파편은 용돈기입장을 쓴다는 데까지였다",
       "createdAt": "2026-12-25T10:51:04.016Z",
       "seq": 8692
-    },
-    {
-      "id": "835ef3ef",
-      "title": "buying-a-new-diary 보강",
-      "priority": 50,
-      "note": "파편 2개뿐(SNS 2003, 매체 2021). 문학·공공·학술 없음. 예비 오마이뉴스 047/0002418027(2024, 시민기자 글), Milne Not That It Matters 5803 은 장만하는 문장 없음",
-      "createdAt": "2026-12-26T16:57:36.571Z",
-      "seq": 8747
     },
     {
       "id": "ffccc6b8",
@@ -667,6 +643,14 @@
       "note": "파편 4(문학 1827, 매체 2006·2021·2023). 학술·SNS 없음. 예비 Europe PMC 12689739(2003 종이 일기 바인더, 몰아 쓴다는 말은 없음). Scott Journal 14860 의 1829년 1월 문장은 abandoning-a-diary 쪽",
       "createdAt": "2026-12-26T20:54:29.188Z",
       "seq": 8756
+    },
+    {
+      "id": "7228657d",
+      "title": "buying-a-new-diary 보강",
+      "priority": 30,
+      "note": "파편 4(SNS 2003, 매체 2006·2015·2021). 문학·공공·학술 없음. Punch 1920-12-29(Gutenberg 20334)는 다이어리를 받는 장면이라 쓰지 않음. Jerome, Alcott, Montgomery 미열람",
+      "createdAt": "2026-12-26T23:02:30.387Z",
+      "seq": 8758
     },
     {
       "id": "9634edf0",
