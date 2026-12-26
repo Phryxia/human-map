@@ -39,6 +39,7 @@
 ## 대립
 
 - [집 문 잠그지 않고 두기](leaving-home-unlocked.md)
+- [고데기 켜 둔 채 외출하기](leaving-hair-straighteners-on.md)
 
 #마음
 

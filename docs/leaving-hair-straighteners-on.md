@@ -34,7 +34,7 @@
 
 ## 대립
 
-없음.
+- [문과 전기 기구 다시 확인하기](rechecking-door-and-stove.md)
 
 #건강 #시간
 
