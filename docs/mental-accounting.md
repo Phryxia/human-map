@@ -32,7 +32,7 @@
 
 ## 결과
 
-없음.
+- [세금 환급 기대하기](anticipating-tax-refund.md)
 
 ## 대립
 

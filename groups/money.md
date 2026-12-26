@@ -77,6 +77,7 @@
 - [살 수 없는 물건 구경만 하기](../docs/looking-at-unaffordable-goods.md) 살 형편이 안 되는 사람이 가게나 진열창 앞에서 갖고 싶은 물건을 들여다보고 만지기만 하다가 사지 않고 돌아선다.
 - [살림이 빠듯해져 씀씀이 줄이기](../docs/cutting-back-spending.md) 물가가 오르거나 형편이 나빠진 사람이 외식, 장보기, 여가에 쓰는 돈을 줄인다.
 - [서점에서 사지 않고 읽기](../docs/reading-in-bookstores-without-buying.md) 서점이나 책 노점에 들른 사람이 책이나 잡지를 사지 않고 그 자리에 선 채 읽는다.
+- [세금 환급 기대하기](../docs/anticipating-tax-refund.md) 세금을 정산하는 사람이 돌려받을 돈을 기다리며 기대하거나 걱정한다.
 - [손실 추격](../docs/loss-chasing.md) 돈을 걸었다가 잃은 사람이 잃은 돈을 되찾으려고 더 건다.
 - [식사비 낼 사람 정하기](../docs/deciding-who-pays-for-meals.md) 다른 사람과 함께 밥을 먹은 사람이 상대의 나이, 성별, 친한 정도와 자리의 성격에 따라 누가 식사비를 낼지 정한다.
   - [계산 피하기](../docs/dodging-the-bill.md)
