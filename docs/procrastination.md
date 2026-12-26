@@ -46,6 +46,7 @@
 - [글 막힘](writers-block.md)
 - [벼락치기](cramming.md)
 - [할 일 대신 청소하기](procrastination-cleaning.md)
+- [밀린 일기 몰아 쓰기](catching-up-on-diary-entries.md)
 
 ## 원인
 

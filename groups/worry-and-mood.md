@@ -30,6 +30,7 @@
     - [글 막힘](../docs/writers-block.md)
     - [노후 준비 미루기](../docs/delaying-retirement-saving.md)
     - [답장 미루기](../docs/delaying-message-replies.md)
+    - [밀린 일기 몰아 쓰기](../docs/catching-up-on-diary-entries.md)
     - [백업 미루기](../docs/putting-off-backups.md)
     - [벼락치기](../docs/cramming.md)
     - [세금 신고 마감 직전까지 미루기](../docs/last-minute-tax-filing.md)

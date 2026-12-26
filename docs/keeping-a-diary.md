@@ -36,6 +36,7 @@
 
 - [옛 일기 다시 읽기](rereading-old-diaries.md)[^10]
 - [일기 쓰다 그만두기](abandoning-a-diary.md)
+- [밀린 일기 몰아 쓰기](catching-up-on-diary-entries.md)
 
 ## 대립
 
