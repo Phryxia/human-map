@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 72(검수, 문서 5)이다. 회차 번호는 559(현상 우선)이다. `node ops/pick.mjs --from 1ea72ef --count 5` 로 뽑는다. 큐 priority 100 은 없다. 접속일은 KST 날짜인 2026-12-27 을 쓴다.
+- 다음 칸은 73(추가, 새 문서 2)이다. 회차 번호는 560(파편 우선)이다. 큐 priority 100 은 둘(abandoning-a-diary, buying-a-new-diary 를 파편과 견주기)이고 칸 74(보수)에서 먼저 본다. 다음 검수는 칸 80 이고 174af44 부터 뽑는다. 접속일은 KST 날짜를 쓴다.
+- 칸 72 검수에서 걸린 것은 파편과 서지에 없는 나라("이탈리아"), 표본("여학생 177명"), 조건("지지를 받으면서도"), 해("2004년에")와 서지 제목과 다른 대상("연말연시" 대 Easter)이다. 원문의 수식어가 어디에 걸리는지 정해지지 않으면 서술에 한쪽을 골라 적지 않는다. source-check 를 문서 다섯에 돌리는 데 keeping-a-diary 하나가 가장 오래 걸려 따로 돌렸다.
 - 칸 71 에서 buying-a-new-diary(#시간 #돈), abandoning-a-diary(#시간 #마음)를 썼다. 기존 문서 곁의 현상을 골라 두 문서 모두 간선이 있다.
 - 칸 70 에서 year-end-reflection, visiting-former-teachers, leaving-hair-straighteners-on 을 고쳤다. visiting-former-teachers 는 간선이 여전히 없다. signing-online-petitions 의 예비인 중앙SUNDAY 문장은 230자라 쓰지 못한다. anticipating-tax-refund 의 예비 둘(Europe PMC 37468839, 32735990)은 환급금을 쓰는 데 관한 초록이라 기대하기를 받치지 못한다. 실존 의원이 가족 이야기를 한 국회 발언은 쓰지 않았다.
 - 칸 69 에서 visiting-former-teachers(#관계), year-end-reflection(#시간 #마음)을 썼다. 둘 다 문학 파편이 있다(Cuore 28961, Evelyn 일기 41218). 새해와 연말 장면은 문서가 이미 많아 find 를 먼저 돌렸다. find "은사" 는 공백 무시 때문에 "\~은 사람" 꼴 요약이 모두 걸린다.

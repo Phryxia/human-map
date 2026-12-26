@@ -1,9 +1,9 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 72 (검수)
-- 문서 1522, 큐 546, 열린 이슈 없음
-- 직전 검수 커밋: 1ea72ef
+- 다음 칸 번호: 73 (추가)
+- 문서 1522, 큐 548, 열린 이슈 없음
+- 직전 검수 커밋: 174af44
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
 ## 다양성 (7일)
@@ -14,6 +14,7 @@
 - 12-24: 인간 바뀐 문서의 파편 508개, 종류 매체 199 학술 117 SNS 84 공공 57 문학 51, 1990년 전 63개, 호스트 상한 넘음: 없음
 - 12-25: 인간 바뀐 문서의 파편 731개, 종류 매체 280 학술 170 SNS 111 공공 92 문학 78, 1990년 전 101개, 호스트 상한 넘음: 없음
 - 12-26: 인간 바뀐 문서의 파편 800개, 종류 매체 308 학술 184 SNS 124 공공 103 문학 81, 1990년 전 106개, 호스트 상한 넘음: 없음
+- 12-27: 인간 바뀐 문서의 파편 891개, 종류 매체 354 학술 197 SNS 141 공공 109 문학 90, 1990년 전 120개, 호스트 상한 넘음: 없음
 
 ## 검수 기록
 
@@ -29,6 +30,7 @@
 | 12-25 03:51 | 5 | 0/2/3 | 5 | 0 | 1 |
 | 12-25 19:51 | 5 | 0/2/3 | 4 | 0 | 0 |
 | 12-26 11:51 | 5 | 0/3/2 | 3 | 0 | 2 |
+| 12-27 03:50 | 5 | 0/4/1 | 2 | 0 | 3 |
 
 ## 칸 기록
 
@@ -36,7 +38,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-25 03:51 | 48 | 검수 | 5 | 3 | 0921285 | 불합격 셋(after-hours-work-replies, caffeine-to-stay-awake, dozing-off-on-trains), 고칠 것 둘. 모두 이 칸에서 고침. 큐 p100 넷 추가 |
 | 12-25 05:54 | 49 | 추가 | 2 | 0 | 22c3361 | staying-up-to-see-the-new-year-in(결과 watching-new-years-first-sunrise), giving-new-years-money(간선 없음, 공공 2·매체 2 뿐). 파편 10개 VERIFIED |
 | 12-25 07:48 | 50 | 보수 | 3 | 0 | 62410df | 큐 p100 셋. work-rumination-after-hours("취침 무렵의" 뺌), pulling-an-all-nighter("기말시험", "중간고사" 뺌), work-family-conflict(고칠 것 없음) |
 | 12-25 09:54 | 51 | 추가 | 2 | 0 | 40da55e | decorating-the-christmas-tree(원인 procrastination), giving-children-pocket-money(간선 없음). 파편 11개 VERIFIED |
@@ -60,3 +61,4 @@
 | 12-26 21:52 | 69 | 추가 | 2 | 0 | 4720a97 | visiting-former-teachers(간선 없음, 보강 큐 p50), year-end-reflection(결과 year-end-emptiness, 근거 각주 없음). 파편 6개 VERIFIED. 커밋 둘(1866267, 4720a97) |
 | 12-26 23:52 | 70 | 보수 | 3 | 0 | 8a746f7 | year-end-reflection(2013·2026 매체, 결과 making-new-years-resolutions), visiting-former-teachers(2007 매체), leaving-hair-straighteners-on(대립 rechecking-door-and-stove). 새 파편 3개 VERIFIED. 커밋 둘(0d4c720, 8a746f7) |
 | 12-27 01:57 | 71 | 추가 | 2 | 0 | b5d8664 | buying-a-new-diary(원인 making-new-years-resolutions, 파편 2개라 보강 큐 p50), abandoning-a-diary(원인 keeping-a-diary·buying-a-new-diary). 파편 5개 VERIFIED. 커밋 둘(b9f47d4, b5d8664) |
+| 12-27 03:50 | 72 | 검수 | 5 | 0 | 174af44 | 불합격 1(keeping-a-diary), 고칠 것 4. 모두 이 칸에서 고침. Lean 통과. 같은 커밋 문서 둘을 큐 p100 |
