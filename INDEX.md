@@ -1217,6 +1217,7 @@
 - [정보에 압도되기](docs/feeling-overwhelmed-by-information.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [정상 집착](docs/summit-fever.md) ([건강과 위험](groups/health-and-safety.md))
 - [정전 때 발전기와 숯 그릴을 실내 가까이 쓰기](docs/indoor-generator-and-grill-use.md) ([건강과 위험](groups/health-and-safety.md))
+- [정전기 겁내기](docs/fear-of-static-shock.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [정차 중 공회전](docs/engine-idling.md) ([길과 운전](groups/roads-and-driving.md))
 - [정치 무력감](docs/political-inefficacy.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [정치적 의견 차이로 언팔로우하기](docs/unfollowing-over-politics.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
