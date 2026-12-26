@@ -46,6 +46,7 @@
     - [업무 실수 숨기기](../docs/hiding-mistakes-at-work.md)
   - [청력 손실 숨기기](../docs/hiding-hearing-loss.md)
 - [부끄러워 사람 피하기](../docs/avoiding-people-out-of-shame.md) 부끄러운 처지나 일이 있는 사람이 그 일을 아는 사람이나 사람이 모인 자리를 피한다.
+  - [동창회 나가기 꺼리기](../docs/skipping-class-reunions.md)
   - [부끄러워 귀향 피하기](../docs/skipping-homecoming-out-of-shame.md)
   - [실직 뒤 사람 만남 피하기](../docs/withdrawing-after-job-loss.md)
   - [연체 뒤 도서관 피하기](../docs/avoiding-library-over-overdue-books.md)

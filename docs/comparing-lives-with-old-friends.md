@@ -33,6 +33,7 @@
 ## 결과
 
 - [시기심](envy.md)[^3]
+- [동창회 나가기 꺼리기](skipping-class-reunions.md)
 
 ## 대립
 
