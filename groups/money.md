@@ -15,6 +15,7 @@
 - [값부터 보고 고르기](../docs/checking-prices-first.md) 돈을 쓰려는 사람이 무엇을 고르기 전에 값부터 확인하고 그 값에 맞춰 고른다.
 - [개점 전 줄서기](../docs/lining-up-before-opening.md) 새 상품이나 인기 있는 가게를 남보다 먼저 손에 넣거나 들어가려는 사람이 문을 열기 전부터 줄을 선다.
 - [게임 확률형 아이템 구매](../docs/buying-loot-boxes.md) 게임을 하는 사람이 무엇이 나올지 모르는 아이템 상자나 뽑기를 돈을 내고 되풀이해 산다.
+- [겨울 길거리 간식 찾아다니기](../docs/seeking-winter-street-snacks.md) 겨울에 사람이 붕어빵이나 군밤 같은 길거리 간식을 사 먹으려고 파는 곳을 찾아다닌다.
 - [결제 금액을 둥근 수로 맞추기](../docs/rounding-up-payment-amounts.md) 내는 돈이나 사는 양을 스스로 정할 수 있는 사람이 결제 금액을 끝자리가 0인 둥근 수에 맞춘다.
 - [경품 응모](../docs/entering-sweepstakes.md) 비싼 경품을 바라는 사람이 당첨 확률이 낮은 추첨 행사에 연락처와 주소를 적어 내고 응모한다.
 - [고치지 않고 새로 사기](../docs/replacing-instead-of-repairing.md) 가전 같은 물건이 고장 난 사람이 고칠 수 있는데도 수리비가 비싸거나 수리를 맡기기 번거로워 고치지 않고 새것을 산다.

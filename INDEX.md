@@ -66,6 +66,7 @@
 - [게시 직전 자기검열](docs/last-minute-self-censorship.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [게으름](docs/laziness.md) ([성향과 기질](groups/traits.md))
 - [게임 확률형 아이템 구매](docs/buying-loot-boxes.md) ([돈과 소비](groups/money.md))
+- [겨울 길거리 간식 찾아다니기](docs/seeking-winter-street-snacks.md) ([돈과 소비](groups/money.md))
 - [겨울에 환기하지 않기](docs/not-ventilating-in-winter.md) ([건강과 위험](groups/health-and-safety.md))
 - [격식 차린 자리에서 예절 실수 걱정하기](docs/worrying-about-etiquette-mistakes.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [결말 먼저 읽기](docs/reading-the-ending-first.md) ([걱정과 기분](groups/worry-and-mood.md))
