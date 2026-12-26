@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 70 (보수)
-- 문서 1520, 큐 547, 열린 이슈 없음
+- 다음 칸 번호: 71 (추가)
+- 문서 1520, 큐 545, 열린 이슈 없음
 - 직전 검수 커밋: 1ea72ef
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -36,7 +36,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-25 00:00 | 46 | 보수 | 3 | 0 | 8f9cf20 | 큐 p50 셋. work-family-conflict(1906 문학, 2012 SNS), weekday-sleep-shortage(결과 dozing-off-on-trains·caffeine-to-stay-awake), dozing-off-on-trains(원인 간선). resenting-unequal-housework 는 문학·매체를 못 찾아 큐에 되돌림. 새 파편 2개 VERIFIED |
 | 12-25 01:57 | 47 | 추가 | 2 | 0 | dc6b824 | sending-new-years-cards(원인 indebtedness), belief-in-santa-claus(결과 feigning-ignorance). 파편 13개 VERIFIED. 서울신문 파편은 첫 대조가 타임아웃이었고 다시 돌려 통과 |
 | 12-25 03:51 | 48 | 검수 | 5 | 3 | 0921285 | 불합격 셋(after-hours-work-replies, caffeine-to-stay-awake, dozing-off-on-trains), 고칠 것 둘. 모두 이 칸에서 고침. 큐 p100 넷 추가 |
 | 12-25 05:54 | 49 | 추가 | 2 | 0 | 22c3361 | staying-up-to-see-the-new-year-in(결과 watching-new-years-first-sunrise), giving-new-years-money(간선 없음, 공공 2·매체 2 뿐). 파편 10개 VERIFIED |
@@ -60,3 +59,4 @@
 | 12-26 17:55 | 67 | 추가 | 2 | 0 | 3530658 | seeking-winter-street-snacks(파편 4), fear-of-static-shock(파편 2). 둘 다 간선 없어 보강 큐 p50. 파편 6개 VERIFIED. 커밋 둘(1b52fd2, 3530658) |
 | 12-26 19:51 | 68 | 보수 | 3 | 0 | 7f5d5ea | fear-of-static-shock(2015 매체), reality-shock(2024 학술, 결과 leaving-first-job-early), seeking-winter-street-snacks(2013·2020 매체, 원인 nostalgia). 새 파편 4개 VERIFIED. 커밋 둘(166653b, 7f5d5ea) |
 | 12-26 21:52 | 69 | 추가 | 2 | 0 | 4720a97 | visiting-former-teachers(간선 없음, 보강 큐 p50), year-end-reflection(결과 year-end-emptiness, 근거 각주 없음). 파편 6개 VERIFIED. 커밋 둘(1866267, 4720a97) |
+| 12-26 23:52 | 70 | 보수 | 3 | 0 | 8a746f7 | year-end-reflection(2013·2026 매체, 결과 making-new-years-resolutions), visiting-former-teachers(2007 매체), leaving-hair-straighteners-on(대립 rechecking-door-and-stove). 새 파편 3개 VERIFIED. 커밋 둘(0d4c720, 8a746f7) |
