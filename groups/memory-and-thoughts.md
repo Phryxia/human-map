@@ -52,6 +52,7 @@
 - [이야기할수록 바뀌는 기억](../docs/memory-shaped-by-retelling.md) 겪은 일을 남에게 여러 번 이야기한 사람이 그 일보다 자기가 한 이야기에 맞춰 그 일을 기억한다.
 - [일기 쓰기](../docs/keeping-a-diary.md) 사람이 겪은 일과 생각을 날마다 또는 일이 있을 때 일기로 적어 둔다.
   - [꿈 일기 쓰기](../docs/dream-journaling.md)
+- [일기 쓰다 그만두기](../docs/abandoning-a-diary.md) 일기를 쓰기 시작한 사람이 얼마 못 가 쓰기를 그만두고 일기장의 나머지를 비워 둔다.
 - [잃어버린 물건을 찾은 곳에서 또 찾기](../docs/re-searching-for-lost-items.md) 둔 곳을 잊은 물건을 찾는 사람이 이미 찾아본 곳을 다시 뒤진다.
 - [좋아하는 드라마와 영화 다시 보기](../docs/rewatching-favorite-shows.md) 이미 본 드라마나 영화를 좋아하는 사람이 내용을 알면서도 그 작품을 거듭 다시 본다.
 - [좋아하는 책 다시 읽기](../docs/rereading-favorite-books.md) 이미 읽은 책을 좋아하는 사람이 내용과 결말을 알면서도 그 책을 되풀이해 읽는다.
