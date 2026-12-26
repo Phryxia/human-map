@@ -1,19 +1,19 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 64 (검수)
+- 다음 칸 번호: 65 (추가)
 - 문서 1514, 큐 542, 열린 이슈 없음
-- 직전 검수 커밋: 44efc37
+- 직전 검수 커밋: 1ea72ef
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
 ## 다양성 (7일)
 
-- 12-19: 인간 바뀐 문서의 파편 420개, 종류 매체 164 학술 107 문학 52 SNS 51 공공 46, 1990년 전 59개, 호스트 상한 넘음: 없음
 - 12-21: 인간 바뀐 문서의 파편 178개, 종류 매체 69 학술 47 SNS 26 공공 19 문학 17, 1990년 전 24개, 호스트 상한 넘음: 없음
 - 12-22: 인간 바뀐 문서의 파편 264개, 종류 매체 107 학술 61 SNS 39 문학 29 공공 28, 1990년 전 34개, 호스트 상한 넘음: 없음
 - 12-23: 인간 바뀐 문서의 파편 415개, 종류 매체 166 학술 97 SNS 65 공공 45 문학 42, 1990년 전 51개, 호스트 상한 넘음: 없음
 - 12-24: 인간 바뀐 문서의 파편 508개, 종류 매체 199 학술 117 SNS 84 공공 57 문학 51, 1990년 전 63개, 호스트 상한 넘음: 없음
 - 12-25: 인간 바뀐 문서의 파편 731개, 종류 매체 280 학술 170 SNS 111 공공 92 문학 78, 1990년 전 101개, 호스트 상한 넘음: 없음
+- 12-26: 인간 바뀐 문서의 파편 800개, 종류 매체 308 학술 184 SNS 124 공공 103 문학 81, 1990년 전 106개, 호스트 상한 넘음: 없음
 
 ## 검수 기록
 
@@ -28,6 +28,7 @@
 | 12-24 11:56 | 5 | 0/2/3 | 3 | 0 | 1 |
 | 12-25 03:51 | 5 | 0/2/3 | 5 | 0 | 1 |
 | 12-25 19:51 | 5 | 0/2/3 | 4 | 0 | 0 |
+| 12-26 11:51 | 5 | 0/3/2 | 3 | 0 | 2 |
 
 ## 칸 기록
 
@@ -35,7 +36,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-24 11:56 | 40 | 검수 | 5 | 0 | 80da08d | 불합격 3(seeking-health-information-online, accepting-long-commute, collecting-for-leaving-gifts), 고칠 것 2. 모두 이 칸에서 고침. Lean 통과. 같은 커밋 문서 넷을 큐 p100 |
 | 12-24 14:06 | 41 | 추가 | 2 | 0 | cc3cc05 | deciding-what-to-eat(결과 bringing-lunch-to-work, 근거 각주 없음), dozing-off-on-trains(원인 accepting-long-commute). 파편 13개 VERIFIED |
 | 12-24 15:48 | 42 | 보수 | 4 | 0 | d24fa25 | 큐 p100 넷을 파편과 견줌. cutting-back-spending [^6] 문장 고침, reading-on-the-commute 에 2017 매체와 2022 공공 추가. leaving-early-for-the-last-train, video-calling-distant-family 는 고칠 것 없음. 새 파편 2개 VERIFIED |
 | 12-24 18:05 | 43 | 추가 | 2 | 0 | f9165d7 | weekday-sleep-shortage(원인 accepting-long-commute, 결과 weekend-catch-up-sleep), keeping-a-separate-work-phone(원인 after-hours-work-replies). 파편 11개 VERIFIED. 퇴근 뒤 업무 연락은 이미 문서가 있어 보강 항목으로 큐에 넣음 |
@@ -59,3 +59,4 @@
 | 12-26 05:56 | 61 | 추가 | 2 | 0 | 3380fbd | profile-picture-support-display(상위 changing-profile-pictures), reality-shock(결과 deciding-to-quit-job). 조기 퇴사는 leaving-first-job-early 와 겹쳐 보강 큐로. 파편 8개 VERIFIED. 커밋 둘(266ee90, 3380fbd) |
 | 12-26 07:52 | 62 | 보수 | 3 | 0 | b270d53 | leaving-first-job-early(2015 공공, 2025 매체, 별칭 둘, 파편 밖 나라 이름 뺌), profile-picture-support-display(2022 SNS), reality-shock(2013 학술, 2018 매체). 새 파편 5개 VERIFIED, 새 간선 없음. 커밋 둘(7975715, b270d53) |
 | 12-26 09:57 | 63 | 추가 | 2 | 0 | 90ab1fd | hearing-nothing-after-job-application(상위 awaiting-uncertain-news), signing-online-petitions(결과 disliking-fundraising-solicitation, 근거 각주 없음). 파편 9개 VERIFIED. 커밋 둘(8874fe6, 90ab1fd) |
+| 12-26 11:51 | 64 | 검수 | 5 | 0 | 1ea72ef | 불합격 2(changing-profile-pictures, reference-dependence), 고칠 것 3. 모두 이 칸에서 고침. Lean 통과. 같은 출처·같은 커밋의 다른 문서 없음 |
