@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-26T12:53:05.325Z",
-  "nextSeq": 8743,
-  "stops": 557,
+  "savedAt": "2026-12-26T14:53:20.191Z",
+  "nextSeq": 8745,
+  "stops": 558,
   "items": [
     {
       "id": "12445d9f",
@@ -131,14 +131,6 @@
       "note": "검수에서 결과 keeping-household-accounts 를 거둬 간선이 없다. 파편은 용돈기입장을 쓴다는 데까지였다",
       "createdAt": "2026-12-25T10:51:04.016Z",
       "seq": 8692
-    },
-    {
-      "id": "d1ebcad6",
-      "title": "visiting-former-teachers 보강",
-      "priority": 50,
-      "note": "파편 3(문학 1887, SNS 2002, 매체 2026), 간선 없음. 고마움을 전한다는 파편 없음. 같은 머니투데이 기사에 2023년 뒤 교사가 연락을 꺼린다는 대목. 관계 후보 gratitude, revisiting-former-workplace",
-      "createdAt": "2026-12-26T12:52:49.704Z",
-      "seq": 8741
     },
     {
       "id": "bffda60d",
@@ -621,12 +613,12 @@
       "seq": 8738
     },
     {
-      "id": "de73f563",
-      "title": "year-end-reflection 보강",
+      "id": "ff45b566",
+      "title": "visiting-former-teachers 보강",
       "priority": 30,
-      "note": "파편 3, 학술·공공 없음. 예비 Evelyn 2권 42081(1685), Scott Journal 14860, Europe PMC 38392476. 관계 후보 making-new-years-resolutions(한겨레 028/0002573688 에 잇는 문장, 이미 쓴 출처), keeping-household-accounts",
-      "createdAt": "2026-12-26T12:52:49.764Z",
-      "seq": 8742
+      "note": "파편 4(문학 1887, SNS 2002, 매체 2007·2026), 간선 없음. 고마움을 전한다는 문장은 Europe PMC, Straight Dope 에서 못 찾음. 국회 회의록 恩師 는 발언자 가족 사례라 쓰지 않음. 예비 Straight Dope 399276(2007 find my HS English teacher)",
+      "createdAt": "2026-12-26T14:53:13.450Z",
+      "seq": 8744
     },
     {
       "id": "9634edf0",
@@ -1155,14 +1147,6 @@
       "note": "2026-11-13 korea.kr 보도자료 검색 무소득. 2026-11-12 광운대 상담센터 URL 못 찾음, 국가정신건강정보포털 무소득. 2026-11-20 웹 검색도 학술 논문(accesson 한국심리학회지 2025, 성인 20%)뿐. culture.kookmin.ac.kr gulmal 자가진단 첨부 후보. 4문단이 4문장이라 새 문단 필요",
       "createdAt": "2026-11-20T15:28:29.023Z",
       "seq": 5929
-    },
-    {
-      "id": "cf1032ff",
-      "title": "leaving-hair-straighteners-on 보강: rechecking-door-and-stove 관계",
-      "priority": 20,
-      "note": "2026-11-13 인과 원문 검색 무소득. 2026-11-20 Personnel Today 2010 [^1] 같은 글 '67% have experienced a worrying moment', '17% have returned home to find the appliance was indeed left on'(같은 출처라 이 문서엔 못 씀, rechecking-door-and-stove 보강 후보). r1.community.samsung.com 7974911 불안해서 되돌아감(스크립트 렌더링)",
-      "createdAt": "2026-11-20T15:29:44.323Z",
-      "seq": 5931
     },
     {
       "id": "cd20a9cc",
