@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 74(보수, 문서 3)이다. 회차 번호는 561(현상 우선)이다. 큐 priority 100 둘(abandoning-a-diary, buying-a-new-diary 를 파편과 견주기)을 먼저 보고 셋째는 p50 skipping-class-reunions 보강이다.
+- 다음 칸은 75(추가, 새 문서 2)이다. 회차 번호는 562(파편 우선)이다. 큐 priority 100 은 없다.
+- 칸 74 에서 abandoning-a-diary, buying-a-new-diary, withdrawing-after-job-loss 를 고쳤다. skipping-class-reunions 보강은 네이버 뉴스 검색어 아홉, Europe PMC 검색 둘, 일본 국회 회의록, Babbitt 를 봤으나 처지 때문에 동창회에 가지 않는다는 문장을 못 찾았다. 네이버 기사 HTML 은 본문이 한 줄이라 범위 정규식 grep 이 멈춘다. `grep -F` 로 줄을 뽑고 `tr '<' '\n'` 로 쪼개 본다. withdrawing-after-job-loss 의 [^3](학술)은 봇 확인 페이지를 받아 통과로 처리됐다.
 - 칸 73 에서 catching-up-on-diary-entries(#시간 #마음), skipping-class-reunions(#관계 #마음)를 썼다. 둘 다 상위와 원인 간선이 있다. Scott 의 Journal(Gutenberg 14860)은 연도 머리줄이 한 줄에 연도만 있는 꼴이라 문장 줄 번호와 견줘 연도를 읽었다. 다음 검수는 칸 80 이고 174af44 부터 뽑는다. 접속일은 KST 날짜를 쓴다.
 - 칸 72 검수에서 걸린 것은 파편과 서지에 없는 나라("이탈리아"), 표본("여학생 177명"), 조건("지지를 받으면서도"), 해("2004년에")와 서지 제목과 다른 대상("연말연시" 대 Easter)이다. 원문의 수식어가 어디에 걸리는지 정해지지 않으면 서술에 한쪽을 골라 적지 않는다. source-check 를 문서 다섯에 돌리는 데 keeping-a-diary 하나가 가장 오래 걸려 따로 돌렸다.
 - 칸 71 에서 buying-a-new-diary(#시간 #돈), abandoning-a-diary(#시간 #마음)를 썼다. 기존 문서 곁의 현상을 골라 두 문서 모두 간선이 있다.

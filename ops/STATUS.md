@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 74 (보수)
-- 문서 1524, 큐 550, 열린 이슈 없음
+- 다음 칸 번호: 75 (추가)
+- 문서 1524, 큐 548, 열린 이슈 없음
 - 직전 검수 커밋: 174af44
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -38,7 +38,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-25 07:48 | 50 | 보수 | 3 | 0 | 62410df | 큐 p100 셋. work-rumination-after-hours("취침 무렵의" 뺌), pulling-an-all-nighter("기말시험", "중간고사" 뺌), work-family-conflict(고칠 것 없음) |
 | 12-25 09:54 | 51 | 추가 | 2 | 0 | 40da55e | decorating-the-christmas-tree(원인 procrastination), giving-children-pocket-money(간선 없음). 파편 11개 VERIFIED |
 | 12-25 11:58 | 52 | 보수 | 3 | 0 | cdfd5e6 | 큐 p100 하나와 p50 둘. weekday-sleep-shortage(고칠 것 없음), giving-new-years-money(1928 문학, 2020 SNS, 2026 매체, 결과 skipping-holiday-gatherings), giving-children-pocket-money(매체 넷, 결과 keeping-household-accounts). 새 파편 7개 VERIFIED |
 | 12-25 13:56 | 53 | 추가 | 2 | 0 | e016985 | sledding(결과 walking-on-frozen-water), snowball-fights(간선 없음, 문학 발행일 미상). 파편 13개 VERIFIED |
@@ -62,3 +61,4 @@
 | 12-27 01:57 | 71 | 추가 | 2 | 0 | b5d8664 | buying-a-new-diary(원인 making-new-years-resolutions, 파편 2개라 보강 큐 p50), abandoning-a-diary(원인 keeping-a-diary·buying-a-new-diary). 파편 5개 VERIFIED. 커밋 둘(b9f47d4, b5d8664) |
 | 12-27 03:50 | 72 | 검수 | 5 | 0 | 174af44 | 불합격 1(keeping-a-diary), 고칠 것 4. 모두 이 칸에서 고침. Lean 통과. 같은 커밋 문서 둘을 큐 p100 |
 | 12-27 05:54 | 73 | 추가 | 2 | 0 | db0d8c1 | catching-up-on-diary-entries(상위 procrastination, 원인 keeping-a-diary), skipping-class-reunions(상위 avoiding-people-out-of-shame, 원인 comparing-lives-with-old-friends, 파편 2개라 보강 큐 p50). 파편 6개 VERIFIED. 커밋 둘(c3d01f9, db0d8c1) |
+| 12-27 08:02 | 74 | 보수 | 3 | 0 | 1faed18 | 큐 p100 둘과 보강. abandoning-a-diary("여행기" 를 "책" 으로, 1829 문학, 대립 catching-up-on-diary-entries), buying-a-new-diary(고칠 것 없음, 2006·2015 매체), withdrawing-after-job-loss(2015 매체). skipping-class-reunions 는 맞는 파편을 못 찾아 큐에 둠 |
