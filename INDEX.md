@@ -976,6 +976,7 @@
 - [예비적 저축](docs/precautionary-saving.md) ([돈과 소비](groups/money.md))
 - [예약 부도](docs/reservation-no-show.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [옛 사진 들여다보기](docs/looking-at-old-photos.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
+- [옛 스승 찾아가기](docs/visiting-former-teachers.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [옛 일기 다시 읽기](docs/rereading-old-diaries.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [옛 친구를 다시 만나 처지 견주기](docs/comparing-lives-with-old-friends.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [옛 친구에게 연락하기 망설이기](docs/hesitating-to-contact-old-friends.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
