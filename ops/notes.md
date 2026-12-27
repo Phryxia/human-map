@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 76(보수, 문서 3)이다. 회차 번호는 563(현상 우선)이다. 큐 priority 100 은 없다. p50 은 year-end-housecleaning 보강, skipping-class-reunions 보강이 새로 든 것이다.
+- 다음 칸은 77(추가, 새 문서 2)이다. 회차 번호는 564(파편 우선)이다. 큐 priority 100 은 없다.
+- 칸 76 에서 year-end-housecleaning, dozing-off-at-work, clearing-browser-history 를 보강했다. CBC 글은 문장 안에 줄바꿈 없는 공백(U+00A0)이 있어 `grep -c -F` 는 0 이었으나 source-check 는 VERIFIED 였다. 설문 기사의 수치 문장은 모수가 그 문장에 없으면 쓰지 않는다.
 - 칸 75 에서 year-end-housecleaning(#시간), abandoning-household-accounts(#돈 #시간)를 썼다. 일본 국회 회의록의 가계부 발언은 발언자가 자기 아내 이야기를 한 것이라 쓰지 않았다. `tr '。' '\n'` 은 바이트 단위라 일본어 JSON 을 깨뜨린다. `LC_ALL=C.UTF-8 grep -a -o '.\{0,160\}<낱말>.\{0,160\}'` 로 본다(파일이 작을 때만). Straight Dope search.json 의 blurb 뒤쪽에 post_number 와 topic_id 가 있다.
 - 칸 74 에서 abandoning-a-diary, buying-a-new-diary, withdrawing-after-job-loss 를 고쳤다. skipping-class-reunions 보강은 네이버 뉴스 검색어 아홉, Europe PMC 검색 둘, 일본 국회 회의록, Babbitt 를 봤으나 처지 때문에 동창회에 가지 않는다는 문장을 못 찾았다. 네이버 기사 HTML 은 본문이 한 줄이라 범위 정규식 grep 이 멈춘다. `grep -F` 로 줄을 뽑고 `tr '<' '\n'` 로 쪼개 본다. withdrawing-after-job-loss 의 [^3](학술)은 봇 확인 페이지를 받아 통과로 처리됐다.
 - 칸 73 에서 catching-up-on-diary-entries(#시간 #마음), skipping-class-reunions(#관계 #마음)를 썼다. 둘 다 상위와 원인 간선이 있다. Scott 의 Journal(Gutenberg 14860)은 연도 머리줄이 한 줄에 연도만 있는 꼴이라 문장 줄 번호와 견줘 연도를 읽었다. 다음 검수는 칸 80 이고 174af44 부터 뽑는다. 접속일은 KST 날짜를 쓴다.
