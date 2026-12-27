@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-27T14:51:08.851Z",
-  "nextSeq": 8791,
-  "stops": 570,
+  "savedAt": "2026-12-27T16:52:33.660Z",
+  "nextSeq": 8795,
+  "stops": 571,
   "items": [
     {
       "id": "12445d9f",
@@ -115,6 +115,22 @@
       "note": "파편 3(공공 미상, 문학 1923, SNS 2010). 매체·학술 없음, 입는 장면 문학 없음. 예비: 위키문헌 제석(1929, 설에 못 입힌다는 대사, 다른 문서가 쓰는지 확인), 부산일보 082/0000838664(2018, 말을 잊었다는 문장), 스포츠월드 396/0000666762(행사 홍보문)",
       "createdAt": "2026-12-27T12:52:55.463Z",
       "seq": 8788
+    },
+    {
+      "id": "4f43f679",
+      "title": "clearing-snow-in-front-of-home 보강",
+      "priority": 50,
+      "note": "파편 3(SNS 2011, 학술 2013, 매체 2024), 간선 없음. 문학·공공·옛 시기 없음. 예비: 연합뉴스 001/0003057978(2010, 조례 문장은 해당 조례가 문장 밖), minneapolismn.gov sidewalk-snow-clearing(공공 2026, 소유자가 치워야 한다는 문장은 nbsp), Little Women 514 는 docs 넷이 이미 씀. 간선 후보 clearing-snow-from-roofs",
+      "createdAt": "2026-12-27T16:52:17.284Z",
+      "seq": 8793
+    },
+    {
+      "id": "d7e0bec0",
+      "title": "fireside-talk 보강",
+      "priority": 50,
+      "note": "파편 3(학술 2014, 매체 2015·2024), 간선 없음, 모두 2010년대 이후. 예비: Gutenberg 2048 Irving Sketch Book(winter evenings sit round the fire 문장은 200자 넘음, 가운데 절만 옮길 수 있는지 본다), Pickwick 580(280자), Snow-Bound, 위키문헌 search=화롯가, 네이버 022/0003170143·025/0002966823·047/0002486239 미열람. 간선 후보 poking-the-fire",
+      "createdAt": "2026-12-27T16:52:17.340Z",
+      "seq": 8794
     },
     {
       "id": "bffda60d",
