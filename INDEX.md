@@ -711,6 +711,7 @@
 - [새치기를 보고도 말하지 않기](docs/staying-silent-at-line-cutting.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [새치기에 항의하기](docs/confronting-line-cutters.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [새해 결심 세우기](docs/making-new-years-resolutions.md) ([시간과 하루 습관](groups/daily-time.md))
+- [새해 금연 결심](docs/new-year-quit-smoking-resolution.md) ([시간과 하루 습관](groups/daily-time.md))
 - [새해 달력 구하기](docs/getting-new-year-calendars.md) ([시간과 하루 습관](groups/daily-time.md))
 - [새해 맞으려고 자정까지 깨어 있기](docs/staying-up-to-see-the-new-year-in.md) ([시간과 하루 습관](groups/daily-time.md))
 - [새해 운세 보기](docs/new-year-fortune-telling.md) ([걱정과 기분](groups/worry-and-mood.md))

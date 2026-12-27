@@ -52,6 +52,7 @@
 - [새 다이어리 장만하기](../docs/buying-a-new-diary.md) 새해를 맞는 사람이 그해에 쓸 새 다이어리나 플래너를 장만한다.
 - [새 학용품에 설레기](../docs/excitement-over-new-school-supplies.md) 학교에 들어가거나 새 학기를 앞둔 아이가 새 공책과 연필과 책을 장만하며 설레고 그 새것을 즐긴다.
 - [새해 결심 세우기](../docs/making-new-years-resolutions.md) 새해를 맞는 사람이 그해에 고치거나 이룰 일을 결심으로 정한다.
+  - [새해 금연 결심](../docs/new-year-quit-smoking-resolution.md)
 - [새해 달력 구하기](../docs/getting-new-year-calendars.md) 해가 바뀔 무렵 사람이 새해에 쓸 달력을 얻으러 다니거나 골라 장만한다.
 - [새해 맞으려고 자정까지 깨어 있기](../docs/staying-up-to-see-the-new-year-in.md) 사람이 한 해의 마지막 날 밤에 자지 않고 자정까지 깨어 있다가 새해가 오는 순간을 맞는다.
 - [새해 해돋이 보기](../docs/watching-new-years-first-sunrise.md) 새해 첫날 새벽에 사람들이 해돋이 명소를 찾아가 첫 해를 보며 소원을 빈다.

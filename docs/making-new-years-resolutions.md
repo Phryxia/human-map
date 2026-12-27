@@ -30,7 +30,7 @@
 
 ## 하위
 
-없음.
+- [새해 금연 결심](new-year-quit-smoking-resolution.md)
 
 ## 원인
 

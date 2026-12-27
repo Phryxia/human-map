@@ -50309,5 +50309,23 @@
     "last": "2026-12-27",
     "result": "VERIFIED",
     "lastVerified": "2026-12-27"
+  },
+  "https://boards.straightdope.com/t/5895/1": {
+    "first": "2026-12-27",
+    "last": "2026-12-27",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-27"
+  },
+  "https://n.news.naver.com/article/001/0002441263": {
+    "first": "2026-12-27",
+    "last": "2026-12-27",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-27"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24201304%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-27",
+    "last": "2026-12-27",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-27"
   }
 }

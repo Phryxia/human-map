@@ -29,6 +29,7 @@
 ## 원인
 
 - [과음](heavy-drinking.md)[^5]
+- [새해 금연 결심](new-year-quit-smoking-resolution.md)
 
 ## 결과
 
