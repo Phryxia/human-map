@@ -50345,5 +50345,29 @@
     "last": "2026-12-27",
     "result": "VERIFIED",
     "lastVerified": "2026-12-27"
+  },
+  "https://www.korean.go.kr/nkview/news/91/news6_2.htm": {
+    "first": "2026-12-27",
+    "last": "2026-12-27",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-27"
+  },
+  "https://ko.wikisource.org/wiki/%EA%B7%B8%EC%9D%98_%EC%9E%90%EC%84%9C%EC%A0%84": {
+    "first": "2026-12-27",
+    "last": "2026-12-27",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-27"
+  },
+  "https://n.news.naver.com/article/052/0000142901": {
+    "first": "2026-12-27",
+    "last": "2026-12-27",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-27"
+  },
+  "https://n.news.naver.com/article/055/0000874320": {
+    "first": "2026-12-27",
+    "last": "2026-12-27",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-27"
   }
 }

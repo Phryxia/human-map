@@ -34,7 +34,7 @@
 
 ## 원인
 
-없음.
+- [세배](new-year-bow-to-elders.md)
 
 ## 결과
 
