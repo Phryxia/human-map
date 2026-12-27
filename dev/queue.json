@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-27T18:53:55.207Z",
-  "nextSeq": 8801,
-  "stops": 572,
+  "savedAt": "2026-12-27T20:52:48.716Z",
+  "nextSeq": 8805,
+  "stops": 573,
   "items": [
     {
       "id": "12445d9f",
@@ -107,6 +107,22 @@
       "note": "파편 3(SNS 2001, 매체 2008, 학술 2017). 학술 파편은 누가 어디서인지 문장 밖. 문학·공공·2020년대 없음. 예비: Gutenberg 2776 O. Henry Man About Town(She 대상 문장 밖, 출간 연도 미확인), 위키문헌 어린 벗에게·검사와 여선생(자선남비 검색, 미열람). 조선일보 023/0003587266 은 실존 봉사자 기사라 쓰지 않음",
       "createdAt": "2026-12-27T12:52:55.404Z",
       "seq": 8787
+    },
+    {
+      "id": "0407ca95",
+      "title": "gathering-outdoors-for-new-years-midnight 보강",
+      "priority": 50,
+      "note": "파편 4(매체 2007·2017·2026 모두 연합뉴스, SNS 2014). 학술·문학·옛글 없음. 예비: Gutenberg 382 Stevenson Edinburgh Picturesque Notes(1878, Tron railings 토막은 군중 없음), Europe PMC 26315648(대규모 모임 성폭행 빈도, 약함), 33233800(상하이 새해 전야 체크인 두 배), 연합뉴스 001/0001878066(2008). 미열람: Lamb Essays of Elia, Dickens The Chimes 653",
+      "createdAt": "2026-12-27T20:52:32.096Z",
+      "seq": 8803
+    },
+    {
+      "id": "6ded421e",
+      "title": "watching-fireworks 보강",
+      "priority": 50,
+      "note": "파편 5(매체 2009·2025·2026 둘, SNS 2011), 간선 없음. 학술·문학·공공 없음. 예비: Gutenberg 7265 Pendennis(1848-50, she cried O, O, O 토막은 she 가 토막 밖), Europe PMC 42675795·31338590(구경꾼 부상 비율, 모수가 문장 밖). 간선 후보 storm-wave-watching, returning-to-dud-fireworks",
+      "createdAt": "2026-12-27T20:52:32.167Z",
+      "seq": 8804
     },
     {
       "id": "bffda60d",
