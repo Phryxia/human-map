@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 84(보수, 문서 3)이다. 회차 번호는 571(현상 우선)이다. 큐 priority 100 은 없다. 접속일은 KST 날짜(12-28)로 적는다. p50 가운데 간선 없는 새 문서 둘(clearing-snow-in-front-of-home, fireside-talk)을 먼저 본다.
+- 다음 칸은 85(추가, 새 문서 2)이다. 회차 번호는 572(파편 우선)이다. 큐 priority 100 은 없다. 접속일은 KST 날짜(12-28)로 적는다.
+- 칸 84 에서 new-clothes-for-holidays, fireside-talk, clearing-snow-in-front-of-home 을 보강했다. 뒤의 둘은 아직 간선이 없다. Gutenberg 소설 넷에서 집 앞 눈을 치우는 대목을 찾지 못했다. 한국어 위키문헌은 검색과 본문 모두 요청 제한을 섞어 준다.
 - 칸 83 에서 clearing-snow-in-front-of-home(#공공 #건강), fireside-talk(#관계 #시간)를 썼다. 둘 다 간선이 없고 파편이 셋이며 2010년 이후 글뿐이다. 영어 고전의 맞는 문장은 대개 200자를 넘는다. 긴 문장은 가운데 절만 옮겨도 source-check 를 통과한다(칸 82 의 1891 파편).
 - 칸 82 에서 over-apologizing 의 소설 파편 문장에서 파편 밖 장면(장군, 관리, 사과)을 뺐다. 2026-10 에 쓴 문서의 소설 파편 서술에는 줄거리가 섞여 있을 수 있다. denying-location-access 의 [^5] 는 URL 이 PLOS 본문이라 초록에 없어도 맞다. settling-debts-before-new-year 의 1891 파편은 긴 문장의 가운데 절만 옮긴 것이다(줄임표 없이, source-check 통과).
 - 칸 81 에서 dropping-money-in-street-collection-boxes(#돈 #공공), new-clothes-for-holidays(#시간 #돈, 제목 설빔)를 썼다. 연말이라는 때가 문장 안에 든 파편이 없어 모금함 문서의 요약에서 "연말" 을 뺐다. 실존 봉사자를 다룬 기사는 문장에 실명이 없어도 쓰지 않았다. EconPapers(econpapers.repec.org) 초록은 source-check 를 통과했다.

@@ -1,7 +1,7 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 84 (보수)
+- 다음 칸 번호: 85 (추가)
 - 문서 1534, 큐 556, 열린 이슈 없음
 - 직전 검수 커밋: 5c331da
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
@@ -39,7 +39,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-26 03:52 | 60 | 보수 | 3 | 0 | bb5d9b0 | mass-new-year-greeting-messages(2014 매체), changing-profile-pictures(2014 매체, 2022 SNS), bonus-dissatisfaction(2018 학술, 2021 SNS, 결과 deciding-to-quit-job). 새 파편 5개 VERIFIED. 커밋 둘(f3ca780, bb5d9b0) |
 | 12-26 05:56 | 61 | 추가 | 2 | 0 | 3380fbd | profile-picture-support-display(상위 changing-profile-pictures), reality-shock(결과 deciding-to-quit-job). 조기 퇴사는 leaving-first-job-early 와 겹쳐 보강 큐로. 파편 8개 VERIFIED. 커밋 둘(266ee90, 3380fbd) |
 | 12-26 07:52 | 62 | 보수 | 3 | 0 | b270d53 | leaving-first-job-early(2015 공공, 2025 매체, 별칭 둘, 파편 밖 나라 이름 뺌), profile-picture-support-display(2022 SNS), reality-shock(2013 학술, 2018 매체). 새 파편 5개 VERIFIED, 새 간선 없음. 커밋 둘(7975715, b270d53) |
 | 12-26 09:57 | 63 | 추가 | 2 | 0 | 90ab1fd | hearing-nothing-after-job-application(상위 awaiting-uncertain-news), signing-online-petitions(결과 disliking-fundraising-solicitation, 근거 각주 없음). 파편 9개 VERIFIED. 커밋 둘(8874fe6, 90ab1fd) |
@@ -63,3 +62,4 @@
 | 12-27 21:52 | 81 | 추가 | 2 | 0 | ff94a0e | dropping-money-in-street-collection-boxes(대립 not-donating), new-clothes-for-holidays(결과 new-clothes-excitement). 파편 6개 VERIFIED. 커밋 둘(3921c8b, ff94a0e) |
 | 12-27 23:50 | 82 | 보수 | 3 | 1 | e5a4fdc | 큐 p100 둘과 보강. over-apologizing([^1] 파편 밖 장면, [^5] 직함을 뺌), denying-location-access(고칠 것 없음), settling-debts-before-new-year(1891·2026 매체). 새 파편 2개 VERIFIED. 커밋 둘(101afd2, e5a4fdc) |
 | 12-28 01:52 | 83 | 추가 | 2 | 0 | 7ab686b | clearing-snow-in-front-of-home(간선 없음), fireside-talk(간선 없음, 별칭 Firelight talk). 둘 다 보강 큐 p50. 파편 6개 VERIFIED. 커밋 둘(8a6ab66, 7ab686b) |
+| 12-28 03:53 | 84 | 보수 | 3 | 0 | 27c7210 | new-clothes-for-holidays(2011·2014·2023 매체, 결과 간선에 근거 각주), fireside-talk(1819 문학), clearing-snow-in-front-of-home(2010 매체, 2026 공공). 새 파편 6개 VERIFIED. 커밋 셋(01a56d8, 7d7c006, 27c7210) |
