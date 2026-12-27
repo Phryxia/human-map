@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-27T16:52:33.660Z",
-  "nextSeq": 8795,
-  "stops": 571,
+  "savedAt": "2026-12-27T18:53:55.207Z",
+  "nextSeq": 8801,
+  "stops": 572,
   "items": [
     {
       "id": "12445d9f",
@@ -107,30 +107,6 @@
       "note": "파편 3(SNS 2001, 매체 2008, 학술 2017). 학술 파편은 누가 어디서인지 문장 밖. 문학·공공·2020년대 없음. 예비: Gutenberg 2776 O. Henry Man About Town(She 대상 문장 밖, 출간 연도 미확인), 위키문헌 어린 벗에게·검사와 여선생(자선남비 검색, 미열람). 조선일보 023/0003587266 은 실존 봉사자 기사라 쓰지 않음",
       "createdAt": "2026-12-27T12:52:55.404Z",
       "seq": 8787
-    },
-    {
-      "id": "c47b58eb",
-      "title": "new-clothes-for-holidays 보강",
-      "priority": 50,
-      "note": "파편 3(공공 미상, 문학 1923, SNS 2010). 매체·학술 없음, 입는 장면 문학 없음. 예비: 위키문헌 제석(1929, 설에 못 입힌다는 대사, 다른 문서가 쓰는지 확인), 부산일보 082/0000838664(2018, 말을 잊었다는 문장), 스포츠월드 396/0000666762(행사 홍보문)",
-      "createdAt": "2026-12-27T12:52:55.463Z",
-      "seq": 8788
-    },
-    {
-      "id": "4f43f679",
-      "title": "clearing-snow-in-front-of-home 보강",
-      "priority": 50,
-      "note": "파편 3(SNS 2011, 학술 2013, 매체 2024), 간선 없음. 문학·공공·옛 시기 없음. 예비: 연합뉴스 001/0003057978(2010, 조례 문장은 해당 조례가 문장 밖), minneapolismn.gov sidewalk-snow-clearing(공공 2026, 소유자가 치워야 한다는 문장은 nbsp), Little Women 514 는 docs 넷이 이미 씀. 간선 후보 clearing-snow-from-roofs",
-      "createdAt": "2026-12-27T16:52:17.284Z",
-      "seq": 8793
-    },
-    {
-      "id": "d7e0bec0",
-      "title": "fireside-talk 보강",
-      "priority": 50,
-      "note": "파편 3(학술 2014, 매체 2015·2024), 간선 없음, 모두 2010년대 이후. 예비: Gutenberg 2048 Irving Sketch Book(winter evenings sit round the fire 문장은 200자 넘음, 가운데 절만 옮길 수 있는지 본다), Pickwick 580(280자), Snow-Bound, 위키문헌 search=화롯가, 네이버 022/0003170143·025/0002966823·047/0002486239 미열람. 간선 후보 poking-the-fire",
-      "createdAt": "2026-12-27T16:52:17.340Z",
-      "seq": 8794
     },
     {
       "id": "bffda60d",
@@ -2355,6 +2331,30 @@
       "note": "파편 5(공공 미상, 매체 1891·2020·2026 둘). 문학·SNS·학술 없음. 본 것: Gutenberg 39486, 48782, 609, 8133, 70766, 42304, 13051, 31043 에는 맞는 문장 없음. 못 본 것: Hearn First Series 8130, Pepys 4200, 아오조라 大つごもり",
       "createdAt": "2026-12-27T14:51:06.668Z",
       "seq": 8790
+    },
+    {
+      "id": "94c3592a",
+      "title": "clearing-snow-in-front-of-home 보강",
+      "priority": 20,
+      "note": "파편 5(매체 2010·2024, SNS 2011, 학술 2013, 공공 2026), 간선 없음, 문학과 2010년 이전 글 없음. Ethan Frome, Story of a Bad Boy, Penrod, Suburban Sketches 에는 눈 치우는 대목 없음. 미열람: A Boy's Town, A Son of the Middle Border, 네이버 047/0002453893",
+      "createdAt": "2026-12-27T18:53:36.750Z",
+      "seq": 8798
+    },
+    {
+      "id": "9aed78ca",
+      "title": "fireside-talk 보강",
+      "priority": 20,
+      "note": "파편 4(문학 1819, 학술 2014, 매체 2015·2024), 간선 없음, SNS 없음. 예비: Pickwick 580 토막(they 가 토막 밖), Snow-Bound 20226(화로와 이야기가 다른 시행). 위키문헌은 요청 제한, 미열람 제목 산골 나그네·만무방·홍염",
+      "createdAt": "2026-12-27T18:53:36.806Z",
+      "seq": 8799
+    },
+    {
+      "id": "0477e397",
+      "title": "new-clothes-for-holidays 보강",
+      "priority": 20,
+      "note": "파편 6(공공, 문학 1923, SNS 2010, 매체 2011·2014·2023), 학술 없음. 예비: Gutenberg 33485 Village Life in China NEW CLOTHES 소절(첫 문장 242자), 32449 은 docs 둘이 씀. Pepys 4200, Book of Days 미열람",
+      "createdAt": "2026-12-27T18:53:36.866Z",
+      "seq": 8800
     },
     {
       "id": "9c55db6a",
