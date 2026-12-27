@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 77 (추가)
-- 문서 1526, 큐 550, 열린 이슈 없음
+- 다음 칸 번호: 78 (보수)
+- 문서 1528, 큐 552, 열린 이슈 없음
 - 직전 검수 커밋: 174af44
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -38,7 +38,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-25 13:56 | 53 | 추가 | 2 | 0 | e016985 | sledding(결과 walking-on-frozen-water), snowball-fights(간선 없음, 문학 발행일 미상). 파편 13개 VERIFIED |
 | 12-25 15:53 | 54 | 보수 | 3 | 0 | d766e84 | 큐 p50 셋. snowball-fights(1920 문학, 2003 SNS, 2018 매체), staying-up-to-see-the-new-year-in(1929 문학, 2020 매체, 결과 간선에 근거 각주), decorating-the-christmas-tree(고칠 것 없음, 문학 못 찾음). 새 파편 5개 VERIFIED |
 | 12-25 17:55 | 55 | 추가 | 2 | 0 | 28f6772 | ice-skating(결과 walking-on-frozen-water), year-end-parties(결과 heavy-drinking). 파편 13개 VERIFIED |
 | 12-25 19:51 | 56 | 검수 | 5 | 4 | 44efc37 | 불합격 셋(keeping-household-accounts, giving-children-pocket-money, pulling-an-all-nighter), 고칠 것 둘. 용돈과 가계부 사이 간선을 거뒀다. 기록은 ops/review/2026-12-25.md |
@@ -62,3 +61,4 @@
 | 12-27 08:02 | 74 | 보수 | 3 | 0 | 1faed18 | 큐 p100 둘과 보강. abandoning-a-diary("여행기" 를 "책" 으로, 1829 문학, 대립 catching-up-on-diary-entries), buying-a-new-diary(고칠 것 없음, 2006·2015 매체), withdrawing-after-job-loss(2015 매체). skipping-class-reunions 는 맞는 파편을 못 찾아 큐에 둠 |
 | 12-27 09:55 | 75 | 추가 | 2 | 0 | e5436ea | year-end-housecleaning(간선 없음, 파편 셋 모두 일본, 보강 큐 p50), abandoning-household-accounts(원인 keeping-household-accounts). 파편 6개 VERIFIED. 커밋 둘(127d010, e5436ea) |
 | 12-27 11:54 | 76 | 보수 | 3 | 0 | a4e7159 | 큐 p50 셋. year-end-housecleaning(2008 SNS, 2015·2026 매체, 간선은 여전히 없음), dozing-off-at-work(2008 학술), clearing-browser-history(2016 매체). 새 파편 5개 VERIFIED. 커밋 둘(cf8b642, a4e7159) |
+| 12-27 13:54 | 77 | 추가 | 2 | 0 | 8c1e68f | new-year-fortune-telling(상위 consulting-fortune-tellers), new-year-quit-smoking-resolution(상위 making-new-years-resolutions, 결과 smoking-relapse). 파편 7개 VERIFIED. 커밋 둘(eb65a70, 8c1e68f) |
