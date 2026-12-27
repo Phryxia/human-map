@@ -48,6 +48,7 @@
 - [개점 전 줄서기](docs/lining-up-before-opening.md) ([돈과 소비](groups/money.md))
 - [거듭 안심을 구하는 사람 곁에서 지치기](docs/wearing-out-from-giving-reassurance.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [거리 공연 앞에서 멈춰 듣기](docs/stopping-for-street-performers.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
+- [거리 모금함에 돈 넣기](docs/dropping-money-in-street-collection-boxes.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [거리 피아노 치기](docs/playing-street-pianos.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [거미와 벌레 무서움](docs/fear-of-spiders-and-insects.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [거울 속 늙은 얼굴의 낯섦](docs/aged-face-in-mirror.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))

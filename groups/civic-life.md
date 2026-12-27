@@ -4,6 +4,7 @@
 
 [문서 묶음](../README.md#문서-묶음), [전체 문서 목록](../INDEX.md)
 
+- [거리 모금함에 돈 넣기](../docs/dropping-money-in-street-collection-boxes.md) 길을 가던 사람이 거리의 모금함이나 자선냄비에 돈을 넣는다.
 - [경찰 긴급번호 비긴급 신고](../docs/nonurgent-police-calls.md) 긴급하지 않은 일을 겪은 사람이 경찰이 해결해 주리라 여기고 112나 999 같은 경찰 긴급번호에 전화한다.
 - [경찰 협조를 밀고로 여기기](../docs/seeing-police-cooperation-as-snitching.md) 동네 사람들이 경찰에 정보를 주거나 수사에 협조하는 일을 밀고로 여긴다.
 - [공공장소에서 꽃과 가지 꺾기](../docs/picking-flowers-in-public-places.md) 공원, 축제장, 산에 온 사람이 그곳의 꽃이나 꽃가지, 단풍 가지를 꺾거나 뽑는다.

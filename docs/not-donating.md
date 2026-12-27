@@ -43,7 +43,7 @@
 
 ## 대립
 
-없음.
+- [거리 모금함에 돈 넣기](dropping-money-in-street-collection-boxes.md)
 
 #돈 #공공
 
