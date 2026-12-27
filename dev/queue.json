@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-27T00:55:27.810Z",
-  "nextSeq": 8763,
-  "stops": 563,
+  "savedAt": "2026-12-27T02:54:34.340Z",
+  "nextSeq": 8769,
+  "stops": 564,
   "items": [
     {
       "id": "12445d9f",
@@ -43,22 +43,6 @@
       "note": "간선 없음, 공공 없음. 상대 후보 vegetable-gardening, flow. 예비 v.daum.net/v/20130505163406736(2013 벽화, 실명 붙은 문장이라 따옴표 안만), HN 36551684(step back and admire)",
       "createdAt": "2026-12-23T01:11:31.695Z",
       "seq": 8563
-    },
-    {
-      "id": "cbdf2d03",
-      "title": "dozing-off-at-work 보강",
-      "priority": 50,
-      "note": "공공 없음. 예비 standardebooks Two Years Before the Mast(slept on his watch, 발행 연도 페이지에서 못 봄), europepmc EXT_ID:18484371(2008 선교 항해사 17.6%), v.daum.net/v/20120720082408940(2012 연합 88.1%), HN 39535306(커피, caffeine-to-stay-awake 관계 후보)",
-      "createdAt": "2026-12-23T04:59:58.590Z",
-      "seq": 8567
-    },
-    {
-      "id": "ca3b34c0",
-      "title": "clearing-browser-history 보강",
-      "priority": 50,
-      "note": "원인 privacy-concern 간선에 근거 각주 없음. 한국어 매체·공공 없음. 예비 cbc.ca/1.3851498(2016, 81%), livescience 21156(2012), dare.uva.nl Boerman 외(문장 219자)",
-      "createdAt": "2026-12-23T04:59:58.659Z",
-      "seq": 8568
     },
     {
       "id": "6c2ded53",
@@ -139,14 +123,6 @@
       "note": "파편 2개뿐(SNS 2002, 매체 2013). SNS 의 there 가 동창회인지는 문장 밖. 학술·문학·공공 없음. 같은 머니투데이 글에 나이 들수록 편해진다는 대목. 예비 Straight Dope 303500, 185391, 412298 미열람. 대립 후보 accepting-unwanted-invitations",
       "createdAt": "2026-12-26T20:54:29.134Z",
       "seq": 8755
-    },
-    {
-      "id": "753e99de",
-      "title": "year-end-housecleaning 보강",
-      "priority": 50,
-      "note": "간선 없음. 파편 3(공공 1960, 매체 2017, SNS 2018) 모두 일본. 예비 Bacon Japanese Girls and Women(Gutenberg 32449, 1902 개정판, This house-cleaning 문장은 대상이 문장 밖), Straight Dope 431789/10 은 205자, 479317/4 와 741724/8 미열람. 한국·스코틀랜드·중국 문장 없음. spring-cleaning 과의 관계 후보",
-      "createdAt": "2026-12-27T00:55:10.442Z",
-      "seq": 8761
     },
     {
       "id": "bffda60d",
@@ -667,6 +643,22 @@
       "note": "파편 3(매체 2014·2015, SNS 2026). 학술·문학·공공 없음. David Copperfield(766)는 docs 넷이 써서 쓰지 않음. 상위 후보 abandoning-resolutions 는 긋지 않음. 형제 abandoning-a-diary",
       "createdAt": "2026-12-27T00:55:10.496Z",
       "seq": 8762
+    },
+    {
+      "id": "fe3302da",
+      "title": "year-end-housecleaning 간선",
+      "priority": 30,
+      "note": "파편 6(일본·한국·중국·미국). 간선 없음. spring-cleaning 과의 관계를 한 문장에서 말하는 파편 없음. 1950년 전 파편 없음(Gunsaulus 1923 Gutenberg 67056 은 때가 문장 밖). Hogmanay 청소 문장 못 찾음",
+      "createdAt": "2026-12-27T02:54:17.640Z",
+      "seq": 8766
+    },
+    {
+      "id": "036fe708",
+      "title": "clearing-browser-history 보강",
+      "priority": 30,
+      "note": "파편 8. 원인 privacy-concern 간선에 근거 각주 없음([^8] 은 for privacy 라고만 함). 한국어 매체 없음. 네이버 미열람 024/0000110601, 127/0000023782, 366/0000348654",
+      "createdAt": "2026-12-27T02:54:17.699Z",
+      "seq": 8767
     },
     {
       "id": "9634edf0",
@@ -2307,6 +2299,14 @@
       "note": "2026-11-20 원인 후보: 서울신문 2021 '뿌리만 보고 구별하기 쉽지 않기 때문', oregonstate poison-hemlock 2018-06. 원인 상대 문서(생김새로 가려내기 과신 등) 없음. 채취 후보 Synk 2017 treesearch 55353. 2026-12-12 상대 문서 없어 되돌림",
       "createdAt": "2026-12-12T00:29:32.591Z",
       "seq": 8429
+    },
+    {
+      "id": "2063253d",
+      "title": "dozing-off-at-work 보강",
+      "priority": 20,
+      "note": "파편 6. 공공 없음. 연합 2012(v.daum.net/v/20120720082408940)는 88.1% 의 모수가 문장에 없어 쓰지 않음. 일본 국회 118604260X01420140423_027 은 문장이 200자 넘음. caffeine-to-stay-awake 관계 후보",
+      "createdAt": "2026-12-27T02:54:17.759Z",
+      "seq": 8768
     },
     {
       "id": "9c55db6a",
