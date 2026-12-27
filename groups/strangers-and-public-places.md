@@ -42,6 +42,7 @@
 - [몰개성화](../docs/deindividuation.md) 사람이 무리 속에 있거나 익명일 때 자기를 덜 의식하고 평소 하지 않던 충동적인 행동을 한다.
 - [박물관 전시물 만지기](../docs/touching-museum-exhibits.md) 박물관과 미술관을 찾은 관람객이 만지지 말라는 안내와 차단선이 있어도 전시물에 손을 댄다.
 - [불 켜진 남의 창 들여다보기](../docs/looking-into-lit-windows.md) 밤에 바깥을 지나는 사람이 불 켜진 남의 집 창 안을 들여다보며 그 안의 삶을 지어내 본다.
+- [불꽃놀이 구경](../docs/watching-fireworks.md) 사람들이 불꽃놀이를 보러 모여 자리를 잡고 불꽃이 터질 때 탄성을 지른다.
 - [붐비는 열차에서 배낭 메고 서 있기](../docs/wearing-backpack-on-crowded-train.md) 붐비는 지하철이나 열차에 선 사람이 배낭을 등에 멘 채로 있어 뒤쪽 공간을 차지한다.
 - [사람 구경하기](../docs/people-watching.md) 카페 창가 같은 자리에 앉은 사람이 지나가는 낯선 사람들의 차림, 걸음, 표정을 눈여겨본다.
   - [낯선 사람의 사연 지어내기](../docs/imagining-strangers-backstories.md)
