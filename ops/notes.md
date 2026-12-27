@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 80(검수, 문서 5)이다. `node ops/pick.mjs --from 174af44 --count 5` 로 뽑는다. 회차 번호는 567(현상 우선)이다. 큐 priority 100 은 없다.
+- 다음 칸은 81(추가, 새 문서 2)이다. 회차 번호는 568(파편 우선)이다. 큐 priority 100 은 둘이다(over-apologizing, denying-location-access). 추가 칸이어도 p100 은 다음 보수 칸(82)에서 먼저 꺼낸다.
+- 칸 80 검수에서 comparing-lives-with-old-friends 의 [^1] 문장이 파편 원문에 없는 장면(기차역, 어린 시절 친구, 관등)을 적고 있어 뺐다. 소설 파편의 서술에 줄거리를 보태지 않는다. giving-extra-to-customers 의 [^5] 문장은 쉼표가 빠져 덤을 받는 사람이 넓어져 있었다.
 - 칸 79 에서 new-year-bow-to-elders(#관계 #시간), settling-debts-before-new-year(#돈 #시간)를 썼다. 둘 다 발행일 미상 공공 파편이 [^1] 이다. folkency.nfm.go.kr/topic/detail/<번호> 는 본문이 HTML 에 있고 source-check 를 통과했다. 한국어 위키문헌은 검색 API 가 429 여도 `index.php?search=` 는 됐다는 보고가 있다(확인하지 않은 보고).
 - 칸 78 에서 denying-location-access, giving-extra-to-customers 를 보강했고 deleting-old-posts 는 맞는 파편을 못 찾았다. 탐색 보고에 따르면 denying-location-access 의 [^5] 원문은 Europe PMC 초록에는 없다(확인하지 않은 보고, 큐 p50). Europe PMC 프리프린트는 `SRC:PPR` 이다. Springer 는 curl UA 에도 확인 페이지를 줬다.
 - 칸 77 에서 new-year-fortune-telling(#시간 #마음), new-year-quit-smoking-resolution(#건강 #시간)을 썼다. 둘 다 상위가 있다. 국민일보 파편은 첫 대조가 타임아웃이었고 다시 돌려 통과했다. Gutenberg 책에서 문장을 찾을 때는 `tr` 로 한 줄로 만든 사본에 `grep -o '[^.]\{0,200\}<낱말>[^.]\{0,200\}\.'` 를 돌리면 문장 단위로 나온다.

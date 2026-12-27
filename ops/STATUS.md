@@ -1,9 +1,9 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 80 (검수)
-- 문서 1530, 큐 553, 열린 이슈 없음
-- 직전 검수 커밋: 174af44
+- 다음 칸 번호: 81 (추가)
+- 문서 1530, 큐 555, 열린 이슈 없음
+- 직전 검수 커밋: 5c331da
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
 ## 다양성 (7일)
@@ -14,7 +14,7 @@
 - 12-24: 인간 바뀐 문서의 파편 508개, 종류 매체 199 학술 117 SNS 84 공공 57 문학 51, 1990년 전 63개, 호스트 상한 넘음: 없음
 - 12-25: 인간 바뀐 문서의 파편 731개, 종류 매체 280 학술 170 SNS 111 공공 92 문학 78, 1990년 전 101개, 호스트 상한 넘음: 없음
 - 12-26: 인간 바뀐 문서의 파편 800개, 종류 매체 308 학술 184 SNS 124 공공 103 문학 81, 1990년 전 106개, 호스트 상한 넘음: 없음
-- 12-27: 인간 바뀐 문서의 파편 891개, 종류 매체 354 학술 197 SNS 141 공공 109 문학 90, 1990년 전 120개, 호스트 상한 넘음: 없음
+- 12-27: 인간 바뀐 문서의 파편 965개, 종류 매체 388 학술 211 SNS 153 공공 114 문학 99, 1990년 전 131개, 호스트 상한 넘음: n.news.naver.com 10%
 
 ## 검수 기록
 
@@ -31,6 +31,7 @@
 | 12-25 19:51 | 5 | 0/2/3 | 4 | 0 | 0 |
 | 12-26 11:51 | 5 | 0/3/2 | 3 | 0 | 2 |
 | 12-27 03:50 | 5 | 0/4/1 | 2 | 0 | 3 |
+| 12-27 19:50 | 5 | 0/3/2 | 2 | 0 | 2 |
 
 ## 칸 기록
 
@@ -38,7 +39,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-25 19:51 | 56 | 검수 | 5 | 4 | 44efc37 | 불합격 셋(keeping-household-accounts, giving-children-pocket-money, pulling-an-all-nighter), 고칠 것 둘. 용돈과 가계부 사이 간선을 거뒀다. 기록은 ops/review/2026-12-25.md |
 | 12-25 21:58 | 57 | 추가 | 2 | 0 | 051a09a | mass-new-year-greeting-messages(대립 sending-new-years-cards), eating-rice-cake-soup-at-new-year(간선 없음). 새 다이어리 장만하기는 파편이 모자라 큐로. 파편 13개 VERIFIED |
 | 12-25 23:53 | 58 | 보수 | 3 | 0 | 7eebac1 | 큐 p100 둘(skipping-holiday-gatherings [^2][^5][^6][^7][^8] 문장, work-rumination-after-hours [^4] 낱말)과 eating-rice-cake-soup-at-new-year 보강(2017 매체, 2022 SNS). 칸 1\~34 기록을 ops/log/2026-12.md 로 옮김 |
 | 12-26 01:52 | 59 | 추가 | 2 | 0 | 7606cec | changing-profile-pictures(간선 없음), bonus-dissatisfaction(상위 reference-dependence). 파편 9개 VERIFIED. 커밋 둘(2e72ddf, 7606cec) |
@@ -62,3 +62,4 @@
 | 12-27 13:54 | 77 | 추가 | 2 | 0 | 8c1e68f | new-year-fortune-telling(상위 consulting-fortune-tellers), new-year-quit-smoking-resolution(상위 making-new-years-resolutions, 결과 smoking-relapse). 파편 7개 VERIFIED. 커밋 둘(eb65a70, 8c1e68f) |
 | 12-27 15:51 | 78 | 보수 | 3 | 0 | 93fbe27 | 큐 p50 셋. denying-location-access(2020 학술), giving-extra-to-customers(2001 SNS, 2010 매체, 별칭 lagniappe), deleting-old-posts(맞는 파편 못 찾음). 새 파편 3개 VERIFIED |
 | 12-27 17:55 | 79 | 추가 | 2 | 0 | df097c6 | new-year-bow-to-elders(결과 giving-new-years-money), settling-debts-before-new-year(대립 avoiding-creditors). 파편 7개 VERIFIED. 커밋 둘(16aad47, df097c6) |
+| 12-27 19:50 | 80 | 검수 | 5 | 2 | 5c331da | 불합격 2(comparing-lives-with-old-friends, giving-extra-to-customers), 고칠 것 3. 모두 이 칸에서 고침. Lean 통과. 같은 출처와 같은 커밋 문서 둘을 큐 p100 |
