@@ -38,7 +38,7 @@
 
 ## 대립
 
-없음.
+- [해 넘기기 전 빚 갚기](settling-debts-before-new-year.md)
 
 #돈
 
