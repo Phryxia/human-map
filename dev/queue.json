@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-27T20:52:48.716Z",
-  "nextSeq": 8805,
-  "stops": 573,
+  "savedAt": "2026-12-27T22:52:40.219Z",
+  "nextSeq": 8811,
+  "stops": 574,
   "items": [
     {
       "id": "12445d9f",
@@ -99,30 +99,6 @@
       "note": "파편 2개뿐(SNS 2002, 매체 2013). SNS 의 there 가 동창회인지는 문장 밖. 학술·문학·공공 없음. 같은 머니투데이 글에 나이 들수록 편해진다는 대목. 예비 Straight Dope 303500, 185391, 412298 미열람. 대립 후보 accepting-unwanted-invitations",
       "createdAt": "2026-12-26T20:54:29.134Z",
       "seq": 8755
-    },
-    {
-      "id": "3a0756d0",
-      "title": "dropping-money-in-street-collection-boxes 보강",
-      "priority": 50,
-      "note": "파편 3(SNS 2001, 매체 2008, 학술 2017). 학술 파편은 누가 어디서인지 문장 밖. 문학·공공·2020년대 없음. 예비: Gutenberg 2776 O. Henry Man About Town(She 대상 문장 밖, 출간 연도 미확인), 위키문헌 어린 벗에게·검사와 여선생(자선남비 검색, 미열람). 조선일보 023/0003587266 은 실존 봉사자 기사라 쓰지 않음",
-      "createdAt": "2026-12-27T12:52:55.404Z",
-      "seq": 8787
-    },
-    {
-      "id": "0407ca95",
-      "title": "gathering-outdoors-for-new-years-midnight 보강",
-      "priority": 50,
-      "note": "파편 4(매체 2007·2017·2026 모두 연합뉴스, SNS 2014). 학술·문학·옛글 없음. 예비: Gutenberg 382 Stevenson Edinburgh Picturesque Notes(1878, Tron railings 토막은 군중 없음), Europe PMC 26315648(대규모 모임 성폭행 빈도, 약함), 33233800(상하이 새해 전야 체크인 두 배), 연합뉴스 001/0001878066(2008). 미열람: Lamb Essays of Elia, Dickens The Chimes 653",
-      "createdAt": "2026-12-27T20:52:32.096Z",
-      "seq": 8803
-    },
-    {
-      "id": "6ded421e",
-      "title": "watching-fireworks 보강",
-      "priority": 50,
-      "note": "파편 5(매체 2009·2025·2026 둘, SNS 2011), 간선 없음. 학술·문학·공공 없음. 예비: Gutenberg 7265 Pendennis(1848-50, she cried O, O, O 토막은 she 가 토막 밖), Europe PMC 42675795·31338590(구경꾼 부상 비율, 모수가 문장 밖). 간선 후보 storm-wave-watching, returning-to-dud-fireworks",
-      "createdAt": "2026-12-27T20:52:32.167Z",
-      "seq": 8804
     },
     {
       "id": "bffda60d",
@@ -2371,6 +2347,30 @@
       "note": "파편 6(공공, 문학 1923, SNS 2010, 매체 2011·2014·2023), 학술 없음. 예비: Gutenberg 33485 Village Life in China NEW CLOTHES 소절(첫 문장 242자), 32449 은 docs 둘이 씀. Pepys 4200, Book of Days 미열람",
       "createdAt": "2026-12-27T18:53:36.866Z",
       "seq": 8800
+    },
+    {
+      "id": "7965c9ab",
+      "title": "gathering-outdoors-for-new-years-midnight 보강",
+      "priority": 20,
+      "note": "파편 5(매체 2007·2017·2026 연합뉴스, SNS 2014, 학술 2020). 문학·옛글 없음. O. Henry 2776·3707, Sister Carrie 233 에는 없음. 예비: Gutenberg 58809 British Popular Customs(1911, 섣달그믐 모닥불 구경꾼 토막 194자, 종·자정 없음), 382 Stevenson. 미열람: The Chimes 653, Every-day Book 53275",
+      "createdAt": "2026-12-27T22:52:22.965Z",
+      "seq": 8808
+    },
+    {
+      "id": "7539ff49",
+      "title": "watching-fireworks 보강",
+      "priority": 20,
+      "note": "파편 6(문학 1778, 매체 2009·2025·2026 둘, SNS 2011), 간선 없음, 학술·공공 없음. 예비: Europe PMC 36847786(환자 50명 중 30명이 구경하다 다침, 무슨 환자인지 문장 밖), nfpa.org fireworks(문장이 script JSON 안), Gutenberg 650 Pictures from Italy(구경꾼이 토막 밖)",
+      "createdAt": "2026-12-27T22:52:23.019Z",
+      "seq": 8809
+    },
+    {
+      "id": "e265c591",
+      "title": "dropping-money-in-street-collection-boxes 보강",
+      "priority": 20,
+      "note": "파편 4(SNS 2001, 매체 2008·2026, 학술 2017). 문학·공공·옛글 없음. O. Henry 셋, Babbitt, Main Street 에는 행인이 돈 넣는 문장 없음. 미열람 네이버 016/0002076118, 081/0003149495, 421/0006521614",
+      "createdAt": "2026-12-27T22:52:23.072Z",
+      "seq": 8810
     },
     {
       "id": "9c55db6a",
