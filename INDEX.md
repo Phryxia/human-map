@@ -713,6 +713,7 @@
 - [새해 결심 세우기](docs/making-new-years-resolutions.md) ([시간과 하루 습관](groups/daily-time.md))
 - [새해 달력 구하기](docs/getting-new-year-calendars.md) ([시간과 하루 습관](groups/daily-time.md))
 - [새해 맞으려고 자정까지 깨어 있기](docs/staying-up-to-see-the-new-year-in.md) ([시간과 하루 습관](groups/daily-time.md))
+- [새해 운세 보기](docs/new-year-fortune-telling.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [새해 인사 단체 메시지 보내기](docs/mass-new-year-greeting-messages.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [새해 첫날 떡국 먹기](docs/eating-rice-cake-soup-at-new-year.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [새해 해돋이 보기](docs/watching-new-years-first-sunrise.md) ([시간과 하루 습관](groups/daily-time.md))

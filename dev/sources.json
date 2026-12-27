@@ -50285,5 +50285,29 @@
     "last": "2026-12-27",
     "result": "VERIFIED",
     "lastVerified": "2026-12-27"
+  },
+  "https://www.gutenberg.org/cache/epub/19098/pg19098.txt": {
+    "first": "2026-12-27",
+    "last": "2026-12-27",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-27"
+  },
+  "https://n.news.naver.com/article/008/0000618239": {
+    "first": "2026-12-27",
+    "last": "2026-12-27",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-27"
+  },
+  "https://n.news.naver.com/article/005/0001275068": {
+    "first": "2026-12-27",
+    "last": "2026-12-27",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-27"
+  },
+  "https://n.news.naver.com/article/022/0004183704": {
+    "first": "2026-12-27",
+    "last": "2026-12-27",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-27"
   }
 }

@@ -29,6 +29,7 @@
 ## 하위
 
 - [꽃잎 뜯으며 사랑 점치기](petal-plucking-love-divination.md)
+- [새해 운세 보기](new-year-fortune-telling.md)
 
 ## 원인
 
