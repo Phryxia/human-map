@@ -56,6 +56,7 @@
   - [새해 금연 결심](../docs/new-year-quit-smoking-resolution.md)
 - [새해 달력 구하기](../docs/getting-new-year-calendars.md) 해가 바뀔 무렵 사람이 새해에 쓸 달력을 얻으러 다니거나 골라 장만한다.
 - [새해 맞으려고 자정까지 깨어 있기](../docs/staying-up-to-see-the-new-year-in.md) 사람이 한 해의 마지막 날 밤에 자지 않고 자정까지 깨어 있다가 새해가 오는 순간을 맞는다.
+  - [한 해 마지막 밤 거리에 모여 새해 맞기](../docs/gathering-outdoors-for-new-years-midnight.md)
 - [새해 해돋이 보기](../docs/watching-new-years-first-sunrise.md) 새해 첫날 새벽에 사람들이 해돋이 명소를 찾아가 첫 해를 보며 소원을 빈다.
 - [새해맞이 대청소](../docs/year-end-housecleaning.md) 한 해가 끝나 갈 때 사람들이 새해를 맞기 전에 집 안을 크게 청소한다.
 - [샤워 오래 하기](../docs/taking-long-showers.md) 샤워하는 사람이 따뜻한 물을 틀어 둔 채 샤워 부스 안에 오래 머문다.
