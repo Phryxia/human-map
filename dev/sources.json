@@ -50219,5 +50219,23 @@
     "last": "2026-12-26",
     "result": "VERIFIED",
     "lastVerified": "2026-12-26"
+  },
+  "https://kokkai.ndl.go.jp/api/speech?speechID=103514410X00219600811_033&recordPacking=json": {
+    "first": "2026-12-27",
+    "last": "2026-12-27",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-27"
+  },
+  "https://n.news.naver.com/article/024/0000055124": {
+    "first": "2026-12-27",
+    "last": "2026-12-27",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-27"
+  },
+  "https://boards.straightdope.com/t/824988/47": {
+    "first": "2026-12-27",
+    "last": "2026-12-27",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-27"
   }
 }
