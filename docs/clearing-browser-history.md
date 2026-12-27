@@ -18,9 +18,11 @@
 
 2013년 10월 캐나다 통계청 발표[^5]에서 2012년에 인터넷을 쓴 캐나다 사람의 28%는 브라우저 기록을 한 번도 지우지 않았고, 인터넷 이용자의 16%는 쓸 때마다 지웠으며 56%는 가끔 지웠다.
 
-2022년 1월 게시글[^6]의 글쓴이는 검색기록과 유튜브 시청기록 같은 것이 안 남게 설정하고 구글 방문기록도 맨날 지운다고 썼다.
+2016년 11월 기사[^6]가 전한 여론조사에서 캐나다 사람의 81퍼센트는 쿠키를 지우고 인터넷 브라우저 기록을 지운 적이 있었다.
 
-2025년 7월 게시판 댓글[^7]의 글쓴이는 사생활을 위해 브라우저 기록과 데이터를 주기적으로 지운다고 썼다.
+2022년 1월 게시글[^7]의 글쓴이는 검색기록과 유튜브 시청기록 같은 것이 안 남게 설정하고 구글 방문기록도 맨날 지운다고 썼다.
+
+2025년 7월 게시판 댓글[^8]의 글쓴이는 사생활을 위해 브라우저 기록과 데이터를 주기적으로 지운다고 썼다.
 
 # 관계
 
@@ -51,5 +53,6 @@
 [^3]: [학술] "Using an opt-out mechanism or removing browser history is done by less than 20 percent of users." (옵트아웃 장치를 쓰거나 브라우저 기록을 지우는 일은 이용자의 20퍼센트 미만이 한다.) — Craig E. Wills, Mihajlo Zeljkovic, "A personalized approach to web privacy: awareness, attitudes and actions", Information Management & Computer Security, 2011, https://api.crossref.org/works/10.1108/09685221111115863, 2026-12-23 접속
 [^4]: [매체] "The most popular one is clearing cookie and browser history, which 64 percent of Internet users polled said they did." (가장 흔한 것은 쿠키와 브라우저 기록을 지우는 일로, 조사에 응한 인터넷 이용자의 64퍼센트가 그렇게 했다고 답했다.) — Loek Essers, "Most Internet users take steps to avoid surveillance", Computerworld, 2013-09-05, https://www.computerworld.com/article/1512636/most-internet-users-take-steps-to-avoid-surveillance.html, 2026-12-23 접속
 [^5]: [공공] "In 2012, 28% of Canadians who used the Internet never erased their browser history. In contrast, 16% of Internet users deleted their browser history after each use and 56% did so occasionally." (2012년에 인터넷을 쓴 캐나다 사람의 28%는 브라우저 기록을 한 번도 지우지 않았다. 반면 인터넷 이용자의 16%는 쓸 때마다 브라우저 기록을 지웠고 56%는 가끔 지웠다.) — Statistics Canada, "Individual Internet use and e-commerce, 2012", The Daily, 2013-10-28, https://www150.statcan.gc.ca/n1/daily-quotidien/131028/dq131028a-eng.htm, 2026-12-23 접속
-[^6]: [SNS] "검색기록 유튜브 시청기록 이런 거 안남게 설정하고 구글 방문기록도 맨날 지움" — 디시인사이드 게시글, 2022-01-11, https://m.dcinside.com/board/intp_mbti/430921, 2026-12-23 접속
-[^7]: [SNS] "I periodically delete my browser history and data for privacy (and many OEM Androids have a "cleaner" function that does the same)." (나는 사생활을 위해 브라우저 기록과 데이터를 주기적으로 지운다(많은 제조사 안드로이드에도 같은 일을 하는 "클리너" 기능이 있다).) — Hacker News 댓글, 2025-07-26, https://news.ycombinator.com/item?id=44691846, 2026-12-23 접속
+[^6]: [매체] "The poll discovered that 81 per cent of Canadians have cleared cookies — that is, data about you that websites and browsers can store — and erased their internet browser history." (이 여론조사에서 캐나다 사람의 81퍼센트가 쿠키, 곧 웹사이트와 브라우저가 저장할 수 있는 당신에 관한 데이터를 지우고 인터넷 브라우저 기록을 지운 적이 있는 것으로 나타났다.) — Laura Wright, "Canadians not terribly savvy about digital privacy, poll finds", CBC News, 2016-11-20, https://www.cbc.ca/news/investigates/cbc-poll-digital-privacy-habits-canadians-1.3851498, 2026-12-27 접속
+[^7]: [SNS] "검색기록 유튜브 시청기록 이런 거 안남게 설정하고 구글 방문기록도 맨날 지움" — 디시인사이드 게시글, 2022-01-11, https://m.dcinside.com/board/intp_mbti/430921, 2026-12-23 접속
+[^8]: [SNS] "I periodically delete my browser history and data for privacy (and many OEM Androids have a "cleaner" function that does the same)." (나는 사생활을 위해 브라우저 기록과 데이터를 주기적으로 지운다(많은 제조사 안드로이드에도 같은 일을 하는 "클리너" 기능이 있다).) — Hacker News 댓글, 2025-07-26, https://news.ycombinator.com/item?id=44691846, 2026-12-23 접속
