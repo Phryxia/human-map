@@ -1,25 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-27T12:53:12.469Z",
-  "nextSeq": 8789,
-  "stops": 569,
+  "savedAt": "2026-12-27T14:51:08.851Z",
+  "nextSeq": 8791,
+  "stops": 570,
   "items": [
-    {
-      "id": "1d834485",
-      "title": "over-apologizing: 검수 2026-12-27 comparing-lives-with-old-friends 와 같은 출처",
-      "priority": 100,
-      "note": "검수 2026-12-27 comparing-lives-with-old-friends 와 같은 출처(Gutenberg 13414). 서술에 파편 원문 밖의 장면이 들어 있는지 본다",
-      "createdAt": "2026-12-27T10:50:52.449Z",
-      "seq": 8783
-    },
-    {
-      "id": "0b1711e4",
-      "title": "denying-location-access: 검수 2026-12-27 giving-extra-to-customers 와 같은 커밋",
-      "priority": 100,
-      "note": "검수 2026-12-27 giving-extra-to-customers 와 같은 커밋(93fbe27). 서술이 파편과 맞는지 본다. [^5] 원문이 Europe PMC 초록에 없다는 보고도 같이 본다",
-      "createdAt": "2026-12-27T10:50:52.520Z",
-      "seq": 8784
-    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
@@ -115,22 +99,6 @@
       "note": "파편 2개뿐(SNS 2002, 매체 2013). SNS 의 there 가 동창회인지는 문장 밖. 학술·문학·공공 없음. 같은 머니투데이 글에 나이 들수록 편해진다는 대목. 예비 Straight Dope 303500, 185391, 412298 미열람. 대립 후보 accepting-unwanted-invitations",
       "createdAt": "2026-12-26T20:54:29.134Z",
       "seq": 8755
-    },
-    {
-      "id": "2db8f31f",
-      "title": "denying-location-access: [^5] 원문이 Europe PMC 초록에 없다는 보고",
-      "priority": 50,
-      "note": "칸 78 탐색 보고. PMID 37992048 초록에 그 문장이 없고 PLOS 본문 문장으로 보임. source-check 는 VERIFIED. 문서의 URL 이 가리키는 곳이 맞는지 확인",
-      "createdAt": "2026-12-27T06:51:40.402Z",
-      "seq": 8776
-    },
-    {
-      "id": "3ca09c9b",
-      "title": "settling-debts-before-new-year 보강",
-      "priority": 50,
-      "note": "파편 3(공공 미상, 매체 2020·2026), 옛 시기와 문학·SNS·학술 없음. 예비: Gutenberg 33485 Village Life in China(1899, 연말 빚 받으러 다니기, 200자 이하 문장은 받는 쪽), 아오조라 樋口一葉 大つごもり(56039_55983.html, Shift_JIS, 문장 못 뽑음)",
-      "createdAt": "2026-12-27T08:55:34.025Z",
-      "seq": 8780
     },
     {
       "id": "3a0756d0",
@@ -2363,6 +2331,14 @@
       "note": "공공 없음, 파편 4개가 2020~2026. 본 것: EC IP/11/742(문장 255자, 지우고 싶다는 뜻), Pew 2013 은 deleting-posts-with-few-reactions 가 같은 보고서를 씀, Pew 2012 는 자기 게시물 삭제 문장 없음, 뉴시스 2024 는 서비스 이름이 든 문장뿐",
       "createdAt": "2026-12-27T06:51:40.276Z",
       "seq": 8775
+    },
+    {
+      "id": "dc54f8a5",
+      "title": "settling-debts-before-new-year 보강",
+      "priority": 20,
+      "note": "파편 5(공공 미상, 매체 1891·2020·2026 둘). 문학·SNS·학술 없음. 본 것: Gutenberg 39486, 48782, 609, 8133, 70766, 42304, 13051, 31043 에는 맞는 문장 없음. 못 본 것: Hearn First Series 8130, Pepys 4200, 아오조라 大つごもり",
+      "createdAt": "2026-12-27T14:51:06.668Z",
+      "seq": 8790
     },
     {
       "id": "9c55db6a",
