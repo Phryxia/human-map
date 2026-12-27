@@ -1,9 +1,25 @@
 {
   "version": 1,
-  "savedAt": "2026-12-27T08:55:52.717Z",
-  "nextSeq": 8781,
-  "stops": 567,
+  "savedAt": "2026-12-27T10:51:26.943Z",
+  "nextSeq": 8785,
+  "stops": 568,
   "items": [
+    {
+      "id": "1d834485",
+      "title": "over-apologizing: 검수 2026-12-27 comparing-lives-with-old-friends 와 같은 출처",
+      "priority": 100,
+      "note": "검수 2026-12-27 comparing-lives-with-old-friends 와 같은 출처(Gutenberg 13414). 서술에 파편 원문 밖의 장면이 들어 있는지 본다",
+      "createdAt": "2026-12-27T10:50:52.449Z",
+      "seq": 8783
+    },
+    {
+      "id": "0b1711e4",
+      "title": "denying-location-access: 검수 2026-12-27 giving-extra-to-customers 와 같은 커밋",
+      "priority": 100,
+      "note": "검수 2026-12-27 giving-extra-to-customers 와 같은 커밋(93fbe27). 서술이 파편과 맞는지 본다. [^5] 원문이 Europe PMC 초록에 없다는 보고도 같이 본다",
+      "createdAt": "2026-12-27T10:50:52.520Z",
+      "seq": 8784
+    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
