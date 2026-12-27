@@ -28,7 +28,7 @@
 
 ## 원인
 
-없음.
+- [설빔](new-clothes-for-holidays.md)
 
 ## 결과
 
