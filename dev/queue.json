@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-27T04:55:11.397Z",
-  "nextSeq": 8773,
-  "stops": 565,
+  "savedAt": "2026-12-27T06:51:59.124Z",
+  "nextSeq": 8777,
+  "stops": 566,
   "items": [
     {
       "id": "12445d9f",
@@ -21,36 +21,12 @@
       "seq": 8556
     },
     {
-      "id": "e888189d",
-      "title": "giving-extra-to-customers 보강",
-      "priority": 50,
-      "note": "학술·SNS 없음. 예비 knnews idxno=868956(2010), knnews idxno=1294403(2019, 손님마다 달리 줘서 싫다는 젊은이), springer s12571-023-01397-x(손님이 덤을 요구). haggling 관계 근거 약함",
-      "createdAt": "2026-12-22T21:05:16.695Z",
-      "seq": 8557
-    },
-    {
-      "id": "7071e5f5",
-      "title": "deleting-old-posts 보강",
-      "priority": 50,
-      "note": "공공 없음, 파편 4개가 2020~2026. 예비 newsis NISX20240522_0002744839(2024 지우개 서비스 후기), EC 보도자료 IP/11/742 JSON(2011, 지우고 싶어 한다 75%)",
-      "createdAt": "2026-12-23T01:11:31.596Z",
-      "seq": 8562
-    },
-    {
       "id": "279ffb81",
       "title": "admiring-ones-finished-work 보강",
       "priority": 50,
       "note": "간선 없음, 공공 없음. 상대 후보 vegetable-gardening, flow. 예비 v.daum.net/v/20130505163406736(2013 벽화, 실명 붙은 문장이라 따옴표 안만), HN 36551684(step back and admire)",
       "createdAt": "2026-12-23T01:11:31.695Z",
       "seq": 8563
-    },
-    {
-      "id": "6c2ded53",
-      "title": "denying-location-access 보강",
-      "priority": 50,
-      "note": "학술 파편이 대명사 주어로 약함. 예비 eurostat edn-20210128-1(2021, 46%), HN 36489315. refusing-to-give-personal-information 이 같은 수치(Eurostat 2024)를 적고 있어 관계 볼 것",
-      "createdAt": "2026-12-23T09:12:44.375Z",
-      "seq": 8576
     },
     {
       "id": "72010217",
@@ -123,6 +99,14 @@
       "note": "파편 2개뿐(SNS 2002, 매체 2013). SNS 의 there 가 동창회인지는 문장 밖. 학술·문학·공공 없음. 같은 머니투데이 글에 나이 들수록 편해진다는 대목. 예비 Straight Dope 303500, 185391, 412298 미열람. 대립 후보 accepting-unwanted-invitations",
       "createdAt": "2026-12-26T20:54:29.134Z",
       "seq": 8755
+    },
+    {
+      "id": "2db8f31f",
+      "title": "denying-location-access: [^5] 원문이 Europe PMC 초록에 없다는 보고",
+      "priority": 50,
+      "note": "칸 78 탐색 보고. PMID 37992048 초록에 그 문장이 없고 PLOS 본문 문장으로 보임. source-check 는 VERIFIED. 문서의 URL 이 가리키는 곳이 맞는지 확인",
+      "createdAt": "2026-12-27T06:51:40.402Z",
+      "seq": 8776
     },
     {
       "id": "bffda60d",
@@ -2323,6 +2307,14 @@
       "note": "파편 6. 공공 없음. 연합 2012(v.daum.net/v/20120720082408940)는 88.1% 의 모수가 문장에 없어 쓰지 않음. 일본 국회 118604260X01420140423_027 은 문장이 200자 넘음. caffeine-to-stay-awake 관계 후보",
       "createdAt": "2026-12-27T02:54:17.759Z",
       "seq": 8768
+    },
+    {
+      "id": "85ab3c9b",
+      "title": "deleting-old-posts 보강",
+      "priority": 20,
+      "note": "공공 없음, 파편 4개가 2020~2026. 본 것: EC IP/11/742(문장 255자, 지우고 싶다는 뜻), Pew 2013 은 deleting-posts-with-few-reactions 가 같은 보고서를 씀, Pew 2012 는 자기 게시물 삭제 문장 없음, 뉴시스 2024 는 서비스 이름이 든 문장뿐",
+      "createdAt": "2026-12-27T06:51:40.276Z",
+      "seq": 8775
     },
     {
       "id": "9c55db6a",
