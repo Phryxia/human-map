@@ -50423,5 +50423,17 @@
     "last": "2026-12-27",
     "result": "VERIFIED",
     "lastVerified": "2026-12-27"
+  },
+  "https://www.gutenberg.org/cache/epub/32449/pg32449.txt": {
+    "first": "2026-12-27",
+    "last": "2026-12-27",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-27"
+  },
+  "https://n.news.naver.com/article/081/0003705579": {
+    "first": "2026-12-27",
+    "last": "2026-12-27",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-27"
   }
 }
