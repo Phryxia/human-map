@@ -7,6 +7,7 @@
 - [1센트 동전 거스름돈 받지 않기](../docs/refusing-pennies-as-change.md) 물건값을 치르는 사람이 1센트 동전을 성가시게 여겨 거스름돈으로 받지 않고 가게에 두고 간다.
 - [가게 물건 훔치기](../docs/shoplifting.md) 손님이 가게에서 값을 치르지 않고 물건을 가지고 나간다.
 - [가계부 쓰기](../docs/keeping-household-accounts.md) 사람이 자기 집의 수입과 지출을 장부나 앱에 적어 두고 남은 돈을 셈한다.
+- [가계부 쓰다 그만두기](../docs/abandoning-household-accounts.md) 가계부를 쓰기 시작한 사람이 얼마 못 가 쓰기를 그만둔다.
 - [가난 수치심](../docs/poverty-shame.md) 가난한 사람이 남이 자기 형편을 보는 자리에서 부끄러움을 느낀다.
   - [푸드뱅크 이용 수치심](../docs/food-bank-shame.md)
 - [가진 것 과시하기](../docs/showing-off-possessions.md) 남의 눈을 의식하는 사람이 자기가 가진 물건, 돈, 지위를 다른 사람이 보도록 일부러 드러낸다.

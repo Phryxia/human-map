@@ -8,6 +8,7 @@
 - [가 보지 않은 길로 가기](docs/taking-an-unfamiliar-route.md) ([시간과 하루 습관](groups/daily-time.md))
 - [가게 물건 훔치기](docs/shoplifting.md) ([돈과 소비](groups/money.md))
 - [가계부 쓰기](docs/keeping-household-accounts.md) ([돈과 소비](groups/money.md))
+- [가계부 쓰다 그만두기](docs/abandoning-household-accounts.md) ([돈과 소비](groups/money.md))
 - [가구 배치 바꾸기](docs/rearranging-furniture.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [가구와 텔레비전 벽에 고정하지 않기](docs/not-anchoring-furniture.md) ([건강과 위험](groups/health-and-safety.md))
 - [가까운 사람 이름 바꿔 부르기](docs/misnaming-family-members.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))

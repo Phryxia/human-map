@@ -38,7 +38,7 @@
 
 ## 결과
 
-없음.
+- [가계부 쓰다 그만두기](abandoning-household-accounts.md)
 
 ## 대립
 
