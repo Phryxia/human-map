@@ -1,7 +1,7 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 86 (보수)
+- 다음 칸 번호: 87 (추가)
 - 문서 1536, 큐 558, 열린 이슈 없음
 - 직전 검수 커밋: 5c331da
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
@@ -39,7 +39,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-26 07:52 | 62 | 보수 | 3 | 0 | b270d53 | leaving-first-job-early(2015 공공, 2025 매체, 별칭 둘, 파편 밖 나라 이름 뺌), profile-picture-support-display(2022 SNS), reality-shock(2013 학술, 2018 매체). 새 파편 5개 VERIFIED, 새 간선 없음. 커밋 둘(7975715, b270d53) |
 | 12-26 09:57 | 63 | 추가 | 2 | 0 | 90ab1fd | hearing-nothing-after-job-application(상위 awaiting-uncertain-news), signing-online-petitions(결과 disliking-fundraising-solicitation, 근거 각주 없음). 파편 9개 VERIFIED. 커밋 둘(8874fe6, 90ab1fd) |
 | 12-26 11:51 | 64 | 검수 | 5 | 0 | 1ea72ef | 불합격 2(changing-profile-pictures, reference-dependence), 고칠 것 3. 모두 이 칸에서 고침. Lean 통과. 같은 출처·같은 커밋의 다른 문서 없음 |
 | 12-26 13:59 | 65 | 추가 | 2 | 0 | 61e2f5c | anticipating-tax-refund(원인 mental-accounting, 근거 각주 없음), getting-new-year-calendars(간선 없음, 보강 큐 p50). 문학 장면 셋은 모두 기존 문서와 겹침. 파편 7개 VERIFIED. 커밋 둘(c4384c4, 61e2f5c) |
@@ -63,3 +62,4 @@
 | 12-28 01:52 | 83 | 추가 | 2 | 0 | 7ab686b | clearing-snow-in-front-of-home(간선 없음), fireside-talk(간선 없음, 별칭 Firelight talk). 둘 다 보강 큐 p50. 파편 6개 VERIFIED. 커밋 둘(8a6ab66, 7ab686b) |
 | 12-28 03:53 | 84 | 보수 | 3 | 0 | 27c7210 | new-clothes-for-holidays(2011·2014·2023 매체, 결과 간선에 근거 각주), fireside-talk(1819 문학), clearing-snow-in-front-of-home(2010 매체, 2026 공공). 새 파편 6개 VERIFIED. 커밋 셋(01a56d8, 7d7c006, 27c7210) |
 | 12-28 05:52 | 85 | 추가 | 2 | 0 | c69a8b7 | gathering-outdoors-for-new-years-midnight(상위 staying-up-to-see-the-new-year-in), watching-fireworks(간선 없음). 둘 다 보강 큐 p50. 파편 9개 VERIFIED. 커밋 둘(802803b, c69a8b7) |
+| 12-28 07:52 | 86 | 보수 | 3 | 0 | 9ca1ebb | watching-fireworks(1778 문학), gathering-outdoors-for-new-years-midnight(2020 학술), dropping-money-in-street-collection-boxes(2026 매체). 새 파편 3개 VERIFIED, 새 간선 없음. 커밋 둘(398f67c, 9ca1ebb) |

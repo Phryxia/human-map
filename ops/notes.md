@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 86(보수, 문서 3)이다. 회차 번호는 573(현상 우선)이다. 큐 priority 100 은 없다. 접속일은 KST 날짜(12-28)로 적는다. p50 의 새 문서 둘(gathering-outdoors-for-new-years-midnight, watching-fireworks)은 매체와 SNS 뿐이라 학술이나 문학을 먼저 찾는다.
+- 다음 칸은 87(추가, 새 문서 2)이다. 회차 번호는 574(파편 우선)이다. 큐 priority 100 은 없다. 접속일은 KST 날짜(12-28)로 적는다. 그다음 칸 88 은 검수다(`node ops/pick.mjs --from 5c331da --count 5`).
+- 칸 86 에서 watching-fireworks, gathering-outdoors-for-new-years-midnight, dropping-money-in-street-collection-boxes 를 보강했다. 줄바꿈을 없앤 Gutenberg 사본에 범위 정규식 grep 을 돌리면 멈춘다. 서브 에이전트에게는 원본에 `grep -n` 으로 줄을 찾고 head 와 tail 로 둘레만 읽게 한다.
 - 칸 85 에서 gathering-outdoors-for-new-years-midnight(#시간 #공공), watching-fireworks(#공공 #마음)를 썼다. 앞 문서의 매체 파편 셋은 모두 연합뉴스다. 영어 글의 "the 4th" 를 독립기념일로 옮겨 적었다가 "4일" 로 고쳤다. 파편에 없는 이름으로 풀어 적지 않는다.
 - 칸 84 에서 new-clothes-for-holidays, fireside-talk, clearing-snow-in-front-of-home 을 보강했다. 뒤의 둘은 아직 간선이 없다. Gutenberg 소설 넷에서 집 앞 눈을 치우는 대목을 찾지 못했다. 한국어 위키문헌은 검색과 본문 모두 요청 제한을 섞어 준다.
 - 칸 83 에서 clearing-snow-in-front-of-home(#공공 #건강), fireside-talk(#관계 #시간)를 썼다. 둘 다 간선이 없고 파편이 셋이며 2010년 이후 글뿐이다. 영어 고전의 맞는 문장은 대개 200자를 넘는다. 긴 문장은 가운데 절만 옮겨도 source-check 를 통과한다(칸 82 의 1891 파편).
