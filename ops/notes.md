@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 81(추가, 새 문서 2)이다. 회차 번호는 568(파편 우선)이다. 큐 priority 100 은 둘이다(over-apologizing, denying-location-access). 추가 칸이어도 p100 은 다음 보수 칸(82)에서 먼저 꺼낸다.
+- 다음 칸은 82(보수, 문서 3)이다. 회차 번호는 569(현상 우선)이다. 큐 priority 100 은 둘이다(over-apologizing, denying-location-access). 이 둘을 먼저 꺼낸다.
+- 칸 81 에서 dropping-money-in-street-collection-boxes(#돈 #공공), new-clothes-for-holidays(#시간 #돈, 제목 설빔)를 썼다. 연말이라는 때가 문장 안에 든 파편이 없어 모금함 문서의 요약에서 "연말" 을 뺐다. 실존 봉사자를 다룬 기사는 문장에 실명이 없어도 쓰지 않았다. EconPapers(econpapers.repec.org) 초록은 source-check 를 통과했다.
 - 칸 80 검수에서 comparing-lives-with-old-friends 의 [^1] 문장이 파편 원문에 없는 장면(기차역, 어린 시절 친구, 관등)을 적고 있어 뺐다. 소설 파편의 서술에 줄거리를 보태지 않는다. giving-extra-to-customers 의 [^5] 문장은 쉼표가 빠져 덤을 받는 사람이 넓어져 있었다.
 - 칸 79 에서 new-year-bow-to-elders(#관계 #시간), settling-debts-before-new-year(#돈 #시간)를 썼다. 둘 다 발행일 미상 공공 파편이 [^1] 이다. folkency.nfm.go.kr/topic/detail/<번호> 는 본문이 HTML 에 있고 source-check 를 통과했다. 한국어 위키문헌은 검색 API 가 429 여도 `index.php?search=` 는 됐다는 보고가 있다(확인하지 않은 보고).
 - 칸 78 에서 denying-location-access, giving-extra-to-customers 를 보강했고 deleting-old-posts 는 맞는 파편을 못 찾았다. 탐색 보고에 따르면 denying-location-access 의 [^5] 원문은 Europe PMC 초록에는 없다(확인하지 않은 보고, 큐 p50). Europe PMC 프리프린트는 `SRC:PPR` 이다. Springer 는 curl UA 에도 확인 페이지를 줬다.

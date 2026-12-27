@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 81 (추가)
-- 문서 1530, 큐 555, 열린 이슈 없음
+- 다음 칸 번호: 82 (보수)
+- 문서 1532, 큐 557, 열린 이슈 없음
 - 직전 검수 커밋: 5c331da
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -39,7 +39,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-25 21:58 | 57 | 추가 | 2 | 0 | 051a09a | mass-new-year-greeting-messages(대립 sending-new-years-cards), eating-rice-cake-soup-at-new-year(간선 없음). 새 다이어리 장만하기는 파편이 모자라 큐로. 파편 13개 VERIFIED |
 | 12-25 23:53 | 58 | 보수 | 3 | 0 | 7eebac1 | 큐 p100 둘(skipping-holiday-gatherings [^2][^5][^6][^7][^8] 문장, work-rumination-after-hours [^4] 낱말)과 eating-rice-cake-soup-at-new-year 보강(2017 매체, 2022 SNS). 칸 1\~34 기록을 ops/log/2026-12.md 로 옮김 |
 | 12-26 01:52 | 59 | 추가 | 2 | 0 | 7606cec | changing-profile-pictures(간선 없음), bonus-dissatisfaction(상위 reference-dependence). 파편 9개 VERIFIED. 커밋 둘(2e72ddf, 7606cec) |
 | 12-26 03:52 | 60 | 보수 | 3 | 0 | bb5d9b0 | mass-new-year-greeting-messages(2014 매체), changing-profile-pictures(2014 매체, 2022 SNS), bonus-dissatisfaction(2018 학술, 2021 SNS, 결과 deciding-to-quit-job). 새 파편 5개 VERIFIED. 커밋 둘(f3ca780, bb5d9b0) |
@@ -63,3 +62,4 @@
 | 12-27 15:51 | 78 | 보수 | 3 | 0 | 93fbe27 | 큐 p50 셋. denying-location-access(2020 학술), giving-extra-to-customers(2001 SNS, 2010 매체, 별칭 lagniappe), deleting-old-posts(맞는 파편 못 찾음). 새 파편 3개 VERIFIED |
 | 12-27 17:55 | 79 | 추가 | 2 | 0 | df097c6 | new-year-bow-to-elders(결과 giving-new-years-money), settling-debts-before-new-year(대립 avoiding-creditors). 파편 7개 VERIFIED. 커밋 둘(16aad47, df097c6) |
 | 12-27 19:50 | 80 | 검수 | 5 | 2 | 5c331da | 불합격 2(comparing-lives-with-old-friends, giving-extra-to-customers), 고칠 것 3. 모두 이 칸에서 고침. Lean 통과. 같은 출처와 같은 커밋 문서 둘을 큐 p100 |
+| 12-27 21:52 | 81 | 추가 | 2 | 0 | ff94a0e | dropping-money-in-street-collection-boxes(대립 not-donating), new-clothes-for-holidays(결과 new-clothes-excitement). 파편 6개 VERIFIED. 커밋 둘(3921c8b, ff94a0e) |
