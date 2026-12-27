@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-27T02:54:34.340Z",
-  "nextSeq": 8769,
-  "stops": 564,
+  "savedAt": "2026-12-27T04:55:11.397Z",
+  "nextSeq": 8773,
+  "stops": 565,
   "items": [
     {
       "id": "12445d9f",
@@ -659,6 +659,22 @@
       "note": "파편 8. 원인 privacy-concern 간선에 근거 각주 없음([^8] 은 for privacy 라고만 함). 한국어 매체 없음. 네이버 미열람 024/0000110601, 127/0000023782, 366/0000348654",
       "createdAt": "2026-12-27T02:54:17.699Z",
       "seq": 8767
+    },
+    {
+      "id": "60ded17d",
+      "title": "new-year-quit-smoking-resolution 보강",
+      "priority": 30,
+      "note": "파편 3(SNS 2000, 매체 2009, 학술 2013). 공공·문학·2020년대 매체 없음. 예비 Straight Dope 281793/8, 12299/5(미열람), 네이버 047/0002540197, 081/0003707536 미열람. 결과 abandoning-resolutions 후보",
+      "createdAt": "2026-12-27T04:54:54.642Z",
+      "seq": 8771
+    },
+    {
+      "id": "560e93ab",
+      "title": "new-year-fortune-telling 보강",
+      "priority": 30,
+      "note": "파편 4(학술 1912, 매체 2006·2020·2026). 1912 파편은 the cutting 의 대상이 문장 밖. 공공·SNS·문학 없음. folkency 는 스크립트 페이지라 본문 없음. 원인 future-anxiety 후보",
+      "createdAt": "2026-12-27T04:54:54.727Z",
+      "seq": 8772
     },
     {
       "id": "9634edf0",
