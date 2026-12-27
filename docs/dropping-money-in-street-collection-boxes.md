@@ -14,6 +14,8 @@
 
 2017년 논문[^3]에서는 말로 청하자 기부가 크게 늘었지만 피하는 일도 크게 늘었다.
 
+2026년 12월 기사[^4]는 자선냄비 종소리가 울리자 한 중년 여성이 서둘러 지갑을 열었다고 하고, 약속에 늦었다는 그가 5000원권 한 장을 넣고 발걸음을 재촉했다고 전했다.
+
 # 관계
 
 ## 상위
@@ -41,3 +43,4 @@
 [^1]: [SNS] "If I’m out running errands, I drop a small portion of the change in my pocket into each bucket I pass." (볼일을 보러 나가면 나는 지나치는 모금통마다 주머니 속 잔돈을 조금씩 넣는다.) — Straight Dope Message Board 댓글, 2001-11-19, https://boards.straightdope.com/t/94299/2, 2026-12-27 접속
 [^2]: [매체] "이날 자선냄비를 보듬어 주고 간 사람들은 한결같이 느린 발걸음으로 주저주저하며 왔다가 돈을 넣고는 눈도 마주치지 않은 채 번개같이 사라졌다." — 최영훈, 「최영훈 기자의 ‘댓바람’ 자선냄비 체험기」, 서울신문, 2008-12-21, https://n.news.naver.com/article/081/0001988431, 2026-12-27 접속
 [^3]: [학술] "Paradoxically, the verbal ask dramatically increased giving but also led to dramatic avoidance." (역설적이게도 말로 청하는 것은 기부를 크게 늘렸지만 크게 피하게도 했다.) — James Andreoni, Justin M. Rao, Hannah Trachtman, "Avoiding the Ask: A Field Experiment on Altruism, Empathy, and Charitable Giving", Journal of Political Economy, 2017, https://econpapers.repec.org/article/ucpjpolec/doi_3a10.1086_2f691703.htm, 2026-12-27 접속
+[^4]: [매체] "자선냄비 종소리가 울리자 한 중년 여성이 서둘러 지갑을 열었다. 약속에 늦었다는 그는 5000원권 한 장을 넣고 발걸음을 재촉했다." — 「"QR 되는 줄 몰랐어요"…디지털 시대에도 자선냄비는 '현금의 낭만'」, 뉴시스, 2026-12-13, https://n.news.naver.com/article/003/0014379824, 2026-12-28 접속
