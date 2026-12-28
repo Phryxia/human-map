@@ -38,7 +38,7 @@
 
 ## 원인
 
-없음.
+- [겨울 앞두고 창과 문틈 막기](sealing-windows-for-winter.md)
 
 ## 결과
 
