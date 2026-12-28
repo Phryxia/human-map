@@ -1,25 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-28T04:53:15.204Z",
-  "nextSeq": 8823,
-  "stops": 577,
+  "savedAt": "2026-12-28T06:53:04.465Z",
+  "nextSeq": 8825,
+  "stops": 578,
   "items": [
-    {
-      "id": "e5c907ff",
-      "title": "over-apologizing: [^1] 파편 교체",
-      "priority": 100,
-      "note": "검수 2026-12-28. [^1](1883 체호프) 원문에 사과가 없어 되풀이 사과를 받치지 못한다. 같은 작품에서 사과가 직접 나오는 대목으로 바꾸거나 뺀다",
-      "createdAt": "2026-12-28T02:51:07.975Z",
-      "seq": 8817
-    },
-    {
-      "id": "4ed53b29",
-      "title": "gathering-outdoors-for-new-years-midnight: 서술과 간선 다시 읽기",
-      "priority": 100,
-      "note": "검수 2026-12-28 staying-up-to-see-the-new-year-in 와 같은 커밋(802803b). [^4] 체크인 수 문장이 거리에 모인다는 현상을 받치는지, 상위 간선이 맞는지 본다",
-      "createdAt": "2026-12-28T02:51:08.025Z",
-      "seq": 8818
-    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
@@ -139,14 +123,6 @@
       "note": "파편 5(매체 2010·2026 연합뉴스, 학술 2016·2019, SNS 2025), 간선 없음. 공공·문학·옛글 없음. 간선 후보 fear-of-falling-activity-restriction([^2] 가 얼음 위 낙상 두려움을 신체 활동의 장벽으로 든다. 간선이 말하는 관계를 한 문장으로 말하는 파편을 찾는다). korea.kr 156740176·156775481·156792872 는 타임아웃",
       "createdAt": "2026-12-28T04:52:57.350Z",
       "seq": 8821
-    },
-    {
-      "id": "e645bf03",
-      "title": "sitting-in-sunny-spots 보강",
-      "priority": 50,
-      "note": "파편 2(문학 1861, 학술 2019)뿐, 간선 없음. 추운 철이 문장에 든 파편 없음. 예비: Gutenberg 2048 John Bull 장(its 가 토막 밖). 미열람 위키문헌 채만식 치숙·마의태자 제12장(양지쪽에), Adam Bede 507, Hardy. 한국어 매체는 못 찾음",
-      "createdAt": "2026-12-28T04:52:57.408Z",
-      "seq": 8822
     },
     {
       "id": "bffda60d",
@@ -2419,6 +2395,14 @@
       "note": "파편 4(SNS 2001, 매체 2008·2026, 학술 2017). 문학·공공·옛글 없음. O. Henry 셋, Babbitt, Main Street 에는 행인이 돈 넣는 문장 없음. 미열람 네이버 016/0002076118, 081/0003149495, 421/0006521614",
       "createdAt": "2026-12-27T22:52:23.072Z",
       "seq": 8810
+    },
+    {
+      "id": "50fff307",
+      "title": "sitting-in-sunny-spots 보강",
+      "priority": 20,
+      "note": "파편 4(문학 1861, 매체 2017·2019, 학술 2019), 간선 없음. SNS·공공·한국어 문학 없음. 예비: Adam Bede 507 lounging in the evening sunshine 토막, 치숙(이미 3개 문서가 씀)",
+      "createdAt": "2026-12-28T06:52:46.479Z",
+      "seq": 8824
     },
     {
       "id": "9c55db6a",
