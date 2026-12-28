@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-28T14:52:30.198Z",
-  "nextSeq": 8851,
-  "stops": 582,
+  "savedAt": "2026-12-28T16:53:41.995Z",
+  "nextSeq": 8855,
+  "stops": 583,
   "items": [
     {
       "id": "12445d9f",
@@ -107,6 +107,22 @@
       "note": "파편 4(매체 2011·2016·2021, SNS 2014), 간선 없음. 학술·문학·공공·옛글 없음. 예비: Gutenberg 71710 Three Little Kittens(1919, 장갑을 통째로 잃음), Straight Dope 252885/53(날짜 미확인). Emma, Northanger Abbey, Cranford 에는 없음. 간선 후보 leaving-lost-items-unclaimed",
       "createdAt": "2026-12-28T00:54:54.759Z",
       "seq": 8813
+    },
+    {
+      "id": "6923a2eb",
+      "title": "writing-last-years-date 보강",
+      "priority": 50,
+      "note": "파편 2(SNS 2004, 학술 2026)뿐, 간선 없음. 학술은 연도 쓰기를 직접 말하지 않는다. 매체·문학 없음. 예비 SNS straightdope 524892/24(2010, 계정이 273612/12 와 같은지 미확인). 이웃 reaching-to-call-the-dead",
+      "createdAt": "2026-12-28T16:53:23.853Z",
+      "seq": 8853
+    },
+    {
+      "id": "2a61f9c2",
+      "title": "exchanging-new-year-blessings 보강",
+      "priority": 50,
+      "note": "파편 4(공공 1995, 매체 2007·2021·2021). 문학·SNS·학술 없음. 대립·결과 후보 laughing-off-holiday-nagging, nagging(KBS 056/0011414951 이 덕담과 잔소리를 맞세운다). encykorea 덕담 항목의 과거형 덕담 문장은 같은 출처라 못 썼다. 위키문헌 검색은 요청 제한",
+      "createdAt": "2026-12-28T16:53:23.904Z",
+      "seq": 8854
     },
     {
       "id": "bffda60d",
