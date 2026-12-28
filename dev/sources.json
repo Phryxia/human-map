@@ -50687,5 +50687,23 @@
     "last": "2026-12-28",
     "result": "VERIFIED",
     "lastVerified": "2026-12-28"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36735742%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
+  },
+  "https://boards.straightdope.com/t/996855/37": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
+  },
+  "https://www.korea.kr/multi/visualNewsView.do?newsId=148977935": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
   }
 }
