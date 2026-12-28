@@ -50705,5 +50705,29 @@
     "last": "2026-12-28",
     "result": "VERIFIED",
     "lastVerified": "2026-12-28"
+  },
+  "https://www.gutenberg.org/cache/epub/308/pg308.txt": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
+  },
+  "https://boards.straightdope.com/t/115491/80": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
+  },
+  "https://n.news.naver.com/article/003/0000479117": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31616549%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
   }
 }

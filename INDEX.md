@@ -1112,6 +1112,7 @@
 - [일기 숨기기](docs/hiding-ones-diary.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [일기 쓰기](docs/keeping-a-diary.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [일기 쓰다 그만두기](docs/abandoning-a-diary.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
+- [일기예보 불신](docs/distrusting-weather-forecasts.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [일부러 져 주기](docs/letting-others-win.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [일부러 피부 태우기](docs/intentional-tanning.md) ([건강과 위험](groups/health-and-safety.md))
 - [일산화탄소 경보기 꺼 두기](docs/unplugging-carbon-monoxide-alarms.md) ([건강과 위험](groups/health-and-safety.md))
