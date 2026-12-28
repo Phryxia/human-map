@@ -83,6 +83,7 @@
 - [미래 불안](../docs/future-anxiety.md) 앞날을 생각하는 사람이 아직 일어나지 않은 나쁜 일이 일어날까 봐 오래 걱정한다.
 - [미칠까 두려워하기](../docs/fear-of-going-mad.md) 어떤 사람은 자기가 정신을 잃고 미쳐 갈까 두려워한다.
 - [밤길 혼자 걷기 두려움](../docs/fear-of-walking-alone-at-night.md) 어두워진 뒤 집 근처 길을 혼자 걷는 사람이 해를 입을까 두려워 뒤를 돌아보거나 걸음을 서두르거나 한적한 곳을 피한다.
+- [밤에 울적해지기](../docs/feeling-low-at-night.md) 사람이 낮보다 밤에 더 울적해하거나 일이 더 나쁘게 보인다고 느낀다.
 - [방 안 서성이기](../docs/pacing-the-room.md) 고민하거나 마음이 어지러운 사람이 방이나 좁은 자리 안을 이리저리 왔다 갔다 하며 걷는다.
 - [불길한 예감](../docs/sense-of-foreboding.md) 사람이 아직 알지 못하는 나쁜 일이 곧 닥치거나 이미 닥쳤다고 느끼며 불안해한다.
   - [늦은 밤 전화와 전보를 나쁜 소식으로 여기기](../docs/dreading-late-night-calls-and-telegrams.md)

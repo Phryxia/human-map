@@ -50729,5 +50729,23 @@
     "last": "2026-12-28",
     "result": "VERIFIED",
     "lastVerified": "2026-12-28"
+  },
+  "https://boards.straightdope.com/t/474315/12": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
+  },
+  "https://health.chosun.com/site/data/html_dir/2022/10/20/2022102002067.html": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39904722%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
   }
 }
