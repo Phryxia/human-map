@@ -1470,6 +1470,7 @@
 - [함께 묻히기를 바라기](docs/wishing-to-be-buried-together.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [핫핸드 믿음](docs/hot-hand-belief.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [해 넘기기 전 빚 갚기](docs/settling-debts-before-new-year.md) ([돈과 소비](groups/money.md))
+- [해 바뀐 뒤 지난해 연도 쓰기](docs/writing-last-years-date.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [해 진 뒤 하산하기](docs/descending-after-dark.md) ([건강과 위험](groups/health-and-safety.md))
 - [해동한 음식 다시 얼리기](docs/refreezing-thawed-food.md) ([건강과 위험](groups/health-and-safety.md))
 - [해외에서 음식과 식물 신고 없이 들여오기](docs/bringing-back-food-undeclared.md) ([시민 참여와 공공의 일](groups/civic-life.md))
