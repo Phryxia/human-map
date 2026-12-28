@@ -1,9 +1,25 @@
 {
   "version": 1,
-  "savedAt": "2026-12-28T00:55:11.479Z",
-  "nextSeq": 8815,
-  "stops": 575,
+  "savedAt": "2026-12-28T02:51:08.736Z",
+  "nextSeq": 8819,
+  "stops": 576,
   "items": [
+    {
+      "id": "e5c907ff",
+      "title": "over-apologizing: [^1] 파편 교체",
+      "priority": 100,
+      "note": "검수 2026-12-28. [^1](1883 체호프) 원문에 사과가 없어 되풀이 사과를 받치지 못한다. 같은 작품에서 사과가 직접 나오는 대목으로 바꾸거나 뺀다",
+      "createdAt": "2026-12-28T02:51:07.975Z",
+      "seq": 8817
+    },
+    {
+      "id": "4ed53b29",
+      "title": "gathering-outdoors-for-new-years-midnight: 서술과 간선 다시 읽기",
+      "priority": 100,
+      "note": "검수 2026-12-28 staying-up-to-see-the-new-year-in 와 같은 커밋(802803b). [^4] 체크인 수 문장이 거리에 모인다는 현상을 받치는지, 상위 간선이 맞는지 본다",
+      "createdAt": "2026-12-28T02:51:08.025Z",
+      "seq": 8818
+    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
