@@ -49,6 +49,7 @@
 - [옛 사진 들여다보기](../docs/looking-at-old-photos.md) 사람이 옛 사진이나 앨범을 꺼내 들여다보며 사진 속 지난 시절과 사람을 떠올린다.
 - [옛 일기 다시 읽기](../docs/rereading-old-diaries.md) 사람이 예전에 자기가 쓴 일기를 다시 꺼내 읽으며 그때의 자신을 낯설어하거나 부끄러워한다.
 - [옛 편지 다시 읽기](../docs/rereading-old-letters.md) 사람이 오래전에 받은 편지를 꺼내 다시 읽으며 그 편지를 받던 때의 일과 마음을 되살린다.
+- [옛날이 더 좋았다고 여기기](../docs/believing-the-past-was-better.md) 사람이 자기가 어렸을 때의 세상이 지금보다 나았다고 여기거나 세상이 전보다 나빠지고 있다고 믿는다.
 - [이야기할수록 바뀌는 기억](../docs/memory-shaped-by-retelling.md) 겪은 일을 남에게 여러 번 이야기한 사람이 그 일보다 자기가 한 이야기에 맞춰 그 일을 기억한다.
 - [일기 쓰기](../docs/keeping-a-diary.md) 사람이 겪은 일과 생각을 날마다 또는 일이 있을 때 일기로 적어 둔다.
   - [꿈 일기 쓰기](../docs/dream-journaling.md)

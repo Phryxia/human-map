@@ -34327,9 +34327,9 @@
   },
   "https://ko.wikisource.org/wiki/%EA%B6%8C%ED%83%9C": {
     "first": "2026-11-22",
-    "last": "2026-11-23",
+    "last": "2026-12-28",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-23"
+    "lastVerified": "2026-12-28"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3283567/": {
     "first": "2026-11-22",
@@ -50647,6 +50647,24 @@
     "lastVerified": "2026-12-28"
   },
   "http://www.100ssd.co.kr/news/articleView.html?idxno=61124": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28400712%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
+  },
+  "https://boards.straightdope.com/t/549432/5": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37286595%20AND%20SRC:MED&resultType=core&format=json": {
     "first": "2026-12-28",
     "last": "2026-12-28",
     "result": "VERIFIED",

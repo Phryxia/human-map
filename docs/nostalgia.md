@@ -46,6 +46,7 @@
 
 - [어린 시절 살던 집 찾아가기](revisiting-childhood-home.md)
 - [겨울 길거리 간식 찾아다니기](seeking-winter-street-snacks.md)
+- [옛날이 더 좋았다고 여기기](believing-the-past-was-better.md)
 
 ## 대립
 

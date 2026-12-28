@@ -91,6 +91,7 @@
   - [화날 때 열까지 세기](../docs/counting-to-ten-when-angry.md)
 - [불행한 결혼에 머물기](../docs/staying-in-unhappy-marriage.md) 결혼 생활이 불행한 사람이 배우자를 떠나지 않고 결혼에 머문다.
 - [빌린 책 돌려주지 않기](../docs/not-returning-borrowed-books.md) 친구나 지인에게 책을 빌린 사람이 그 책을 오래 갖고 있거나 끝내 돌려주지 않는다.
+- [뻔한 승부를 싱겁게 여기기](../docs/finding-one-sided-games-dull.md) 사람이 실력이 벌어져 결과가 뻔한 승부를 싱겁다고 느낀다.
 - [삐짐](../docs/sulking.md) 서운함을 느낀 사람이 말없이 토라져 상대가 먼저 알아차리고 마음을 풀어 주기를 기다린다.
 - [사과 거부 뒤의 자존감 상승](../docs/self-esteem-after-refusing-apology.md) 사과하기를 거부한 사람이 그 뒤 자기 가치감과 힘, 통제감을 더 느낀다.
 - [사과하지 못하기](../docs/apology-reluctance.md) 자기 잘못을 아는 사람이 상대에게 사과의 말을 하지 않거나 늦게 한다.
