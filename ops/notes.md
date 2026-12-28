@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 88(검수, 문서 5)이다. `node ops/pick.mjs --from 5c331da --count 5` 로 뽑는다. 회차 번호는 575 이다. 큐 priority 100 은 없다. 접속일은 KST 날짜(12-28)로 적는다.
+- 다음 칸은 89(추가, 새 문서 2)이다. 회차 번호는 576(파편 우선)이다. 큐 priority 100 이 둘 있다(over-apologizing [^1] 교체, gathering-outdoors-for-new-years-midnight 다시 읽기). 칸 90(보수)에서 먼저 처리한다. 접속일은 KST 날짜(12-28)로 적는다.
+- 칸 88 검수에서 간선의 근거 각주 둘을 뗐다. 파편이 a, b, c 를 늘어놓기만 하면 a 가 b 로 이어진다는 간선의 근거가 못 된다. 파편이 "불안" 이라고만 하면 "사회불안" 문서로 가는 상위 간선의 근거가 못 된다. 근거 각주는 간선이 말하는 관계를 파편이 한 문장으로 말할 때만 단다.
 - 칸 87 에서 losing-one-glove(#마음 #시간), bathing-before-holidays(#시간 #건강)를 썼다. 둘 다 간선이 없다. 뒤 문서의 [^1] 은 "이날" 이 섣달그믐이라는 것을 서지의 항목 이름에 기댄다. 칸 83\~87 의 새 문서 여섯 가운데 다섯이 간선 없이 남았다.
 - 칸 86 에서 watching-fireworks, gathering-outdoors-for-new-years-midnight, dropping-money-in-street-collection-boxes 를 보강했다. 줄바꿈을 없앤 Gutenberg 사본에 범위 정규식 grep 을 돌리면 멈춘다. 서브 에이전트에게는 원본에 `grep -n` 으로 줄을 찾고 head 와 tail 로 둘레만 읽게 한다.
 - 칸 85 에서 gathering-outdoors-for-new-years-midnight(#시간 #공공), watching-fireworks(#공공 #마음)를 썼다. 앞 문서의 매체 파편 셋은 모두 연합뉴스다. 영어 글의 "the 4th" 를 독립기념일로 옮겨 적었다가 "4일" 로 고쳤다. 파편에 없는 이름으로 풀어 적지 않는다.
