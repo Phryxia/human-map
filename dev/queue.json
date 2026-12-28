@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-27T22:52:40.219Z",
-  "nextSeq": 8811,
-  "stops": 574,
+  "savedAt": "2026-12-28T00:55:11.479Z",
+  "nextSeq": 8815,
+  "stops": 575,
   "items": [
     {
       "id": "12445d9f",
@@ -99,6 +99,22 @@
       "note": "파편 2개뿐(SNS 2002, 매체 2013). SNS 의 there 가 동창회인지는 문장 밖. 학술·문학·공공 없음. 같은 머니투데이 글에 나이 들수록 편해진다는 대목. 예비 Straight Dope 303500, 185391, 412298 미열람. 대립 후보 accepting-unwanted-invitations",
       "createdAt": "2026-12-26T20:54:29.134Z",
       "seq": 8755
+    },
+    {
+      "id": "b6d1f868",
+      "title": "losing-one-glove 보강",
+      "priority": 50,
+      "note": "파편 4(매체 2011·2016·2021, SNS 2014), 간선 없음. 학술·문학·공공·옛글 없음. 예비: Gutenberg 71710 Three Little Kittens(1919, 장갑을 통째로 잃음), Straight Dope 252885/53(날짜 미확인). Emma, Northanger Abbey, Cranford 에는 없음. 간선 후보 leaving-lost-items-unclaimed",
+      "createdAt": "2026-12-28T00:54:54.759Z",
+      "seq": 8813
+    },
+    {
+      "id": "c190713b",
+      "title": "bathing-before-holidays 보강",
+      "priority": 50,
+      "note": "파편 3(공공 미상, 매체 2010·2023), 간선 없음. 문학·학술·SNS 없음. 예비: 조선일보 023/0003672214(2022, 실명 화자의 말), 대전일보 656/0000001546(2022, 본문 공백이 nbsp), 미열람 016/0001795586·081/0003429919·469/0000579819(설 대목 동네목욕탕 르포), Gutenberg 32449 bath 줄, 위키문헌",
+      "createdAt": "2026-12-28T00:54:54.813Z",
+      "seq": 8814
     },
     {
       "id": "bffda60d",
