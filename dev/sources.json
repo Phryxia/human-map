@@ -10280,9 +10280,9 @@
   },
   "https://www.gutenberg.org/cache/epub/550/pg550.txt": {
     "first": "2026-10-25",
-    "last": "2026-10-29",
+    "last": "2026-12-28",
     "result": "VERIFIED",
-    "lastVerified": "2026-10-29"
+    "lastVerified": "2026-12-28"
   },
   "https://www.nbcnews.com/id/wbna27119294": {
     "first": "2026-10-25",
@@ -50599,6 +50599,42 @@
     "lastVerified": "2026-12-28"
   },
   "https://n.news.naver.com/article/658/0000031070": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
+  },
+  "https://n.news.naver.com/article/001/0003060923": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:27834180%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31295887%20AND%20SRC:MED&resultType=core&format=json": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
+  },
+  "https://boards.straightdope.com/t/1012871/29": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
+  },
+  "https://n.news.naver.com/article/001/0016522463": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30923891%20AND%20SRC:MED&resultType=core&format=json": {
     "first": "2026-12-28",
     "last": "2026-12-28",
     "result": "VERIFIED",

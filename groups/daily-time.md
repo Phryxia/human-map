@@ -46,6 +46,7 @@
 - [배달 음식 시켜 먹기](../docs/ordering-food-delivery.md) 집에 있는 사람이 요리하기 귀찮거나 지쳐서 음식을 배달시켜 먹는다.
 - [배불러도 계속 먹기](../docs/eating-past-fullness.md) 앞에 먹을 것이 있는 사람이 배가 찼는지와 상관없이 먹기를 멈추지 않는다.
   - [접시 비우기 압박](../docs/clean-plate-pressure.md)
+- [볕 드는 자리 찾아 앉기](../docs/sitting-in-sunny-spots.md) 사람이 볕이 드는 자리로 옮겨 가거나 그런 자리에 앉아 있다.
 - [봄맞이 대청소](../docs/spring-cleaning.md) 겨울이 지나고 봄이 온 것을 느낀 사람이 집 안의 먼지와 묵은 때를 한꺼번에 치우는 대청소를 한다.
 - [불 쑤석이기](../docs/poking-the-fire.md) 난롯불이나 모닥불 앞에 앉은 사람이 타는 불을 자꾸 들쑤시고 손본다.
 - [불가에 모여 앉아 이야기하기](../docs/fireside-talk.md) 사람들이 저녁이나 밤에 불 둘레에 모여 앉아 이야기를 나눈다.
