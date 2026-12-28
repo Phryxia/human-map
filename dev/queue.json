@@ -1,9 +1,41 @@
 {
   "version": 1,
-  "savedAt": "2026-12-28T16:53:41.995Z",
-  "nextSeq": 8855,
-  "stops": 583,
+  "savedAt": "2026-12-28T18:51:34.389Z",
+  "nextSeq": 8863,
+  "stops": 584,
   "items": [
+    {
+      "id": "64cc8d0e",
+      "title": "writing-last-years-date: 학술 파편 [^3] 교체",
+      "priority": 100,
+      "note": "검수 2026-12-29 불합격. [^3] 은 행동 실수 일반을 말하고 연도 쓰기를 말하지 않는다. 연도 잘못 쓰기를 직접 말하는 SNS 아닌 출처(매체, 문학, 학술)를 찾아 바꾼다. 네이버 뉴스 검색 여섯 번과 Europe PMC 두 번은 결과 없음",
+      "createdAt": "2026-12-28T18:50:58.519Z",
+      "seq": 8859
+    },
+    {
+      "id": "e1b8fd02",
+      "title": "finding-one-sided-games-dull: 서술과 파편 대조",
+      "priority": 100,
+      "note": "검수 2026-12-29 letting-others-win, nostalgia 와 같은 커밋",
+      "createdAt": "2026-12-28T18:50:58.571Z",
+      "seq": 8860
+    },
+    {
+      "id": "d1f0568e",
+      "title": "believing-the-past-was-better: 서술과 파편 대조",
+      "priority": 100,
+      "note": "검수 2026-12-29 nostalgia 와 같은 커밋",
+      "createdAt": "2026-12-28T18:50:58.625Z",
+      "seq": 8861
+    },
+    {
+      "id": "ab2f1463",
+      "title": "loneliness: 결과 간선 nostalgia 의 근거 각주 [^11] 확인",
+      "priority": 100,
+      "note": "검수 2026-12-29 nostalgia 쪽 근거 [^7] 은 옛 노래 듣기를 말해 뗐다. loneliness 쪽 [^11] 이 외로움이 노스탤지어를 낳는다고 말하는지 본다",
+      "createdAt": "2026-12-28T18:50:58.684Z",
+      "seq": 8862
+    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
