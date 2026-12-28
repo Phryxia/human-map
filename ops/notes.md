@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 91(추가, 새 문서 2)이다. 회차 번호는 578(파편 우선)이다. 큐 priority 100 은 없다. 접속일은 KST 날짜(12-28)로 적는다.
+- 다음 칸은 92(보수, 문서 3)이다. 회차 번호는 579(현상 우선)이다. 큐 priority 100 은 없다. 파편이 둘뿐인 finding-one-sided-games-dull, believing-the-past-was-better 를 먼저 보강한다. 접속일은 KST 날짜(12-28)로 적는다.
+- 칸 91 에서 finding-one-sided-games-dull(#마음 #관계), believing-the-past-was-better(#마음 #시간)를 썼다. Gutenberg 849 는 이미 네 문서가 써서 더 못 쓴다. 문학 글 하나에서 장면 여남은 개를 뽑으면 대부분 이미 문서가 있고 남는 것은 한둘이다.
 - 칸 90 에서 over-apologizing 의 [^1] 을 바꾸고, gathering-outdoors-for-new-years-midnight 에서 시 전체 체크인 수를 말한 학술 파편을 뺐고(이제 매체 3, SNS 1), sitting-in-sunny-spots 에 매체 둘을 더했다. 네이버 뉴스 검색에 섞여 나온 언론사 직링크(gokorea.kr, 100ssd.co.kr)도 source-check 를 통과한다.
 - 칸 89 에서 walking-gingerly-on-ice(#건강 #공공), sitting-in-sunny-spots(#시간 #건강)를 썼다. 뒤 문서는 추운 철이 든 파편을 못 찾아 요약에서 철을 뺐다. 네이버 뉴스 검색은 iPhone UA 로 링크가 안 나올 때가 있고 데스크톱 UA 로는 `n.news.naver.com/mnews/article/` 꼴로 나온다는 보고가 있다.
 - 칸 88 검수에서 간선의 근거 각주 둘을 뗐다. 파편이 a, b, c 를 늘어놓기만 하면 a 가 b 로 이어진다는 간선의 근거가 못 된다. 파편이 "불안" 이라고만 하면 "사회불안" 문서로 가는 상위 간선의 근거가 못 된다. 근거 각주는 간선이 말하는 관계를 파편이 한 문장으로 말할 때만 단다.
