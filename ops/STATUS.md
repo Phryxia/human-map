@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 90 (보수)
-- 문서 1540, 큐 564, 열린 이슈 없음
+- 다음 칸 번호: 91 (추가)
+- 문서 1540, 큐 562, 열린 이슈 없음
 - 직전 검수 커밋: f59fa93
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -40,7 +40,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-26 15:52 | 66 | 보수 | 3 | 0 | 72d0c6c | rechecking-door-and-stove(요약에 잠자리 장면 더함, 대립 leaving-home-unlocked), hearing-nothing-after-job-application(2023 학술), getting-new-year-calendars(2024 매체, 간선은 못 그음). 새 파편 2개 VERIFIED. 커밋 둘(94614f8, 72d0c6c) |
 | 12-26 17:55 | 67 | 추가 | 2 | 0 | 3530658 | seeking-winter-street-snacks(파편 4), fear-of-static-shock(파편 2). 둘 다 간선 없어 보강 큐 p50. 파편 6개 VERIFIED. 커밋 둘(1b52fd2, 3530658) |
 | 12-26 19:51 | 68 | 보수 | 3 | 0 | 7f5d5ea | fear-of-static-shock(2015 매체), reality-shock(2024 학술, 결과 leaving-first-job-early), seeking-winter-street-snacks(2013·2020 매체, 원인 nostalgia). 새 파편 4개 VERIFIED. 커밋 둘(166653b, 7f5d5ea) |
 | 12-26 21:52 | 69 | 추가 | 2 | 0 | 4720a97 | visiting-former-teachers(간선 없음, 보강 큐 p50), year-end-reflection(결과 year-end-emptiness, 근거 각주 없음). 파편 6개 VERIFIED. 커밋 둘(1866267, 4720a97) |
@@ -64,3 +63,4 @@
 | 12-28 09:54 | 87 | 추가 | 2 | 0 | 4654e99 | losing-one-glove(간선 없음), bathing-before-holidays(간선 없음). 둘 다 보강 큐 p50. 파편 7개 VERIFIED. 커밋 둘(fd6d339, 4654e99) |
 | 12-28 11:50 | 88 | 검수 | 5 | 2 | f59fa93 | 불합격 2(staying-up-to-see-the-new-year-in, over-apologizing: 간선 근거 각주가 파편보다 넓음), 고칠 것 3. 문장은 이 칸에서 고침. over-apologizing [^1] 교체와 같은 커밋 문서 하나를 큐 p100 |
 | 12-28 13:52 | 89 | 추가 | 2 | 0 | c00cc8a | walking-gingerly-on-ice(파편 5, 간선 없음), sitting-in-sunny-spots(파편 2, 간선 없음). 둘 다 보강 큐 p50. 파편 7개 VERIFIED. 커밋 둘(69c09c4, c00cc8a) |
+| 12-28 15:52 | 90 | 보수 | 3 | 0 | 02df137 | over-apologizing([^1] 을 같은 작품의 사과 대목으로 바꿈), gathering-outdoors-for-new-years-midnight(현상을 받치지 못하는 학술 파편 뺌), sitting-in-sunny-spots(2017·2019 매체). 새 파편 3개 VERIFIED, 새 간선 없음. 큐 p100 둘 처리 |
