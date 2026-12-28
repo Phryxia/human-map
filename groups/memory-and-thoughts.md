@@ -69,7 +69,7 @@
   - [꽃 눌러 말려 책에 끼워 두기](../docs/pressing-flowers-in-books.md)
   - [머리카락 한 타래 간직하기](../docs/keeping-locks-of-hair.md)
   - [헤어진 연인의 물건 간직하기](../docs/keeping-an-exs-belongings.md)
-- [해 바뀐 뒤 지난해 연도 쓰기](../docs/writing-last-years-date.md) 사람이 새해가 된 뒤에도 한동안 날짜를 적을 때 틀린 연도를 쓴다.
+- [해 바뀐 뒤 지난해 연도 쓰기](../docs/writing-last-years-date.md) 사람이 새해가 된 뒤 한동안 수표에 날짜를 적으며 지난해 연도를 쓴다.
 - [헌책 속 앞 주인의 흔적 반기기](../docs/traces-of-previous-owners-in-used-books.md) 헌책을 손에 넣은 사람이 책에 남은 앞 주인의 메모나 헌사, 끼워 둔 물건을 보며 그 사람을 떠올린다.
 - [호기심](../docs/curiosity.md) 사람이 처음 보는 것이나 모르는 것 앞에서 그것을 알고 싶어 하고 알아보려고 다가간다.
   - [금지된 것에 대한 호기심](../docs/forbidden-curiosity.md)
