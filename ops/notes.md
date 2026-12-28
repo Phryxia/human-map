@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 96(검수, 문서 5)이다. `node ops/pick.mjs --from f59fa93 --count 5` 로 뽑는다. 회차 번호는 583 이다. 큐 priority 100 은 없다. 접속일은 KST 날짜(12-29)로 적는다.
+- 다음 칸은 97(추가, 새 문서 2)이다. 회차 번호는 584(파편 우선)이다. 큐 priority 100 이 넷 있다(writing-last-years-date 학술 파편 교체, finding-one-sided-games-dull 과 believing-the-past-was-better 대조, loneliness 간선 근거). 칸 98(보수)에서 꺼낸다. 접속일은 KST 날짜(12-29)로 적는다.
+- 칸 96 검수에서 불합격 셋이 나왔다. 새 문서를 쓸 때 현상을 직접 말하지 않는 학술 파편으로 종류 수를 채우면 검수에서 다름이 된다. 서지 제목에만 있는 사정(누가 누구에게, 어떤 경기)을 문장에 풀어 넣은 것도 다름으로 잡혔다.
 - 칸 95 에서 writing-last-years-date(#시간 #마음), exchanging-new-year-blessings(#관계 #시간)를 썼다. 앞 문서의 학술 파편은 연도 쓰기를 직접 말하지 않고 많이 연습한 쪽으로 실수가 쏠린다는 것만 말한다. encykorea 항목은 정의 문장에 주석 버튼 글자가 끼어 대조가 안 되고 그 뒤 문장들은 된다.
 - 칸 94 에서 feeling-low-at-night, distrusting-weather-forecasts, bathing-before-holidays 를 보강했다. 칸 89\~93 의 새 문서 가운데 간선 없는 것이 넷이다(walking-gingerly-on-ice, sitting-in-sunny-spots, distrusting-weather-forecasts, feeling-low-at-night). 네이버 검색 URL 에 한글을 그대로 넣으면 Bad Request 가 올 때가 있어 `curl -G --data-urlencode "query=..."` 로 보낸다는 보고가 있다.
 - 칸 93 에서 distrusting-weather-forecasts(#공공 #시간), feeling-low-at-night(#마음 #시간)를 썼다. 둘 다 간선이 없다. Gutenberg 책의 docs 사용 횟수를 `grep -rl 'epub/<번호>/'` 로만 세면 다른 URL 꼴(`ebooks/<번호>`, `files/<번호>`)로 쓴 문서를 놓친다. 308 이 그래서 넷이었고 validate 경고로 알았다. 서브 에이전트에게는 `grep -rlE 'gutenberg[^ ]*/<번호>([/.-]|$)'` 꼴로 세라고 한다.
