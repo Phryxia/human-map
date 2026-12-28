@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 98(보수, 문서 3)이다. 회차 번호는 585(현상 우선)이다. 큐 priority 100 이 넷 있다(writing-last-years-date 학술 파편 교체, finding-one-sided-games-dull 과 believing-the-past-was-better 대조, loneliness 간선 근거). 칸 98 에서 꺼낸다. 접속일은 KST 날짜(12-29)로 적는다.
+- 다음 칸은 99(추가, 새 문서 2)이다. 회차 번호는 586(파편 우선)이다. 큐 priority 100 은 없다. 접속일은 KST 날짜(12-29)로 적는다.
+- 칸 98 에서 큐 p100 넷을 처리했다. writing-last-years-date 는 이제 SNS 2004·2010, 매체 2023 이다. loneliness 는 파편이 17개라 source-check 가 60초를 넘긴다(바뀐 파편이 없어 다시 돌리지 않았다). finding-one-sided-games-dull 의 [^3] 은 결과의 불확실성이 관중 수와 관련되지 않았다는, 현상과 엇갈리는 결과다.
 - 칸 97 에서 sealing-windows-for-winter(#돈 #시간), hands-in-pockets-in-the-cold(#건강 #시간)를 썼다. 네이버 뉴스 검색이 이 칸에서 n.news 링크를 하나도 주지 않았다. 다음 뉴스 검색(`https://search.daum.net/search` 에 `w=news`, `q=` 는 서너 낱말)은 `v.daum.net/v/<번호>` 를 주고 그 기사는 source-check 를 통과한다(발행일 og:regDate, 매체명 og:article:author). 검색어가 길면 결과가 없다.
 - 칸 96 검수에서 불합격 셋이 나왔다. 새 문서를 쓸 때 현상을 직접 말하지 않는 학술 파편으로 종류 수를 채우면 검수에서 다름이 된다. 서지 제목에만 있는 사정(누가 누구에게, 어떤 경기)을 문장에 풀어 넣은 것도 다름으로 잡혔다.
 - 칸 95 에서 writing-last-years-date(#시간 #마음), exchanging-new-year-blessings(#관계 #시간)를 썼다. 앞 문서의 학술 파편은 연도 쓰기를 직접 말하지 않고 많이 연습한 쪽으로 실수가 쏠린다는 것만 말한다. encykorea 항목은 정의 문장에 주석 버튼 글자가 끼어 대조가 안 되고 그 뒤 문장들은 된다.

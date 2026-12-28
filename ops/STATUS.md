@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 98 (보수)
-- 문서 1548, 큐 577, 열린 이슈 없음
+- 다음 칸 번호: 99 (추가)
+- 문서 1548, 큐 573, 열린 이슈 없음
 - 직전 검수 커밋: c61b91c
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -41,7 +41,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-27 08:02 | 74 | 보수 | 3 | 0 | 1faed18 | 큐 p100 둘과 보강. abandoning-a-diary("여행기" 를 "책" 으로, 1829 문학, 대립 catching-up-on-diary-entries), buying-a-new-diary(고칠 것 없음, 2006·2015 매체), withdrawing-after-job-loss(2015 매체). skipping-class-reunions 는 맞는 파편을 못 찾아 큐에 둠 |
 | 12-27 09:55 | 75 | 추가 | 2 | 0 | e5436ea | year-end-housecleaning(간선 없음, 파편 셋 모두 일본, 보강 큐 p50), abandoning-household-accounts(원인 keeping-household-accounts). 파편 6개 VERIFIED. 커밋 둘(127d010, e5436ea) |
 | 12-27 11:54 | 76 | 보수 | 3 | 0 | a4e7159 | 큐 p50 셋. year-end-housecleaning(2008 SNS, 2015·2026 매체, 간선은 여전히 없음), dozing-off-at-work(2008 학술), clearing-browser-history(2016 매체). 새 파편 5개 VERIFIED. 커밋 둘(cf8b642, a4e7159) |
 | 12-27 13:54 | 77 | 추가 | 2 | 0 | 8c1e68f | new-year-fortune-telling(상위 consulting-fortune-tellers), new-year-quit-smoking-resolution(상위 making-new-years-resolutions, 결과 smoking-relapse). 파편 7개 VERIFIED. 커밋 둘(eb65a70, 8c1e68f) |
@@ -65,3 +64,4 @@
 | 12-29 01:53 | 95 | 추가 | 2 | 0 | c6eff23 | writing-last-years-date(파편 2, 간선 없음), exchanging-new-year-blessings(원인 new-year-bow-to-elders, 근거 각주 없음). 둘 다 보강 큐 p50. 파편 6개 VERIFIED. 커밋 둘(a0913f3, c6eff23) |
 | 12-29 03:50 | 96 | 검수 | 5 | 3 | c61b91c | 불합격 3(writing-last-years-date, nostalgia, letting-others-win), 고칠 것 2. 문장과 간선 근거는 이 칸에서 고침. writing-last-years-date 학술 파편 교체와 같은 커밋 문서 둘, loneliness 간선 근거를 큐 p100 |
 | 12-29 05:57 | 97 | 추가 | 2 | 0 | 59fe856 | sealing-windows-for-winter(결과 not-ventilating-in-winter, 근거 각주 없음), hands-in-pockets-in-the-cold(간선 없음). 둘 다 보강 큐 p50. 내복 입기 꺼림은 둘째 종류가 없어 큐 p10. 파편 8개 VERIFIED. 커밋 둘(1c00515, 59fe856) |
+| 12-29 07:50 | 98 | 보수 | 4 | 0 | 7feca35 | 큐 p100 넷. writing-last-years-date(학술 파편을 2023 매체로 교체), loneliness(노스탤지어 간선 근거 각주 뗌), finding-one-sided-games-dull 과 believing-the-past-was-better 는 대조해 고칠 것 없음. 새 파편 1개 VERIFIED. 커밋 둘 |
