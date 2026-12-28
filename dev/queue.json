@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-28T12:52:36.027Z",
-  "nextSeq": 8845,
-  "stops": 581,
+  "savedAt": "2026-12-28T14:52:30.198Z",
+  "nextSeq": 8851,
+  "stops": 582,
   "items": [
     {
       "id": "12445d9f",
@@ -107,30 +107,6 @@
       "note": "파편 4(매체 2011·2016·2021, SNS 2014), 간선 없음. 학술·문학·공공·옛글 없음. 예비: Gutenberg 71710 Three Little Kittens(1919, 장갑을 통째로 잃음), Straight Dope 252885/53(날짜 미확인). Emma, Northanger Abbey, Cranford 에는 없음. 간선 후보 leaving-lost-items-unclaimed",
       "createdAt": "2026-12-28T00:54:54.759Z",
       "seq": 8813
-    },
-    {
-      "id": "c190713b",
-      "title": "bathing-before-holidays 보강",
-      "priority": 50,
-      "note": "파편 3(공공 미상, 매체 2010·2023), 간선 없음. 문학·학술·SNS 없음. 예비: 조선일보 023/0003672214(2022, 실명 화자의 말), 대전일보 656/0000001546(2022, 본문 공백이 nbsp), 미열람 016/0001795586·081/0003429919·469/0000579819(설 대목 동네목욕탕 르포), Gutenberg 32449 bath 줄, 위키문헌",
-      "createdAt": "2026-12-28T00:54:54.813Z",
-      "seq": 8814
-    },
-    {
-      "id": "a337fefc",
-      "title": "feeling-low-at-night 보강",
-      "priority": 50,
-      "note": "파편 3(SNS 2008, 매체 2022, 학술 2025), 간선 없음. 문학·옛글 없음. 예비: Europe PMC 35538929(Mind After Midnight, 초록에 i 태그), Gutenberg 386 Virginibus Puerisque 469·1993행 미열람, Dickens 914 Night Walks 는 문장이 길다",
-      "createdAt": "2026-12-28T12:52:18.004Z",
-      "seq": 8842
-    },
-    {
-      "id": "f0a7dd0c",
-      "title": "distrusting-weather-forecasts 보강",
-      "priority": 50,
-      "note": "파편 3(SNS 2002, 매체 2007, 학술 2019), 간선 없음. 문학 없음(Gutenberg 308 은 이미 4개 문서가 써서 뺐다). 하루 예보 불신을 말하는 학술·공공 문장을 찾는다. 예비 SNS straightdope 630603/49",
-      "createdAt": "2026-12-28T12:52:18.060Z",
-      "seq": 8843
     },
     {
       "id": "bffda60d",
@@ -2435,6 +2411,30 @@
       "note": "파편 6. 문학·옛글 없음, 간선 없음. 간선 후보 fear-of-falling-activity-restriction",
       "createdAt": "2026-12-28T10:51:49.023Z",
       "seq": 8838
+    },
+    {
+      "id": "b8974e42",
+      "title": "feeling-low-at-night 보강",
+      "priority": 20,
+      "note": "파편 4(문학 1897 판, SNS 2008, 매체 2022, 학술 2025), 간선 없음. 문학 파편은 밤과 낮의 대비가 없다. Stevenson 수필의 초판 연도는 확인 못 해 옮긴 판(1897)으로 적었다. 예비 학술 Europe PMC 35538929",
+      "createdAt": "2026-12-28T14:52:12.800Z",
+      "seq": 8848
+    },
+    {
+      "id": "2700c240",
+      "title": "distrusting-weather-forecasts 보강",
+      "priority": 20,
+      "note": "파편 4(SNS 2002, 매체 2007·2020, 학술 2019), 간선 없음. 공공·문학 없음. 별칭 후보 기상망명족(파이낸셜뉴스 014/0004488515 본문). 예비 학술 25082540(토네이도 경보 오류와 신뢰)",
+      "createdAt": "2026-12-28T14:52:12.854Z",
+      "seq": 8849
+    },
+    {
+      "id": "f7439ab2",
+      "title": "bathing-before-holidays 보강",
+      "priority": 20,
+      "note": "파편 5(공공, 매체 2010·2016·2020·2023), 간선 없음. 문학·SNS·학술 없음. 위키문헌 후보 미열람: 박명 2장, 그의 자서전, 재생(검색어 섣달·명절 + 목욕)",
+      "createdAt": "2026-12-28T14:52:12.908Z",
+      "seq": 8850
     },
     {
       "id": "9c55db6a",
