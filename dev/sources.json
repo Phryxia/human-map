@@ -50567,5 +50567,29 @@
     "last": "2026-12-27",
     "result": "VERIFIED",
     "lastVerified": "2026-12-27"
+  },
+  "https://n.news.naver.com/article/052/0000334980": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
+  },
+  "https://boards.straightdope.com/t/679525/11": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
+  },
+  "https://n.news.naver.com/article/081/0002691156": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
+  },
+  "https://n.news.naver.com/article/023/0003591517": {
+    "first": "2026-12-28",
+    "last": "2026-12-28",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-28"
   }
 }

@@ -54,6 +54,7 @@
   - [꿈 일기 쓰기](../docs/dream-journaling.md)
 - [일기 쓰다 그만두기](../docs/abandoning-a-diary.md) 일기를 쓰기 시작한 사람이 얼마 못 가 쓰기를 그만두고 일기장의 나머지를 비워 둔다.
 - [잃어버린 물건을 찾은 곳에서 또 찾기](../docs/re-searching-for-lost-items.md) 둔 곳을 잊은 물건을 찾는 사람이 이미 찾아본 곳을 다시 뒤진다.
+- [장갑 한 짝 잃어버리기](../docs/losing-one-glove.md) 사람이 장갑 한 짝을 잃어버리고 남은 한 짝을 따로 둔다.
 - [좋아하는 드라마와 영화 다시 보기](../docs/rewatching-favorite-shows.md) 이미 본 드라마나 영화를 좋아하는 사람이 내용을 알면서도 그 작품을 거듭 다시 본다.
 - [좋아하는 책 다시 읽기](../docs/rereading-favorite-books.md) 이미 읽은 책을 좋아하는 사람이 내용과 결말을 알면서도 그 책을 되풀이해 읽는다.
 - [지난 창피한 일 떠올리며 몸서리치기](../docs/cringing-at-past-embarrassment.md) 지난날 자기가 한 창피한 말이나 행동이 떠오른 사람이 그때의 부끄러움을 다시 느낀다.
