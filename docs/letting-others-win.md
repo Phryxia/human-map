@@ -34,7 +34,7 @@
 
 ## 원인
 
-없음.
+- [뻔한 승부를 싱겁게 여기기](finding-one-sided-games-dull.md)
 
 ## 결과
 
