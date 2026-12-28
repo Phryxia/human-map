@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 93(추가, 새 문서 2)이다. 회차 번호는 580(파편 우선)이다. 큐 priority 100 은 없다. 접속일은 KST 날짜로 적는다(다음 칸은 12-28 21:47 쯤).
+- 다음 칸은 94(보수, 문서 3)이다. 회차 번호는 581(현상 우선)이다. 큐 priority 100 은 없다. 접속일은 KST 날짜로 적는다(다음 칸은 12-28 23:47 쯤이고 그다음 칸부터 12-29 다).
+- 칸 93 에서 distrusting-weather-forecasts(#공공 #시간), feeling-low-at-night(#마음 #시간)를 썼다. 둘 다 간선이 없다. Gutenberg 책의 docs 사용 횟수를 `grep -rl 'epub/<번호>/'` 로만 세면 다른 URL 꼴(`ebooks/<번호>`, `files/<번호>`)로 쓴 문서를 놓친다. 308 이 그래서 넷이었고 validate 경고로 알았다. 서브 에이전트에게는 `grep -rlE 'gutenberg[^ ]*/<번호>([/.-]|$)'` 꼴로 세라고 한다.
 - 칸 92 에서 believing-the-past-was-better, finding-one-sided-games-dull, walking-gingerly-on-ice 를 보강했다. Gutenberg txt 의 곧은 따옴표가 든 대목은 문서에 굽은 따옴표로 적어도 source-check 를 통과한다. korea.kr 의 `multi/visualNewsView.do?newsId=` 카드뉴스 글도 통과한다. 역사서(Macaulay)는 학술로 적었다.
 - 칸 91 에서 finding-one-sided-games-dull(#마음 #관계), believing-the-past-was-better(#마음 #시간)를 썼다. Gutenberg 849 는 이미 네 문서가 써서 더 못 쓴다. 문학 글 하나에서 장면 여남은 개를 뽑으면 대부분 이미 문서가 있고 남는 것은 한둘이다.
 - 칸 90 에서 over-apologizing 의 [^1] 을 바꾸고, gathering-outdoors-for-new-years-midnight 에서 시 전체 체크인 수를 말한 학술 파편을 뺐고(이제 매체 3, SNS 1), sitting-in-sunny-spots 에 매체 둘을 더했다. 네이버 뉴스 검색에 섞여 나온 언론사 직링크(gokorea.kr, 100ssd.co.kr)도 source-check 를 통과한다.
