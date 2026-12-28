@@ -1,7 +1,7 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 92 (보수)
+- 다음 칸 번호: 93 (추가)
 - 문서 1542, 큐 566, 열린 이슈 없음
 - 직전 검수 커밋: f59fa93
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
@@ -40,7 +40,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-26 19:51 | 68 | 보수 | 3 | 0 | 7f5d5ea | fear-of-static-shock(2015 매체), reality-shock(2024 학술, 결과 leaving-first-job-early), seeking-winter-street-snacks(2013·2020 매체, 원인 nostalgia). 새 파편 4개 VERIFIED. 커밋 둘(166653b, 7f5d5ea) |
 | 12-26 21:52 | 69 | 추가 | 2 | 0 | 4720a97 | visiting-former-teachers(간선 없음, 보강 큐 p50), year-end-reflection(결과 year-end-emptiness, 근거 각주 없음). 파편 6개 VERIFIED. 커밋 둘(1866267, 4720a97) |
 | 12-26 23:52 | 70 | 보수 | 3 | 0 | 8a746f7 | year-end-reflection(2013·2026 매체, 결과 making-new-years-resolutions), visiting-former-teachers(2007 매체), leaving-hair-straighteners-on(대립 rechecking-door-and-stove). 새 파편 3개 VERIFIED. 커밋 둘(0d4c720, 8a746f7) |
 | 12-27 01:57 | 71 | 추가 | 2 | 0 | b5d8664 | buying-a-new-diary(원인 making-new-years-resolutions, 파편 2개라 보강 큐 p50), abandoning-a-diary(원인 keeping-a-diary·buying-a-new-diary). 파편 5개 VERIFIED. 커밋 둘(b9f47d4, b5d8664) |
@@ -64,3 +63,4 @@
 | 12-28 13:52 | 89 | 추가 | 2 | 0 | c00cc8a | walking-gingerly-on-ice(파편 5, 간선 없음), sitting-in-sunny-spots(파편 2, 간선 없음). 둘 다 보강 큐 p50. 파편 7개 VERIFIED. 커밋 둘(69c09c4, c00cc8a) |
 | 12-28 15:52 | 90 | 보수 | 3 | 0 | 02df137 | over-apologizing([^1] 을 같은 작품의 사과 대목으로 바꿈), gathering-outdoors-for-new-years-midnight(현상을 받치지 못하는 학술 파편 뺌), sitting-in-sunny-spots(2017·2019 매체). 새 파편 3개 VERIFIED, 새 간선 없음. 큐 p100 둘 처리 |
 | 12-28 17:52 | 91 | 추가 | 2 | 0 | 1516547 | finding-one-sided-games-dull(결과 letting-others-win), believing-the-past-was-better(원인 nostalgia). 근거 각주 없음. 둘 다 파편 2개뿐이라 보강 큐 p50. 파편 4개 VERIFIED. 커밋 둘(8777aae, 1516547) |
+| 12-28 19:51 | 92 | 보수 | 3 | 0 | 160f804 | believing-the-past-was-better(1822 문학, 1848·2022 학술), finding-one-sided-games-dull(2023 학술, 2024 SNS), walking-gingerly-on-ice(2026 공공). 새 파편 6개 VERIFIED, 새 간선 없음. 커밋 셋 |
