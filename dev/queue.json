@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-28T10:52:05.905Z",
-  "nextSeq": 8839,
-  "stops": 580,
+  "savedAt": "2026-12-28T12:52:36.027Z",
+  "nextSeq": 8845,
+  "stops": 581,
   "items": [
     {
       "id": "12445d9f",
@@ -115,6 +115,22 @@
       "note": "파편 3(공공 미상, 매체 2010·2023), 간선 없음. 문학·학술·SNS 없음. 예비: 조선일보 023/0003672214(2022, 실명 화자의 말), 대전일보 656/0000001546(2022, 본문 공백이 nbsp), 미열람 016/0001795586·081/0003429919·469/0000579819(설 대목 동네목욕탕 르포), Gutenberg 32449 bath 줄, 위키문헌",
       "createdAt": "2026-12-28T00:54:54.813Z",
       "seq": 8814
+    },
+    {
+      "id": "a337fefc",
+      "title": "feeling-low-at-night 보강",
+      "priority": 50,
+      "note": "파편 3(SNS 2008, 매체 2022, 학술 2025), 간선 없음. 문학·옛글 없음. 예비: Europe PMC 35538929(Mind After Midnight, 초록에 i 태그), Gutenberg 386 Virginibus Puerisque 469·1993행 미열람, Dickens 914 Night Walks 는 문장이 길다",
+      "createdAt": "2026-12-28T12:52:18.004Z",
+      "seq": 8842
+    },
+    {
+      "id": "f0a7dd0c",
+      "title": "distrusting-weather-forecasts 보강",
+      "priority": 50,
+      "note": "파편 3(SNS 2002, 매체 2007, 학술 2019), 간선 없음. 문학 없음(Gutenberg 308 은 이미 4개 문서가 써서 뺐다). 하루 예보 불신을 말하는 학술·공공 문장을 찾는다. 예비 SNS straightdope 630603/49",
+      "createdAt": "2026-12-28T12:52:18.060Z",
+      "seq": 8843
     },
     {
       "id": "bffda60d",
@@ -4469,20 +4485,20 @@
       "seq": 8654
     },
     {
-      "id": "370766a6",
-      "title": "밤에 울적해지기",
-      "priority": 10,
-      "note": "칸 91 탐색. 학술 Europe PMC 39904722(2025, waking up feeling best and feeling worst around midnight) 확인됨. 문학 후보는 Gutenberg 849 뿐이라 다른 종류를 찾아야 한다. find 밤·울적 없음",
-      "createdAt": "2026-12-28T08:52:32.393Z",
-      "seq": 8831
-    },
-    {
       "id": "e305ad08",
       "title": "질 것이 뻔한 판을 건성으로 두기",
       "priority": 10,
       "note": "칸 91 탐색. 권태(1937) '의례히 질 것이니까, 골치 아프게 수를 보고 어쩌고 하기도 싫다는 사상이리라.' 다른 종류 파편 없음. finding-one-sided-games-dull 와 가깝다",
       "createdAt": "2026-12-28T08:52:32.446Z",
       "seq": 8832
+    },
+    {
+      "id": "a0d1cb87",
+      "title": "남이 자는 꼴 못 보기",
+      "priority": 10,
+      "note": "칸 93 탐색. Three Men in a Boat 5장에 문장이 있으나 308 은 더 못 쓴다. 다른 출처로 둘 이상 필요",
+      "createdAt": "2026-12-28T12:52:18.115Z",
+      "seq": 8844
     },
     {
       "id": "02b2f242",
