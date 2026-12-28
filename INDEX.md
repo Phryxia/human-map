@@ -721,6 +721,7 @@
 - [새해 결심 세우기](docs/making-new-years-resolutions.md) ([시간과 하루 습관](groups/daily-time.md))
 - [새해 금연 결심](docs/new-year-quit-smoking-resolution.md) ([시간과 하루 습관](groups/daily-time.md))
 - [새해 달력 구하기](docs/getting-new-year-calendars.md) ([시간과 하루 습관](groups/daily-time.md))
+- [새해 덕담 나누기](docs/exchanging-new-year-blessings.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [새해 맞으려고 자정까지 깨어 있기](docs/staying-up-to-see-the-new-year-in.md) ([시간과 하루 습관](groups/daily-time.md))
 - [새해 운세 보기](docs/new-year-fortune-telling.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [새해 인사 단체 메시지 보내기](docs/mass-new-year-greeting-messages.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))

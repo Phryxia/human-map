@@ -33,6 +33,7 @@
 ## 결과
 
 - [세뱃돈 주기](giving-new-years-money.md)
+- [새해 덕담 나누기](exchanging-new-year-blessings.md)
 
 ## 대립
 

@@ -27,6 +27,7 @@
 - [부채감](../docs/indebtedness.md) 남에게 호의나 도움을 받은 사람이 그것을 갚아야 한다는 의무감과 불편함을 느낀다.
   - [가까운 사람이 받은 도움에 대신 빚진 느낌](../docs/vicarious-indebtedness.md)
 - [빈말 약속](../docs/empty-invitations.md) 헤어지거나 오랜만에 만난 사람에게 날짜를 정하지 않은 만남이나 식사를 지킬 생각 없이 인사로 약속한다.
+- [새해 덕담 나누기](../docs/exchanging-new-year-blessings.md) 사람이 설이나 새해에 식구와 친지에게 덕담을 건네고 서로 주고받는다.
 - [새해 인사 단체 메시지 보내기](../docs/mass-new-year-greeting-messages.md) 새해나 명절이 되면 사람이 아는 사람 여럿에게 같은 인사말을 문자나 메신저로 한꺼번에 보내고, 받은 사람은 그 인사를 성의 없다고 여기기도 한다.
 - [생색내기](../docs/making-a-show-of-favors.md) 남에게 도움이나 물건을 준 사람이 그 일을 드러내 말하며 알아주기를 바란다.
 - [선물 고르기 고민](../docs/gift-choosing-anxiety.md) 가까운 사람에게 선물을 하려는 사람이 상대에게 맞는 물건을 찾느라 오래 망설이고 스트레스를 느낀다.
