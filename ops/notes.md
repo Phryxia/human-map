@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 106(보수, 문서 3)이다. 회차 번호는 593(현상 우선)이다. 큐 priority 100 은 하나(drawing-names-for-secret-gifts 대조)이고 이 칸에서 먼저 본다. shouting-the-new-year-countdown 의 원인 간선도 같이 본다. 접속일은 KST 날짜로 적는다(자정을 넘기면 12-30). 다음 검수는 칸 112, `node ops/pick.mjs --from a923db0 --count 5`.
+- 다음 칸은 107(추가, 새 문서 2)이다. 회차 번호는 594(파편 우선)이다. 큐 priority 100 은 없다. 접속일은 KST 날짜(12-30)로 적는다. 다음 검수는 칸 112, `node ops/pick.mjs --from a923db0 --count 5`.
+- 칸 106 에서 칸 104 검수의 뒷일을 했다. drawing-names-for-secret-gifts 의 제목에는 "몰래" 가 남아 있고 그 말을 받치는 파편은 [^3] 하나다. 숨긴다는 것을 직접 말하는 파편을 더 얻으면 요약에 되살릴 수 있다.
 - 칸 105 에서 eating-and-playing-with-icicles(#시간 #건강), blowing-on-cold-hands(#건강 #시간)를 썼다. 요약은 파편 여럿이 함께 말하는 것만 적었고 간선은 긋지 않았다. 같은 게시판의 글 둘을 한 문서에 쓸 때는 받은 HTML 에서 글쓴이가 다른지 `itemprop="name"` 줄로 본다.
 - 칸 104 검수에서 불합격 넷이 나왔다. 셋은 요약이 파편보다 넓어서였다(어깨를 올려, 서 있거나, 가까운 사람에게 오래 망설이고). 요약은 파편들이 함께 말하는 것만 적는다. 한 파편만 말하는 세부는 요약에 넣지 않는다. 각주 없는 간선도 검수자가 상대 문서의 파편과 견주므로, 어느 파편도 그 인과를 말하지 않으면 긋지 않는다. shouting-the-new-year-countdown 의 원인 간선도 같은 눈으로 다시 볼 만하다.
 - 칸 103 에서 singing-auld-lang-syne-at-new-year, shouting-the-new-year-countdown(둘 다 #시간 #관계)를 썼다. 칸 101\~103 의 새해 자정 문서 셋은 종류가 SNS 와 매체뿐이다. Straight Dope 글에서 em 태그로 싸인 낱말을 낀 문장도 source-check 를 통과했다(385991/1).

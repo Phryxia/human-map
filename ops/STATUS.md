@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 106 (보수)
-- 문서 1556, 큐 582, 열린 이슈 없음
+- 다음 칸 번호: 107 (추가)
+- 문서 1556, 큐 581, 열린 이슈 없음
 - 직전 검수 커밋: a923db0
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -42,7 +42,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-27 23:50 | 82 | 보수 | 3 | 1 | e5a4fdc | 큐 p100 둘과 보강. over-apologizing([^1] 파편 밖 장면, [^5] 직함을 뺌), denying-location-access(고칠 것 없음), settling-debts-before-new-year(1891·2026 매체). 새 파편 2개 VERIFIED. 커밋 둘(101afd2, e5a4fdc) |
 | 12-28 01:52 | 83 | 추가 | 2 | 0 | 7ab686b | clearing-snow-in-front-of-home(간선 없음), fireside-talk(간선 없음, 별칭 Firelight talk). 둘 다 보강 큐 p50. 파편 6개 VERIFIED. 커밋 둘(8a6ab66, 7ab686b) |
 | 12-28 03:53 | 84 | 보수 | 3 | 0 | 27c7210 | new-clothes-for-holidays(2011·2014·2023 매체, 결과 간선에 근거 각주), fireside-talk(1819 문학), clearing-snow-in-front-of-home(2010 매체, 2026 공공). 새 파편 6개 VERIFIED. 커밋 셋(01a56d8, 7d7c006, 27c7210) |
 | 12-28 05:52 | 85 | 추가 | 2 | 0 | c69a8b7 | gathering-outdoors-for-new-years-midnight(상위 staying-up-to-see-the-new-year-in), watching-fireworks(간선 없음). 둘 다 보강 큐 p50. 파편 9개 VERIFIED. 커밋 둘(802803b, c69a8b7) |
@@ -66,3 +65,4 @@
 | 12-29 17:52 | 103 | 추가 | 2 | 0 | 5af84f6 | singing-auld-lang-syne-at-new-year(별칭 올드 랭 사인, 간선 없음), shouting-the-new-year-countdown(원인 gathering-outdoors-for-new-years-midnight, 근거 각주 없음). 둘 다 보강 큐 p50. 파편 8개 VERIFIED. 커밋 둘(03d5f3a, 5af84f6) |
 | 12-29 19:50 | 104 | 검수 | 5 | 4 | a923db0 | 불합격 4(hunching-up-in-the-cold, stamping-feet-in-the-cold, gift-choosing-anxiety, writing-last-years-date), 고칠 것 1. 모두 이 칸에서 고침. 요약 넷을 좁히고 각주 없는 간선 하나를 거둠. 같은 커밋 문서 하나를 큐 p100 |
 | 12-29 21:52 | 105 | 추가 | 2 | 0 | 6a842c5 | eating-and-playing-with-icicles(간선 없음), blowing-on-cold-hands(간선 없음). 둘 다 보강 큐 p50. 파편 10개 VERIFIED. 커밋 둘(be01e49, 6a842c5) |
+| 12-29 23:48 | 106 | 보수 | 3 | 1 | 98bc710 | 큐 p100 하나와 보수. drawing-names-for-secret-gifts(요약에서 숨긴다는 말을 뺌), shouting-the-new-year-countdown(받치는 파편 없는 원인 간선을 거둠), blowing-on-cold-hands(2023 매체). 새 파편 1개 VERIFIED. 커밋 셋 |
