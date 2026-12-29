@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-29T14:48:39.299Z",
-  "nextSeq": 8889,
-  "stops": 594,
+  "savedAt": "2026-12-29T16:56:53.652Z",
+  "nextSeq": 8895,
+  "stops": 595,
   "items": [
     {
       "id": "12445d9f",
@@ -195,6 +195,22 @@
       "note": "파편 5(문학 1844, SNS 2004, 매체 2009·2016·2022), 간선 없음. 학술·공공 없음. 예비 문학 gutenberg 135(Les Misérables, blowing on his fingers), 매체 v.daum.net 20231217131647710, SNS straightdope 433950/5. 이웃 warming-cold-hands",
       "createdAt": "2026-12-29T12:52:02.476Z",
       "seq": 8888
+    },
+    {
+      "id": "9d7f0678",
+      "title": "lying-and-rolling-in-snow 보강",
+      "priority": 50,
+      "note": "파편 5(매체 1990·2013·2020, SNS 2011·2014), 간선 없음. 문학·학술·공공 없음. 예비 SNS straightdope 933080/1(2021), 매체 v.daum.net 20250319143707303",
+      "createdAt": "2026-12-29T16:56:36.603Z",
+      "seq": 8893
+    },
+    {
+      "id": "7d4e3a9f",
+      "title": "sliding-on-ice 보강",
+      "priority": 50,
+      "note": "파편 5(문학 Our Village 발행일 미상, 매체 1993·2016, SNS 2004·2006), 간선 없음. Our Village 초판 연도를 읽을 출처를 찾으면 발행일을 적는다. 학술·공공 없음. 예비 SNS straightdope 558923/67(2014)",
+      "createdAt": "2026-12-29T16:56:36.659Z",
+      "seq": 8894
     },
     {
       "id": "bffda60d",
@@ -4603,6 +4619,14 @@
       "note": "새해 처음 듣는 노래가 그해 운을 정한다고 여겨 골라 듣는다. 칸 101 에서 매체만 찾음(v.daum.net 20200102183827641 JTBC, 20210104110323472, 20240102030507493, 20241231070040328 별칭 '새해 첫 곡 법칙', 20240105040319136). 공공·학술·영어 SNS 없음, 한국어 SNS 는 찾지 않음. 이웃 new-year-fortune-telling, superstitious-rituals",
       "createdAt": "2026-12-29T04:52:53.957Z",
       "seq": 8876
+    },
+    {
+      "id": "910ee0ab",
+      "title": "눈 받아먹기",
+      "priority": 10,
+      "note": "칸 107 탐색. SNS 셋(straightdope 39682/73 2000, 677730/19 2014, 704019/19 2014)뿐이고 매체·문학·학술을 못 얻음. 선데이뉴스신문 2025 칼럼은 제목에 시인 이름, Europe PMC 9554419·30428947 은 위험 요인 나열뿐. 이웃 eating-and-playing-with-icicles",
+      "createdAt": "2026-12-29T16:52:19.950Z",
+      "seq": 8892
     },
     {
       "id": "02b2f242",
