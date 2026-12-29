@@ -32,7 +32,7 @@
 
 ## 결과
 
-- [새해 카운트다운 함께 외치기](shouting-the-new-year-countdown.md)
+없음.
 
 ## 대립
 

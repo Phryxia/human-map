@@ -28,7 +28,7 @@
 
 ## 원인
 
-- [한 해 마지막 밤 거리에 모여 새해 맞기](gathering-outdoors-for-new-years-midnight.md)
+없음.
 
 ## 결과
 
