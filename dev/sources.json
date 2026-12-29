@@ -51227,5 +51227,23 @@
     "last": "2026-12-29",
     "result": "VERIFIED",
     "lastVerified": "2026-12-29"
+  },
+  "https://v.daum.net/v/20241226000530249": {
+    "first": "2026-12-29",
+    "last": "2026-12-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-29"
+  },
+  "https://v.daum.net/v/20131127234705889": {
+    "first": "2026-12-29",
+    "last": "2026-12-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-29"
+  },
+  "https://v.daum.net/v/20110101095806280": {
+    "first": "2026-12-29",
+    "last": "2026-12-29",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-29"
   }
 }
