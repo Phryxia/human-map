@@ -116,3 +116,4 @@
 - [평일 수면 부족](../docs/weekday-sleep-shortage.md) 일하는 사람이 일하는 날에 잠을 적게 자고 잠이 모자란 채로 지낸다.
 - [하려던 여가 대신 누워 화면 보기](../docs/lying-around-instead-of-planned-leisure.md) 쉬는 시간이 생긴 사람이 하고 싶던 활동 대신 누워서 TV나 휴대폰을 보며 그 시간을 보낸다.
 - [할 일 목록 적기](../docs/writing-to-do-lists.md) 해야 할 일이 있는 사람이 그 일들을 목록으로 적어 두고 하나씩 해 나간다.
+- [해가 바뀔 때 Auld Lang Syne 함께 부르기](../docs/singing-auld-lang-syne-at-new-year.md) 사람들이 해가 바뀌는 자정에 모여 Auld Lang Syne 을 함께 부른다.

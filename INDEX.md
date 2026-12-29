@@ -1479,6 +1479,7 @@
 - [해 넘기기 전 빚 갚기](docs/settling-debts-before-new-year.md) ([돈과 소비](groups/money.md))
 - [해 바뀐 뒤 지난해 연도 쓰기](docs/writing-last-years-date.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [해 진 뒤 하산하기](docs/descending-after-dark.md) ([건강과 위험](groups/health-and-safety.md))
+- [해가 바뀔 때 Auld Lang Syne 함께 부르기](docs/singing-auld-lang-syne-at-new-year.md) ([시간과 하루 습관](groups/daily-time.md))
 - [해동한 음식 다시 얼리기](docs/refreezing-thawed-food.md) ([건강과 위험](groups/health-and-safety.md))
 - [해외에서 음식과 식물 신고 없이 들여오기](docs/bringing-back-food-undeclared.md) ([시민 참여와 공공의 일](groups/civic-life.md))
 - [해장술](docs/morning-drink-for-hangover.md) ([건강과 위험](groups/health-and-safety.md))
