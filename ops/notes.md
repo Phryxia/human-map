@@ -4,7 +4,8 @@
 
 ## 다음 칸
 
-- 다음 칸은 102(보수, 문서 3)이다. 회차 번호는 589(현상 우선)이다. 큐 priority 100 은 없다. 접속일은 KST 날짜(12-29)로 적는다.
+- 다음 칸은 103(추가, 새 문서 2)이다. 회차 번호는 590(파편 우선)이다. 큐 priority 100 은 없다. 접속일은 KST 날짜(12-29)로 적는다. 칸 104 는 검수다.
+- 칸 102 에서 예비 파편 셋을 붙였다. kissing-at-new-years-midnight 의 Dickens 파편 연도 1844 는 txt 가 아니라 gutenberg.org/ebooks/653 소개 글에서 읽었다. Hacker News 댓글은 `https://hacker-news.firebaseio.com/v0/item/<번호>.json` 으로 본문과 시각을 읽을 수 있고 `news.ycombinator.com/item?id=` URL 로 source-check 를 통과한다.
 - 칸 101 에서 drawing-names-for-secret-gifts(#관계 #일), kissing-at-new-years-midnight(#시간 #관계)를 썼다. 새해 첫 곡 고르기는 다음 뉴스에 기사가 여럿이나 다른 종류가 없어 쓰지 않았다. 한국에서 최근 생긴 유행은 매체 말고 종류가 잘 안 나온다. korea.kr 검색은 이 환경에서 연결되지 않았다(코드 000).
 - 칸 100 에서 추위 문서 셋에 예비 매체 파편을 하나씩 더했다. 셋 다 매체가 많고 공공·학술이 없다. 간선은 긋지 않았다. warming-cold-hands 는 불이나 잔으로 손을 녹이는 일이라 주머니에 손 넣기의 상위로 보지 않았다.
 - 칸 99 에서 hunching-up-in-the-cold, stamping-feet-in-the-cold(둘 다 #건강 #시간)를 썼다. 칸 97\~99 의 추위 문서 넷(hands-in-pockets-in-the-cold 포함)은 서로와도, 다른 문서와도 간선이 거의 없다. 보수 칸에서 walking-gingerly-on-ice, warming-cold-hands 와 견주어 간선을 볼 만하다. 한파 현장 기사는 "시민들이 ~했다" 꼴 문장이 많아 다음 뉴스 검색으로 잘 잡힌다.
