@@ -26,7 +26,7 @@
 
 ## 원인
 
-없음.
+- [제비뽑기로 정한 상대에게 몰래 선물하기](drawing-names-for-secret-gifts.md)
 
 ## 결과
 

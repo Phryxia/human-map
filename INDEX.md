@@ -1250,6 +1250,7 @@
 - [제 연장 빌려주지 않기](docs/not-lending-ones-tools.md) ([일터와 일자리](groups/work.md))
 - [제 집 냄새 못 맡기](docs/not-smelling-own-home.md) ([사는 곳과 옮겨 살기](groups/where-to-live.md))
 - [제목만 읽고 반응하기](docs/reacting-to-headlines-only.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
+- [제비뽑기로 정한 상대에게 몰래 선물하기](docs/drawing-names-for-secret-gifts.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [조금씩 자꾸 집어 먹기](docs/grazing.md) ([시간과 하루 습관](groups/daily-time.md))
 - [조리 중 자리 비우기](docs/leaving-cooking-unattended.md) ([건강과 위험](groups/health-and-safety.md))
 - [조명 효과](docs/spotlight-effect.md) ([남의 시선과 창피함](groups/others-gaze.md))
