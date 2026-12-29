@@ -946,6 +946,7 @@
 - [얼굴 붉어질까 두려워하기](docs/fear-of-blushing.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [얼굴 붉어짐](docs/blushing.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [얼굴로 성격 짐작하기](docs/judging-character-from-faces.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
+- [얼음 위에서 미끄럼 지치기](docs/sliding-on-ice.md) ([시간과 하루 습관](groups/daily-time.md))
 - [엄살](docs/exaggerating-pain.md) ([건강과 위험](groups/health-and-safety.md))
 - [엄숙한 자리에서 터지는 웃음](docs/laughing-at-solemn-occasions.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [업무 도구를 제 돈으로 사기](docs/buying-work-tools-with-own-money.md) ([일터와 일자리](groups/work.md))

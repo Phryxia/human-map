@@ -88,6 +88,7 @@
 - [알람 끄고 다시 잠들기](../docs/snoozing-the-alarm.md) 아침에 알람을 들은 사람이 알람을 끄거나 미루고 다시 잠든다.
 - [언 손 녹이기](../docs/warming-cold-hands.md) 손이 찬 사람이 불 앞에 손을 내밀거나 따뜻한 잔을 감싸 쥐어 손을 녹인다.
 - [언 손에 입김 불기](../docs/blowing-on-cold-hands.md) 사람이 추울 때 언 손에 입김을 불어 녹인다.
+- [얼음 위에서 미끄럼 지치기](../docs/sliding-on-ice.md) 사람이 얼음 위에서 미끄러지며 논다.
 - [영상 배속 시청](../docs/speed-watching-videos.md) 영상을 보는 사람이 강의나 드라마, 동영상을 표준보다 빠른 속도로 재생하거나 일부를 건너뛰며 본다.
 - [운동에 관심이 없어 운동하지 않기](../docs/not-interested-in-exercise.md) 운동하지 않는 사람이 그 까닭으로 운동에 관심이 없다는 것을 든다.
 - [음식으로 상상 놀이하기](../docs/pretend-play-with-food.md) 아이가 밥을 먹으며 접시의 음식에 이야기를 붙여 상상 놀이를 한다.
