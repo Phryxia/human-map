@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 103 (추가)
-- 문서 1552, 큐 577, 열린 이슈 없음
+- 다음 칸 번호: 104 (검수)
+- 문서 1554, 큐 579, 열린 이슈 없음
 - 직전 검수 커밋: c61b91c
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -41,7 +41,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-27 17:55 | 79 | 추가 | 2 | 0 | df097c6 | new-year-bow-to-elders(결과 giving-new-years-money), settling-debts-before-new-year(대립 avoiding-creditors). 파편 7개 VERIFIED. 커밋 둘(16aad47, df097c6) |
 | 12-27 19:50 | 80 | 검수 | 5 | 2 | 5c331da | 불합격 2(comparing-lives-with-old-friends, giving-extra-to-customers), 고칠 것 3. 모두 이 칸에서 고침. Lean 통과. 같은 출처와 같은 커밋 문서 둘을 큐 p100 |
 | 12-27 21:52 | 81 | 추가 | 2 | 0 | ff94a0e | dropping-money-in-street-collection-boxes(대립 not-donating), new-clothes-for-holidays(결과 new-clothes-excitement). 파편 6개 VERIFIED. 커밋 둘(3921c8b, ff94a0e) |
 | 12-27 23:50 | 82 | 보수 | 3 | 1 | e5a4fdc | 큐 p100 둘과 보강. over-apologizing([^1] 파편 밖 장면, [^5] 직함을 뺌), denying-location-access(고칠 것 없음), settling-debts-before-new-year(1891·2026 매체). 새 파편 2개 VERIFIED. 커밋 둘(101afd2, e5a4fdc) |
@@ -65,3 +64,4 @@
 | 12-29 11:48 | 100 | 보수 | 3 | 0 | ea00954 | stamping-feet-in-the-cold(2018 매체), hunching-up-in-the-cold(2008 매체), hands-in-pockets-in-the-cold(2025 매체). 새 파편 3개 VERIFIED, 새 간선 없음. 커밋 셋 |
 | 12-29 13:55 | 101 | 추가 | 2 | 0 | 599fc2f | drawing-names-for-secret-gifts(결과 gift-choosing-anxiety, 근거 각주 없음), kissing-at-new-years-midnight(간선 없음). 둘 다 보강 큐 p50. 새해 첫 곡 고르기는 매체뿐이라 큐 p10. 파편 9개 VERIFIED. 커밋 둘(5bab090, 599fc2f) |
 | 12-29 15:49 | 102 | 보수 | 3 | 0 | a5769ef | admiring-ones-finished-work(2023 SNS, 큐 p50 처리), kissing-at-new-years-midnight(1844 문학), drawing-names-for-secret-gifts(2004 SNS). 새 파편 3개 VERIFIED, 새 간선 없음. 커밋 셋 |
+| 12-29 17:52 | 103 | 추가 | 2 | 0 | 5af84f6 | singing-auld-lang-syne-at-new-year(별칭 올드 랭 사인, 간선 없음), shouting-the-new-year-countdown(원인 gathering-outdoors-for-new-years-midnight, 근거 각주 없음). 둘 다 보강 큐 p50. 파편 8개 VERIFIED. 커밋 둘(03d5f3a, 5af84f6) |
