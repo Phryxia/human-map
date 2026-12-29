@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 105 (추가)
-- 문서 1554, 큐 580, 열린 이슈 없음
+- 다음 칸 번호: 106 (보수)
+- 문서 1556, 큐 582, 열린 이슈 없음
 - 직전 검수 커밋: a923db0
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -42,7 +42,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-27 21:52 | 81 | 추가 | 2 | 0 | ff94a0e | dropping-money-in-street-collection-boxes(대립 not-donating), new-clothes-for-holidays(결과 new-clothes-excitement). 파편 6개 VERIFIED. 커밋 둘(3921c8b, ff94a0e) |
 | 12-27 23:50 | 82 | 보수 | 3 | 1 | e5a4fdc | 큐 p100 둘과 보강. over-apologizing([^1] 파편 밖 장면, [^5] 직함을 뺌), denying-location-access(고칠 것 없음), settling-debts-before-new-year(1891·2026 매체). 새 파편 2개 VERIFIED. 커밋 둘(101afd2, e5a4fdc) |
 | 12-28 01:52 | 83 | 추가 | 2 | 0 | 7ab686b | clearing-snow-in-front-of-home(간선 없음), fireside-talk(간선 없음, 별칭 Firelight talk). 둘 다 보강 큐 p50. 파편 6개 VERIFIED. 커밋 둘(8a6ab66, 7ab686b) |
 | 12-28 03:53 | 84 | 보수 | 3 | 0 | 27c7210 | new-clothes-for-holidays(2011·2014·2023 매체, 결과 간선에 근거 각주), fireside-talk(1819 문학), clearing-snow-in-front-of-home(2010 매체, 2026 공공). 새 파편 6개 VERIFIED. 커밋 셋(01a56d8, 7d7c006, 27c7210) |
@@ -66,3 +65,4 @@
 | 12-29 15:49 | 102 | 보수 | 3 | 0 | a5769ef | admiring-ones-finished-work(2023 SNS, 큐 p50 처리), kissing-at-new-years-midnight(1844 문학), drawing-names-for-secret-gifts(2004 SNS). 새 파편 3개 VERIFIED, 새 간선 없음. 커밋 셋 |
 | 12-29 17:52 | 103 | 추가 | 2 | 0 | 5af84f6 | singing-auld-lang-syne-at-new-year(별칭 올드 랭 사인, 간선 없음), shouting-the-new-year-countdown(원인 gathering-outdoors-for-new-years-midnight, 근거 각주 없음). 둘 다 보강 큐 p50. 파편 8개 VERIFIED. 커밋 둘(03d5f3a, 5af84f6) |
 | 12-29 19:50 | 104 | 검수 | 5 | 4 | a923db0 | 불합격 4(hunching-up-in-the-cold, stamping-feet-in-the-cold, gift-choosing-anxiety, writing-last-years-date), 고칠 것 1. 모두 이 칸에서 고침. 요약 넷을 좁히고 각주 없는 간선 하나를 거둠. 같은 커밋 문서 하나를 큐 p100 |
+| 12-29 21:52 | 105 | 추가 | 2 | 0 | 6a842c5 | eating-and-playing-with-icicles(간선 없음), blowing-on-cold-hands(간선 없음). 둘 다 보강 큐 p50. 파편 10개 VERIFIED. 커밋 둘(be01e49, 6a842c5) |
