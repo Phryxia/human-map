@@ -36,7 +36,7 @@
 
 ## 결과
 
-- [선물 고르기 고민](gift-choosing-anxiety.md)
+없음.
 
 ## 대립
 
