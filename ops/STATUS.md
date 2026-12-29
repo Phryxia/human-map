@@ -1,7 +1,7 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 108 (보수)
+- 다음 칸 번호: 109 (추가)
 - 문서 1558, 큐 584, 열린 이슈 없음
 - 직전 검수 커밋: a923db0
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
@@ -42,7 +42,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-28 03:53 | 84 | 보수 | 3 | 0 | 27c7210 | new-clothes-for-holidays(2011·2014·2023 매체, 결과 간선에 근거 각주), fireside-talk(1819 문학), clearing-snow-in-front-of-home(2010 매체, 2026 공공). 새 파편 6개 VERIFIED. 커밋 셋(01a56d8, 7d7c006, 27c7210) |
 | 12-28 05:52 | 85 | 추가 | 2 | 0 | c69a8b7 | gathering-outdoors-for-new-years-midnight(상위 staying-up-to-see-the-new-year-in), watching-fireworks(간선 없음). 둘 다 보강 큐 p50. 파편 9개 VERIFIED. 커밋 둘(802803b, c69a8b7) |
 | 12-28 07:52 | 86 | 보수 | 3 | 0 | 9ca1ebb | watching-fireworks(1778 문학), gathering-outdoors-for-new-years-midnight(2020 학술), dropping-money-in-street-collection-boxes(2026 매체). 새 파편 3개 VERIFIED, 새 간선 없음. 커밋 둘(398f67c, 9ca1ebb) |
 | 12-28 09:54 | 87 | 추가 | 2 | 0 | 4654e99 | losing-one-glove(간선 없음), bathing-before-holidays(간선 없음). 둘 다 보강 큐 p50. 파편 7개 VERIFIED. 커밋 둘(fd6d339, 4654e99) |
@@ -66,3 +65,4 @@
 | 12-29 21:52 | 105 | 추가 | 2 | 0 | 6a842c5 | eating-and-playing-with-icicles(간선 없음), blowing-on-cold-hands(간선 없음). 둘 다 보강 큐 p50. 파편 10개 VERIFIED. 커밋 둘(be01e49, 6a842c5) |
 | 12-29 23:48 | 106 | 보수 | 3 | 1 | 98bc710 | 큐 p100 하나와 보수. drawing-names-for-secret-gifts(요약에서 숨긴다는 말을 뺌), shouting-the-new-year-countdown(받치는 파편 없는 원인 간선을 거둠), blowing-on-cold-hands(2023 매체). 새 파편 1개 VERIFIED. 커밋 셋 |
 | 12-30 01:56 | 107 | 추가 | 2 | 0 | 66bbf3a | lying-and-rolling-in-snow(별칭 snow angel, 간선 없음), sliding-on-ice(간선 없음). 눈 받아먹기는 SNS 한 종류뿐이라 큐 p10. 둘 다 보강 큐 p50. 파편 10개 VERIFIED. 커밋 둘(566ef81, 66bbf3a) |
+| 12-30 03:48 | 108 | 보수 | 3 | 0 | 4a817a2 | eating-and-playing-with-icicles(2003 매체), sliding-on-ice(2014 SNS), lying-and-rolling-in-snow(2021 SNS). 새 파편 3개 VERIFIED, 새 간선 없음 |
