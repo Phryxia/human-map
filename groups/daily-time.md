@@ -9,6 +9,7 @@
 - [같은 노래 반복해 듣기](../docs/listening-to-a-song-on-repeat.md) 음악을 듣는 사람이 마음에 드는 한 곡을 되풀이해 여러 번 듣는다.
 - [같은 메뉴만 주문하기](../docs/ordering-the-same-dish.md) 자주 가는 식당에 간 사람이 다른 메뉴를 맛볼 기회가 있어도 처음 먹었던 메뉴나 늘 먹던 메뉴를 다시 주문한다.
 - [걷기여행](../docs/walking-tours.md) 여가를 얻은 사람이 자연을 느끼거나 몸과 마음을 추스르려고 며칠씩 길을 걸으며 여행한다.
+- [고드름 떼어 먹거나 가지고 놀기](../docs/eating-and-playing-with-icicles.md) 사람이 매달린 고드름을 떼어 빨아 먹거나 칼처럼 휘두르며 논다.
 - [굽는 중에 오븐 문 열어 보기](../docs/peeking-into-the-oven.md) 오븐으로 음식을 굽는 사람이 다 익기 전에 오븐 문을 열고 안을 들여다본다.
 - [김 서린 유리에 손가락으로 쓰기](../docs/writing-on-fogged-glass.md) 김이나 성에가 낀 유리창이나 거울 앞에 선 사람이 손가락으로 이름이나 글귀, 그림을 쓴다.
 - [끼니 메뉴 고민](../docs/deciding-what-to-eat.md) 끼니때가 된 사람이 무엇을 먹을지 정하지 못해 고민한다.

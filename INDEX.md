@@ -104,6 +104,7 @@
 - [고객센터에서 상담원 바로 찾기](docs/wanting-a-human-agent.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [고기 실온 해동](docs/thawing-meat-at-room-temperature.md) ([건강과 위험](groups/health-and-safety.md))
 - [고데기 켜 둔 채 외출하기](docs/leaving-hair-straighteners-on.md) ([건강과 위험](groups/health-and-safety.md))
+- [고드름 떼어 먹거나 가지고 놀기](docs/eating-and-playing-with-icicles.md) ([시간과 하루 습관](groups/daily-time.md))
 - [고마움](docs/gratitude.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [고부 갈등](docs/mother-in-law-conflict.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [고스팅](docs/ghosting.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
