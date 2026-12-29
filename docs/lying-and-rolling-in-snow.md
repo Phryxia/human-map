@@ -18,6 +18,8 @@
 
 2020년 1월 방송 기사[^5]는 아이들이 눈밭을 뒹굴며 눈싸움을 한다고 전했다.
 
+2021년 2월 게시글[^6]의 글쓴이는 자기들이 눈뭉치를 던지고 snow angel 과 눈사람을 만들고 뛰고 파고 미끄러져 다녔다고 썼다.
+
 # 관계
 
 ## 상위
@@ -47,3 +49,4 @@
 [^3]: [매체] "누군가 눈밭에 드러누워 남긴 모습." — 「[겨울 걷기 길 | 태백고원700산소길] 따스한 햇살 더불어 '눈 카펫' 깔린 가락지길 한 바퀴」, 월간산, 2013-02-25, https://v.daum.net/v/20130225200812434, 2026-12-30 접속
 [^4]: [SNS] "laying on your back and swiping your arms to make snow angels" (등을 대고 누워 팔을 휘저어 snow angel 을 만드는 것) — Straight Dope Message Board 댓글, 2014-10-08, https://boards.straightdope.com/t/700630/34, 2026-12-30 접속
 [^5]: [매체] "아이들은 눈밭을 뒹굴며 눈싸움을 하고, 어른들도 추억 남기기에 여념이 없습니다." — 「"이제야 눈다운 눈"..겨울 축제 끝나자 펼쳐진 '설경'」, MBC, 2020-01-28, https://v.daum.net/v/20200128203712217, 2026-12-30 접속
+[^6]: [SNS] "We’ve thrown snowballs. We’ve made snow angels and snow people. We’ve ran and dug and slid around." (우리는 눈뭉치를 던졌다. snow angel 과 눈사람을 만들었다. 뛰고 파고 미끄러져 다녔다.) — Straight Dope Message Board 게시글, 2021-02-17, https://boards.straightdope.com/t/933080/1, 2026-12-30 접속
