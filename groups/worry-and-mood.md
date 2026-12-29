@@ -73,6 +73,7 @@
 - [들뜸](../docs/excitement.md) 기대되거나 반가운 일을 앞두거나 겪는 사람이 마음이 달아올라 그 일을 자꾸 생각하고 말한다.
 - [들킬까 두려워하기](../docs/fear-of-being-found-out.md) 거짓말을 하거나 잘못을 숨긴 사람이 그것이 드러날까 불안해한다.
 - [뜨개질로 마음 가라앉히기](../docs/knitting-to-calm-down.md) 걱정이나 불안 속에서 소식을 기다리는 사람이 뜨개질을 손에 잡고 마음을 가라앉힌다.
+- [마수걸이 따지기](../docs/first-sale-of-the-day-belief.md) 장사하는 사람이 그날 첫 손님이나 첫 거래가 하루 장사를 좌우한다고 여긴다.
 - [몸에 집중된 반복 행동](../docs/body-focused-repetitive-behavior.md) 사람이 손톱이나 피부, 머리카락을 되풀이해 물어뜯거나 뜯거나 당긴다.
   - [손톱 물어뜯기](../docs/nail-biting.md)
   - [피부와 딱지 뜯기](../docs/skin-picking.md)

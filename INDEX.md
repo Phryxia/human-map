@@ -417,6 +417,7 @@
 - [리바운드 연애](docs/rebound-relationship.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [리베이트 받지 않기](docs/rebate-slippage.md) ([돈과 소비](groups/money.md))
 - [리콜 수리 받지 않기](docs/ignoring-vehicle-recalls.md) ([길과 운전](groups/roads-and-driving.md))
+- [마수걸이 따지기](docs/first-sale-of-the-day-belief.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [마음속 예산 나누기](docs/mental-budgeting.md) ([돈과 소비](groups/money.md))
 - [마음에 드는 글귀 손으로 옮겨 적기](docs/copying-out-favorite-passages.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [마음에 들지 않는 선물에 기뻐하는 척하기](docs/feigning-delight-at-gifts.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
