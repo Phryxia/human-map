@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-29T06:49:19.616Z",
-  "nextSeq": 8879,
-  "stops": 590,
+  "savedAt": "2026-12-29T08:52:29.514Z",
+  "nextSeq": 8883,
+  "stops": 591,
   "items": [
     {
       "id": "12445d9f",
@@ -163,6 +163,22 @@
       "note": "파편 4(SNS 2001·2005·2013, 매체 2004), 간선 없음. 예비 문학 Dickens The Chimes gutenberg 653(초판 연도를 페이지에서 확인 못 함). 이웃 staying-up-to-see-the-new-year-in, gathering-outdoors-for-new-years-midnight",
       "createdAt": "2026-12-29T04:55:29.732Z",
       "seq": 8878
+    },
+    {
+      "id": "8d603e52",
+      "title": "singing-auld-lang-syne-at-new-year 보강",
+      "priority": 50,
+      "note": "파편 4(매체 2004, SNS 2006·2017·2018), 간선 없음. 학술·공공·문학 없음. 예비 매체 v.daum.net 20151228143304030(제목에 상호), 문학 gutenberg 316(새해 아님, 약함)",
+      "createdAt": "2026-12-29T08:52:08.983Z",
+      "seq": 8881
+    },
+    {
+      "id": "44a04987",
+      "title": "shouting-the-new-year-countdown 보강",
+      "priority": 50,
+      "note": "파편 4(SNS 2005·2014, 매체 2012·2023), 원인 gathering-outdoors-for-new-years-midnight(근거 각주 없음). 학술·공공·문학 없음. 예비 매체 v.daum.net 20110101095806280",
+      "createdAt": "2026-12-29T08:52:09.039Z",
+      "seq": 8882
     },
     {
       "id": "bffda60d",
