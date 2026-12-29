@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-29T18:49:01.837Z",
-  "nextSeq": 8895,
-  "stops": 596,
+  "savedAt": "2026-12-29T20:52:51.670Z",
+  "nextSeq": 8899,
+  "stops": 597,
   "items": [
     {
       "id": "12445d9f",
@@ -211,6 +211,22 @@
       "note": "파편 5(문학 Our Village 발행일 미상, 매체 1993·2016, SNS 2004·2006), 간선 없음. Our Village 초판 연도를 읽을 출처를 찾으면 발행일을 적는다. 학술·공공 없음. 예비 SNS straightdope 558923/67(2014)",
       "createdAt": "2026-12-29T16:56:36.659Z",
       "seq": 8894
+    },
+    {
+      "id": "2b0bd6a8",
+      "title": "eating-tangerines-in-winter 보강",
+      "priority": 50,
+      "note": "파편 4(매체 2008·2021·2023, 공공 2019), 간선 없음. SNS·문학·학술 없음, 2008 이전 없음. 위키문헌 김남천 경의록은 겨울을 말하지 않아 안 씀",
+      "createdAt": "2026-12-29T20:52:35.110Z",
+      "seq": 8897
+    },
+    {
+      "id": "6e90f6bc",
+      "title": "first-sale-of-the-day-belief 보강",
+      "priority": 50,
+      "note": "파편 3(SNS 2000, 매체 2015·2022), 간선 없음. 문학·학술 없음. 예비 SNS straightdope 35909/2(같은 글타래, 글쓴이 다름), 매체 v.daum.net 20180228181347529(제목의 낱말이 사람 이름인지 확인 필요). 이웃 superstitious-rituals. 위키문헌이 429 를 줘 김유정·채만식을 못 봄",
+      "createdAt": "2026-12-29T20:52:35.170Z",
+      "seq": 8898
     },
     {
       "id": "bffda60d",
