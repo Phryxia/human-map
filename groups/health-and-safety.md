@@ -150,6 +150,8 @@
 - [천둥 번개 속 바깥 활동 계속하기](../docs/staying-outdoors-in-thunderstorms.md) 천둥이 치고 번개가 보이는데도 사람들이 골프, 낚시, 등산 같은 바깥 활동을 이어 가거나 나무 밑으로 피한다.
 - [촛불 켜 둔 채 자리 비우기](../docs/leaving-candles-unattended.md) 초나 향초를 켠 사람이 불을 끄지 않고 방을 나가거나 잠든다.
 - [추운 날 주머니에 손 넣고 걷기](../docs/hands-in-pockets-in-the-cold.md) 사람이 추운 날 거리를 걸으며 손을 주머니에 찔러 넣고 걸음을 서두른다.
+- [추위에 발 구르기](../docs/stamping-feet-in-the-cold.md) 사람이 추운 곳에 서 있거나 기다릴 때 발을 구른다.
+- [추위에 어깨와 몸 움츠리기](../docs/hunching-up-in-the-cold.md) 사람이 추우면 어깨를 올려 움츠리고 팔다리를 몸 쪽으로 끌어당긴다.
 - [치료 부담감](../docs/treatment-burden.md) 오래 치료를 받는 환자가 약 먹기, 검사, 생활 바꾸기 같은 치료의 일을 짐으로 느낀다.
 - [치료비 걱정에 진료 미루기](../docs/skipping-care-due-to-cost.md) 아픈 사람이 진료비나 약값 부담 때문에 필요한 진료를 미루거나 받지 않거나 약을 줄인다.
 - [치실 거르기](../docs/skipping-flossing.md) 이를 닦는 사람이 치실을 매일 쓰지 않거나 거의 쓰지 않는다.

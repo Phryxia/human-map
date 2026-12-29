@@ -1381,6 +1381,8 @@
 - [추억이 담긴 물건 간직하기](docs/keeping-keepsakes.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [추운 날 주머니에 손 넣고 걷기](docs/hands-in-pockets-in-the-cold.md) ([건강과 위험](groups/health-and-safety.md))
 - [추운 아침 이불 속에 머물기](docs/lingering-in-bed-on-cold-mornings.md) ([시간과 하루 습관](groups/daily-time.md))
+- [추위에 발 구르기](docs/stamping-feet-in-the-cold.md) ([건강과 위험](groups/health-and-safety.md))
+- [추위에 어깨와 몸 움츠리기](docs/hunching-up-in-the-cold.md) ([건강과 위험](groups/health-and-safety.md))
 - [추위와 연료비 때문에 늦게까지 잠자리에 머물기](docs/staying-in-bed-to-keep-warm.md) ([돈과 소비](groups/money.md))
 - [추위와 연료비 때문에 일찍 잠자리에 들기](docs/going-to-bed-early-to-keep-warm.md) ([돈과 소비](groups/money.md))
 - [축의금 액수 저울질](docs/weighing-gift-money.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
