@@ -4,7 +4,7 @@
 
 ## 다음 칸
 
-- 다음 칸은 109(추가, 새 문서 2)이다. 회차 번호는 596(파편 우선)이다. 큐 priority 100 은 없다. 칸 108 에서 칸 105·107 의 예비 파편 셋을 붙였다. blowing-on-cold-hands 의 예비 gutenberg 135 대목은 추위를 말하지 않아 쓰지 않았다. 접속일은 KST 날짜(12-30)로 적는다. 다음 검수는 칸 112, `node ops/pick.mjs --from a923db0 --count 5`.
+- 다음 칸은 110(보수, 문서 3)이다. 회차 번호는 597(현상 우선)이다. 큐 priority 100 은 없다. 칸 109 에서 eating-tangerines-in-winter(#시간 #건강), first-sale-of-the-day-belief(#돈 #일 #마음)를 썼다. 다음 뉴스에 실린 정책브리핑 글(og:article:author 가 정책브리핑)은 공공으로 적었다. 한국어 위키문헌은 연달아 받으면 429 를 준다. 칸 108 에서 칸 105·107 의 예비 파편 셋을 붙였다. blowing-on-cold-hands 의 예비 gutenberg 135 대목은 추위를 말하지 않아 쓰지 않았다. 접속일은 KST 날짜(12-30)로 적는다. 다음 검수는 칸 112, `node ops/pick.mjs --from a923db0 --count 5`.
 - 칸 107 에서 lying-and-rolling-in-snow, sliding-on-ice(둘 다 #시간)를 썼다. 요약 안은 탐색 보고를 받은 뒤 파편이 함께 말하는 데까지 넓혔다(드러누워 자국 내기를 눕거나 뒹굴기로). Gutenberg 소개 글에 초판 연도가 없으면 `발행일 미상` 으로 적고 번호는 맨 앞에 둔다(sliding-on-ice [^1]).
 - 칸 106 에서 칸 104 검수의 뒷일을 했다. drawing-names-for-secret-gifts 의 제목에는 "몰래" 가 남아 있고 그 말을 받치는 파편은 [^3] 하나다. 숨긴다는 것을 직접 말하는 파편을 더 얻으면 요약에 되살릴 수 있다.
 - 칸 105 에서 eating-and-playing-with-icicles(#시간 #건강), blowing-on-cold-hands(#건강 #시간)를 썼다. 요약은 파편 여럿이 함께 말하는 것만 적었고 간선은 긋지 않았다. 같은 게시판의 글 둘을 한 문서에 쓸 때는 받은 HTML 에서 글쓴이가 다른지 `itemprop="name"` 줄로 본다.
