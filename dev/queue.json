@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-29T10:50:51.274Z",
-  "nextSeq": 8885,
-  "stops": 592,
+  "savedAt": "2026-12-29T12:52:21.322Z",
+  "nextSeq": 8889,
+  "stops": 593,
   "items": [
     {
       "id": "b4408077",
@@ -187,6 +187,22 @@
       "note": "파편 4(SNS 2005·2014, 매체 2012·2023), 원인 gathering-outdoors-for-new-years-midnight(근거 각주 없음). 학술·공공·문학 없음. 예비 매체 v.daum.net 20110101095806280",
       "createdAt": "2026-12-29T08:52:09.039Z",
       "seq": 8882
+    },
+    {
+      "id": "6e550822",
+      "title": "eating-and-playing-with-icicles 보강",
+      "priority": 50,
+      "note": "파편 5(SNS 2014 둘, 매체 2016·2023·2026), 간선 없음. 문학·학술·공공 없음, 2014 이전 없음. 예비 매체 v.daum.net 20030220023234224(2003, 산에서 고드름 따서 목 축임)",
+      "createdAt": "2026-12-29T12:52:02.417Z",
+      "seq": 8887
+    },
+    {
+      "id": "97039ad5",
+      "title": "blowing-on-cold-hands 보강",
+      "priority": 50,
+      "note": "파편 5(문학 1844, SNS 2004, 매체 2009·2016·2022), 간선 없음. 학술·공공 없음. 예비 문학 gutenberg 135(Les Misérables, blowing on his fingers), 매체 v.daum.net 20231217131647710, SNS straightdope 433950/5. 이웃 warming-cold-hands",
+      "createdAt": "2026-12-29T12:52:02.476Z",
+      "seq": 8888
     },
     {
       "id": "bffda60d",
