@@ -728,6 +728,7 @@
 - [새해 인사 단체 메시지 보내기](docs/mass-new-year-greeting-messages.md) ([선물, 대접과 예의](groups/gifts-and-hospitality.md))
 - [새해 자정에 입 맞추기](docs/kissing-at-new-years-midnight.md) ([시간과 하루 습관](groups/daily-time.md))
 - [새해 첫날 떡국 먹기](docs/eating-rice-cake-soup-at-new-year.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
+- [새해 카운트다운 함께 외치기](docs/shouting-the-new-year-countdown.md) ([시간과 하루 습관](groups/daily-time.md))
 - [새해 해돋이 보기](docs/watching-new-years-first-sunrise.md) ([시간과 하루 습관](groups/daily-time.md))
 - [새해맞이 대청소](docs/year-end-housecleaning.md) ([시간과 하루 습관](groups/daily-time.md))
 - [생각 때문에 잠 못 이루기](docs/lying-awake-thinking.md) ([걱정과 기분](groups/worry-and-mood.md))
