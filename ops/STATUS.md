@@ -1,7 +1,7 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 100 (보수)
+- 다음 칸 번호: 101 (추가)
 - 문서 1550, 큐 575, 열린 이슈 없음
 - 직전 검수 커밋: c61b91c
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
@@ -41,7 +41,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-27 11:54 | 76 | 보수 | 3 | 0 | a4e7159 | 큐 p50 셋. year-end-housecleaning(2008 SNS, 2015·2026 매체, 간선은 여전히 없음), dozing-off-at-work(2008 학술), clearing-browser-history(2016 매체). 새 파편 5개 VERIFIED. 커밋 둘(cf8b642, a4e7159) |
 | 12-27 13:54 | 77 | 추가 | 2 | 0 | 8c1e68f | new-year-fortune-telling(상위 consulting-fortune-tellers), new-year-quit-smoking-resolution(상위 making-new-years-resolutions, 결과 smoking-relapse). 파편 7개 VERIFIED. 커밋 둘(eb65a70, 8c1e68f) |
 | 12-27 15:51 | 78 | 보수 | 3 | 0 | 93fbe27 | 큐 p50 셋. denying-location-access(2020 학술), giving-extra-to-customers(2001 SNS, 2010 매체, 별칭 lagniappe), deleting-old-posts(맞는 파편 못 찾음). 새 파편 3개 VERIFIED |
 | 12-27 17:55 | 79 | 추가 | 2 | 0 | df097c6 | new-year-bow-to-elders(결과 giving-new-years-money), settling-debts-before-new-year(대립 avoiding-creditors). 파편 7개 VERIFIED. 커밋 둘(16aad47, df097c6) |
@@ -65,3 +64,4 @@
 | 12-29 05:57 | 97 | 추가 | 2 | 0 | 59fe856 | sealing-windows-for-winter(결과 not-ventilating-in-winter, 근거 각주 없음), hands-in-pockets-in-the-cold(간선 없음). 둘 다 보강 큐 p50. 내복 입기 꺼림은 둘째 종류가 없어 큐 p10. 파편 8개 VERIFIED. 커밋 둘(1c00515, 59fe856) |
 | 12-29 07:50 | 98 | 보수 | 4 | 0 | 7feca35 | 큐 p100 넷. writing-last-years-date(학술 파편을 2023 매체로 교체), loneliness(노스탤지어 간선 근거 각주 뗌), finding-one-sided-games-dull 과 believing-the-past-was-better 는 대조해 고칠 것 없음. 새 파편 1개 VERIFIED. 커밋 둘 |
 | 12-29 09:51 | 99 | 추가 | 2 | 0 | 0310c3a | hunching-up-in-the-cold(별칭 hurple, 간선 없음), stamping-feet-in-the-cold(간선 없음). 둘 다 보강 큐 p50. 파편 7개 VERIFIED. 커밋 둘(c280520, 0310c3a) |
+| 12-29 11:48 | 100 | 보수 | 3 | 0 | ea00954 | stamping-feet-in-the-cold(2018 매체), hunching-up-in-the-cold(2008 매체), hands-in-pockets-in-the-cold(2025 매체). 새 파편 3개 VERIFIED, 새 간선 없음. 커밋 셋 |
