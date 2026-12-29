@@ -1,9 +1,17 @@
 {
   "version": 1,
-  "savedAt": "2026-12-29T08:52:29.514Z",
-  "nextSeq": 8883,
-  "stops": 591,
+  "savedAt": "2026-12-29T10:50:51.274Z",
+  "nextSeq": 8885,
+  "stops": 592,
   "items": [
+    {
+      "id": "b4408077",
+      "title": "drawing-names-for-secret-gifts 대조",
+      "priority": 100,
+      "note": "검수 2026-12-29 gift-choosing-anxiety 와 같은 커밋(5bab090). 요약의 '누가 주는지 숨긴 채' 와 파편 여섯을 견준다",
+      "createdAt": "2026-12-29T10:50:34.506Z",
+      "seq": 8884
+    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
