@@ -1476,6 +1476,7 @@
 - [학습된 무력감](docs/learned-helplessness.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [한 사람이 나서면 따라 돕기](docs/helping-after-first-helper.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [한 해 마지막 밤 거리에 모여 새해 맞기](docs/gathering-outdoors-for-new-years-midnight.md) ([시간과 하루 습관](groups/daily-time.md))
+- [한겨울에도 찬 음료 마시기](docs/cold-drinks-in-winter.md) ([시간과 하루 습관](groups/daily-time.md))
 - [한숨 쉬기](docs/sighing.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [할 말 미리 연습하기](docs/rehearsing-what-to-say.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [할 말을 몰라 아픈 사람과 유족 피하기](docs/avoiding-the-grieving-and-ill.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
