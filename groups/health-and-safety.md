@@ -149,6 +149,7 @@
 - [처방약 나눠 먹기](../docs/sharing-prescription-medicine.md) 자기에게 처방된 약을 가족이나 친구에게 나눠 주거나 남이 처방받은 약을 얻어 먹는다.
 - [천둥 번개 속 바깥 활동 계속하기](../docs/staying-outdoors-in-thunderstorms.md) 천둥이 치고 번개가 보이는데도 사람들이 골프, 낚시, 등산 같은 바깥 활동을 이어 가거나 나무 밑으로 피한다.
 - [촛불 켜 둔 채 자리 비우기](../docs/leaving-candles-unattended.md) 초나 향초를 켠 사람이 불을 끄지 않고 방을 나가거나 잠든다.
+- [추운 날 얇게 입고 다니기](../docs/dressing-lightly-in-the-cold.md) 사람이 추운 날에도 외투를 입지 않거나 얇고 짧은 옷차림으로 다닌다.
 - [추운 날 주머니에 손 넣고 걷기](../docs/hands-in-pockets-in-the-cold.md) 사람이 추운 날 거리를 걸으며 손을 주머니에 찔러 넣고 걸음을 서두른다.
 - [추위에 발 구르기](../docs/stamping-feet-in-the-cold.md) 사람이 추위 속에서 기다리거나 서성이며 발을 구른다.
 - [추위에 어깨와 몸 움츠리기](../docs/hunching-up-in-the-cold.md) 사람이 추우면 어깨와 몸을 움츠린다.

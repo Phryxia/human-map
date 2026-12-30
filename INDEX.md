@@ -1388,6 +1388,7 @@
 - [초인종 소리에 겁먹기](docs/startled-by-doorbell.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [촛불 켜 둔 채 자리 비우기](docs/leaving-candles-unattended.md) ([건강과 위험](groups/health-and-safety.md))
 - [추억이 담긴 물건 간직하기](docs/keeping-keepsakes.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
+- [추운 날 얇게 입고 다니기](docs/dressing-lightly-in-the-cold.md) ([건강과 위험](groups/health-and-safety.md))
 - [추운 날 주머니에 손 넣고 걷기](docs/hands-in-pockets-in-the-cold.md) ([건강과 위험](groups/health-and-safety.md))
 - [추운 아침 이불 속에 머물기](docs/lingering-in-bed-on-cold-mornings.md) ([시간과 하루 습관](groups/daily-time.md))
 - [추위에 발 구르기](docs/stamping-feet-in-the-cold.md) ([건강과 위험](groups/health-and-safety.md))
