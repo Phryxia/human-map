@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 122 (보수)
-- 문서 1572, 큐 601, 열린 이슈 없음
+- 다음 칸 번호: 123 (추가)
+- 문서 1572, 큐 599, 열린 이슈 없음
 - 직전 검수 커밋: 162e1aa
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -44,7 +44,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-29 07:50 | 98 | 보수 | 4 | 0 | 7feca35 | 큐 p100 넷. writing-last-years-date(학술 파편을 2023 매체로 교체), loneliness(노스탤지어 간선 근거 각주 뗌), finding-one-sided-games-dull 과 believing-the-past-was-better 는 대조해 고칠 것 없음. 새 파편 1개 VERIFIED. 커밋 둘 |
 | 12-29 09:51 | 99 | 추가 | 2 | 0 | 0310c3a | hunching-up-in-the-cold(별칭 hurple, 간선 없음), stamping-feet-in-the-cold(간선 없음). 둘 다 보강 큐 p50. 파편 7개 VERIFIED. 커밋 둘(c280520, 0310c3a) |
 | 12-29 11:48 | 100 | 보수 | 3 | 0 | ea00954 | stamping-feet-in-the-cold(2018 매체), hunching-up-in-the-cold(2008 매체), hands-in-pockets-in-the-cold(2025 매체). 새 파편 3개 VERIFIED, 새 간선 없음. 커밋 셋 |
 | 12-29 13:55 | 101 | 추가 | 2 | 0 | 599fc2f | drawing-names-for-secret-gifts(결과 gift-choosing-anxiety, 근거 각주 없음), kissing-at-new-years-midnight(간선 없음). 둘 다 보강 큐 p50. 새해 첫 곡 고르기는 매체뿐이라 큐 p10. 파편 9개 VERIFIED. 커밋 둘(5bab090, 599fc2f) |
@@ -68,3 +67,4 @@
 | 12-31 01:49 | 119 | 추가 | 2 | 0 | 7c87132 | opening-umbrella-indoors-belief(간선 없음), whistling-at-night-belief(간선 없음). 둘 다 보강 큐 p50. 탐색은 서브 에이전트 없이 직접 함. 파편 8개 VERIFIED. 커밋 둘(915268b, 7c87132) |
 | 12-31 03:51 | 120 | 검수 | 6 | 6 | 162e1aa | 불합격 6(뽑은 다섯과 지난 검수에서 고친 blowing-on-cold-hands). 요약, 별칭, 전언 꼴, 번역을 이 칸에서 고침. blowing-on-cold-hands 는 파편 하나를 거두고 제목을 바꿈. 재검 둘을 큐 p100 |
 | 12-31 05:51 | 121 | 추가 | 2 | 0 | 0977060 | drumming-fingers(상위 fidgeting, 파편 2), rubbing-hands-in-the-cold(간선 없음). 둘 다 보강 큐 p50. 탐색은 직접 함. 파편 6개 VERIFIED. 커밋 둘(7a26881, 0977060) |
+| 12-31 07:48 | 122 | 보수 | 4 | 3 | 8beecff | 큐 p100 재검 넷. folding-page-corners([^2] 의 gave up 을 읽기를 그만둔 것으로 잘못 옮긴 문장), opening-umbrella-indoors-belief(요약 임자말, "구전을 모은"), whistling-at-night-belief(제목이 파편 하나의 뱀으로 좁았음)를 고침. string-around-the-finger 는 고칠 것 없음 |
