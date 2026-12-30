@@ -51,7 +51,7 @@
   - [접시 비우기 압박](../docs/clean-plate-pressure.md)
 - [볕 드는 자리 찾아 앉기](../docs/sitting-in-sunny-spots.md) 사람이 볕이 드는 자리로 옮겨 가거나 그런 자리에 앉아 있다.
 - [봄맞이 대청소](../docs/spring-cleaning.md) 겨울이 지나고 봄이 온 것을 느낀 사람이 집 안의 먼지와 묵은 때를 한꺼번에 치우는 대청소를 한다.
-- [불 바라보기](../docs/gazing-into-the-fire.md) 사람이 타는 불을 바라본다.
+- [불 바라보기](../docs/gazing-into-the-fire.md) 사람이 불을 바라본다.
 - [불 쑤석이기](../docs/poking-the-fire.md) 난롯불이나 모닥불 앞에 앉은 사람이 타는 불을 자꾸 들쑤시고 손본다.
 - [불가에 모여 앉아 이야기하기](../docs/fireside-talk.md) 사람들이 저녁이나 밤에 불 둘레에 모여 앉아 이야기를 나눈다.
 - [불과 전자제품 켜 두기](../docs/leaving-lights-on.md) 방을 나가거나 기기를 다 쓴 사람이 불이나 전자제품을 끄지 않고 켜 둔다.
@@ -88,7 +88,6 @@
 - [안경 벗어 닦기](../docs/wiping-glasses-to-buy-time.md) 마음이 흔들리거나 시간을 끌고 싶은 안경 쓴 사람이 안경을 벗어 닦으며 뜸을 들인다.
 - [알람 끄고 다시 잠들기](../docs/snoozing-the-alarm.md) 아침에 알람을 들은 사람이 알람을 끄거나 미루고 다시 잠든다.
 - [언 손 녹이기](../docs/warming-cold-hands.md) 손이 찬 사람이 불 앞에 손을 내밀거나 따뜻한 잔을 감싸 쥐어 손을 녹인다.
-- [언 손에 입김 불기](../docs/blowing-on-cold-hands.md) 사람이 추울 때 손에 입김을 분다.
 - [얼음 위에서 미끄럼 지치기](../docs/sliding-on-ice.md) 사람이 얼음 위에서 미끄러지며 논다.
 - [영상 배속 시청](../docs/speed-watching-videos.md) 영상을 보는 사람이 강의나 드라마, 동영상을 표준보다 빠른 속도로 재생하거나 일부를 건너뛰며 본다.
 - [운동에 관심이 없어 운동하지 않기](../docs/not-interested-in-exercise.md) 운동하지 않는 사람이 그 까닭으로 운동에 관심이 없다는 것을 든다.
@@ -114,6 +113,7 @@
 - [첫날 밤 효과](../docs/first-night-effect.md) 낯선 곳에서 처음 자는 사람이 그 밤에 쉽게 잠들지 못하거나 잠을 자주 깬다.
 - [첫눈 반기기](../docs/welcoming-first-snow.md) 그해 처음 내리는 눈을 본 사람이 들떠 걸음을 멈추거나 밖으로 나가 눈을 보고 사진을 찍는다.
 - [추운 아침 이불 속에 머물기](../docs/lingering-in-bed-on-cold-mornings.md) 추운 아침에 잠이 깬 사람이 따뜻한 이불 속에 더 있고 싶어 일어나기를 미룬다.
+- [추울 때 손에 입김 불기](../docs/blowing-on-cold-hands.md) 사람이 추울 때 손에 입김을 분다.
 - [출국 직전 여권 만료 알아채기](../docs/late-passport-expiry-check.md) 해외여행을 앞둔 사람이 여권 유효기간을 미리 확인하지 않다가 출발이 가까워서야 또는 출국 공항에서 여권이 만료됐거나 기간이 모자란 것을 알아챈다.
 - [크리스마스트리 꾸미기](../docs/decorating-the-christmas-tree.md) 사람이 크리스마스를 앞두고 집에 트리를 세워 장식을 달고 철이 지나면 걷는다.
 - [텃밭 가꾸기](../docs/vegetable-gardening.md) 도시에 사는 사람이 작은 텃밭에 작물을 심어 가꾸며 자라는 것을 보고 뿌듯해한다.

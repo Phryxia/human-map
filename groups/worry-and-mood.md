@@ -7,7 +7,7 @@
 - [13일의 금요일 꺼리기](../docs/avoiding-friday-the-13th.md) 13일의 금요일을 불길하게 여기는 사람이 그날 길을 나서는 일을 꺼리거나 불안해한다.
 - [가구 배치 바꾸기](../docs/rearranging-furniture.md) 기분이 가라앉거나 답답한 사람이 쓰던 방의 가구 자리를 옮긴다.
 - [거미와 벌레 무서움](../docs/fear-of-spiders-and-insects.md) 거미나 바퀴벌레 같은 작은 생물을 본 사람이 겁에 질려 움츠러들거나 그 자리를 피한다.
-- [거울이 깨지면 나쁜 일이 온다는 믿음](../docs/breaking-mirror-belief.md) 사람이 거울이 깨지면 나쁜 일이 온다고 여긴다.
+- [거울이 깨지면 나쁜 일이 온다는 믿음](../docs/breaking-mirror-belief.md) 사람은 거울이 깨지면 나쁜 일이 온다고 여긴다.
 - [건강 불안](../docs/health-anxiety.md) 사람이 뚜렷한 근거 없이 자기가 심각한 병에 걸렸거나 걸릴 것이라고 걱정한다.
   - [건강 안심 구하기](../docs/health-reassurance-seeking.md)
   - [여러 병원 전전하기](../docs/doctor-shopping.md)
@@ -81,7 +81,7 @@
 - [무서운 장면 앞에서 눈 가리기](../docs/covering-eyes-at-frightening-sights.md) 사람이 보기 두렵거나 끔찍한 장면 앞에서 손으로 눈을 가리거나 고개를 돌린다.
 - [무서움 즐기기](../docs/recreational-fear.md) 사람들이 공포 영화나 귀신의 집처럼 안전한 자리에서 일부러 무서운 것을 찾아 겪으며 즐거워한다.
 - [문과 전기 기구 다시 확인하기](../docs/rechecking-door-and-stove.md) 집을 나서거나 잠자리에 드는 사람이 문을 잠갔는지나 기구를 껐는지 이미 확인하고도 그것을 다시 확인한다.
-- [문지방 밟으면 재수 없다는 믿음](../docs/stepping-on-threshold-belief.md) 사람이 문지방을 밟으면 재수가 없거나 복이 나간다고 말한다.
+- [문지방 밟으면 재수 없다는 믿음](../docs/stepping-on-threshold-belief.md) 사람들은 문지방을 밟으면 재수가 없거나 복이 나간다고 말한다.
 - [물건 잃어버릴까 하는 불안](../docs/fear-of-losing-things.md) 사람이 지갑, 휴대폰, 카드 같은 소지품을 지니고 다니며 그것을 떨어뜨리거나 두고 와서 잃어버릴까 걱정한다.
 - [미래 불안](../docs/future-anxiety.md) 앞날을 생각하는 사람이 아직 일어나지 않은 나쁜 일이 일어날까 봐 오래 걱정한다.
 - [미칠까 두려워하기](../docs/fear-of-going-mad.md) 어떤 사람은 자기가 정신을 잃고 미쳐 갈까 두려워한다.
@@ -106,7 +106,7 @@
 - [생각하려고 걷기](../docs/walking-to-think.md) 사람이 생각을 정리하거나 마음을 가라앉히려고 밖으로 나가 걷는다.
 - [생일 우울](../docs/birthday-blues.md) 생일을 맞은 사람이 기뻐하기보다 울적해한다.
 - [성적 압박](../docs/grade-pressure.md) 시험과 성적을 앞둔 학생이 좋은 성적을 내야 한다는 무거운 압박을 느낀다.
-- [소금 쏟으면 불길하다는 믿음](../docs/spilling-salt-belief.md) 사람이 소금을 쏟는 것을 불길하게 여기거나, 쏟은 소금을 어깨 너머로 던진다.
+- [소금 쏟으면 불길하다는 믿음](../docs/spilling-salt-belief.md) 사람이 소금을 쏟는 것을 불길하게 여기거나, 소금을 쏟으면 소금을 어깨 너머로 던진다.
 - [쉬는 데 죄책감 느끼기](../docs/guilt-about-resting.md) 쉬거나 아무것도 하지 않고 시간을 보낸 사람이 해야 할 일을 하지 않았다는 죄책감을 느낀다.
 - [스포일러 찾아보기](../docs/seeking-spoilers.md) 영화, 드라마, 책을 접하는 사람이 작품을 다 보기 전에 줄거리와 결말을 스스로 찾아 미리 알아 둔다.
   - [결말 먼저 읽기](../docs/reading-the-ending-first.md)
