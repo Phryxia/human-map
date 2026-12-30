@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 117 (추가)
-- 문서 1566, 큐 592, 열린 이슈 없음
+- 다음 칸 번호: 118 (보수)
+- 문서 1568, 큐 594, 열린 이슈 없음
 - 직전 검수 커밋: bb99b05
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -43,7 +43,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-28 21:52 | 93 | 추가 | 2 | 0 | 1cb39ac | distrusting-weather-forecasts(파편 3, 간선 없음), feeling-low-at-night(파편 3, 간선 없음). 둘 다 보강 큐 p50. 같은 출처 5개 경고가 나와 Gutenberg 308 파편은 뺌. 파편 6개 VERIFIED. 커밋 둘(d02583a, 1cb39ac) |
 | 12-28 23:52 | 94 | 보수 | 3 | 0 | 8a06dd7 | feeling-low-at-night(1897 판 문학), distrusting-weather-forecasts(2020 매체), bathing-before-holidays(2016·2020 매체). 새 파편 4개 VERIFIED, 새 간선 없음. 커밋 셋 |
 | 12-29 01:53 | 95 | 추가 | 2 | 0 | c6eff23 | writing-last-years-date(파편 2, 간선 없음), exchanging-new-year-blessings(원인 new-year-bow-to-elders, 근거 각주 없음). 둘 다 보강 큐 p50. 파편 6개 VERIFIED. 커밋 둘(a0913f3, c6eff23) |
 | 12-29 03:50 | 96 | 검수 | 5 | 3 | c61b91c | 불합격 3(writing-last-years-date, nostalgia, letting-others-win), 고칠 것 2. 문장과 간선 근거는 이 칸에서 고침. writing-last-years-date 학술 파편 교체와 같은 커밋 문서 둘, loneliness 간선 근거를 큐 p100 |
@@ -67,3 +66,4 @@
 | 12-30 15:49 | 114 | 보수 | 3 | 3 | cbf9567 | 큐 p100 둘과 보수 하나. hunching-up-in-the-cold(요약의 "어깨와 몸" 을 "어깨나 몸" 으로), shouting-the-new-year-countdown(요약의 "남은 초를 소리 내어 센다" 를 "카운트다운을 한다" 로), dressing-lightly-in-the-cold(추위를 말하지 않는 [^1] 을 빼고 2024 매체를 더함, 요약에서 외투를 뺌). 새 파편 1개 VERIFIED |
 | 12-30 17:53 | 115 | 추가 | 2 | 0 | 90c5051 | string-around-the-finger(간선 없음), stepping-on-threshold-belief(간선 없음). 둘 다 보강 큐 p50. 파편 7개 VERIFIED. 커밋 둘(73919cb, 90c5051) |
 | 12-30 19:48 | 116 | 보수 | 3 | 2 | 2615539 | 새 문서 넷의 요약과 별칭을 파편과 다시 견줌. eating-tangerines-in-winter(한 면만 이르는 별칭을 거둠), first-sale-of-the-day-belief(거래의 이름인 별칭을 거두고 [^2] 문장을 고침), sliding-on-ice([^5] 문장의 "그것" 을 안경으로). cold-drinks-in-winter 는 고칠 것 없음. 새 파편 없음 |
+| 12-30 21:57 | 117 | 추가 | 2 | 0 | 8642c98 | spilling-salt-belief(간선 없음), breaking-mirror-belief(간선 없음). 둘 다 보강 큐 p50. 200자 넘은 학술 파편 하나를 같은 책의 다른 문장으로 바꿈. 파편 9개 VERIFIED. 커밋 둘(e6fbeef, 8642c98) |
