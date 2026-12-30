@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-30T18:52:06.172Z",
-  "nextSeq": 8929,
-  "stops": 608,
+  "savedAt": "2026-12-30T20:52:12.312Z",
+  "nextSeq": 8933,
+  "stops": 609,
   "items": [
     {
       "id": "39e59a61",
@@ -323,6 +323,22 @@
       "note": "파편 4(공공 발행일 미상, 매체 2017·2018·2020), 간선 없음. 종류 둘뿐이고 2017 이전 없음. SNS·문학·학술 없음. 예비 매체 v.daum.net 20220722083016825, 20210903175150615, 공공 seongnam.grandculture.net GC00100479(집안에서는 휘파람을 못 불게 한다). 영어권은 뼈대가 달라(악마, 극장, 바람 부르기) 넣지 않음. gutenberg 53915 에 휘파람과 악마 대목",
       "createdAt": "2026-12-30T16:49:45.695Z",
       "seq": 8923
+    },
+    {
+      "id": "de78bd4f",
+      "title": "drumming-fingers 보강",
+      "priority": 50,
+      "note": "파편 2(문학 1890, SNS 2010)뿐. 매체·학술 없음. [^2] 는 인용 안 they 가 누구인지 없다(손님들이 두드린다는 절만 쓴다). 예비 SNS straightdope 632145/1(남편이 탁자를 두드릴 때), 353506/7. 한국어 기사는 다음 검색에서 못 얻음",
+      "createdAt": "2026-12-30T20:51:56.130Z",
+      "seq": 8931
+    },
+    {
+      "id": "837a4cc6",
+      "title": "rubbing-hands-in-the-cold 보강",
+      "priority": 50,
+      "note": "파편 4(문학 1841, 매체 2014·2026·2026), 간선 없음. 예비 매체 v.daum.net 20100208103110492(오마이뉴스), 20261230174332974, 문학 gutenberg 653(blowing-on-cold-hands 와 같은 대목). 이웃 blowing-on-cold-hands, warming-cold-hands, hunching-up-in-the-cold",
+      "createdAt": "2026-12-30T20:51:56.187Z",
+      "seq": 8932
     },
     {
       "id": "bffda60d",
