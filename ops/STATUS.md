@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 113 (추가)
-- 문서 1562, 큐 590, 열린 이슈 없음
+- 다음 칸 번호: 114 (보수)
+- 문서 1564, 큐 592, 열린 이슈 없음
 - 직전 검수 커밋: bb99b05
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -43,7 +43,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-28 13:52 | 89 | 추가 | 2 | 0 | c00cc8a | walking-gingerly-on-ice(파편 5, 간선 없음), sitting-in-sunny-spots(파편 2, 간선 없음). 둘 다 보강 큐 p50. 파편 7개 VERIFIED. 커밋 둘(69c09c4, c00cc8a) |
 | 12-28 15:52 | 90 | 보수 | 3 | 0 | 02df137 | over-apologizing([^1] 을 같은 작품의 사과 대목으로 바꿈), gathering-outdoors-for-new-years-midnight(현상을 받치지 못하는 학술 파편 뺌), sitting-in-sunny-spots(2017·2019 매체). 새 파편 3개 VERIFIED, 새 간선 없음. 큐 p100 둘 처리 |
 | 12-28 17:52 | 91 | 추가 | 2 | 0 | 1516547 | finding-one-sided-games-dull(결과 letting-others-win), believing-the-past-was-better(원인 nostalgia). 근거 각주 없음. 둘 다 파편 2개뿐이라 보강 큐 p50. 파편 4개 VERIFIED. 커밋 둘(8777aae, 1516547) |
 | 12-28 19:51 | 92 | 보수 | 3 | 0 | 160f804 | believing-the-past-was-better(1822 문학, 1848·2022 학술), finding-one-sided-games-dull(2023 학술, 2024 SNS), walking-gingerly-on-ice(2026 공공). 새 파편 6개 VERIFIED, 새 간선 없음. 커밋 셋 |
@@ -67,3 +66,4 @@
 | 12-30 07:49 | 110 | 보수 | 3 | 0 | 1c50cac | hunching-up-in-the-cold(2024 매체), stamping-feet-in-the-cold(2013 매체), shouting-the-new-year-countdown(2011 매체). 새 파편 3개 VERIFIED, 새 간선 없음 |
 | 12-30 09:51 | 111 | 추가 | 2 | 0 | b407515 | dressing-lightly-in-the-cold(간선 없음), cold-drinks-in-winter(별칭 얼죽아, 간선 없음). 둘 다 보강 큐 p50. 파편 8개 VERIFIED. 커밋 둘(6eb71b3, b407515) |
 | 12-30 11:51 | 112 | 검수 | 5 | 5 | bb99b05 | 불합격 5(eating-and-playing-with-icicles, lying-and-rolling-in-snow, stamping-feet-in-the-cold, blowing-on-cold-hands, gathering-outdoors-for-new-years-midnight). 모두 이 칸에서 고침. 요약 넷을 좁히고 별칭 하나, 파편 하나, 상위 간선 하나를 거둠. 같은 커밋 문서 둘을 큐 p100 |
+| 12-30 13:52 | 113 | 추가 | 2 | 0 | 98a111a | gazing-into-the-fire(별칭 불멍, 간선 없음), folding-page-corners(간선 없음). 둘 다 보강 큐 p50. 파편 9개 VERIFIED. 커밋 둘(e93fb02, 98a111a) |
