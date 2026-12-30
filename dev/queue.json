@@ -1,25 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-30T04:52:38.390Z",
+  "savedAt": "2026-12-30T06:49:37.386Z",
   "nextSeq": 8911,
-  "stops": 601,
+  "stops": 602,
   "items": [
-    {
-      "id": "225d911e",
-      "title": "hunching-up-in-the-cold 대조",
-      "priority": 100,
-      "note": "검수 2026-12-30 stamping-feet-in-the-cold 와 같은 커밋(1c50cac). [^6] 이 요약을 받치는지 본다",
-      "createdAt": "2026-12-30T02:51:44.757Z",
-      "seq": 8905
-    },
-    {
-      "id": "35788f34",
-      "title": "shouting-the-new-year-countdown 대조",
-      "priority": 100,
-      "note": "검수 2026-12-30 stamping-feet-in-the-cold(1c50cac), gathering-outdoors-for-new-years-midnight(8b1ed0a)와 같은 커밋. [^2] 가 요약의 소리 내어 함께 센다를 받치는지 본다",
-      "createdAt": "2026-12-30T02:51:44.808Z",
-      "seq": 8906
-    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
