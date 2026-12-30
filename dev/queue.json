@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-30T06:49:37.386Z",
-  "nextSeq": 8911,
-  "stops": 602,
+  "savedAt": "2026-12-30T08:53:52.652Z",
+  "nextSeq": 8915,
+  "stops": 603,
   "items": [
     {
       "id": "12445d9f",
@@ -259,6 +259,22 @@
       "note": "파편 5(문학 1599·1611, SNS 2001·2006, 매체 2016), 간선 없음. 학술·공공 없음. 읽던 자리 표시를 말하는 한국어 기사는 제목에 인명·상호가 있어 못 씀. 예비 문학 gutenberg 2638(The Idiot, 초판 연도 미확인), SNS straightdope 423848/134(남이 접는 것을 꺼림, 대립 문서 후보), 매체 v.daum.net 20090406153513914. 이웃 writing-in-book-margins, defacing-library-books",
       "createdAt": "2026-12-30T04:52:21.903Z",
       "seq": 8910
+    },
+    {
+      "id": "baa24088",
+      "title": "string-around-the-finger 보강",
+      "priority": 50,
+      "note": "파편 3(SNS 2004·2007, 학술 2017), 간선 없음. 문학·매체·공공 없음, 2004 이전 없음. Gutenberg 199권에 기억 보조 뜻의 매듭·실 대목 없었음. 손수건 매듭은 파편을 못 얻어 요약에 넣지 않음. 예비 SNS straightdope 193586/3, 328947/8. 대립 후보 prospective-memory-failure",
+      "createdAt": "2026-12-30T08:53:35.246Z",
+      "seq": 8913
+    },
+    {
+      "id": "04d60233",
+      "title": "stepping-on-threshold-belief 보강",
+      "priority": 50,
+      "note": "파편 4(공공 발행일 미상, 학술 1896, 매체 2012·2017), 간선 없음. SNS·문학 없음. 예비 매체 v.daum.net 20210115141901462, 20141111205009087(대학생 금기담 인지도 조사), 공공 hadong.grandculture.net GC03401052, 같은 학술서의 페르시아 대목. 한겨레 20050407063410327 은 제목과 본문이 어긋나 못 씀. 상위 후보 superstitious-rituals 는 의례가 아니라 긋지 않음",
+      "createdAt": "2026-12-30T08:53:35.304Z",
+      "seq": 8914
     },
     {
       "id": "bffda60d",
