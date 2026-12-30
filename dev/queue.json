@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-30T02:52:24.372Z",
-  "nextSeq": 8907,
-  "stops": 600,
+  "savedAt": "2026-12-30T04:52:38.390Z",
+  "nextSeq": 8911,
+  "stops": 601,
   "items": [
     {
       "id": "225d911e",
@@ -259,6 +259,22 @@
       "note": "파편 5(SNS 2002·2010, 매체 2019 둘·2026), 간선 없음. 학술·공공·문학 없음. 예비 SNS straightdope 311110/12(2005), 매체 v.daum.net 20261221060605496. 다음 뉴스 검색에 sd, ed, period=u 를 붙이면 옛 기사가 나온다",
       "createdAt": "2026-12-30T00:51:48.345Z",
       "seq": 8902
+    },
+    {
+      "id": "34903cbb",
+      "title": "gazing-into-the-fire 보강",
+      "priority": 50,
+      "note": "파편 4(문학 1848·1855, 매체 2020, SNS 2025), 간선 없음. 학술·공공 없음, 1855~2020 사이 없음. zoning-out 이 불멍을 별칭으로 가진다. 상위로 그으려면 멍함을 말하는 파편이 더 필요. 예비 매체 v.daum.net 20200911000432113, 20261206073236882, SNS straightdope 1024919/31(계정 미확인). Gutenberg 768, 4276, 1400, 6688 은 넷씩 써서 못 씀",
+      "createdAt": "2026-12-30T04:52:21.846Z",
+      "seq": 8909
+    },
+    {
+      "id": "fdd9fd67",
+      "title": "folding-page-corners 보강",
+      "priority": 50,
+      "note": "파편 5(문학 1599·1611, SNS 2001·2006, 매체 2016), 간선 없음. 학술·공공 없음. 읽던 자리 표시를 말하는 한국어 기사는 제목에 인명·상호가 있어 못 씀. 예비 문학 gutenberg 2638(The Idiot, 초판 연도 미확인), SNS straightdope 423848/134(남이 접는 것을 꺼림, 대립 문서 후보), 매체 v.daum.net 20090406153513914. 이웃 writing-in-book-margins, defacing-library-books",
+      "createdAt": "2026-12-30T04:52:21.903Z",
+      "seq": 8910
     },
     {
       "id": "bffda60d",
