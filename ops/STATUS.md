@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 111 (추가)
-- 문서 1560, 큐 586, 열린 이슈 없음
+- 다음 칸 번호: 112 (검수)
+- 문서 1562, 큐 588, 열린 이슈 없음
 - 직전 검수 커밋: a923db0
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -42,7 +42,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-28 09:54 | 87 | 추가 | 2 | 0 | 4654e99 | losing-one-glove(간선 없음), bathing-before-holidays(간선 없음). 둘 다 보강 큐 p50. 파편 7개 VERIFIED. 커밋 둘(fd6d339, 4654e99) |
 | 12-28 11:50 | 88 | 검수 | 5 | 2 | f59fa93 | 불합격 2(staying-up-to-see-the-new-year-in, over-apologizing: 간선 근거 각주가 파편보다 넓음), 고칠 것 3. 문장은 이 칸에서 고침. over-apologizing [^1] 교체와 같은 커밋 문서 하나를 큐 p100 |
 | 12-28 13:52 | 89 | 추가 | 2 | 0 | c00cc8a | walking-gingerly-on-ice(파편 5, 간선 없음), sitting-in-sunny-spots(파편 2, 간선 없음). 둘 다 보강 큐 p50. 파편 7개 VERIFIED. 커밋 둘(69c09c4, c00cc8a) |
 | 12-28 15:52 | 90 | 보수 | 3 | 0 | 02df137 | over-apologizing([^1] 을 같은 작품의 사과 대목으로 바꿈), gathering-outdoors-for-new-years-midnight(현상을 받치지 못하는 학술 파편 뺌), sitting-in-sunny-spots(2017·2019 매체). 새 파편 3개 VERIFIED, 새 간선 없음. 큐 p100 둘 처리 |
@@ -66,3 +65,4 @@
 | 12-30 03:48 | 108 | 보수 | 3 | 0 | 4a817a2 | eating-and-playing-with-icicles(2003 매체), sliding-on-ice(2014 SNS), lying-and-rolling-in-snow(2021 SNS). 새 파편 3개 VERIFIED, 새 간선 없음 |
 | 12-30 05:52 | 109 | 추가 | 2 | 0 | 537f722 | eating-tangerines-in-winter(별칭 이불 속 귤 까먹기, 간선 없음), first-sale-of-the-day-belief(별칭 마수걸이, 간선 없음). 둘 다 보강 큐 p50. 파편 7개 VERIFIED. 커밋 둘(13ede69, 537f722) |
 | 12-30 07:49 | 110 | 보수 | 3 | 0 | 1c50cac | hunching-up-in-the-cold(2024 매체), stamping-feet-in-the-cold(2013 매체), shouting-the-new-year-countdown(2011 매체). 새 파편 3개 VERIFIED, 새 간선 없음 |
+| 12-30 09:51 | 111 | 추가 | 2 | 0 | b407515 | dressing-lightly-in-the-cold(간선 없음), cold-drinks-in-winter(별칭 얼죽아, 간선 없음). 둘 다 보강 큐 p50. 파편 8개 VERIFIED. 커밋 둘(6eb71b3, b407515) |
