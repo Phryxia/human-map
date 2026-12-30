@@ -51353,5 +51353,47 @@
     "last": "2026-12-30",
     "result": "VERIFIED",
     "lastVerified": "2026-12-30"
+  },
+  "https://boards.straightdope.com/t/251103/23": {
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-30"
+  },
+  "https://boards.straightdope.com/t/429530/17": {
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-30"
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28129140&resultType=core&format=json": {
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-30"
+  },
+  "https://seongnam.grandculture.net/seongnam/toc/GC00100479": {
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-30"
+  },
+  "https://www.gutenberg.org/cache/epub/49216/pg49216.txt": {
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-30"
+  },
+  "https://v.daum.net/v/20120328122512444": {
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-30"
+  },
+  "https://v.daum.net/v/20171202080007946": {
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-30"
   }
 }
