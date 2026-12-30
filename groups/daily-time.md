@@ -51,6 +51,7 @@
   - [접시 비우기 압박](../docs/clean-plate-pressure.md)
 - [볕 드는 자리 찾아 앉기](../docs/sitting-in-sunny-spots.md) 사람이 볕이 드는 자리로 옮겨 가거나 그런 자리에 앉아 있다.
 - [봄맞이 대청소](../docs/spring-cleaning.md) 겨울이 지나고 봄이 온 것을 느낀 사람이 집 안의 먼지와 묵은 때를 한꺼번에 치우는 대청소를 한다.
+- [불 바라보기](../docs/gazing-into-the-fire.md) 사람이 타는 불을 바라본다.
 - [불 쑤석이기](../docs/poking-the-fire.md) 난롯불이나 모닥불 앞에 앉은 사람이 타는 불을 자꾸 들쑤시고 손본다.
 - [불가에 모여 앉아 이야기하기](../docs/fireside-talk.md) 사람들이 저녁이나 밤에 불 둘레에 모여 앉아 이야기를 나눈다.
 - [불과 전자제품 켜 두기](../docs/leaving-lights-on.md) 방을 나가거나 기기를 다 쓴 사람이 불이나 전자제품을 끄지 않고 켜 둔다.
@@ -109,6 +110,7 @@
 - [집에서 새 구경하기](../docs/watching-birds-from-home.md) 사람이 자기 집 마당이나 집 안에서 찾아오는 새를 지켜본다.
 - [찻잔 받침에 따라 마시기](../docs/drinking-from-the-saucer.md) 뜨거운 차나 커피를 마시는 사람이 잔의 음료를 받침 접시에 조금 따라 식힌 뒤 받침째 들어 마신다.
 - [책 읽지 않기](../docs/not-reading-books.md) 성인이 한 해 동안 종이책, 전자책, 오디오북 가운데 어느 것도 읽지 않고 지낸다.
+- [책장 접어 두기](../docs/folding-page-corners.md) 사람이 책장이나 그 귀퉁이를 접어 둔다.
 - [첫날 밤 효과](../docs/first-night-effect.md) 낯선 곳에서 처음 자는 사람이 그 밤에 쉽게 잠들지 못하거나 잠을 자주 깬다.
 - [첫눈 반기기](../docs/welcoming-first-snow.md) 그해 처음 내리는 눈을 본 사람이 들떠 걸음을 멈추거나 밖으로 나가 눈을 보고 사진을 찍는다.
 - [추운 아침 이불 속에 머물기](../docs/lingering-in-bed-on-cold-mornings.md) 추운 아침에 잠이 깬 사람이 따뜻한 이불 속에 더 있고 싶어 일어나기를 미룬다.
