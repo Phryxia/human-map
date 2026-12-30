@@ -151,7 +151,7 @@
 - [촛불 켜 둔 채 자리 비우기](../docs/leaving-candles-unattended.md) 초나 향초를 켠 사람이 불을 끄지 않고 방을 나가거나 잠든다.
 - [추운 날 얇게 입고 다니기](../docs/dressing-lightly-in-the-cold.md) 사람이 추운 날에도 외투를 입지 않거나 얇고 짧은 옷차림으로 다닌다.
 - [추운 날 주머니에 손 넣고 걷기](../docs/hands-in-pockets-in-the-cold.md) 사람이 추운 날 거리를 걸으며 손을 주머니에 찔러 넣고 걸음을 서두른다.
-- [추위에 발 구르기](../docs/stamping-feet-in-the-cold.md) 사람이 추위 속에서 기다리거나 서성이며 발을 구른다.
+- [추위에 발 구르기](../docs/stamping-feet-in-the-cold.md) 사람이 추위 속에서 발을 구른다.
 - [추위에 어깨와 몸 움츠리기](../docs/hunching-up-in-the-cold.md) 사람이 추우면 어깨와 몸을 움츠린다.
 - [치료 부담감](../docs/treatment-burden.md) 오래 치료를 받는 환자가 약 먹기, 검사, 생활 바꾸기 같은 치료의 일을 짐으로 느낀다.
 - [치료비 걱정에 진료 미루기](../docs/skipping-care-due-to-cost.md) 아픈 사람이 진료비나 약값 부담 때문에 필요한 진료를 미루거나 받지 않거나 약을 줄인다.

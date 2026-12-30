@@ -10,7 +10,7 @@
 - [같은 메뉴만 주문하기](../docs/ordering-the-same-dish.md) 자주 가는 식당에 간 사람이 다른 메뉴를 맛볼 기회가 있어도 처음 먹었던 메뉴나 늘 먹던 메뉴를 다시 주문한다.
 - [걷기여행](../docs/walking-tours.md) 여가를 얻은 사람이 자연을 느끼거나 몸과 마음을 추스르려고 며칠씩 길을 걸으며 여행한다.
 - [겨울에 귤 까먹기](../docs/eating-tangerines-in-winter.md) 사람이 겨울에 귤을 까먹는다.
-- [고드름 떼어 먹거나 가지고 놀기](../docs/eating-and-playing-with-icicles.md) 사람이 매달린 고드름을 떼어 빨아 먹거나 칼처럼 휘두르며 논다.
+- [고드름 떼어 먹거나 가지고 놀기](../docs/eating-and-playing-with-icicles.md) 사람이 고드름을 떼어 먹거나 칼처럼 휘두르며 논다.
 - [굽는 중에 오븐 문 열어 보기](../docs/peeking-into-the-oven.md) 오븐으로 음식을 굽는 사람이 다 익기 전에 오븐 문을 열고 안을 들여다본다.
 - [김 서린 유리에 손가락으로 쓰기](../docs/writing-on-fogged-glass.md) 김이나 성에가 낀 유리창이나 거울 앞에 선 사람이 손가락으로 이름이나 글귀, 그림을 쓴다.
 - [끼니 메뉴 고민](../docs/deciding-what-to-eat.md) 끼니때가 된 사람이 무엇을 먹을지 정하지 못해 고민한다.
@@ -61,7 +61,6 @@
   - [새해 금연 결심](../docs/new-year-quit-smoking-resolution.md)
 - [새해 달력 구하기](../docs/getting-new-year-calendars.md) 해가 바뀔 무렵 사람이 새해에 쓸 달력을 얻으러 다니거나 골라 장만한다.
 - [새해 맞으려고 자정까지 깨어 있기](../docs/staying-up-to-see-the-new-year-in.md) 사람이 한 해의 마지막 날 밤에 자지 않고 자정까지 깨어 있다가 새해가 오는 순간을 맞는다.
-  - [한 해 마지막 밤 거리에 모여 새해 맞기](../docs/gathering-outdoors-for-new-years-midnight.md)
 - [새해 자정에 입 맞추기](../docs/kissing-at-new-years-midnight.md) 사람이 해가 바뀌는 자정에 곁에 있는 사람과 입을 맞춘다.
 - [새해 카운트다운 함께 외치기](../docs/shouting-the-new-year-countdown.md) 사람들이 해가 바뀌기 직전 남은 초를 소리 내어 함께 센다.
 - [새해 해돋이 보기](../docs/watching-new-years-first-sunrise.md) 새해 첫날 새벽에 사람들이 해돋이 명소를 찾아가 첫 해를 보며 소원을 빈다.
@@ -88,7 +87,7 @@
 - [안경 벗어 닦기](../docs/wiping-glasses-to-buy-time.md) 마음이 흔들리거나 시간을 끌고 싶은 안경 쓴 사람이 안경을 벗어 닦으며 뜸을 들인다.
 - [알람 끄고 다시 잠들기](../docs/snoozing-the-alarm.md) 아침에 알람을 들은 사람이 알람을 끄거나 미루고 다시 잠든다.
 - [언 손 녹이기](../docs/warming-cold-hands.md) 손이 찬 사람이 불 앞에 손을 내밀거나 따뜻한 잔을 감싸 쥐어 손을 녹인다.
-- [언 손에 입김 불기](../docs/blowing-on-cold-hands.md) 사람이 추울 때 언 손에 입김을 불어 녹인다.
+- [언 손에 입김 불기](../docs/blowing-on-cold-hands.md) 사람이 추울 때 손에 입김을 분다.
 - [얼음 위에서 미끄럼 지치기](../docs/sliding-on-ice.md) 사람이 얼음 위에서 미끄러지며 논다.
 - [영상 배속 시청](../docs/speed-watching-videos.md) 영상을 보는 사람이 강의나 드라마, 동영상을 표준보다 빠른 속도로 재생하거나 일부를 건너뛰며 본다.
 - [운동에 관심이 없어 운동하지 않기](../docs/not-interested-in-exercise.md) 운동하지 않는 사람이 그 까닭으로 운동에 관심이 없다는 것을 든다.
@@ -121,6 +120,7 @@
 - [편식](../docs/picky-eating.md) 아이나 어른이 싫어하는 음식을 가려 먹지 않고 좋아하는 음식만 먹는다.
 - [평일 수면 부족](../docs/weekday-sleep-shortage.md) 일하는 사람이 일하는 날에 잠을 적게 자고 잠이 모자란 채로 지낸다.
 - [하려던 여가 대신 누워 화면 보기](../docs/lying-around-instead-of-planned-leisure.md) 쉬는 시간이 생긴 사람이 하고 싶던 활동 대신 누워서 TV나 휴대폰을 보며 그 시간을 보낸다.
+- [한 해 마지막 밤 거리에 모여 새해 맞기](../docs/gathering-outdoors-for-new-years-midnight.md) 사람들이 한 해의 마지막 밤에 광장이나 거리에 모여 종소리를 듣거나 내려오는 공을 보며 새해를 맞는다.
 - [한겨울에도 찬 음료 마시기](../docs/cold-drinks-in-winter.md) 사람이 겨울에도 얼음을 넣은 음료나 차가운 음료를 마신다.
 - [할 일 목록 적기](../docs/writing-to-do-lists.md) 해야 할 일이 있는 사람이 그 일들을 목록으로 적어 두고 하나씩 해 나간다.
 - [해가 바뀔 때 Auld Lang Syne 함께 부르기](../docs/singing-auld-lang-syne-at-new-year.md) 사람들이 해가 바뀌는 자정에 모여 Auld Lang Syne 을 함께 부른다.
