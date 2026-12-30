@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-30T10:48:25.895Z",
-  "nextSeq": 8915,
-  "stops": 604,
+  "savedAt": "2026-12-30T12:58:08.134Z",
+  "nextSeq": 8919,
+  "stops": 605,
   "items": [
     {
       "id": "12445d9f",
@@ -275,6 +275,22 @@
       "note": "파편 4(공공 발행일 미상, 학술 1896, 매체 2012·2017), 간선 없음. SNS·문학 없음. 예비 매체 v.daum.net 20210115141901462, 20141111205009087(대학생 금기담 인지도 조사), 공공 hadong.grandculture.net GC03401052, 같은 학술서의 페르시아 대목. 한겨레 20050407063410327 은 제목과 본문이 어긋나 못 씀. 상위 후보 superstitious-rituals 는 의례가 아니라 긋지 않음",
       "createdAt": "2026-12-30T08:53:35.304Z",
       "seq": 8914
+    },
+    {
+      "id": "78397398",
+      "title": "spilling-salt-belief 보강",
+      "priority": 50,
+      "note": "파편 5(문학 1711, 학술 1881·1898, SNS 2002·2009), 간선 없음. 매체·공공·한국어 없음. 예비 문학 gutenberg 60186(Swift Polite Conversation 1738, 다툼의 징조), 10587(Gay Fables), 학술 77597(1918), 44177(1900), SNS straightdope 576943/2, 783585/3, 383047/32. Huckleberry Finn 76 은 넷이 써서 못 씀. 이웃 breaking-mirror-belief, stepping-on-threshold-belief",
+      "createdAt": "2026-12-30T12:57:52.980Z",
+      "seq": 8917
+    },
+    {
+      "id": "c1f5806f",
+      "title": "breaking-mirror-belief 보강",
+      "priority": 50,
+      "note": "파편 4(문학 발행일 미상, 공공 발행일 미상, 학술 1911, SNS 2011), 간선 없음. 매체 없음. Michael O'Halloran(gutenberg 9489) 초판 연도를 읽을 출처를 찾으면 적는다. 예비 학술 gutenberg 18992(1896), 47364(1913, 죽음의 전조), 44177(1900), 77597(1918), SNS straightdope 987393/1",
+      "createdAt": "2026-12-30T12:57:53.032Z",
+      "seq": 8918
     },
     {
       "id": "bffda60d",
