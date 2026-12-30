@@ -51443,5 +51443,23 @@
     "last": "2026-12-30",
     "result": "VERIFIED",
     "lastVerified": "2026-12-30"
+  },
+  "https://www.gutenberg.org/cache/epub/60186/pg60186.txt": {
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-30"
+  },
+  "https://www.gutenberg.org/cache/epub/18992/pg18992.txt": {
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-30"
+  },
+  "https://hadong.grandculture.net/hadong/toc/GC03401052": {
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-30"
   }
 }
