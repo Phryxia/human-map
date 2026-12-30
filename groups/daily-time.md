@@ -63,7 +63,7 @@
 - [새해 달력 구하기](../docs/getting-new-year-calendars.md) 해가 바뀔 무렵 사람이 새해에 쓸 달력을 얻으러 다니거나 골라 장만한다.
 - [새해 맞으려고 자정까지 깨어 있기](../docs/staying-up-to-see-the-new-year-in.md) 사람이 한 해의 마지막 날 밤에 자지 않고 자정까지 깨어 있다가 새해가 오는 순간을 맞는다.
 - [새해 자정에 입 맞추기](../docs/kissing-at-new-years-midnight.md) 사람이 해가 바뀌는 자정에 곁에 있는 사람과 입을 맞춘다.
-- [새해 카운트다운 함께 외치기](../docs/shouting-the-new-year-countdown.md) 사람들이 해가 바뀌기 직전 남은 초를 소리 내어 함께 센다.
+- [새해 카운트다운 함께 외치기](../docs/shouting-the-new-year-countdown.md) 사람들이 해가 바뀌는 자정을 앞두고 함께 카운트다운을 한다.
 - [새해 해돋이 보기](../docs/watching-new-years-first-sunrise.md) 새해 첫날 새벽에 사람들이 해돋이 명소를 찾아가 첫 해를 보며 소원을 빈다.
 - [새해맞이 대청소](../docs/year-end-housecleaning.md) 한 해가 끝나 갈 때 사람들이 새해를 맞기 전에 집 안을 크게 청소한다.
 - [샤워 오래 하기](../docs/taking-long-showers.md) 샤워하는 사람이 따뜻한 물을 틀어 둔 채 샤워 부스 안에 오래 머문다.
