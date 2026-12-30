@@ -1,25 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2026-12-30T20:52:12.312Z",
+  "savedAt": "2026-12-30T22:48:32.018Z",
   "nextSeq": 8933,
-  "stops": 609,
+  "stops": 610,
   "items": [
-    {
-      "id": "39e59a61",
-      "title": "folding-page-corners, string-around-the-finger 재검",
-      "priority": 100,
-      "note": "칸 120 검수에서 같은 칸(113, 115)의 짝 문서가 불합격. 요약의 낱말, 별칭, '말을 옮겼다' 꼴 전언, 번역의 인과를 파편과 견준다",
-      "createdAt": "2026-12-30T18:51:26.498Z",
-      "seq": 8927
-    },
-    {
-      "id": "53a184c1",
-      "title": "opening-umbrella-indoors-belief, whistling-at-night-belief 재검",
-      "priority": 100,
-      "note": "칸 120 검수에서 믿음 문서 넷이 불합격. 요약의 '사람이' 가 밟는 이인지 말하는 이인지, 전언 겹침을 본다",
-      "createdAt": "2026-12-30T18:51:26.549Z",
-      "seq": 8928
-    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
