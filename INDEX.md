@@ -555,7 +555,7 @@
 - [밤에 거울 보기 두려워하기](docs/fear-of-mirrors-at-night.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [밤에 손톱 깎지 않기](docs/not-cutting-nails-at-night.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [밤에 울적해지기](docs/feeling-low-at-night.md) ([걱정과 기분](groups/worry-and-mood.md))
-- [밤에 휘파람 불면 뱀 나온다는 믿음](docs/whistling-at-night-belief.md) ([걱정과 기분](groups/worry-and-mood.md))
+- [밤에 휘파람 불면 나쁜 일이 생긴다는 믿음](docs/whistling-at-night-belief.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [밥 먹으며 책 읽기](docs/reading-while-eating.md) ([시간과 하루 습관](groups/daily-time.md))
 - [밥값 아껴 책 사기](docs/skipping-meals-to-buy-books.md) ([돈과 소비](groups/money.md))
 - [방 안 서성이기](docs/pacing-the-room.md) ([걱정과 기분](groups/worry-and-mood.md))
