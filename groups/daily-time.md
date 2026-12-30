@@ -113,6 +113,7 @@
 - [첫날 밤 효과](../docs/first-night-effect.md) 낯선 곳에서 처음 자는 사람이 그 밤에 쉽게 잠들지 못하거나 잠을 자주 깬다.
 - [첫눈 반기기](../docs/welcoming-first-snow.md) 그해 처음 내리는 눈을 본 사람이 들떠 걸음을 멈추거나 밖으로 나가 눈을 보고 사진을 찍는다.
 - [추운 아침 이불 속에 머물기](../docs/lingering-in-bed-on-cold-mornings.md) 추운 아침에 잠이 깬 사람이 따뜻한 이불 속에 더 있고 싶어 일어나기를 미룬다.
+- [추울 때 손 비비기](../docs/rubbing-hands-in-the-cold.md) 사람이 추울 때 손을 비빈다.
 - [추울 때 손에 입김 불기](../docs/blowing-on-cold-hands.md) 사람이 추울 때 손에 입김을 분다.
 - [출국 직전 여권 만료 알아채기](../docs/late-passport-expiry-check.md) 해외여행을 앞둔 사람이 여권 유효기간을 미리 확인하지 않다가 출발이 가까워서야 또는 출국 공항에서 여권이 만료됐거나 기간이 모자란 것을 알아챈다.
 - [크리스마스트리 꾸미기](../docs/decorating-the-christmas-tree.md) 사람이 크리스마스를 앞두고 집에 트리를 세워 장식을 달고 철이 지나면 걷는다.

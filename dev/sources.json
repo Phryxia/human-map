@@ -27081,9 +27081,9 @@
   },
   "https://www.gutenberg.org/cache/epub/174/pg174.txt": {
     "first": "2026-11-14",
-    "last": "2026-12-02",
-    "result": "UNREACHABLE",
-    "lastVerified": "2026-11-14"
+    "last": "2026-12-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-30"
   },
   "https://scholars.uky.edu/en/publications/excessive-image-concern-and-willingness-to-incur-personal-cost-in/": {
     "first": "2026-11-14",
@@ -51493,6 +51493,36 @@
     "lastVerified": "2026-12-30"
   },
   "https://v.daum.net/v/20201102142950272": {
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-30"
+  },
+  "https://boards.straightdope.com/t/561382/2": {
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-30"
+  },
+  "https://www.gutenberg.org/cache/epub/917/pg917.txt": {
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-30"
+  },
+  "https://v.daum.net/v/20140404083606851": {
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-30"
+  },
+  "https://v.daum.net/v/20261022082909285": {
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-30"
+  },
+  "https://v.daum.net/v/20261221193549081": {
     "first": "2026-12-30",
     "last": "2026-12-30",
     "result": "VERIFIED",
