@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-31T14:49:13.321Z",
-  "nextSeq": 8959,
-  "stops": 618,
+  "savedAt": "2026-12-31T16:52:50.421Z",
+  "nextSeq": 8963,
+  "stops": 619,
   "items": [
     {
       "id": "12445d9f",
@@ -395,6 +395,22 @@
       "note": "opening-umbrella-indoors-belief, breaking-mirror-belief, stepping-on-threshold-belief, first-sale-of-the-day-belief. 믿는다고 말하는 파편이 없으면 제목을 '…는 말' 로(칸 128 검수, 칸 130 에서 leg-shaking·whistling 을 고침)",
       "createdAt": "2026-12-31T14:48:56.152Z",
       "seq": 8958
+    },
+    {
+      "id": "ac4133fe",
+      "title": "tearing-up-and-rewriting-letters 보강",
+      "priority": 50,
+      "note": "파편 2(문학 1869, 매체 2008), 간선 없음. 예비 매체 v.daum.net 20250903070156578(대전일보, 썼다 찢기를 반복, 주어 생략), 20150526112823115(아시아경제, 주어 그녀). SNS 필요. 이웃 rereading-messages-before-sending",
+      "createdAt": "2026-12-31T16:52:34.059Z",
+      "seq": 8961
+    },
+    {
+      "id": "ce7761eb",
+      "title": "telling-others-about-being-in-the-paper 보강",
+      "priority": 50,
+      "note": "파편 2(문학 발행일 미상 Chekhov Joy, 매체 2004), 간선 없음. Anne of Green Gables(45)는 이미 넷이라 못 씀. Martin Eden(1056) 'pleased when she saw his name in print' 는 주어 대명사. SNS·학술 필요. 이웃 looking-for-oneself-first",
+      "createdAt": "2026-12-31T16:52:34.117Z",
+      "seq": 8962
     },
     {
       "id": "bffda60d",
@@ -4613,14 +4629,6 @@
       "seq": 8230
     },
     {
-      "id": "56dc8be1",
-      "title": "편지를 여러 번 쓰다 찢고 다시 쓰기",
-      "priority": 10,
-      "note": "회차 478: Gaskell Wives and Daughters(4274) 'she tore up two or three copies before she could manage it to her satisfaction' 확인, 단 4274 는 이미 4개 문서 사용. rereading-messages-before-sending 과 경계 확인 필요",
-      "createdAt": "2026-12-11T09:20:22.274Z",
-      "seq": 8266
-    },
-    {
       "id": "d9953450",
       "title": "reading-subtitles-aloud: 무성영화 관객이 자막을 소리 내 읽기",
       "priority": 10,
@@ -4653,28 +4661,12 @@
       "seq": 8359
     },
     {
-      "id": "13a88179",
-      "title": "신문에 이름이 실린 기쁨",
-      "priority": 10,
-      "note": "Chekhov 'Joy' pg13412 (이미 3개 문서 사용) 'only celebrated people whose names are published in the papers'. 회차 481: matthewdicks.com 403, danaleeds.com 406. 다른 종류 파편 필요. looking-for-oneself-first 와 관련",
-      "createdAt": "2026-12-11T18:18:12.425Z",
-      "seq": 8360
-    },
-    {
       "id": "5a146883",
       "title": "명절 정체를 피해 새벽에 출발하기",
       "priority": 10,
       "note": "2026-11-09 탐색 후보 유지(seoul.co.kr 2011·1994, wikitree 1161505). 회차 481: wikitree 1161505 본문에 '새벽' 이 제목·키워드뿐. korea.kr 보도자료 156295302·156228243 은 출발 시간대 예측만, 새벽 출발 없음",
       "createdAt": "2026-12-11T18:20:45.473Z",
       "seq": 8362
-    },
-    {
-      "id": "f3c79c5f",
-      "title": "불 켜진 남의 집 창을 보며 그 안의 삶 상상하기",
-      "priority": 10,
-      "note": "2026-11-07 후보 유지(brunch @mone2001/208 2026, substack unsortedbutsignificant 2023). 회차 481 매체 후보 더함: yalereview.org/article/lockdown-quarantine-covid-libman 'Lighted Windows in Lockdown', amphe.substack.com/p/i-spent-the-evening-looking-through, newstatesman.com 2025-03 seeing-endless-faces. 모두 매체라 문학·SNS 하나 필요. HN algolia 'lit windows' 검색 결과 없음",
-      "createdAt": "2026-12-11T18:23:08.431Z",
-      "seq": 8364
     },
     {
       "id": "82985ef7",
