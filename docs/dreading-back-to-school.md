@@ -4,7 +4,7 @@
 
 학생이 방학이 끝나 학교로 돌아가는 것을 싫어하거나 두려워한다.
 
-묶음: [혼자 있음과 상실](../groups/solitude-and-loss.md)
+묶음: [걱정과 기분](../groups/worry-and-mood.md)
 
 # 서술
 

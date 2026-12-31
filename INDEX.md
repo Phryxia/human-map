@@ -46,7 +46,7 @@
 - [개인정보 유출 걱정](docs/privacy-concern.md) ([메시지와 휴대전화](groups/messages-and-phones.md))
 - [개인정보 적힌 우편물과 송장 그대로 버리기](docs/discarding-mail-without-shredding.md) ([건강과 위험](groups/health-and-safety.md))
 - [개점 전 줄서기](docs/lining-up-before-opening.md) ([돈과 소비](groups/money.md))
-- [개학 앞두고 학교 가기 싫어하기](docs/dreading-back-to-school.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
+- [개학 앞두고 학교 가기 싫어하기](docs/dreading-back-to-school.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [거듭 안심을 구하는 사람 곁에서 지치기](docs/wearing-out-from-giving-reassurance.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [거리 공연 앞에서 멈춰 듣기](docs/stopping-for-street-performers.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [거리 모금함에 돈 넣기](docs/dropping-money-in-street-collection-boxes.md) ([시민 참여와 공공의 일](groups/civic-life.md))
