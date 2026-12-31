@@ -5,6 +5,7 @@
 [문서 묶음](../README.md#문서-묶음), [전체 문서 목록](../INDEX.md)
 
 - [간병 끝 사별의 안도](../docs/relief-after-caregiving-death.md) 오래 앓던 가족을 돌보던 사람이 그 가족이 죽은 뒤 슬픔과 함께 안도를 느끼고 그 안도에 죄책감을 느끼기도 한다.
+- [개학 앞두고 학교 가기 싫어하기](../docs/dreading-back-to-school.md) 학생이 방학이 끝나 학교로 돌아가는 것을 싫어하거나 두려워한다.
 - [거울 속 늙은 얼굴의 낯섦](../docs/aged-face-in-mirror.md) 사람이 거울에 비친 자기 얼굴을 보고 스스로 느끼는 나이보다 늙었다고 여기며 낯설어한다.
 - [곁에 없는 사람의 옷 냄새 맡기](../docs/smelling-absent-loved-ones-clothes.md) 사람이 멀리 떠나 있거나 세상을 떠난 가까운 사람을 그리워하며 그 사람의 옷이나 베개에 남은 냄새를 맡는다.
 - [곁에 없는 사람의 편지와 사진에 입 맞추기](../docs/kissing-absent-loved-ones-letters.md) 곁에 없는 사랑하는 사람의 편지나 사진을 손에 든 사람이 거기에 입을 맞춘다.
