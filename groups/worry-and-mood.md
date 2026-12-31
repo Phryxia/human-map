@@ -8,7 +8,7 @@
 - [가구 배치 바꾸기](../docs/rearranging-furniture.md) 기분이 가라앉거나 답답한 사람이 쓰던 방의 가구 자리를 옮긴다.
 - [개학 꺼리기](../docs/dreading-back-to-school.md) 학생이 방학이 끝나 학교로 돌아가는 것을 싫어하거나 걱정하거나 두려워한다.
 - [거미와 벌레 무서움](../docs/fear-of-spiders-and-insects.md) 거미나 바퀴벌레 같은 작은 생물을 본 사람이 겁에 질려 움츠러들거나 그 자리를 피한다.
-- [거울이 깨지면 나쁜 일이 온다는 믿음](../docs/breaking-mirror-belief.md) 사람은 거울이 깨지면 나쁜 일이 온다고 여긴다.
+- [거울이 깨지면 나쁜 일이 온다는 말](../docs/breaking-mirror-belief.md) 사람들은 거울이 깨지면 나쁜 일이 온다고 말한다.
 - [건강 불안](../docs/health-anxiety.md) 사람이 뚜렷한 근거 없이 자기가 심각한 병에 걸렸거나 걸릴 것이라고 걱정한다.
   - [건강 안심 구하기](../docs/health-reassurance-seeking.md)
   - [여러 병원 전전하기](../docs/doctor-shopping.md)
@@ -84,7 +84,7 @@
 - [무서운 장면 앞에서 눈 가리기](../docs/covering-eyes-at-frightening-sights.md) 사람이 보기 두렵거나 끔찍한 장면 앞에서 손으로 눈을 가리거나 고개를 돌린다.
 - [무서움 즐기기](../docs/recreational-fear.md) 사람들이 공포 영화나 귀신의 집처럼 안전한 자리에서 일부러 무서운 것을 찾아 겪으며 즐거워한다.
 - [문과 전기 기구 다시 확인하기](../docs/rechecking-door-and-stove.md) 집을 나서거나 잠자리에 드는 사람이 문을 잠갔는지나 기구를 껐는지 이미 확인하고도 그것을 다시 확인한다.
-- [문지방 밟으면 재수 없다는 믿음](../docs/stepping-on-threshold-belief.md) 사람들은 문지방을 밟으면 재수가 없거나 복이 나간다고 말한다.
+- [문지방 밟으면 재수 없다는 말](../docs/stepping-on-threshold-belief.md) 사람들은 문지방을 밟으면 재수가 없거나 복이 나간다고 말한다.
 - [물건 잃어버릴까 하는 불안](../docs/fear-of-losing-things.md) 사람이 지갑, 휴대폰, 카드 같은 소지품을 지니고 다니며 그것을 떨어뜨리거나 두고 와서 잃어버릴까 걱정한다.
 - [미래 불안](../docs/future-anxiety.md) 앞날을 생각하는 사람이 아직 일어나지 않은 나쁜 일이 일어날까 봐 오래 걱정한다.
 - [미칠까 두려워하기](../docs/fear-of-going-mad.md) 어떤 사람은 자기가 정신을 잃고 미쳐 갈까 두려워한다.
