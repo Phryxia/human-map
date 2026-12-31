@@ -22,6 +22,7 @@
 - [냉장고 문 열어 두고 먹을 것 고르기](../docs/browsing-the-open-fridge.md) 집에서 먹을 것을 찾는 사람이 냉장고 문을 열어 둔 채 안을 들여다보며 무엇을 먹을지 고르고 때로는 아무것도 꺼내지 않고 문을 닫는다.
 - [눈밭에 눕거나 뒹굴기](../docs/lying-and-rolling-in-snow.md) 사람이 쌓인 눈 위에 드러눕거나 뒹굴며 논다.
 - [눈사람 만들기](../docs/building-snowmen.md) 눈이 쌓인 날 밖에 나간 사람이 눈을 뭉치고 굴려 사람 모양을 만든다.
+- [눈송이 혀로 받기](../docs/catching-snowflakes-on-tongue.md) 사람이 내리는 눈송이를 혀로 받는다.
 - [눈싸움](../docs/snowball-fights.md) 눈이 쌓이면 아이들이나 어른들이 눈을 뭉쳐 서로에게 던지며 논다.
 - [늦는 사람을 기다리며 서성이기](../docs/waiting-for-someone-late.md) 올 시간이 지나도 오지 않는 사람을 기다리는 사람이 불안해하며 서성이거나 거듭 연락한다.
 - [늦잠에 대한 불안](../docs/oversleeping-anxiety.md) 아침에 제때 일어나야 하는 사람이 늦잠을 잘까 봐 불안해한다.

@@ -51428,9 +51428,9 @@
   },
   "https://namwon.grandculture.net/namwon/toc/GC00602394": {
     "first": "2026-12-30",
-    "last": "2026-12-30",
+    "last": "2026-12-31",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-30"
+    "lastVerified": "2026-12-31"
   },
   "https://www.gutenberg.org/cache/epub/53915/pg53915.txt": {
     "first": "2026-12-30",
@@ -51527,5 +51527,41 @@
     "last": "2026-12-30",
     "result": "VERIFIED",
     "lastVerified": "2026-12-30"
+  },
+  "https://v.daum.net/v/20141111205009087": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://v.daum.net/v/20210903175150615": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://v.daum.net/v/20220722083016825": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://boards.straightdope.com/t/39682/73": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://kormedi.com/1226186/": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://www.bangordailynews.com/2018/12/17/homestead/what-to-know-before-you-eat-snow/": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
   }
 }
