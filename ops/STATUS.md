@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 133 (추가)
-- 문서 1582, 큐 599, 열린 이슈 없음
+- 다음 칸 번호: 134 (보수)
+- 문서 1584, 큐 600, 열린 이슈 없음
 - 직전 검수 커밋: ec7a594
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -45,7 +45,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-30 05:52 | 109 | 추가 | 2 | 0 | 537f722 | eating-tangerines-in-winter(별칭 이불 속 귤 까먹기, 간선 없음), first-sale-of-the-day-belief(별칭 마수걸이, 간선 없음). 둘 다 보강 큐 p50. 파편 7개 VERIFIED. 커밋 둘(13ede69, 537f722) |
 | 12-30 07:49 | 110 | 보수 | 3 | 0 | 1c50cac | hunching-up-in-the-cold(2024 매체), stamping-feet-in-the-cold(2013 매체), shouting-the-new-year-countdown(2011 매체). 새 파편 3개 VERIFIED, 새 간선 없음 |
 | 12-30 09:51 | 111 | 추가 | 2 | 0 | b407515 | dressing-lightly-in-the-cold(간선 없음), cold-drinks-in-winter(별칭 얼죽아, 간선 없음). 둘 다 보강 큐 p50. 파편 8개 VERIFIED. 커밋 둘(6eb71b3, b407515) |
 | 12-30 11:51 | 112 | 검수 | 5 | 5 | bb99b05 | 불합격 5(eating-and-playing-with-icicles, lying-and-rolling-in-snow, stamping-feet-in-the-cold, blowing-on-cold-hands, gathering-outdoors-for-new-years-midnight). 모두 이 칸에서 고침. 요약 넷을 좁히고 별칭 하나, 파편 하나, 상위 간선 하나를 거둠. 같은 커밋 문서 둘을 큐 p100 |
@@ -69,3 +68,4 @@
 | 12-31 23:48 | 130 | 보수 | 4 | 2 | 783120c | 큐 p100 재검 둘과 제목 둘. putting-off-vacation-homework(요약에서 개학 무렵을 뺌), reluctance-to-wear-long-underwear(2008 매체, 요약을 외면과 창피로), leg-shaking-luck-belief 와 whistling-at-night-belief(제목의 믿음을 말로). 새 파편 1개 VERIFIED |
 | 01-01 01:52 | 131 | 추가 | 2 | 0 | 6d1de3c | tearing-up-and-rewriting-letters(간선 없음, 파편 2), telling-others-about-being-in-the-paper(간선 없음, 파편 2). 둘 다 큐 p10 에서 꺼냄, 보강 큐 p50. 탐색 서브 에이전트 둘. 파편 4개 VERIFIED. 커밋 둘(489815a, 6d1de3c) |
 | 01-01 03:51 | 132 | 보수 | 3 | 0 | 749fd08 | fighting-over-the-armrest(2012 SNS), breaking-mirror-belief(제목의 믿음을 말로, 요약 임자말), stepping-on-threshold-belief(제목의 믿음을 말로). 새 파편 1개 VERIFIED. 편지 찢기와 산타 꾸미기의 보강 후보는 규칙에 걸려 못 씀 |
+| 01-01 05:55 | 133 | 추가 | 2 | 0 | f9863a6 | smoothing-ones-clothes(간선 없음), moving-on-spirit-free-days(간선 없음). 야호 외치기는 매체뿐이라 큐에 되돌림. 둘 다 보강 큐 p50. 탐색 서브 에이전트 둘. 파편 8개 VERIFIED. 커밋 둘(b87f3cb, f9863a6) |
