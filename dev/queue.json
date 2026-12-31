@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-31T10:55:49.808Z",
-  "nextSeq": 8953,
-  "stops": 616,
+  "savedAt": "2026-12-31T12:51:39.386Z",
+  "nextSeq": 8957,
+  "stops": 617,
   "items": [
     {
       "id": "24e28f23",
@@ -387,6 +387,22 @@
       "note": "파편 3(SNS 2002, 매체 2013·2013), 간선 없음. SNS [^1]은 소설 줄거리를 말하는 댓글이라 1인칭 경험담이나 다른 종류로 바꿀 만함. 예비 매체 v.daum.net 20081022102704209(아시아경제 2008). 이웃 dressing-lightly-in-the-cold",
       "createdAt": "2026-12-31T08:53:53.230Z",
       "seq": 8948
+    },
+    {
+      "id": "fee8d464",
+      "title": "fighting-over-the-armrest 보강",
+      "priority": 50,
+      "note": "파편 3(매체 2010·2015, SNS 2015), 간선 없음. 예비 SNS straightdope 733419/134(2015, 먼저 자리 잡게 둔다), 643107/20 은 주어 생략이라 안 씀. 극장·열차 장면과 다른 시기 파편 필요. 이웃 manspreading",
+      "createdAt": "2026-12-31T12:51:23.625Z",
+      "seq": 8955
+    },
+    {
+      "id": "414b052c",
+      "title": "playing-santa-for-children 보강",
+      "priority": 50,
+      "note": "파편 3(SNS 2009·2020, 매체 2015). 결과 belief-in-santa-claus(상대 문서 [^1] 근거). 예비 매체 v.daum.net 20181217065007667(뉴시스), 동아사이언스 20181225103020667 은 belief-in-santa-claus [^5] 와 같은 기사라 안 씀. 학술·문학 필요",
+      "createdAt": "2026-12-31T12:51:23.677Z",
+      "seq": 8956
     },
     {
       "id": "bffda60d",
@@ -4613,14 +4629,6 @@
       "seq": 8266
     },
     {
-      "id": "330960da",
-      "title": "비행기 팔걸이 차지하기",
-      "priority": 10,
-      "note": "회차 478: find 팔걸이·armrest 없음. 후보 thepointsguy airplane-etiquette-survey(YouGov), cbsnews airplane-flying-middle-seat-arm-rests, uproxx who-gets-the-armrest. 의견 조사가 아니라 행동을 말하는 대목 필요",
-      "createdAt": "2026-12-11T09:37:19.798Z",
-      "seq": 8280
-    },
-    {
       "id": "d9953450",
       "title": "reading-subtitles-aloud: 무성영화 관객이 자막을 소리 내 읽기",
       "priority": 10,
@@ -4739,14 +4747,6 @@
       "note": "칸 25 탐색에서 문서 없음 확인. 상대 후보 fear-of-the-boss, gossip, behaving-better-when-watched",
       "createdAt": "2026-12-22T21:05:16.774Z",
       "seq": 8558
-    },
-    {
-      "id": "2cd99486",
-      "title": "부모가 아이에게 산타가 있다고 말해 주기",
-      "priority": 10,
-      "note": "belief-in-santa-claus 의 원인. 근거 후보 동아사이언스 584/0000002713 의 31% 문장(그 문서가 이미 쓰는 출처라 다른 출처 필요), Europe PMC 7842832 의 Parental encouragement 문장",
-      "createdAt": "2026-12-24T16:57:49.353Z",
-      "seq": 8654
     },
     {
       "id": "e305ad08",
