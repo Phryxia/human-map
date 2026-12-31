@@ -71,7 +71,7 @@
 - [날씨 타기](../docs/weather-mood-reactivity.md) 날씨가 바뀌면 사람의 기분이 그 날씨에 따라 밝아지거나 가라앉는다.
   - [비 오는 날의 울적함](../docs/rainy-day-gloom.md)
 - [뉴스 회피](../docs/news-avoidance.md) 뉴스에 지치거나 기분이 가라앉는 사람이 뉴스를 일부러 보지 않는다.
-- [다리 떨면 복 나간다는 믿음](../docs/leg-shaking-luck-belief.md) 사람들은 다리를 떨면 복이나 재수가 나간다고 말한다.
+- [다리 떨면 복 나간다는 말](../docs/leg-shaking-luck-belief.md) 사람들은 다리를 떨면 복이나 재수가 나간다고 말한다.
 - [둠스크롤링](../docs/doomscrolling.md) 불안한 소식을 접한 사람이 나쁜 뉴스를 멈추지 못하고 계속 찾아 읽는다.
 - [들떠서 입맛 잃기](../docs/too-excited-to-eat.md) 기다리던 날을 맞거나 즐거운 일을 앞둔 사람이 들뜬 마음에 입맛을 잃고 음식을 잘 먹지 못한다.
 - [들뜸](../docs/excitement.md) 기대되거나 반가운 일을 앞두거나 겪는 사람이 마음이 달아올라 그 일을 자꾸 생각하고 말한다.
@@ -90,9 +90,9 @@
 - [미칠까 두려워하기](../docs/fear-of-going-mad.md) 어떤 사람은 자기가 정신을 잃고 미쳐 갈까 두려워한다.
 - [밤길 혼자 걷기 두려움](../docs/fear-of-walking-alone-at-night.md) 어두워진 뒤 집 근처 길을 혼자 걷는 사람이 해를 입을까 두려워 뒤를 돌아보거나 걸음을 서두르거나 한적한 곳을 피한다.
 - [밤에 울적해지기](../docs/feeling-low-at-night.md) 사람이 낮보다 밤에 더 울적해하거나 일이 더 나쁘게 보인다고 느낀다.
-- [밤에 휘파람 불면 나쁜 일이 생긴다는 믿음](../docs/whistling-at-night-belief.md) 사람들은 밤에 휘파람을 불면 뱀이나 귀신이 나오거나 도둑이 든다고 말한다.
+- [밤에 휘파람 불면 나쁜 일이 생긴다는 말](../docs/whistling-at-night-belief.md) 사람들은 밤에 휘파람을 불면 뱀이나 귀신이 나오거나 도둑이 든다고 말한다.
 - [방 안 서성이기](../docs/pacing-the-room.md) 고민하거나 마음이 어지러운 사람이 방이나 좁은 자리 안을 이리저리 왔다 갔다 하며 걷는다.
-- [방학 숙제 미루기](../docs/putting-off-vacation-homework.md) 학생이 방학 숙제를 미뤄 개학 무렵까지 밀린다.
+- [방학 숙제 미루기](../docs/putting-off-vacation-homework.md) 학생이 방학 숙제를 미뤄 숙제가 밀린다.
 - [불길한 예감](../docs/sense-of-foreboding.md) 사람이 아직 알지 못하는 나쁜 일이 곧 닥치거나 이미 닥쳤다고 느끼며 불안해한다.
   - [늦은 밤 전화와 전보를 나쁜 소식으로 여기기](../docs/dreading-late-night-calls-and-telegrams.md)
   - [행복할 때 뒤따를 불행 두려워하기](../docs/fear-of-happiness.md)

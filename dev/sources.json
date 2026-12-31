@@ -51683,5 +51683,11 @@
     "last": "2026-12-31",
     "result": "VERIFIED",
     "lastVerified": "2026-12-31"
+  },
+  "https://v.daum.net/v/20081022102704209": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
   }
 }
