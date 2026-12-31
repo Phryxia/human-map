@@ -51689,5 +51689,29 @@
     "last": "2026-12-31",
     "result": "VERIFIED",
     "lastVerified": "2026-12-31"
+  },
+  "https://www.gutenberg.org/cache/epub/5140/pg5140.txt": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://v.daum.net/v/20080422102031624": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://www.gutenberg.org/cache/epub/13412/pg13412.txt": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://v.daum.net/v/20040515011848975": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
   }
 }
