@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-30T22:48:32.018Z",
-  "nextSeq": 8933,
-  "stops": 610,
+  "savedAt": "2026-12-31T00:52:03.737Z",
+  "nextSeq": 8937,
+  "stops": 611,
   "items": [
     {
       "id": "12445d9f",
@@ -323,6 +323,22 @@
       "note": "파편 4(문학 1841, 매체 2014·2026·2026), 간선 없음. 예비 매체 v.daum.net 20100208103110492(오마이뉴스), 20261230174332974, 문학 gutenberg 653(blowing-on-cold-hands 와 같은 대목). 이웃 blowing-on-cold-hands, warming-cold-hands, hunching-up-in-the-cold",
       "createdAt": "2026-12-30T20:51:56.187Z",
       "seq": 8932
+    },
+    {
+      "id": "5b2fe62d",
+      "title": "leg-shaking-luck-belief 보강",
+      "priority": 50,
+      "note": "파편 4(공공 발행일 미상, 매체 2014·2021·2022), 간선 없음. SNS·문학·학술 없음, 2014 이전 없음. 예비 공공 yeosu.grandculture.net GC01302274(다리를 까불면 복이 나간다), 매체 v.daum.net 20170226090209671, 20181117160002648. fidgeting 과 간선은 근거 없어 긋지 않음",
+      "createdAt": "2026-12-31T00:51:49.786Z",
+      "seq": 8935
+    },
+    {
+      "id": "a73c92ea",
+      "title": "catching-snowflakes-on-tongue 보강",
+      "priority": 50,
+      "note": "파편 3(SNS 2000, 매체 2018·2018), 간선 없음. 문학·학술 없음. 예비 SNS straightdope 677730/19, 704019/19(본문 앞이 인용 상자), 매체 popsci.com/story/science/it-ok-eat-snow, ohmynews CNTN_CD=A0003201383(문장에 주어 없음). 탐색이 Gutenberg 20권에서 못 찾음. 이웃 eating-and-playing-with-icicles",
+      "createdAt": "2026-12-31T00:51:49.837Z",
+      "seq": 8936
     },
     {
       "id": "bffda60d",
@@ -4731,22 +4747,6 @@
       "note": "새해 처음 듣는 노래가 그해 운을 정한다고 여겨 골라 듣는다. 칸 101 에서 매체만 찾음(v.daum.net 20200102183827641 JTBC, 20210104110323472, 20240102030507493, 20241231070040328 별칭 '새해 첫 곡 법칙', 20240105040319136). 공공·학술·영어 SNS 없음, 한국어 SNS 는 찾지 않음. 이웃 new-year-fortune-telling, superstitious-rituals",
       "createdAt": "2026-12-29T04:52:53.957Z",
       "seq": 8876
-    },
-    {
-      "id": "910ee0ab",
-      "title": "눈 받아먹기",
-      "priority": 10,
-      "note": "칸 107 탐색. SNS 셋(straightdope 39682/73 2000, 677730/19 2014, 704019/19 2014)뿐이고 매체·문학·학술을 못 얻음. 선데이뉴스신문 2025 칼럼은 제목에 시인 이름, Europe PMC 9554419·30428947 은 위험 요인 나열뿐. 이웃 eating-and-playing-with-icicles",
-      "createdAt": "2026-12-29T16:52:19.950Z",
-      "seq": 8892
-    },
-    {
-      "id": "6fe01c89",
-      "title": "다리 떨면 복 나간다는 믿음",
-      "priority": 10,
-      "note": "칸 119 에서 본 기사들(v.daum.net 20170226090209671, 20181117160002648, 20141111205009087)이 함께 든다. fidgeting 과 관계 볼 것",
-      "createdAt": "2026-12-30T16:49:45.753Z",
-      "seq": 8924
     },
     {
       "id": "02b2f242",
