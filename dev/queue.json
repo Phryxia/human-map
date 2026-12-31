@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-31T02:49:09.420Z",
-  "nextSeq": 8937,
-  "stops": 612,
+  "savedAt": "2026-12-31T04:53:46.589Z",
+  "nextSeq": 8945,
+  "stops": 613,
   "items": [
     {
       "id": "12445d9f",
@@ -339,6 +339,22 @@
       "note": "파편 3(SNS 2000, 매체 2018·2018), 간선 없음. 문학·학술 없음. 예비 SNS straightdope 677730/19, 704019/19(본문 앞이 인용 상자), 매체 popsci.com/story/science/it-ok-eat-snow, ohmynews CNTN_CD=A0003201383(문장에 주어 없음). 탐색이 Gutenberg 20권에서 못 찾음. 이웃 eating-and-playing-with-icicles",
       "createdAt": "2026-12-31T00:51:49.837Z",
       "seq": 8936
+    },
+    {
+      "id": "7515bb38",
+      "title": "dreading-back-to-school 보강",
+      "priority": 50,
+      "note": "파편 3(매체 2006, SNS 2013·2013), 간선 없음. 예비 매체 v.daum.net 20130822091510442(하이닥, 밀린 방학숙제 때문에 돌아가는 것을 걱정), 20140210020933793(서울신문, 스트레스), 문학 gutenberg 26853 Vice Versa 1882 1장(맥락 문장은 200자 넘음). 이웃 school-refusal, sunday-night-dread, first-day-nerves",
+      "createdAt": "2026-12-31T04:53:25.631Z",
+      "seq": 8942
+    },
+    {
+      "id": "28cd3d0e",
+      "title": "sighing-luck-belief 보강",
+      "priority": 50,
+      "note": "파편 3(공공 발행일 미상, 매체 2020·2021), 간선 없음. 예비 공공 namwon.grandculture.net GC00602394(평상시에 한숨을 쉬면 팔자 사납다), 매체 v.daum.net 20181117160002648(근심·걱정거리가 생긴다). sighing 과 간선 근거 없음",
+      "createdAt": "2026-12-31T04:53:25.681Z",
+      "seq": 8943
     },
     {
       "id": "bffda60d",
@@ -4661,14 +4677,6 @@
       "seq": 8424
     },
     {
-      "id": "ff991c55",
-      "title": "옷자락 매만지기",
-      "priority": 10,
-      "note": "2026-12-12 Dickens David Copperfield 1850 gutenberg 766(이미 4문서 사용) 'My aunt smoothed her dress and shook her head', War and Peace gutenberg 2600 'smoothing down her dress', Dubliners gutenberg 2814 'Eliza smoothed her dress over her knees.' 말을 맺거나 일어설 채비. primping-before-going-out 와 다름",
-      "createdAt": "2026-12-12T03:35:30.814Z",
-      "seq": 8435
-    },
-    {
       "id": "d2a78975",
       "title": "연인의 손이 닿은 자리에 입 맞추기",
       "priority": 10,
@@ -4691,14 +4699,6 @@
       "note": "서울신문 2009-09-30 은 이미 skipping-holiday-homecoming [^2] 로 pressuring-children-to-marry 원인 간선. laughing-off 와 직접 간선 근거 없음. 2026-12-12 skipping-holiday-gatherings 파편 9개 중 '잔소리 때문에 안 간다' 인과 문장 없음(nagging 원인 간선 후보 찾을 것)",
       "createdAt": "2026-12-12T06:24:08.446Z",
       "seq": 8448
-    },
-    {
-      "id": "a29bcc0a",
-      "title": "방학 끝 아쉬움과 개학",
-      "priority": 10,
-      "note": "칸 15 탐색에서 find 방학, 개학 없음. #시간",
-      "createdAt": "2026-12-22T01:02:54.770Z",
-      "seq": 8503
     },
     {
       "id": "0d328740",
@@ -4747,6 +4747,22 @@
       "note": "새해 처음 듣는 노래가 그해 운을 정한다고 여겨 골라 듣는다. 칸 101 에서 매체만 찾음(v.daum.net 20200102183827641 JTBC, 20210104110323472, 20240102030507493, 20241231070040328 별칭 '새해 첫 곡 법칙', 20240105040319136). 공공·학술·영어 SNS 없음, 한국어 SNS 는 찾지 않음. 이웃 new-year-fortune-telling, superstitious-rituals",
       "createdAt": "2026-12-29T04:52:53.957Z",
       "seq": 8876
+    },
+    {
+      "id": "3f5d521c",
+      "title": "옷자락 매만지기",
+      "priority": 10,
+      "note": "칸 125 탐색. 문학 셋 확보(gutenberg 498 Rebecca of Sunnybrook Farm 1903 'Rebecca sat down carefully, smoothing her dress under her', 222 Moon and Sixpence 1919 'smoothed down the lap of her gown', 2787 An Old-Fashioned Girl 1869 'smoothing her skirts complacently'). 둘째 종류가 없다. 다음 뉴스는 연예 사진 기사뿐, straightdope 는 습작과 패러디뿐",
+      "createdAt": "2026-12-31T04:53:25.581Z",
+      "seq": 8941
+    },
+    {
+      "id": "881674e8",
+      "title": "개학 전날 밀린 방학 숙제 몰아 하기",
+      "priority": 10,
+      "note": "칸 125 에서 봄. 전자신문 v.daum.net 20131002132312498 은 밀린 일기(catching-up-on-diary-entries 와 겹침 확인). 데일리안 20210921075813624 는 제목에 실명. cramming 과 관계",
+      "createdAt": "2026-12-31T04:53:25.733Z",
+      "seq": 8944
     },
     {
       "id": "02b2f242",
