@@ -51647,5 +51647,41 @@
     "last": "2026-12-31",
     "result": "VERIFIED",
     "lastVerified": "2026-12-31"
+  },
+  "https://v.daum.net/v/20100823163049374": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://v.daum.net/v/20150101202306207": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://news.ycombinator.com/item?id=9871890": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://boards.straightdope.com/t/520077/72": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://v.daum.net/v/20151224175413326": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://news.ycombinator.com/item?id=24639255": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
   }
 }
