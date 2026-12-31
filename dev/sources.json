@@ -51488,9 +51488,9 @@
   },
   "https://v.daum.net/v/20181117160002648": {
     "first": "2026-12-30",
-    "last": "2026-12-30",
+    "last": "2026-12-31",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-30"
+    "lastVerified": "2026-12-31"
   },
   "https://v.daum.net/v/20201102142950272": {
     "first": "2026-12-30",
@@ -51589,6 +51589,12 @@
     "lastVerified": "2026-12-31"
   },
   "https://boards.straightdope.com/t/669360/12": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://v.daum.net/v/20130822091510442": {
     "first": "2026-12-31",
     "last": "2026-12-31",
     "result": "VERIFIED",
