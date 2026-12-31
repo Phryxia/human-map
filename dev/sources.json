@@ -51755,5 +51755,23 @@
     "last": "2026-12-31",
     "result": "VERIFIED",
     "lastVerified": "2026-12-31"
+  },
+  "https://v.daum.net/v/20250903070156578": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://v.daum.net/v/20261020170430887": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://v.daum.net/v/20060228222710339": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
   }
 }

@@ -861,7 +861,7 @@
 - [식사비 낼 사람 정하기](docs/deciding-who-pays-for-meals.md) ([돈과 소비](groups/money.md))
 - [식탁에서 빵 부스러뜨리기](docs/crumbling-bread-at-table.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [신고해도 소용없다는 믿음](docs/believing-reporting-is-futile.md) ([시민 참여와 공공의 일](groups/civic-life.md))
-- [신문에 실린 것 알리기](docs/telling-others-about-being-in-the-paper.md) ([남의 시선과 창피함](groups/others-gaze.md))
+- [신문에 실린 것 알리고 오려 두기](docs/telling-others-about-being-in-the-paper.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [신발 아끼려고 들고 맨발로 걷기](docs/carrying-shoes-to-save-them.md) ([돈과 소비](groups/money.md))
 - [신세타령](docs/lamenting-ones-lot.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [신을 원망한 뒤 종교 행위 끊기](docs/quitting-religious-practice-after-blaming-god.md) ([혼자 있음과 상실](groups/solitude-and-loss.md))
