@@ -6,7 +6,7 @@
 
 - [13일의 금요일 꺼리기](../docs/avoiding-friday-the-13th.md) 13일의 금요일을 불길하게 여기는 사람이 그날 길을 나서는 일을 꺼리거나 불안해한다.
 - [가구 배치 바꾸기](../docs/rearranging-furniture.md) 기분이 가라앉거나 답답한 사람이 쓰던 방의 가구 자리를 옮긴다.
-- [개학 앞두고 학교 가기 싫어하기](../docs/dreading-back-to-school.md) 학생이 방학이 끝나 학교로 돌아가는 것을 싫어하거나 걱정하거나 두려워한다.
+- [개학 꺼리기](../docs/dreading-back-to-school.md) 학생이 방학이 끝나 학교로 돌아가는 것을 싫어하거나 걱정하거나 두려워한다.
 - [거미와 벌레 무서움](../docs/fear-of-spiders-and-insects.md) 거미나 바퀴벌레 같은 작은 생물을 본 사람이 겁에 질려 움츠러들거나 그 자리를 피한다.
 - [거울이 깨지면 나쁜 일이 온다는 믿음](../docs/breaking-mirror-belief.md) 사람은 거울이 깨지면 나쁜 일이 온다고 여긴다.
 - [건강 불안](../docs/health-anxiety.md) 사람이 뚜렷한 근거 없이 자기가 심각한 병에 걸렸거나 걸릴 것이라고 걱정한다.
@@ -51,12 +51,12 @@
 - [기술 공포](../docs/technophobia.md) 사람이 컴퓨터, 휴대전화, 인공지능 같은 기술을 두려워한다.
   - [인공지능을 두고 느끼는 불안](../docs/ai-anxiety.md)
   - [컴퓨터 불안](../docs/computer-anxiety.md)
-- [꼼지락거리기](../docs/fidgeting.md) 초조하거나 주의가 흐트러진 사람이 무심코 다리를 떨거나 손가락으로 무언가를 두드리며 몸을 가만히 두지 못한다.
+- [꼼지락거리기](../docs/fidgeting.md) 사람이 다리를 떨거나 손가락으로 무언가를 두드리며 몸을 가만히 두지 못한다.
   - [머리카락 배배 꼬기](../docs/hair-twirling.md)
   - [무심코 얼굴 만지기](../docs/touching-own-face.md)
   - [뽁뽁이 터뜨리기](../docs/popping-bubble-wrap.md)
   - [손가락 마디 꺾기](../docs/knuckle-cracking.md)
-  - [손가락으로 탁자 두드리기](../docs/drumming-fingers.md)
+  - [손가락으로 탁자나 창유리 두드리기](../docs/drumming-fingers.md)
   - [식탁에서 빵 부스러뜨리기](../docs/crumbling-bread-at-table.md)
 - [꿈인지 확인하려고 자기 몸 꼬집기](../docs/pinching-oneself-to-check-dreaming.md) 믿기지 않는 일을 겪은 사람이 꿈이 아닌지 확인하려고 자기 몸을 꼬집는다.
 - [나쁜 소식 확인 미루기](../docs/delaying-bad-news.md) 나쁜 소식일 수 있는 정보를 확인할 시점이 다가오면 그 확인을 늦추거나 피하는 행동이다.
@@ -110,7 +110,7 @@
 - [생각하려고 걷기](../docs/walking-to-think.md) 사람이 생각을 정리하거나 마음을 가라앉히려고 밖으로 나가 걷는다.
 - [생일 우울](../docs/birthday-blues.md) 생일을 맞은 사람이 기뻐하기보다 울적해한다.
 - [성적 압박](../docs/grade-pressure.md) 시험과 성적을 앞둔 학생이 좋은 성적을 내야 한다는 무거운 압박을 느낀다.
-- [소금 쏟으면 불길하다는 믿음](../docs/spilling-salt-belief.md) 사람이 소금을 쏟는 것을 불길하게 여기거나, 소금을 쏟으면 소금을 어깨 너머로 던진다.
+- [소금 쏟기에 얽힌 믿음과 버릇](../docs/spilling-salt-belief.md) 사람이 소금 쏟는 일을 불길하게 여기거나, 소금을 쏟고 나서 소금을 어깨 너머로 던진다.
 - [쉬는 데 죄책감 느끼기](../docs/guilt-about-resting.md) 쉬거나 아무것도 하지 않고 시간을 보낸 사람이 해야 할 일을 하지 않았다는 죄책감을 느낀다.
 - [스포일러 찾아보기](../docs/seeking-spoilers.md) 영화, 드라마, 책을 접하는 사람이 작품을 다 보기 전에 줄거리와 결말을 스스로 찾아 미리 알아 둔다.
   - [결말 먼저 읽기](../docs/reading-the-ending-first.md)
@@ -173,7 +173,7 @@
   - [손님이 떠난 뒤의 허전함](../docs/after-visit-emptiness.md)
 - [하품 전염](../docs/contagious-yawning.md) 남이 하품하는 것을 보거나 하품 이야기를 읽은 사람이 따라 하품한다.
 - [한숨 쉬기](../docs/sighing.md) 사람이 답답하거나 안도할 때 숨을 길게 내쉰다.
-- [한숨 쉬면 나쁜 일이 생긴다는 믿음](../docs/sighing-luck-belief.md) 사람들은 한숨을 쉬면 복이 달아나거나 팔자가 사나워진다고 말한다.
+- [한숨 쉬면 나쁜 일이 생긴다는 말](../docs/sighing-luck-belief.md) 사람들은 한숨을 쉬면 복이 달아나거나 팔자가 사나워진다고 말한다.
 - [혹시 몰라 챙겨 두기](../docs/just-in-case-keeping.md) 사람이 언젠가 필요할지 모른다는 생각에 당장 쓰지 않을 물건이나 돈을 챙기거나 쌓아 둔다.
   - [여행 짐 많이 싸기](../docs/overpacking.md)
   - [집에 현금 쌓아 두기](../docs/keeping-cash-at-home.md)
