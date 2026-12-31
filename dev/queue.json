@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-31T18:51:33.508Z",
-  "nextSeq": 8963,
-  "stops": 620,
+  "savedAt": "2026-12-31T20:55:50.787Z",
+  "nextSeq": 8969,
+  "stops": 621,
   "items": [
     {
       "id": "12445d9f",
@@ -395,6 +395,22 @@
       "note": "파편 2(문학 발행일 미상 Chekhov Joy, 매체 2004), 간선 없음. Anne of Green Gables(45)는 이미 넷이라 못 씀. Martin Eden(1056) 'pleased when she saw his name in print' 는 주어 대명사. SNS·학술 필요. 이웃 looking-for-oneself-first",
       "createdAt": "2026-12-31T16:52:34.117Z",
       "seq": 8962
+    },
+    {
+      "id": "593edf7e",
+      "title": "smoothing-ones-clothes 보강",
+      "priority": 50,
+      "note": "파편 4(문학 1869·1903·1919, SNS 2013), 간선 없음. 매체·학술 필요. PMC7536367 의 self-adaptor 문장은 390자라 못 씀. 이웃 primping-before-going-out, fidgeting",
+      "createdAt": "2026-12-31T20:55:33.988Z",
+      "seq": 8967
+    },
+    {
+      "id": "50940cbc",
+      "title": "moving-on-spirit-free-days 보강",
+      "priority": 50,
+      "note": "파편 4(공공 하동, 매체 2009·2011·2022), 간선 없음. 학술·SNS 와 2000년 이전 파편 필요. [^2][^4] 는 인용에 주어가 없다",
+      "createdAt": "2026-12-31T20:55:34.061Z",
+      "seq": 8968
     },
     {
       "id": "bffda60d",
@@ -4565,14 +4581,6 @@
       "seq": 8099
     },
     {
-      "id": "fc517b72",
-      "title": "산 정상에서 야호 외치기",
-      "priority": 10,
-      "note": "2026-12-09 find 결과 없음. 공공 출처 HTML 본문 못 찾음",
-      "createdAt": "2026-12-09T18:33:08.954Z",
-      "seq": 8101
-    },
-    {
       "id": "2d18687d",
       "title": "post-event-blues 하위: 휴가 뒤 울적함, 경주 뒤 공허함",
       "priority": 10,
@@ -4741,12 +4749,12 @@
       "seq": 8876
     },
     {
-      "id": "3f5d521c",
-      "title": "옷자락 매만지기",
+      "id": "5a408bcd",
+      "title": "산 정상에서 야호 외치기",
       "priority": 10,
-      "note": "칸 125 탐색. 문학 셋 확보(gutenberg 498 Rebecca of Sunnybrook Farm 1903 'Rebecca sat down carefully, smoothing her dress under her', 222 Moon and Sixpence 1919 'smoothed down the lap of her gown', 2787 An Old-Fashioned Girl 1869 'smoothing her skirts complacently'). 둘째 종류가 없다. 다음 뉴스는 연예 사진 기사뿐, straightdope 는 습작과 패러디뿐",
-      "createdAt": "2026-12-31T04:53:25.581Z",
-      "seq": 8941
+      "note": "칸 133 탐색. 매체 확보(v.daum.net 20070410104509359 뉴시스 2007 '산정상에서 외치는 야호 소리가 쾌감', 20120115155705198 조선일보 2012 '산 정상에 올라 이렇게 소리를 지르는 등산객'). 둘째 종류 없음: HN·Straight Dope·Gutenberg 60여 권·위키문헌 무소득, Heidi 1448 은 목동이고 229자. knps.or.kr 는 열린다(공공 글을 찾을 것)",
+      "createdAt": "2026-12-31T20:55:33.916Z",
+      "seq": 8966
     },
     {
       "id": "02b2f242",
