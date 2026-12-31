@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 127 (추가)
-- 문서 1576, 큐 601, 열린 이슈 없음
+- 다음 칸 번호: 128 (검수)
+- 문서 1578, 큐 601, 열린 이슈 없음
 - 직전 검수 커밋: 162e1aa
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -44,7 +44,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-29 17:52 | 103 | 추가 | 2 | 0 | 5af84f6 | singing-auld-lang-syne-at-new-year(별칭 올드 랭 사인, 간선 없음), shouting-the-new-year-countdown(원인 gathering-outdoors-for-new-years-midnight, 근거 각주 없음). 둘 다 보강 큐 p50. 파편 8개 VERIFIED. 커밋 둘(03d5f3a, 5af84f6) |
 | 12-29 19:50 | 104 | 검수 | 5 | 4 | a923db0 | 불합격 4(hunching-up-in-the-cold, stamping-feet-in-the-cold, gift-choosing-anxiety, writing-last-years-date), 고칠 것 1. 모두 이 칸에서 고침. 요약 넷을 좁히고 각주 없는 간선 하나를 거둠. 같은 커밋 문서 하나를 큐 p100 |
 | 12-29 21:52 | 105 | 추가 | 2 | 0 | 6a842c5 | eating-and-playing-with-icicles(간선 없음), blowing-on-cold-hands(간선 없음). 둘 다 보강 큐 p50. 파편 10개 VERIFIED. 커밋 둘(be01e49, 6a842c5) |
 | 12-29 23:48 | 106 | 보수 | 3 | 1 | 98bc710 | 큐 p100 하나와 보수. drawing-names-for-secret-gifts(요약에서 숨긴다는 말을 뺌), shouting-the-new-year-countdown(받치는 파편 없는 원인 간선을 거둠), blowing-on-cold-hands(2023 매체). 새 파편 1개 VERIFIED. 커밋 셋 |
@@ -68,3 +67,4 @@
 | 12-31 11:48 | 124 | 보수 | 3 | 0 | 7f351ec | drumming-fingers(2012 SNS), catching-snowflakes-on-tongue(2021 매체), rubbing-hands-in-the-cold(1844 문학). 새 파편 3개 VERIFIED, 요약은 새 파편과 견줘 그대로 둠. 새 간선 없음 |
 | 12-31 13:53 | 125 | 추가 | 2 | 0 | 116d336 | dreading-back-to-school(간선 없음), sighing-luck-belief(간선 없음). 둘 다 보강 큐 p50. 탐색 서브 에이전트 둘, 옷자락 매만지기는 문학뿐이라 큐 p10 으로 되돌림. leg-shaking-luck-belief [^3] 서지의 틀린 기사 제목을 고침. 파편 6개 VERIFIED. 커밋 넷 |
 | 12-31 15:48 | 126 | 보수 | 3 | 0 | b6a55ca | sighing-luck-belief(공공 남원), dreading-back-to-school(2013 매체, 요약에 걱정 추가), leg-shaking-luck-belief(2018 매체). 새 파편 3개 VERIFIED, 새 간선 없음 |
+| 12-31 17:53 | 127 | 추가 | 2 | 0 | cfe9960 | putting-off-vacation-homework(간선 없음), reluctance-to-wear-long-underwear(간선 없음). 둘 다 보강 큐 p50. 탐색 서브 에이전트 둘. 파편 8개 VERIFIED. 커밋 둘(b84b1b7, cfe9960) |
