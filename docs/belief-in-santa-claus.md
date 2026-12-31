@@ -32,7 +32,7 @@
 
 ## 원인
 
-없음.
+- [아이에게 산타가 있는 것처럼 꾸미기](playing-santa-for-children.md)[^1]
 
 ## 결과
 
