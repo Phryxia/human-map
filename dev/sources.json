@@ -45539,9 +45539,9 @@
   },
   "https://www.gutenberg.org/cache/epub/2787/pg2787.txt": {
     "first": "2026-12-09",
-    "last": "2026-12-09",
+    "last": "2026-12-31",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-09"
+    "lastVerified": "2026-12-31"
   },
   "https://www.northtyneside.gov.uk/public-health-and-wellbeing/joint-strategic-needs-assessment-jsna/falls/views-population": {
     "first": "2026-12-09",
@@ -51458,9 +51458,9 @@
   },
   "https://hadong.grandculture.net/hadong/toc/GC03401052": {
     "first": "2026-12-30",
-    "last": "2026-12-30",
+    "last": "2026-12-31",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-30"
+    "lastVerified": "2026-12-31"
   },
   "https://yeosu.grandculture.net/yeosu/toc/GC01302274": {
     "first": "2026-12-30",
@@ -51715,6 +51715,42 @@
     "lastVerified": "2026-12-31"
   },
   "https://boards.straightdope.com/t/643107/78": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://www.gutenberg.org/cache/epub/498/pg498.txt": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://www.gutenberg.org/cache/epub/222/pg222.txt": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://news.ycombinator.com/item?id=5895862": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://v.daum.net/v/20090314080305120": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://v.daum.net/v/20110729104615689": {
+    "first": "2026-12-31",
+    "last": "2026-12-31",
+    "result": "VERIFIED",
+    "lastVerified": "2026-12-31"
+  },
+  "https://v.daum.net/v/20221009063020527": {
     "first": "2026-12-31",
     "last": "2026-12-31",
     "result": "VERIFIED",

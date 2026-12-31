@@ -111,6 +111,7 @@
 - [생일 우울](../docs/birthday-blues.md) 생일을 맞은 사람이 기뻐하기보다 울적해한다.
 - [성적 압박](../docs/grade-pressure.md) 시험과 성적을 앞둔 학생이 좋은 성적을 내야 한다는 무거운 압박을 느낀다.
 - [소금 쏟기에 얽힌 믿음과 버릇](../docs/spilling-salt-belief.md) 사람이 소금 쏟는 일을 불길하게 여기거나, 소금을 쏟고 나서 소금을 어깨 너머로 던진다.
+- [손 없는 날 골라 이사하기](../docs/moving-on-spirit-free-days.md) 사람들은 손 있는 날을 피해 손 없는 날에 이사한다.
 - [쉬는 데 죄책감 느끼기](../docs/guilt-about-resting.md) 쉬거나 아무것도 하지 않고 시간을 보낸 사람이 해야 할 일을 하지 않았다는 죄책감을 느낀다.
 - [스포일러 찾아보기](../docs/seeking-spoilers.md) 영화, 드라마, 책을 접하는 사람이 작품을 다 보기 전에 줄거리와 결말을 스스로 찾아 미리 알아 둔다.
   - [결말 먼저 읽기](../docs/reading-the-ending-first.md)
