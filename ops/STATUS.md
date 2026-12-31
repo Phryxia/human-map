@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 125 (추가)
-- 문서 1574, 큐 599, 열린 이슈 없음
+- 다음 칸 번호: 126 (보수)
+- 문서 1576, 큐 601, 열린 이슈 없음
 - 직전 검수 커밋: 162e1aa
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -44,7 +44,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-29 13:55 | 101 | 추가 | 2 | 0 | 599fc2f | drawing-names-for-secret-gifts(결과 gift-choosing-anxiety, 근거 각주 없음), kissing-at-new-years-midnight(간선 없음). 둘 다 보강 큐 p50. 새해 첫 곡 고르기는 매체뿐이라 큐 p10. 파편 9개 VERIFIED. 커밋 둘(5bab090, 599fc2f) |
 | 12-29 15:49 | 102 | 보수 | 3 | 0 | a5769ef | admiring-ones-finished-work(2023 SNS, 큐 p50 처리), kissing-at-new-years-midnight(1844 문학), drawing-names-for-secret-gifts(2004 SNS). 새 파편 3개 VERIFIED, 새 간선 없음. 커밋 셋 |
 | 12-29 17:52 | 103 | 추가 | 2 | 0 | 5af84f6 | singing-auld-lang-syne-at-new-year(별칭 올드 랭 사인, 간선 없음), shouting-the-new-year-countdown(원인 gathering-outdoors-for-new-years-midnight, 근거 각주 없음). 둘 다 보강 큐 p50. 파편 8개 VERIFIED. 커밋 둘(03d5f3a, 5af84f6) |
 | 12-29 19:50 | 104 | 검수 | 5 | 4 | a923db0 | 불합격 4(hunching-up-in-the-cold, stamping-feet-in-the-cold, gift-choosing-anxiety, writing-last-years-date), 고칠 것 1. 모두 이 칸에서 고침. 요약 넷을 좁히고 각주 없는 간선 하나를 거둠. 같은 커밋 문서 하나를 큐 p100 |
@@ -68,3 +67,4 @@
 | 12-31 07:48 | 122 | 보수 | 4 | 3 | 8beecff | 큐 p100 재검 넷. folding-page-corners([^2] 의 gave up 을 읽기를 그만둔 것으로 잘못 옮긴 문장), opening-umbrella-indoors-belief(요약 임자말, "구전을 모은"), whistling-at-night-belief(제목이 파편 하나의 뱀으로 좁았음)를 고침. string-around-the-finger 는 고칠 것 없음 |
 | 12-31 09:51 | 123 | 추가 | 2 | 0 | 30dcc3e | leg-shaking-luck-belief(간선 없음), catching-snowflakes-on-tongue(간선 없음). 둘 다 큐 p10 에서 꺼냄, 보강 큐 p50. 탐색 서브 에이전트 하나. 파편 7개 VERIFIED. 커밋 둘(b70b534, 30dcc3e) |
 | 12-31 11:48 | 124 | 보수 | 3 | 0 | 7f351ec | drumming-fingers(2012 SNS), catching-snowflakes-on-tongue(2021 매체), rubbing-hands-in-the-cold(1844 문학). 새 파편 3개 VERIFIED, 요약은 새 파편과 견줘 그대로 둠. 새 간선 없음 |
+| 12-31 13:53 | 125 | 추가 | 2 | 0 | 116d336 | dreading-back-to-school(간선 없음), sighing-luck-belief(간선 없음). 둘 다 보강 큐 p50. 탐색 서브 에이전트 둘, 옷자락 매만지기는 문학뿐이라 큐 p10 으로 되돌림. leg-shaking-luck-belief [^3] 서지의 틀린 기사 제목을 고침. 파편 6개 VERIFIED. 커밋 넷 |
