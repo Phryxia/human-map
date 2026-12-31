@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 129 (추가)
-- 문서 1578, 큐 603, 열린 이슈 없음
+- 다음 칸 번호: 130 (보수)
+- 문서 1580, 큐 603, 열린 이슈 없음
 - 직전 검수 커밋: ec7a594
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -45,7 +45,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-29 21:52 | 105 | 추가 | 2 | 0 | 6a842c5 | eating-and-playing-with-icicles(간선 없음), blowing-on-cold-hands(간선 없음). 둘 다 보강 큐 p50. 파편 10개 VERIFIED. 커밋 둘(be01e49, 6a842c5) |
 | 12-29 23:48 | 106 | 보수 | 3 | 1 | 98bc710 | 큐 p100 하나와 보수. drawing-names-for-secret-gifts(요약에서 숨긴다는 말을 뺌), shouting-the-new-year-countdown(받치는 파편 없는 원인 간선을 거둠), blowing-on-cold-hands(2023 매체). 새 파편 1개 VERIFIED. 커밋 셋 |
 | 12-30 01:56 | 107 | 추가 | 2 | 0 | 66bbf3a | lying-and-rolling-in-snow(별칭 snow angel, 간선 없음), sliding-on-ice(간선 없음). 눈 받아먹기는 SNS 한 종류뿐이라 큐 p10. 둘 다 보강 큐 p50. 파편 10개 VERIFIED. 커밋 둘(566ef81, 66bbf3a) |
 | 12-30 03:48 | 108 | 보수 | 3 | 0 | 4a817a2 | eating-and-playing-with-icicles(2003 매체), sliding-on-ice(2014 SNS), lying-and-rolling-in-snow(2021 SNS). 새 파편 3개 VERIFIED, 새 간선 없음 |
@@ -69,3 +68,4 @@
 | 12-31 15:48 | 126 | 보수 | 3 | 0 | b6a55ca | sighing-luck-belief(공공 남원), dreading-back-to-school(2013 매체, 요약에 걱정 추가), leg-shaking-luck-belief(2018 매체). 새 파편 3개 VERIFIED, 새 간선 없음 |
 | 12-31 17:53 | 127 | 추가 | 2 | 0 | cfe9960 | putting-off-vacation-homework(간선 없음), reluctance-to-wear-long-underwear(간선 없음). 둘 다 보강 큐 p50. 탐색 서브 에이전트 둘. 파편 8개 VERIFIED. 커밋 둘(b84b1b7, cfe9960) |
 | 12-31 19:55 | 128 | 검수 | 6 | 6 | ec7a594 | 불합격 6(뽑은 다섯과 지난 검수에서 고친 spilling-salt-belief). 제목 넷, 요약 둘, 별칭 하나, 인용에 없는 꾸밈을 고치고 rubbing-hands-in-the-cold 의 [^1] 파편을 거둠. 칸 127 의 새 문서 둘을 큐 p100 |
+| 12-31 21:51 | 129 | 추가 | 2 | 0 | a6eafc3 | fighting-over-the-armrest(간선 없음), playing-santa-for-children(결과 belief-in-santa-claus). 둘 다 큐 p10 에서 꺼냄, 보강 큐 p50. 탐색 서브 에이전트 둘. 파편 6개 VERIFIED. 커밋 둘(a83f7ea, a6eafc3) |
