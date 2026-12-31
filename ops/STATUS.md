@@ -1,9 +1,9 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 128 (검수)
-- 문서 1578, 큐 601, 열린 이슈 없음
-- 직전 검수 커밋: 162e1aa
+- 다음 칸 번호: 129 (추가)
+- 문서 1578, 큐 603, 열린 이슈 없음
+- 직전 검수 커밋: ec7a594
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
 ## 다양성 (7일)
@@ -14,7 +14,7 @@
 - 12-28: 인간 바뀐 문서의 파편 979개, 종류 매체 402 학술 210 SNS 155 공공 117 문학 95, 1990년 전 124개, 호스트 상한 넘음: n.news.naver.com 13%
 - 12-29: 인간 바뀐 문서의 파편 924개, 종류 매체 383 학술 192 SNS 157 공공 104 문학 88, 1990년 전 119개, 호스트 상한 넘음: n.news.naver.com 14%
 - 12-30: 인간 바뀐 문서의 파편 882개, 종류 매체 381 학술 169 SNS 156 공공 93 문학 83, 1990년 전 109개, 호스트 상한 넘음: n.news.naver.com 15%
-- 12-31: 인간 바뀐 문서의 파편 828개, 종류 매체 355 학술 152 SNS 147 공공 92 문학 82, 1990년 전 112개, 호스트 상한 넘음: n.news.naver.com 16%, boards.straightdope.com 11%
+- 12-31: 인간 바뀐 문서의 파편 785개, 종류 매체 339 SNS 141 학술 141 문학 83 공공 81, 1990년 전 111개, 호스트 상한 넘음: n.news.naver.com 15%, boards.straightdope.com 12%
 
 ## 검수 기록
 
@@ -37,6 +37,7 @@
 | 12-29 19:50 | 5 | 0/1/4 | 5 | 0 | 5 |
 | 12-30 11:51 | 5 | 0/0/5 | 6 | 0 | 5 |
 | 12-31 03:51 | 6 | 0/0/6 | 9 | 0 | 6 |
+| 12-31 19:55 | 6 | 0/0/6 | 11 | 0 | 6 |
 
 ## 칸 기록
 
@@ -44,7 +45,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-29 19:50 | 104 | 검수 | 5 | 4 | a923db0 | 불합격 4(hunching-up-in-the-cold, stamping-feet-in-the-cold, gift-choosing-anxiety, writing-last-years-date), 고칠 것 1. 모두 이 칸에서 고침. 요약 넷을 좁히고 각주 없는 간선 하나를 거둠. 같은 커밋 문서 하나를 큐 p100 |
 | 12-29 21:52 | 105 | 추가 | 2 | 0 | 6a842c5 | eating-and-playing-with-icicles(간선 없음), blowing-on-cold-hands(간선 없음). 둘 다 보강 큐 p50. 파편 10개 VERIFIED. 커밋 둘(be01e49, 6a842c5) |
 | 12-29 23:48 | 106 | 보수 | 3 | 1 | 98bc710 | 큐 p100 하나와 보수. drawing-names-for-secret-gifts(요약에서 숨긴다는 말을 뺌), shouting-the-new-year-countdown(받치는 파편 없는 원인 간선을 거둠), blowing-on-cold-hands(2023 매체). 새 파편 1개 VERIFIED. 커밋 셋 |
 | 12-30 01:56 | 107 | 추가 | 2 | 0 | 66bbf3a | lying-and-rolling-in-snow(별칭 snow angel, 간선 없음), sliding-on-ice(간선 없음). 눈 받아먹기는 SNS 한 종류뿐이라 큐 p10. 둘 다 보강 큐 p50. 파편 10개 VERIFIED. 커밋 둘(566ef81, 66bbf3a) |
@@ -68,3 +68,4 @@
 | 12-31 13:53 | 125 | 추가 | 2 | 0 | 116d336 | dreading-back-to-school(간선 없음), sighing-luck-belief(간선 없음). 둘 다 보강 큐 p50. 탐색 서브 에이전트 둘, 옷자락 매만지기는 문학뿐이라 큐 p10 으로 되돌림. leg-shaking-luck-belief [^3] 서지의 틀린 기사 제목을 고침. 파편 6개 VERIFIED. 커밋 넷 |
 | 12-31 15:48 | 126 | 보수 | 3 | 0 | b6a55ca | sighing-luck-belief(공공 남원), dreading-back-to-school(2013 매체, 요약에 걱정 추가), leg-shaking-luck-belief(2018 매체). 새 파편 3개 VERIFIED, 새 간선 없음 |
 | 12-31 17:53 | 127 | 추가 | 2 | 0 | cfe9960 | putting-off-vacation-homework(간선 없음), reluctance-to-wear-long-underwear(간선 없음). 둘 다 보강 큐 p50. 탐색 서브 에이전트 둘. 파편 8개 VERIFIED. 커밋 둘(b84b1b7, cfe9960) |
+| 12-31 19:55 | 128 | 검수 | 6 | 6 | ec7a594 | 불합격 6(뽑은 다섯과 지난 검수에서 고친 spilling-salt-belief). 제목 넷, 요약 둘, 별칭 하나, 인용에 없는 꾸밈을 고치고 rubbing-hands-in-the-cold 의 [^1] 파편을 거둠. 칸 127 의 새 문서 둘을 큐 p100 |
