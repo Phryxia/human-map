@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-31T16:52:50.421Z",
+  "savedAt": "2026-12-31T18:51:33.508Z",
   "nextSeq": 8963,
-  "stops": 619,
+  "stops": 620,
   "items": [
     {
       "id": "12445d9f",
@@ -373,28 +373,12 @@
       "seq": 8948
     },
     {
-      "id": "fee8d464",
-      "title": "fighting-over-the-armrest 보강",
-      "priority": 50,
-      "note": "파편 3(매체 2010·2015, SNS 2015), 간선 없음. 예비 SNS straightdope 733419/134(2015, 먼저 자리 잡게 둔다), 643107/20 은 주어 생략이라 안 씀. 극장·열차 장면과 다른 시기 파편 필요. 이웃 manspreading",
-      "createdAt": "2026-12-31T12:51:23.625Z",
-      "seq": 8955
-    },
-    {
       "id": "414b052c",
       "title": "playing-santa-for-children 보강",
       "priority": 50,
       "note": "파편 3(SNS 2009·2020, 매체 2015). 결과 belief-in-santa-claus(상대 문서 [^1] 근거). 예비 매체 v.daum.net 20181217065007667(뉴시스), 동아사이언스 20181225103020667 은 belief-in-santa-claus [^5] 와 같은 기사라 안 씀. 학술·문학 필요",
       "createdAt": "2026-12-31T12:51:23.677Z",
       "seq": 8956
-    },
-    {
-      "id": "2c236fab",
-      "title": "믿음 제목 문서 넷의 제목 재검",
-      "priority": 50,
-      "note": "opening-umbrella-indoors-belief, breaking-mirror-belief, stepping-on-threshold-belief, first-sale-of-the-day-belief. 믿는다고 말하는 파편이 없으면 제목을 '…는 말' 로(칸 128 검수, 칸 130 에서 leg-shaking·whistling 을 고침)",
-      "createdAt": "2026-12-31T14:48:56.152Z",
-      "seq": 8958
     },
     {
       "id": "ac4133fe",
