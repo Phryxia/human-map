@@ -79,6 +79,7 @@
 - [들뜸](../docs/excitement.md) 기대되거나 반가운 일을 앞두거나 겪는 사람이 마음이 달아올라 그 일을 자꾸 생각하고 말한다.
 - [들킬까 두려워하기](../docs/fear-of-being-found-out.md) 거짓말을 하거나 잘못을 숨긴 사람이 그것이 드러날까 불안해한다.
 - [딸꾹질하면 훔쳐 먹었다는 말](../docs/hiccup-stealing-saying.md) 사람들은 남의 것을 훔쳐 먹으면 딸꾹질을 한다고 말하고, 딸꾹질하는 사람에게 뭘 훔쳐 먹었냐고 농담한다.
+- [떨어진 동전의 앞뒷면 따지기](../docs/checking-found-coin-side.md) 사람들은 길에 떨어진 동전이 앞면이 위로 놓여 있으면 운이 좋다고 여기거나, 뒷면이 위로 놓인 동전을 줍지 않고 뒤집으려 한다.
 - [뜨개질로 마음 가라앉히기](../docs/knitting-to-calm-down.md) 걱정이나 불안 속에서 소식을 기다리는 사람이 뜨개질을 손에 잡고 마음을 가라앉힌다.
 - [마수걸이 따지기](../docs/first-sale-of-the-day-belief.md) 장사하는 사람이 그날 첫 손님이나 첫 거래가 하루 장사를 좌우한다고 여긴다.
 - [몸에 집중된 반복 행동](../docs/body-focused-repetitive-behavior.md) 사람이 손톱이나 피부, 머리카락을 되풀이해 물어뜯거나 뜯거나 당긴다.
@@ -109,6 +110,7 @@
 - [빗속 걷기](../docs/walking-in-the-rain.md) 비가 오는 날 어떤 사람은 우산을 쓰지 않거나 비를 피하지 않고 빗속을 걸으며 비 맞는 일을 즐긴다.
 - [빠진 젖니 던지며 새 이 빌기](../docs/throwing-lost-baby-teeth.md) 아이의 젖니가 빠지면 아이나 식구가 그 이를 지붕이나 정해진 곳에 던지며 새 이가 나기를 빈다.
 - [빨간색으로 이름 쓰기 꺼림](../docs/avoiding-writing-names-in-red.md) 사람들은 빨간색으로 이름을 쓰면 죽는다고 말하고, 빨간색으로 이름 쓰기를 꺼린다.
+- [사다리 밑 지나기를 불운하게 여김](../docs/walking-under-ladder-unlucky.md) 사람들은 사다리 밑을 지나는 것을 불운하다고 여긴다.
 - [산 채로 묻힐까 두려워하기](../docs/fear-of-premature-burial.md) 어떤 사람은 죽었다는 판정을 잘못 받아 산 채로 묻힐까 두려워한다.
 - [새 물건 머리맡에 두고 자기](../docs/sleeping-with-new-things-by-the-pillow.md) 새 신발이나 장난감 같은 새 물건을 얻은 사람이 그것을 머리맡에 두거나 품에 안고 잔다.
 - [생각 때문에 잠 못 이루기](../docs/lying-awake-thinking.md) 잠자리에 누운 사람이 낮에 겪은 일이나 잠에 대한 걱정을 되풀이해 생각하느라 잠들지 못한다.
