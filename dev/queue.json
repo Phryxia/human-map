@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2027-01-01T14:49:14.805Z",
-  "nextSeq": 8995,
-  "stops": 630,
+  "savedAt": "2027-01-01T16:52:58.482Z",
+  "nextSeq": 8999,
+  "stops": 631,
   "items": [
     {
       "id": "12445d9f",
@@ -459,6 +459,22 @@
       "note": "파편 3(학술 1911, SNS 2001·2010), 간선 없음. 매체·문학 필요. 이웃 wishing-coin-toss",
       "createdAt": "2027-01-01T12:49:13.825Z",
       "seq": 8994
+    },
+    {
+      "id": "5944cd52",
+      "title": "leaving-before-dawn-to-avoid-traffic 보강",
+      "priority": 50,
+      "note": "파편 2(매체 2014 MBN, SNS 2025), 간선 없음. 같은 날 MBN 20140906194207270 은 같은 매체라 쓰지 않음. Straight Dope 1025207 의 18번 글에 새벽 4시에 떠난 가족 이야기. 공공(도로공사 자료)·다른 시기 매체 필요. 글 번호는 topic JSON 에서 cooked 뒤에 오므로 by_number 로 다시 확인할 것",
+      "createdAt": "2027-01-01T16:52:40.998Z",
+      "seq": 8997
+    },
+    {
+      "id": "05ff105c",
+      "title": "falling-silent-when-someone-approaches 보강",
+      "priority": 50,
+      "note": "파편 2(문학 1910 Howards End 2891, SNS 2006), 간선 없음. 예비 Of Human Bondage 351 'There was a sudden hush of the conversation, and Philip limped in.' 는 까닭이 인용에 없음. 매체·학술 필요. 묶음 others-gaze 와의 이어짐이 약하다",
+      "createdAt": "2027-01-01T16:52:41.052Z",
+      "seq": 8998
     },
     {
       "id": "bffda60d",
@@ -4701,14 +4717,6 @@
       "seq": 8359
     },
     {
-      "id": "5a146883",
-      "title": "명절 정체를 피해 새벽에 출발하기",
-      "priority": 10,
-      "note": "2026-11-09 탐색 후보 유지(seoul.co.kr 2011·1994, wikitree 1161505). 회차 481: wikitree 1161505 본문에 '새벽' 이 제목·키워드뿐. korea.kr 보도자료 156295302·156228243 은 출발 시간대 예측만, 새벽 출발 없음",
-      "createdAt": "2026-12-11T18:20:45.473Z",
-      "seq": 8362
-    },
-    {
       "id": "82985ef7",
       "title": "pre-wedding-doubts 보강: 결과 간선(이혼 문서가 생기면)",
       "priority": 10,
@@ -4763,14 +4771,6 @@
       "note": "서울신문 2009-09-30 은 이미 skipping-holiday-homecoming [^2] 로 pressuring-children-to-marry 원인 간선. laughing-off 와 직접 간선 근거 없음. 2026-12-12 skipping-holiday-gatherings 파편 9개 중 '잔소리 때문에 안 간다' 인과 문장 없음(nagging 원인 간선 후보 찾을 것)",
       "createdAt": "2026-12-12T06:24:08.446Z",
       "seq": 8448
-    },
-    {
-      "id": "0d328740",
-      "title": "윗사람이 지나가면 하던 말 멈추기",
-      "priority": 10,
-      "note": "칸 25 탐색에서 문서 없음 확인. 상대 후보 fear-of-the-boss, gossip, behaving-better-when-watched",
-      "createdAt": "2026-12-22T21:05:16.774Z",
-      "seq": 8558
     },
     {
       "id": "e305ad08",
