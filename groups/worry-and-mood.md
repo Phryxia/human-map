@@ -91,6 +91,7 @@
 - [밤길 혼자 걷기 두려움](../docs/fear-of-walking-alone-at-night.md) 어두워진 뒤 집 근처 길을 혼자 걷는 사람이 해를 입을까 두려워 뒤를 돌아보거나 걸음을 서두르거나 한적한 곳을 피한다.
 - [밤에 울적해지기](../docs/feeling-low-at-night.md) 사람이 낮보다 밤에 더 울적해하거나 일이 더 나쁘게 보인다고 느낀다.
 - [밤에 휘파람 불면 나쁜 일이 생긴다는 말](../docs/whistling-at-night-belief.md) 사람들은 밤에 휘파람을 불면 뱀이나 귀신이 나오거나 도둑이 든다고 말한다.
+- [밥 먹고 누우면 소 된다는 말](../docs/lying-down-after-eating-saying.md) 사람들은 밥을 먹고 바로 눕거나 누워서 밥을 먹으면 소가 된다고 말한다.
 - [방 안 서성이기](../docs/pacing-the-room.md) 고민하거나 마음이 어지러운 사람이 방이나 좁은 자리 안을 이리저리 왔다 갔다 하며 걷는다.
 - [방학 숙제 미루기](../docs/putting-off-vacation-homework.md) 학생이 방학 숙제를 미뤄 숙제가 밀린다.
 - [불길한 예감](../docs/sense-of-foreboding.md) 사람이 아직 알지 못하는 나쁜 일이 곧 닥치거나 이미 닥쳤다고 느끼며 불안해한다.
@@ -104,6 +105,7 @@
 - [빗소리에 마음 놓이기](../docs/rain-sounds-comfort.md) 실내에 있는 사람이 지붕이나 창에 떨어지는 빗소리를 들으며 편안함을 느끼고 잠들 때 빗소리를 일부러 틀기도 한다.
 - [빗속 걷기](../docs/walking-in-the-rain.md) 비가 오는 날 어떤 사람은 우산을 쓰지 않거나 비를 피하지 않고 빗속을 걸으며 비 맞는 일을 즐긴다.
 - [빠진 젖니 던지며 새 이 빌기](../docs/throwing-lost-baby-teeth.md) 아이의 젖니가 빠지면 아이나 식구가 그 이를 지붕이나 정해진 곳에 던지며 새 이가 나기를 빈다.
+- [빨간색으로 이름 쓰기 꺼림](../docs/avoiding-writing-names-in-red.md) 사람들은 빨간색으로 이름을 쓰면 죽는다고 말하고, 빨간색으로 이름 쓰기를 꺼린다.
 - [산 채로 묻힐까 두려워하기](../docs/fear-of-premature-burial.md) 어떤 사람은 죽었다는 판정을 잘못 받아 산 채로 묻힐까 두려워한다.
 - [새 물건 머리맡에 두고 자기](../docs/sleeping-with-new-things-by-the-pillow.md) 새 신발이나 장난감 같은 새 물건을 얻은 사람이 그것을 머리맡에 두거나 품에 안고 잔다.
 - [생각 때문에 잠 못 이루기](../docs/lying-awake-thinking.md) 잠자리에 누운 사람이 낮에 겪은 일이나 잠에 대한 걱정을 되풀이해 생각하느라 잠들지 못한다.

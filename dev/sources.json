@@ -51374,9 +51374,9 @@
   },
   "https://seongnam.grandculture.net/seongnam/toc/GC00100479": {
     "first": "2026-12-30",
-    "last": "2026-12-30",
+    "last": "2027-01-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-30"
+    "lastVerified": "2027-01-01"
   },
   "https://www.gutenberg.org/cache/epub/49216/pg49216.txt": {
     "first": "2026-12-30",
@@ -51773,5 +51773,29 @@
     "last": "2026-12-31",
     "result": "VERIFIED",
     "lastVerified": "2026-12-31"
+  },
+  "https://v.daum.net/v/20200217204245449": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-01"
+  },
+  "https://v.daum.net/v/20210109002125044": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-01"
+  },
+  "https://v.daum.net/v/20150513204217929": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-01"
+  },
+  "https://v.daum.net/v/20210830003201855": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-01"
   }
 }
