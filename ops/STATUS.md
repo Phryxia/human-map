@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 145 (추가)
-- 문서 1594, 큐 609, 열린 이슈 없음
+- 다음 칸 번호: 146 (보수)
+- 문서 1596, 큐 612, 열린 이슈 없음
 - 직전 검수 커밋: 26b3fdc
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -47,7 +47,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-31 05:51 | 121 | 추가 | 2 | 0 | 0977060 | drumming-fingers(상위 fidgeting, 파편 2), rubbing-hands-in-the-cold(간선 없음). 둘 다 보강 큐 p50. 탐색은 직접 함. 파편 6개 VERIFIED. 커밋 둘(7a26881, 0977060) |
 | 12-31 07:48 | 122 | 보수 | 4 | 3 | 8beecff | 큐 p100 재검 넷. folding-page-corners([^2] 의 gave up 을 읽기를 그만둔 것으로 잘못 옮긴 문장), opening-umbrella-indoors-belief(요약 임자말, "구전을 모은"), whistling-at-night-belief(제목이 파편 하나의 뱀으로 좁았음)를 고침. string-around-the-finger 는 고칠 것 없음 |
 | 12-31 09:51 | 123 | 추가 | 2 | 0 | 30dcc3e | leg-shaking-luck-belief(간선 없음), catching-snowflakes-on-tongue(간선 없음). 둘 다 큐 p10 에서 꺼냄, 보강 큐 p50. 탐색 서브 에이전트 하나. 파편 7개 VERIFIED. 커밋 둘(b70b534, 30dcc3e) |
 | 12-31 11:48 | 124 | 보수 | 3 | 0 | 7f351ec | drumming-fingers(2012 SNS), catching-snowflakes-on-tongue(2021 매체), rubbing-hands-in-the-cold(1844 문학). 새 파편 3개 VERIFIED, 요약은 새 파편과 견줘 그대로 둠. 새 간선 없음 |
@@ -71,3 +70,4 @@
 | 01-01 23:48 | 142 | 보수 | 3 | 2 | 7cf065e | walking-under-ladder-unlucky(SNS 2015, 요약에 미신으로 꼽기를 더함), hiccup-stealing-saying 과 avoiding-writing-names-in-red(요약의 "말하고" 를 "말하거나" 로). 새 파편 1개 VERIFIED. 새 간선 없음 |
 | 01-02 01:52 | 143 | 추가 | 2 | 0 | f8b64d6 | leaving-before-dawn-to-avoid-traffic(간선 없음, 파편 2), falling-silent-when-someone-approaches(간선 없음, 파편 2). 둘 다 보강 큐 p50. 글 번호를 잘못 적은 NOT_FOUND 하나와 200자 넘은 인용 하나를 이 칸에서 고침. 파편 4개 VERIFIED. 커밋 둘(5624d9c, f8b64d6) |
 | 01-02 03:50 | 144 | 검수 | 6 | 1 | 26b3fdc | 합격 1, 고칠 것 4, 불합격 1(뽑은 다섯과 지난 검수에서 고친 putting-off-vacation-homework). 제목 하나, 요약 둘, 직역 문장을 고침. 같은 커밋 문서 하나를 큐 p100 |
+| 01-02 05:53 | 145 | 추가 | 2 | 0 | ef3f6ba | reading-on-the-toilet(학술 2, SNS 1), reading-cereal-boxes-at-breakfast(SNS 2, 매체 1). 둘 다 간선 없음, 보강 큐 p50. 탐색은 직접 함. PubMed 요청 제한으로 학술 URL 을 eutils 로 적음. 파편 6개 VERIFIED |
