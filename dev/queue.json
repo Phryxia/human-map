@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2027-01-01T10:51:40.352Z",
-  "nextSeq": 8991,
-  "stops": 628,
+  "savedAt": "2027-01-01T12:49:31.016Z",
+  "nextSeq": 8995,
+  "stops": 629,
   "items": [
     {
       "id": "12445d9f",
@@ -443,6 +443,22 @@
       "note": "파편 2(학술 1911 Davies 는 오른손만, SNS 1999), 간선 없음. Straight Dope 273619 의 90·94번 글에도 같은 말. 매체·문학 필요",
       "createdAt": "2027-01-01T08:51:44.808Z",
       "seq": 8989
+    },
+    {
+      "id": "6e8b01d2",
+      "title": "walking-under-ladder-unlucky 보강",
+      "priority": 50,
+      "note": "파편 2(학술 1911 Davies, SNS 2004), 간선 없음. 실제로 피해 가는 행동을 말하는 파편과 매체·문학 필요. Straight Dope 549437/19, 576895/1 후보. Davies 53915 는 넷이 찼다",
+      "createdAt": "2027-01-01T12:49:13.772Z",
+      "seq": 8993
+    },
+    {
+      "id": "45bacc7d",
+      "title": "checking-found-coin-side 보강",
+      "priority": 50,
+      "note": "파편 3(학술 1911, SNS 2001·2010), 간선 없음. 매체·문학 필요. 이웃 wishing-coin-toss",
+      "createdAt": "2027-01-01T12:49:13.825Z",
+      "seq": 8994
     },
     {
       "id": "bffda60d",
