@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2027-01-01T08:51:57.905Z",
+  "savedAt": "2027-01-01T10:51:40.352Z",
   "nextSeq": 8991,
-  "stops": 627,
+  "stops": 628,
   "items": [
     {
       "id": "12445d9f",
@@ -429,28 +429,12 @@
       "seq": 8972
     },
     {
-      "id": "4e1762ea",
-      "title": "chicken-wing-infidelity-saying 보강",
-      "priority": 50,
-      "note": "파편 2(공공 남원, 매체 2010), 간선 없음. 중앙일보 2015 v.daum.net 20150326093408133 은 소제목과 권유문이라 못 씀. 다른 시기 매체·SNS 필요",
-      "createdAt": "2027-01-01T04:50:02.575Z",
-      "seq": 8982
-    },
-    {
       "id": "a86535e3",
       "title": "hiccup-stealing-saying 보강",
       "priority": 50,
       "note": "파편 2(공공 성남, 매체 2013 헬스조선), 간선 없음. 같은 문장이 헬스조선 2019 v.daum.net 20191226141626951 에도 있다(같은 매체). 다른 매체·문학 필요. 이웃 trying-hiccup-remedies",
       "createdAt": "2027-01-01T04:50:02.629Z",
       "seq": 8983
-    },
-    {
-      "id": "a97651c9",
-      "title": "burning-ears-saying 보강",
-      "priority": 50,
-      "note": "파편 2(학술 1896 Bergen, SNS 2008), 간선 없음. Bergen 18992 는 이제 넷이라 더 못 쓴다. 한국어 '귀가 가려우면 누가 내 말을 한다' 매체·공공 파편을 찾으면 요약의 '화끈거리면' 을 견줄 것",
-      "createdAt": "2027-01-01T08:51:44.757Z",
-      "seq": 8988
     },
     {
       "id": "d8f74e9f",
