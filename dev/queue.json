@@ -1,33 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2027-01-01T04:50:19.803Z",
+  "savedAt": "2027-01-01T06:48:50.074Z",
   "nextSeq": 8985,
-  "stops": 625,
+  "stops": 626,
   "items": [
-    {
-      "id": "20790572",
-      "title": "leg-shaking-luck-belief: 재검",
-      "priority": 100,
-      "note": "검수 2027-01-01 whistling-at-night-belief 와 같은 커밋(783120c). 서술 문장의 직역, '못 하게 한다' 의 목적어를 볼 것",
-      "createdAt": "2027-01-01T02:51:01.027Z",
-      "seq": 8976
-    },
-    {
-      "id": "ce6d7f6c",
-      "title": "breaking-mirror-belief: 재검",
-      "priority": 100,
-      "note": "검수 2027-01-01 stepping-on-threshold-belief 와 같은 커밋(749fd08). 제목 '…는 말' 과 요약 '말한다' 를 학술 파편 [^3][^4] 가 받치는지 볼 것",
-      "createdAt": "2027-01-01T02:51:01.079Z",
-      "seq": 8977
-    },
-    {
-      "id": "69319336",
-      "title": "moving-on-spirit-free-days: 재검",
-      "priority": 100,
-      "note": "검수 2027-01-01 telling-others-about-being-in-the-paper 와 같은 커밋(4e3cf1b). 요약의 '피해' 와 '이사한다' 를 파편마다 견줄 것",
-      "createdAt": "2027-01-01T02:51:01.133Z",
-      "seq": 8978
-    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
