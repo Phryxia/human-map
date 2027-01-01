@@ -51869,5 +51869,11 @@
     "last": "2027-01-01",
     "result": "VERIFIED",
     "lastVerified": "2027-01-01"
+  },
+  "https://news.ycombinator.com/item?id=9266661": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-01"
   }
 }
