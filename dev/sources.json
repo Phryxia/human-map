@@ -51434,9 +51434,9 @@
   },
   "https://www.gutenberg.org/cache/epub/53915/pg53915.txt": {
     "first": "2026-12-30",
-    "last": "2026-12-30",
+    "last": "2027-01-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-30"
+    "lastVerified": "2027-01-01"
   },
   "https://boards.straightdope.com/t/576943/29": {
     "first": "2026-12-30",
@@ -51452,9 +51452,9 @@
   },
   "https://www.gutenberg.org/cache/epub/18992/pg18992.txt": {
     "first": "2026-12-30",
-    "last": "2026-12-30",
+    "last": "2027-01-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-30"
+    "lastVerified": "2027-01-01"
   },
   "https://hadong.grandculture.net/hadong/toc/GC03401052": {
     "first": "2026-12-30",
@@ -51805,6 +51805,18 @@
     "lastVerified": "2027-01-01"
   },
   "https://v.daum.net/v/20130204092907231": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-01"
+  },
+  "https://boards.straightdope.com/t/433318/3": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-01"
+  },
+  "https://boards.straightdope.com/t/8971/1": {
     "first": "2027-01-01",
     "last": "2027-01-01",
     "result": "VERIFIED",

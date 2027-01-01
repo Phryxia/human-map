@@ -23,6 +23,7 @@
   - [건강 안심 구하기](../docs/health-reassurance-seeking.md)
   - [사랑을 확인하는 질문 되풀이하기](../docs/asking-if-still-loved.md)
 - [궂은 날씨 반기며 집에 들어앉기](../docs/welcoming-bad-weather-indoors.md) 사람이 눈, 비, 폭풍이 몰아치는 날을 반기고 그날 집 안에 들어앉아 지낸다.
+- [귀가 화끈거리면 누가 내 말을 한다는 말](../docs/burning-ears-saying.md) 사람들은 귀가 화끈거리면 누군가 자기 이야기를 하고 있다고 말한다.
 - [기분 회복 행동](../docs/mood-repair.md) 기분이 나쁜 사람이 그 기분을 낫게 하려고 먹기, 마시기, 사기, 자기 같은 행동을 한다.
   - [기분을 달래려고 먹기](../docs/emotional-eating.md)
     - [스트레스 받을 때 매운 음식 찾기](../docs/craving-spicy-food-under-stress.md)
@@ -116,6 +117,7 @@
 - [성적 압박](../docs/grade-pressure.md) 시험과 성적을 앞둔 학생이 좋은 성적을 내야 한다는 무거운 압박을 느낀다.
 - [소금 쏟기에 얽힌 믿음과 버릇](../docs/spilling-salt-belief.md) 사람이 소금 쏟는 일을 불길하게 여기거나, 소금을 쏟고 나서 소금을 어깨 너머로 던진다.
 - [손 없는 날 골라 이사하기](../docs/moving-on-spirit-free-days.md) 사람들은 손 있는 날 이사하면 안 된다고 말하거나, 손 없는 날을 이삿날로 고른다.
+- [손바닥이 가려우면 돈을 받는다는 말](../docs/itchy-palm-money-saying.md) 사람들은 손바닥이 가려우면 돈을 받게 된다고 말한다.
 - [쉬는 데 죄책감 느끼기](../docs/guilt-about-resting.md) 쉬거나 아무것도 하지 않고 시간을 보낸 사람이 해야 할 일을 하지 않았다는 죄책감을 느낀다.
 - [스포일러 찾아보기](../docs/seeking-spoilers.md) 영화, 드라마, 책을 접하는 사람이 작품을 다 보기 전에 줄거리와 결말을 스스로 찾아 미리 알아 둔다.
   - [결말 먼저 읽기](../docs/reading-the-ending-first.md)
