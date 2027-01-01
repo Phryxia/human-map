@@ -8,7 +8,7 @@
 - [가구 배치 바꾸기](../docs/rearranging-furniture.md) 기분이 가라앉거나 답답한 사람이 쓰던 방의 가구 자리를 옮긴다.
 - [개학 꺼리기](../docs/dreading-back-to-school.md) 학생이 방학이 끝나 학교로 돌아가는 것을 싫어하거나 걱정하거나 두려워한다.
 - [거미와 벌레 무서움](../docs/fear-of-spiders-and-insects.md) 거미나 바퀴벌레 같은 작은 생물을 본 사람이 겁에 질려 움츠러들거나 그 자리를 피한다.
-- [거울 깨짐에 얽힌 말](../docs/breaking-mirror-belief.md) 사람들은 거울이 깨지면 일곱 해 동안 불운이 온다거나 부부 사이에 금이 간다고 말한다.
+- [거울 깨짐에 얽힌 말](../docs/breaking-mirror-belief.md) 사람들은 거울이 깨지거나 거울을 깨면 일곱 해 동안 불운이 온다거나 부부 사이에 금이 간다고 말한다.
 - [건강 불안](../docs/health-anxiety.md) 사람이 뚜렷한 근거 없이 자기가 심각한 병에 걸렸거나 걸릴 것이라고 걱정한다.
   - [건강 안심 구하기](../docs/health-reassurance-seeking.md)
   - [여러 병원 전전하기](../docs/doctor-shopping.md)
@@ -110,7 +110,7 @@
 - [빗속 걷기](../docs/walking-in-the-rain.md) 비가 오는 날 어떤 사람은 우산을 쓰지 않거나 비를 피하지 않고 빗속을 걸으며 비 맞는 일을 즐긴다.
 - [빠진 젖니 던지며 새 이 빌기](../docs/throwing-lost-baby-teeth.md) 아이의 젖니가 빠지면 아이나 식구가 그 이를 지붕이나 정해진 곳에 던지며 새 이가 나기를 빈다.
 - [빨간색으로 이름 쓰기 꺼림](../docs/avoiding-writing-names-in-red.md) 사람들은 빨간색으로 이름을 쓰면 죽는다고 말하거나, 빨간색으로 이름 쓰기를 꺼린다.
-- [사다리 밑 지나기를 불운하게 여김](../docs/walking-under-ladder-unlucky.md) 사람들은 사다리 밑을 지나는 것을 불운하다고 여기거나, 사다리 밑으로 걷지 않는 것을 미신으로 꼽는다.
+- [사다리 밑을 지나면 운이 나쁘다는 믿음](../docs/walking-under-ladder-unlucky.md) 사람들은 사다리 밑을 지나면 운이 나쁘다고 여기거나, 사다리 밑으로 지나가지 않는 일을 미신의 예로 든다.
 - [산 채로 묻힐까 두려워하기](../docs/fear-of-premature-burial.md) 어떤 사람은 죽었다는 판정을 잘못 받아 산 채로 묻힐까 두려워한다.
 - [새 물건 머리맡에 두고 자기](../docs/sleeping-with-new-things-by-the-pillow.md) 새 신발이나 장난감 같은 새 물건을 얻은 사람이 그것을 머리맡에 두거나 품에 안고 잔다.
 - [생각 때문에 잠 못 이루기](../docs/lying-awake-thinking.md) 잠자리에 누운 사람이 낮에 겪은 일이나 잠에 대한 걱정을 되풀이해 생각하느라 잠들지 못한다.
