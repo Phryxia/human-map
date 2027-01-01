@@ -51632,21 +51632,21 @@
   },
   "https://boards.straightdope.com/t/117477/34": {
     "first": "2026-12-31",
-    "last": "2026-12-31",
+    "last": "2027-01-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-31"
+    "lastVerified": "2027-01-01"
   },
   "https://v.daum.net/v/20131127080004330": {
     "first": "2026-12-31",
-    "last": "2026-12-31",
+    "last": "2027-01-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-31"
+    "lastVerified": "2027-01-01"
   },
   "https://v.daum.net/v/20131223030708690": {
     "first": "2026-12-31",
-    "last": "2026-12-31",
+    "last": "2027-01-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-31"
+    "lastVerified": "2027-01-01"
   },
   "https://v.daum.net/v/20100823163049374": {
     "first": "2026-12-31",
@@ -51686,9 +51686,9 @@
   },
   "https://v.daum.net/v/20081022102704209": {
     "first": "2026-12-31",
-    "last": "2026-12-31",
+    "last": "2027-01-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-12-31"
+    "lastVerified": "2027-01-01"
   },
   "https://www.gutenberg.org/cache/epub/5140/pg5140.txt": {
     "first": "2026-12-31",
@@ -51940,6 +51940,18 @@
     "lastVerified": "2027-01-01"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=19019015&rettype=abstract&retmode=text": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-01"
+  },
+  "https://www.gutenberg.org/cache/epub/3361/pg3361.txt": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-01"
+  },
+  "https://jborden.com/2019/06/15/guilty-pleasure-brings-back-childhood-memory": {
     "first": "2027-01-01",
     "last": "2027-01-01",
     "result": "VERIFIED",
