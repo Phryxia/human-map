@@ -148,7 +148,7 @@
 - [궂은 날씨 반기며 집에 들어앉기](docs/welcoming-bad-weather-indoors.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [권리관계 확인하지 않고 임대차 계약하기](docs/signing-lease-without-checking-title.md) ([사는 곳과 옮겨 살기](groups/where-to-live.md))
 - [귀가 늦추기](docs/delaying-going-home.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
-- [귀가 화끈거리면 누가 내 말을 한다는 말](docs/burning-ears-saying.md) ([걱정과 기분](groups/worry-and-mood.md))
+- [귀가 화끈거리거나 가려우면 누가 내 말을 한다는 말](docs/burning-ears-saying.md) ([걱정과 기분](groups/worry-and-mood.md))
 - [귀가하는 가족을 자지 않고 기다리기](docs/waiting-up-for-family.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [귀벌레](docs/earworm.md) ([기억과 떠오르는 생각](groups/memory-and-thoughts.md))
 - [귀여운 공격성](docs/cute-aggression.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))

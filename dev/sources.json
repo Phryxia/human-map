@@ -51821,5 +51821,35 @@
     "last": "2027-01-01",
     "result": "VERIFIED",
     "lastVerified": "2027-01-01"
+  },
+  "https://v.daum.net/v/20070917134308406": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-01"
+  },
+  "https://v.daum.net/v/20090803111226691": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-01"
+  },
+  "https://v.daum.net/v/20120228174604200": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-01"
+  },
+  "https://v.daum.net/v/20140527024205366": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-01"
+  },
+  "https://boards.straightdope.com/t/479200/3": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-01"
   }
 }
