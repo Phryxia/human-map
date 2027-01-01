@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2027-01-01T18:51:28.301Z",
-  "nextSeq": 9001,
-  "stops": 632,
+  "savedAt": "2027-01-01T20:54:14.137Z",
+  "nextSeq": 9007,
+  "stops": 633,
   "items": [
     {
       "id": "8af0b70c",
@@ -483,6 +483,22 @@
       "note": "파편 2(문학 1910 Howards End 2891, SNS 2006), 간선 없음. 예비 Of Human Bondage 351 'There was a sudden hush of the conversation, and Philip limped in.' 는 까닭이 인용에 없음. 매체·학술 필요. 묶음 others-gaze 와의 이어짐이 약하다",
       "createdAt": "2027-01-01T16:52:41.052Z",
       "seq": 8998
+    },
+    {
+      "id": "691e1456",
+      "title": "reading-on-the-toilet 보강",
+      "priority": 50,
+      "note": "칸 145. 학술 둘(2007, 2009), SNS 하나뿐. 매체나 문학, 1990년 전 파편이 없다. 간선 없음",
+      "createdAt": "2027-01-01T20:53:53.724Z",
+      "seq": 9004
+    },
+    {
+      "id": "5a0bdc96",
+      "title": "reading-cereal-boxes-at-breakfast 보강",
+      "priority": 50,
+      "note": "칸 145. SNS 둘, 매체 하나. 학술이나 문학 없음. 요약에서 아침을 뺐다. 아침을 말하는 파편을 더 얻으면 되살린다. New Statesman 2014 글은 403",
+      "createdAt": "2027-01-01T20:53:53.783Z",
+      "seq": 9005
     },
     {
       "id": "bffda60d",
@@ -4827,6 +4843,14 @@
       "note": "칸 139 탐색. 하동 금기어 '가마가 둘이면 시집을 두 번 간다'(하동 목록 둘 사용). 다음 뉴스는 연예인 실명 기사뿐이었다. 실명 없는 기사 필요",
       "createdAt": "2027-01-01T08:51:44.857Z",
       "seq": 8990
+    },
+    {
+      "id": "6f8ed79d",
+      "title": "읽을 것이 없을 때 샴푸 통 읽기",
+      "priority": 10,
+      "note": "칸 145 탐색. straightdope 608493/16, 80036/41, 70854/3. reading-on-the-toilet 의 하위 후보",
+      "createdAt": "2027-01-01T20:53:53.840Z",
+      "seq": 9006
     },
     {
       "id": "02b2f242",
