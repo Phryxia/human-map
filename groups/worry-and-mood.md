@@ -8,7 +8,7 @@
 - [가구 배치 바꾸기](../docs/rearranging-furniture.md) 기분이 가라앉거나 답답한 사람이 쓰던 방의 가구 자리를 옮긴다.
 - [개학 꺼리기](../docs/dreading-back-to-school.md) 학생이 방학이 끝나 학교로 돌아가는 것을 싫어하거나 걱정하거나 두려워한다.
 - [거미와 벌레 무서움](../docs/fear-of-spiders-and-insects.md) 거미나 바퀴벌레 같은 작은 생물을 본 사람이 겁에 질려 움츠러들거나 그 자리를 피한다.
-- [거울이 깨지면 나쁜 일이 온다는 말](../docs/breaking-mirror-belief.md) 사람들은 거울이 깨지면 나쁜 일이 온다고 말한다.
+- [거울 깨짐에 얽힌 말](../docs/breaking-mirror-belief.md) 사람들은 거울이 깨지면 일곱 해 동안 불운이 온다거나 부부 사이에 금이 간다고 말한다.
 - [건강 불안](../docs/health-anxiety.md) 사람이 뚜렷한 근거 없이 자기가 심각한 병에 걸렸거나 걸릴 것이라고 걱정한다.
   - [건강 안심 구하기](../docs/health-reassurance-seeking.md)
   - [여러 병원 전전하기](../docs/doctor-shopping.md)
@@ -71,7 +71,7 @@
 - [날씨 타기](../docs/weather-mood-reactivity.md) 날씨가 바뀌면 사람의 기분이 그 날씨에 따라 밝아지거나 가라앉는다.
   - [비 오는 날의 울적함](../docs/rainy-day-gloom.md)
 - [뉴스 회피](../docs/news-avoidance.md) 뉴스에 지치거나 기분이 가라앉는 사람이 뉴스를 일부러 보지 않는다.
-- [다리 떨면 복 나간다는 말](../docs/leg-shaking-luck-belief.md) 사람들은 다리를 떨면 복이나 재수가 나간다고 말한다.
+- [다리 떨면 복 나간다는 말](../docs/leg-shaking-luck-belief.md) 사람들은 다리를 떨면 복이 나가거나 달아난다고, 또는 재수가 나간다고 말한다.
 - [닭 날개 먹으면 바람난다는 말](../docs/chicken-wing-infidelity-saying.md) 사람들은 닭 날개를 먹으면 바람을 피운다거나 바람이 난다고 말한다.
 - [둠스크롤링](../docs/doomscrolling.md) 불안한 소식을 접한 사람이 나쁜 뉴스를 멈추지 못하고 계속 찾아 읽는다.
 - [들떠서 입맛 잃기](../docs/too-excited-to-eat.md) 기다리던 날을 맞거나 즐거운 일을 앞둔 사람이 들뜬 마음에 입맛을 잃고 음식을 잘 먹지 못한다.
@@ -115,7 +115,7 @@
 - [생일 우울](../docs/birthday-blues.md) 생일을 맞은 사람이 기뻐하기보다 울적해한다.
 - [성적 압박](../docs/grade-pressure.md) 시험과 성적을 앞둔 학생이 좋은 성적을 내야 한다는 무거운 압박을 느낀다.
 - [소금 쏟기에 얽힌 믿음과 버릇](../docs/spilling-salt-belief.md) 사람이 소금 쏟는 일을 불길하게 여기거나, 소금을 쏟고 나서 소금을 어깨 너머로 던진다.
-- [손 없는 날 골라 이사하기](../docs/moving-on-spirit-free-days.md) 사람들은 손 있는 날을 피해 손 없는 날에 이사한다.
+- [손 없는 날 골라 이사하기](../docs/moving-on-spirit-free-days.md) 사람들은 손 있는 날 이사하면 안 된다고 말하거나, 손 없는 날을 이삿날로 고른다.
 - [쉬는 데 죄책감 느끼기](../docs/guilt-about-resting.md) 쉬거나 아무것도 하지 않고 시간을 보낸 사람이 해야 할 일을 하지 않았다는 죄책감을 느낀다.
 - [스포일러 찾아보기](../docs/seeking-spoilers.md) 영화, 드라마, 책을 접하는 사람이 작품을 다 보기 전에 줄거리와 결말을 스스로 찾아 미리 알아 둔다.
   - [결말 먼저 읽기](../docs/reading-the-ending-first.md)
