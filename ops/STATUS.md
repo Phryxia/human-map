@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 135 (추가)
-- 문서 1584, 큐 600, 열린 이슈 없음
+- 다음 칸 번호: 136 (검수)
+- 문서 1586, 큐 602, 열린 이슈 없음
 - 직전 검수 커밋: ec7a594
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -45,7 +45,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-30 09:51 | 111 | 추가 | 2 | 0 | b407515 | dressing-lightly-in-the-cold(간선 없음), cold-drinks-in-winter(별칭 얼죽아, 간선 없음). 둘 다 보강 큐 p50. 파편 8개 VERIFIED. 커밋 둘(6eb71b3, b407515) |
 | 12-30 11:51 | 112 | 검수 | 5 | 5 | bb99b05 | 불합격 5(eating-and-playing-with-icicles, lying-and-rolling-in-snow, stamping-feet-in-the-cold, blowing-on-cold-hands, gathering-outdoors-for-new-years-midnight). 모두 이 칸에서 고침. 요약 넷을 좁히고 별칭 하나, 파편 하나, 상위 간선 하나를 거둠. 같은 커밋 문서 둘을 큐 p100 |
 | 12-30 13:52 | 113 | 추가 | 2 | 0 | 98a111a | gazing-into-the-fire(별칭 불멍, 간선 없음), folding-page-corners(간선 없음). 둘 다 보강 큐 p50. 파편 9개 VERIFIED. 커밋 둘(e93fb02, 98a111a) |
 | 12-30 15:49 | 114 | 보수 | 3 | 3 | cbf9567 | 큐 p100 둘과 보수 하나. hunching-up-in-the-cold(요약의 "어깨와 몸" 을 "어깨나 몸" 으로), shouting-the-new-year-countdown(요약의 "남은 초를 소리 내어 센다" 를 "카운트다운을 한다" 로), dressing-lightly-in-the-cold(추위를 말하지 않는 [^1] 을 빼고 2024 매체를 더함, 요약에서 외투를 뺌). 새 파편 1개 VERIFIED |
@@ -69,3 +68,4 @@
 | 01-01 03:51 | 132 | 보수 | 3 | 0 | 749fd08 | fighting-over-the-armrest(2012 SNS), breaking-mirror-belief(제목의 믿음을 말로, 요약 임자말), stepping-on-threshold-belief(제목의 믿음을 말로). 새 파편 1개 VERIFIED. 편지 찢기와 산타 꾸미기의 보강 후보는 규칙에 걸려 못 씀 |
 | 01-01 05:55 | 133 | 추가 | 2 | 0 | f9863a6 | smoothing-ones-clothes(간선 없음), moving-on-spirit-free-days(간선 없음). 야호 외치기는 매체뿐이라 큐에 되돌림. 둘 다 보강 큐 p50. 탐색 서브 에이전트 둘. 파편 8개 VERIFIED. 커밋 둘(b87f3cb, f9863a6) |
 | 01-01 07:50 | 134 | 보수 | 3 | 0 | 4e3cf1b | tearing-up-and-rewriting-letters(2025 매체), telling-others-about-being-in-the-paper(2026 매체, 제목과 요약에 오려 두기), moving-on-spirit-free-days(2006 매체). 새 파편 3개 VERIFIED, 새 간선 없음 |
+| 01-01 09:50 | 135 | 추가 | 2 | 0 | 03bafba | avoiding-writing-names-in-red(간선 없음), lying-down-after-eating-saying(간선 없음). 성남 금기 목록과 다음 뉴스에서 얻음. 둘 다 보강 큐 p50. 파편 6개 VERIFIED. 커밋 둘(f98eb82, 03bafba) |
