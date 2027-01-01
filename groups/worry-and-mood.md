@@ -84,7 +84,7 @@
 - [무서운 장면 앞에서 눈 가리기](../docs/covering-eyes-at-frightening-sights.md) 사람이 보기 두렵거나 끔찍한 장면 앞에서 손으로 눈을 가리거나 고개를 돌린다.
 - [무서움 즐기기](../docs/recreational-fear.md) 사람들이 공포 영화나 귀신의 집처럼 안전한 자리에서 일부러 무서운 것을 찾아 겪으며 즐거워한다.
 - [문과 전기 기구 다시 확인하기](../docs/rechecking-door-and-stove.md) 집을 나서거나 잠자리에 드는 사람이 문을 잠갔는지나 기구를 껐는지 이미 확인하고도 그것을 다시 확인한다.
-- [문지방 밟으면 재수 없다는 말](../docs/stepping-on-threshold-belief.md) 사람들은 문지방을 밟으면 재수가 없거나 복이 나간다고 말한다.
+- [문지방 밟기에 얽힌 말과 믿음](../docs/stepping-on-threshold-belief.md) 사람들은 문지방을 밟으면 재수가 없거나 복이 나간다고 말하거나, 문지방 밟는 것을 불길하게 여긴다.
 - [물건 잃어버릴까 하는 불안](../docs/fear-of-losing-things.md) 사람이 지갑, 휴대폰, 카드 같은 소지품을 지니고 다니며 그것을 떨어뜨리거나 두고 와서 잃어버릴까 걱정한다.
 - [미래 불안](../docs/future-anxiety.md) 앞날을 생각하는 사람이 아직 일어나지 않은 나쁜 일이 일어날까 봐 오래 걱정한다.
 - [미칠까 두려워하기](../docs/fear-of-going-mad.md) 어떤 사람은 자기가 정신을 잃고 미쳐 갈까 두려워한다.
@@ -93,7 +93,7 @@
 - [밤에 휘파람 불면 나쁜 일이 생긴다는 말](../docs/whistling-at-night-belief.md) 사람들은 밤에 휘파람을 불면 뱀이나 귀신이 나오거나 도둑이 든다고 말한다.
 - [밥 먹고 누우면 소 된다는 말](../docs/lying-down-after-eating-saying.md) 사람들은 밥을 먹고 바로 눕거나 누워서 밥을 먹으면 소가 된다고 말한다.
 - [방 안 서성이기](../docs/pacing-the-room.md) 고민하거나 마음이 어지러운 사람이 방이나 좁은 자리 안을 이리저리 왔다 갔다 하며 걷는다.
-- [방학 숙제 미루기](../docs/putting-off-vacation-homework.md) 학생이 방학 숙제를 미뤄 숙제가 밀린다.
+- [방학 숙제 밀리기](../docs/putting-off-vacation-homework.md) 학생이 방학 숙제를 제때 하지 않아 숙제가 밀린다.
 - [불길한 예감](../docs/sense-of-foreboding.md) 사람이 아직 알지 못하는 나쁜 일이 곧 닥치거나 이미 닥쳤다고 느끼며 불안해한다.
   - [늦은 밤 전화와 전보를 나쁜 소식으로 여기기](../docs/dreading-late-night-calls-and-telegrams.md)
   - [행복할 때 뒤따를 불행 두려워하기](../docs/fear-of-happiness.md)
@@ -177,7 +177,7 @@
   - [손님이 떠난 뒤의 허전함](../docs/after-visit-emptiness.md)
 - [하품 전염](../docs/contagious-yawning.md) 남이 하품하는 것을 보거나 하품 이야기를 읽은 사람이 따라 하품한다.
 - [한숨 쉬기](../docs/sighing.md) 사람이 답답하거나 안도할 때 숨을 길게 내쉰다.
-- [한숨 쉬면 나쁜 일이 생긴다는 말](../docs/sighing-luck-belief.md) 사람들은 한숨을 쉬면 복이 달아나거나 팔자가 사나워진다고 말한다.
+- [한숨 쉬면 복이 달아나거나 팔자가 사나워진다는 말](../docs/sighing-luck-belief.md) 사람들은 한숨을 쉬면 복이 달아나거나 팔자가 사나워진다고 말한다.
 - [혹시 몰라 챙겨 두기](../docs/just-in-case-keeping.md) 사람이 언젠가 필요할지 모른다는 생각에 당장 쓰지 않을 물건이나 돈을 챙기거나 쌓아 둔다.
   - [여행 짐 많이 싸기](../docs/overpacking.md)
   - [집에 현금 쌓아 두기](../docs/keeping-cash-at-home.md)
