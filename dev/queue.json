@@ -1,9 +1,17 @@
 {
   "version": 1,
-  "savedAt": "2027-01-01T16:52:58.482Z",
-  "nextSeq": 8999,
-  "stops": 631,
+  "savedAt": "2027-01-01T18:51:28.301Z",
+  "nextSeq": 9001,
+  "stops": 632,
   "items": [
+    {
+      "id": "8af0b70c",
+      "title": "reluctance-to-wear-long-underwear: 재검",
+      "priority": 100,
+      "note": "검수 2027-01-02 putting-off-vacation-homework 가 두 번째 불합격. 같은 커밋(783120c)에서 요약을 바꾼 문서. 요약 낱말과 '이는' 으로 시작하는 인용이 있는지 볼 것",
+      "createdAt": "2027-01-01T18:50:55.222Z",
+      "seq": 9000
+    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
