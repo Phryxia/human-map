@@ -14555,9 +14555,9 @@
   },
   "https://www.gutenberg.org/cache/epub/2891/pg2891.txt": {
     "first": "2026-10-30",
-    "last": "2026-11-01",
+    "last": "2027-01-01",
     "result": "VERIFIED",
-    "lastVerified": "2026-11-01"
+    "lastVerified": "2027-01-01"
   },
   "https://www.gutenberg.org/cache/epub/2814/pg2814.txt": {
     "first": "2026-10-30",
@@ -51871,6 +51871,29 @@
     "lastVerified": "2027-01-01"
   },
   "https://news.ycombinator.com/item?id=9266661": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-01"
+  },
+  "https://v.daum.net/v/20140906084206418": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-01"
+  },
+  "https://boards.straightdope.com/t/1025207/4": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "NOT_FOUND"
+  },
+  "https://boards.straightdope.com/t/342541/28": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-01"
+  },
+  "https://boards.straightdope.com/t/1025207/5": {
     "first": "2027-01-01",
     "last": "2027-01-01",
     "result": "VERIFIED",

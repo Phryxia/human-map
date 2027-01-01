@@ -15,6 +15,7 @@
 - [단속 알리려고 전조등 깜빡이기](../docs/flashing-headlights-to-warn-of-speed-traps.md) 과속 단속 카메라나 경찰을 지나친 운전자가 마주 오는 차에 전조등을 깜빡여 단속이 있다고 알린다.
 - [도로 차단 시설 돌아 지나가기](../docs/driving-around-road-barricades.md) 도로가 막힌 곳에 이른 운전자가 차단 시설을 돌아가거나 치우고 막힌 길로 들어간다.
 - [리콜 수리 받지 않기](../docs/ignoring-vehicle-recalls.md) 리콜 통지를 받은 차주가 무상 수리를 받으러 가지 않는다.
+- [막히는 시간 피해 새벽에 출발하기](../docs/leaving-before-dawn-to-avoid-traffic.md) 차로 먼 길을 가는 사람이 길이 막히는 것을 피하려고 새벽 일찍 출발한다.
 - [무단횡단](../docs/jaywalking.md) 보행자가 신호가 빨간불일 때나 횡단보도가 없는 곳에서 차도를 건넌다.
 - [밤길에 반사 소품 없이 걷기](../docs/walking-at-night-without-reflectors.md) 어두울 때 길을 걷는 사람이 어두운 옷을 입고 반사 소품을 달지 않은 채 걷는다.
 - [방향지시등 켜지 않기](../docs/not-using-turn-signals.md) 운전자가 차로를 바꾸거나 방향을 틀 때 방향지시등을 켜지 않는다.

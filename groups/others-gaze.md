@@ -19,6 +19,7 @@
   - [녹음된 자기 목소리 싫어하기](../docs/disliking-recorded-own-voice.md)
   - [사진 속 내 얼굴의 낯섦](../docs/own-face-in-photos.md)
   - [화상 회의에서 자기 얼굴 보기의 불편함](../docs/video-call-self-view-discomfort.md)
+- [누가 다가오면 하던 말 멈추기](../docs/falling-silent-when-someone-approaches.md) 이야기하던 사람들이 어떤 사람이 들어오거나 다가오면 하던 말을 멈춘다.
 - [누가 보는 것 같은 느낌](../docs/feeling-of-being-stared-at.md) 사람들 사이나 혼자 있는 자리에서 누군가 자기를 쳐다보고 있다고 문득 느끼고 그쪽을 돌아본다.
 - [단체 사진과 신문에서 자기부터 찾기](../docs/looking-for-oneself-first.md) 자기가 함께 찍힌 단체 사진이나 자기 일이 실렸을 신문을 받아 든 사람이 다른 사람이나 기사보다 자기 얼굴이나 이름부터 찾아본다.
 - [대화 뒤 되짚기](../docs/replaying-conversations-afterward.md) 사람이 사회적 상호작용이 끝난 뒤 그 장면을 되풀이해 떠올리며 자기가 남에게 어떻게 비쳤는지 걱정한다.
