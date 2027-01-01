@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 139 (추가)
-- 문서 1588, 큐 605, 열린 이슈 없음
+- 다음 칸 번호: 140 (보수)
+- 문서 1590, 큐 608, 열린 이슈 없음
 - 직전 검수 커밋: b1f4567
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -46,7 +46,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-30 17:53 | 115 | 추가 | 2 | 0 | 90c5051 | string-around-the-finger(간선 없음), stepping-on-threshold-belief(간선 없음). 둘 다 보강 큐 p50. 파편 7개 VERIFIED. 커밋 둘(73919cb, 90c5051) |
 | 12-30 19:48 | 116 | 보수 | 3 | 2 | 2615539 | 새 문서 넷의 요약과 별칭을 파편과 다시 견줌. eating-tangerines-in-winter(한 면만 이르는 별칭을 거둠), first-sale-of-the-day-belief(거래의 이름인 별칭을 거두고 [^2] 문장을 고침), sliding-on-ice([^5] 문장의 "그것" 을 안경으로). cold-drinks-in-winter 는 고칠 것 없음. 새 파편 없음 |
 | 12-30 21:57 | 117 | 추가 | 2 | 0 | 8642c98 | spilling-salt-belief(간선 없음), breaking-mirror-belief(간선 없음). 둘 다 보강 큐 p50. 200자 넘은 학술 파편 하나를 같은 책의 다른 문장으로 바꿈. 파편 9개 VERIFIED. 커밋 둘(e6fbeef, 8642c98) |
 | 12-30 23:49 | 118 | 보수 | 3 | 0 | 4068545 | spilling-salt-belief(1738 문학), breaking-mirror-belief(1896 학술), stepping-on-threshold-belief(공공 하나 더). 새 파편 3개 VERIFIED, 요약은 새 파편과 견줘 그대로 둠. 새 간선 없음 |
@@ -70,3 +69,4 @@
 | 01-01 11:51 | 136 | 검수 | 6 | 4 | b1f4567 | 불합격 4, 고칠 것 2(뽑은 다섯과 지난 검수에서 고친 sighing-luck-belief). 제목 셋, 요약 셋, 직역 문장을 고침. 같은 커밋 문서 셋을 큐 p100 |
 | 01-01 13:50 | 137 | 추가 | 2 | 0 | cb5e94b | chicken-wing-infidelity-saying(간선 없음, 파편 2), hiccup-stealing-saying(간선 없음, 파편 2). 둘 다 보강 큐 p50. 파편 4개 VERIFIED. 커밋 둘(9f7abd2, cb5e94b) |
 | 01-01 15:48 | 138 | 보수 | 3 | 3 | 18bf82a | 큐 p100 재검 셋. leg-shaking-luck-belief(요약에 달아난다를 더하고 문장 둘), breaking-mirror-belief(제목 "거울 깨짐에 얽힌 말", 요약을 일곱 해 불운과 부부 사이 금으로), moving-on-spirit-free-days(요약을 말하거나 고른다로). 새 파편 없음 |
+| 01-01 17:51 | 139 | 추가 | 2 | 0 | 59bab4d | burning-ears-saying(간선 없음, 파편 2), itchy-palm-money-saying(간선 없음, 파편 2). 둘 다 보강 큐 p50. 파편 4개 VERIFIED. 커밋 둘(6029b18, 59bab4d) |
