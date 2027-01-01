@@ -79,6 +79,7 @@
 - [시간 부족으로 운동하지 않기](../docs/no-time-to-exercise.md) 일이나 학업에 쫓기는 사람이 운동할 시간이 없다고 여기고 규칙적인 운동을 하지 않는다.
 - [시간에 쫓기는 느낌](../docs/feeling-rushed.md) 일과 집안일을 하는 사람이 할 일에 비해 시간이 모자란다고 느끼며 늘 쫓긴다.
 - [시계를 빠르게 맞춰 두기](../docs/setting-clocks-fast.md) 어떤 사람들은 손목시계, 알람 시계, 자동차 시계를 실제보다 몇 분 빠르게 맞춰 둔다.
+- [시리얼 상자 읽기](../docs/reading-cereal-boxes-at-breakfast.md) 사람이 시리얼 상자에 실린 것을 읽는다.
 - [시차증](../docs/jet-lag.md) 여러 시간대를 건너 비행한 사람이 도착한 뒤 낮에 졸리고 밤에 잠들기 어렵다고 느낀다.
 - [식기세척기에 넣기 전 그릇 헹구기](../docs/pre-rinsing-dishes.md) 식기세척기를 쓰는 사람이 그릇을 세척기에 넣기 전에 싱크대에서 물로 먼저 헹군다.
 - [썰매 타기](../docs/sledding.md) 눈이 쌓이거나 얼음이 얼면 아이들이 언덕이나 얼음판에서 썰매를 탄다.
@@ -128,3 +129,4 @@
 - [한겨울에도 찬 음료 마시기](../docs/cold-drinks-in-winter.md) 사람이 겨울에도 얼음을 넣은 음료나 차가운 음료를 마신다.
 - [할 일 목록 적기](../docs/writing-to-do-lists.md) 해야 할 일이 있는 사람이 그 일들을 목록으로 적어 두고 하나씩 해 나간다.
 - [해가 바뀔 때 Auld Lang Syne 함께 부르기](../docs/singing-auld-lang-syne-at-new-year.md) 사람들이 해가 바뀌는 자정에 모여 Auld Lang Syne 을 함께 부른다.
+- [화장실에서 읽기](../docs/reading-on-the-toilet.md) 사람이 화장실에서 무언가를 읽는다.
