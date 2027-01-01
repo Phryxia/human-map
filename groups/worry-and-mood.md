@@ -72,10 +72,12 @@
   - [비 오는 날의 울적함](../docs/rainy-day-gloom.md)
 - [뉴스 회피](../docs/news-avoidance.md) 뉴스에 지치거나 기분이 가라앉는 사람이 뉴스를 일부러 보지 않는다.
 - [다리 떨면 복 나간다는 말](../docs/leg-shaking-luck-belief.md) 사람들은 다리를 떨면 복이나 재수가 나간다고 말한다.
+- [닭 날개 먹으면 바람난다는 말](../docs/chicken-wing-infidelity-saying.md) 사람들은 닭 날개를 먹으면 바람을 피운다거나 바람이 난다고 말한다.
 - [둠스크롤링](../docs/doomscrolling.md) 불안한 소식을 접한 사람이 나쁜 뉴스를 멈추지 못하고 계속 찾아 읽는다.
 - [들떠서 입맛 잃기](../docs/too-excited-to-eat.md) 기다리던 날을 맞거나 즐거운 일을 앞둔 사람이 들뜬 마음에 입맛을 잃고 음식을 잘 먹지 못한다.
 - [들뜸](../docs/excitement.md) 기대되거나 반가운 일을 앞두거나 겪는 사람이 마음이 달아올라 그 일을 자꾸 생각하고 말한다.
 - [들킬까 두려워하기](../docs/fear-of-being-found-out.md) 거짓말을 하거나 잘못을 숨긴 사람이 그것이 드러날까 불안해한다.
+- [딸꾹질하면 훔쳐 먹었다는 말](../docs/hiccup-stealing-saying.md) 사람들은 남의 것을 훔쳐 먹으면 딸꾹질을 한다고 말하고, 딸꾹질하는 사람에게 뭘 훔쳐 먹었냐고 농담한다.
 - [뜨개질로 마음 가라앉히기](../docs/knitting-to-calm-down.md) 걱정이나 불안 속에서 소식을 기다리는 사람이 뜨개질을 손에 잡고 마음을 가라앉힌다.
 - [마수걸이 따지기](../docs/first-sale-of-the-day-belief.md) 장사하는 사람이 그날 첫 손님이나 첫 거래가 하루 장사를 좌우한다고 여긴다.
 - [몸에 집중된 반복 행동](../docs/body-focused-repetitive-behavior.md) 사람이 손톱이나 피부, 머리카락을 되풀이해 물어뜯거나 뜯거나 당긴다.

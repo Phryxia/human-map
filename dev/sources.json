@@ -51797,5 +51797,17 @@
     "last": "2027-01-01",
     "result": "VERIFIED",
     "lastVerified": "2027-01-01"
+  },
+  "https://v.daum.net/v/20101129171132368": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-01"
+  },
+  "https://v.daum.net/v/20130204092907231": {
+    "first": "2027-01-01",
+    "last": "2027-01-01",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-01"
   }
 }
