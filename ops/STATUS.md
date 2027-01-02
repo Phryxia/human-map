@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 153 (추가)
-- 문서 1602, 큐 614, 열린 이슈 없음
+- 다음 칸 번호: 154 (보수)
+- 문서 1604, 큐 616, 열린 이슈 없음
 - 직전 검수 커밋: 1bd2f73
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -48,7 +48,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-31 21:51 | 129 | 추가 | 2 | 0 | a6eafc3 | fighting-over-the-armrest(간선 없음), playing-santa-for-children(결과 belief-in-santa-claus). 둘 다 큐 p10 에서 꺼냄, 보강 큐 p50. 탐색 서브 에이전트 둘. 파편 6개 VERIFIED. 커밋 둘(a83f7ea, a6eafc3) |
 | 12-31 23:48 | 130 | 보수 | 4 | 2 | 783120c | 큐 p100 재검 둘과 제목 둘. putting-off-vacation-homework(요약에서 개학 무렵을 뺌), reluctance-to-wear-long-underwear(2008 매체, 요약을 외면과 창피로), leg-shaking-luck-belief 와 whistling-at-night-belief(제목의 믿음을 말로). 새 파편 1개 VERIFIED |
 | 01-01 01:52 | 131 | 추가 | 2 | 0 | 6d1de3c | tearing-up-and-rewriting-letters(간선 없음, 파편 2), telling-others-about-being-in-the-paper(간선 없음, 파편 2). 둘 다 큐 p10 에서 꺼냄, 보강 큐 p50. 탐색 서브 에이전트 둘. 파편 4개 VERIFIED. 커밋 둘(489815a, 6d1de3c) |
 | 01-01 03:51 | 132 | 보수 | 3 | 0 | 749fd08 | fighting-over-the-armrest(2012 SNS), breaking-mirror-belief(제목의 믿음을 말로, 요약 임자말), stepping-on-threshold-belief(제목의 믿음을 말로). 새 파편 1개 VERIFIED. 편지 찢기와 산타 꾸미기의 보강 후보는 규칙에 걸려 못 씀 |
@@ -72,3 +71,4 @@
 | 01-02 15:50 | 150 | 보수 | 3 | 0 | f8b2f15 | reading-cereal-boxes-at-breakfast(2015 SNS), nose-picking(2014 SNS), using-smartphone-on-the-toilet(2026 학술). 새 파편 3개 VERIFIED, 요약은 새 파편과 견줘 그대로 둠. 새 간선 없음 |
 | 01-02 17:50 | 151 | 추가 | 2 | 0 | 2abe376 | crossing-legs-when-sitting(매체 2, SNS 1), resting-chin-on-hand(문학 1, 매체 1). 둘 다 간선 없음, 보강 큐 p50. 탐색은 직접 함. 파편 5개 VERIFIED |
 | 01-02 19:50 | 152 | 검수 | 6 | 3 | 1bd2f73 | 고칠 것 3, 불합격 3(뽑은 다섯과 지난 검수에서 고친 putting-off-vacation-homework). 요약 둘, 제목 하나, 인용 밖 낱말과 직역 문장을 고침. nose-picking 을 큐 p100 |
+| 01-02 21:51 | 153 | 추가 | 2 | 0 | 7b1c893 | leg-shaking(SNS 2, 매체 1), pen-clicking(SNS 1, 매체 2). 둘 다 상위 fidgeting, 보강 큐 p50. 탐색은 직접 함. 파편 6개 VERIFIED |
