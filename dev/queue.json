@@ -1,9 +1,17 @@
 {
   "version": 1,
-  "savedAt": "2027-01-02T08:50:37.718Z",
-  "nextSeq": 9021,
-  "stops": 639,
+  "savedAt": "2027-01-02T10:51:31.537Z",
+  "nextSeq": 9023,
+  "stops": 640,
   "items": [
+    {
+      "id": "707d7d4e",
+      "title": "nose-picking 재검",
+      "priority": 100,
+      "note": "칸 152 검수에서 같은 커밋 8045d49 의 holding-in-farts-around-others 가 불합격(요약의 참는다를 받치는 파편이 하나). 요약과 제목의 낱말을 파편마다 견준다",
+      "createdAt": "2027-01-02T10:51:02.392Z",
+      "seq": 9022
+    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
