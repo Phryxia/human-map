@@ -1,8 +1,8 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 151 (추가)
-- 문서 1600, 큐 611, 열린 이슈 없음
+- 다음 칸 번호: 152 (검수)
+- 문서 1602, 큐 613, 열린 이슈 없음
 - 직전 검수 커밋: 26b3fdc
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
@@ -47,7 +47,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-31 17:53 | 127 | 추가 | 2 | 0 | cfe9960 | putting-off-vacation-homework(간선 없음), reluctance-to-wear-long-underwear(간선 없음). 둘 다 보강 큐 p50. 탐색 서브 에이전트 둘. 파편 8개 VERIFIED. 커밋 둘(b84b1b7, cfe9960) |
 | 12-31 19:55 | 128 | 검수 | 6 | 6 | ec7a594 | 불합격 6(뽑은 다섯과 지난 검수에서 고친 spilling-salt-belief). 제목 넷, 요약 둘, 별칭 하나, 인용에 없는 꾸밈을 고치고 rubbing-hands-in-the-cold 의 [^1] 파편을 거둠. 칸 127 의 새 문서 둘을 큐 p100 |
 | 12-31 21:51 | 129 | 추가 | 2 | 0 | a6eafc3 | fighting-over-the-armrest(간선 없음), playing-santa-for-children(결과 belief-in-santa-claus). 둘 다 큐 p10 에서 꺼냄, 보강 큐 p50. 탐색 서브 에이전트 둘. 파편 6개 VERIFIED. 커밋 둘(a83f7ea, a6eafc3) |
 | 12-31 23:48 | 130 | 보수 | 4 | 2 | 783120c | 큐 p100 재검 둘과 제목 둘. putting-off-vacation-homework(요약에서 개학 무렵을 뺌), reluctance-to-wear-long-underwear(2008 매체, 요약을 외면과 창피로), leg-shaking-luck-belief 와 whistling-at-night-belief(제목의 믿음을 말로). 새 파편 1개 VERIFIED |
@@ -71,3 +70,4 @@
 | 01-02 11:49 | 148 | 보수 | 3 | 0 | d67d915 | using-smartphone-on-the-toilet(2024 매체), reading-on-the-toilet(2014 매체), reading-shampoo-bottles-in-the-bathroom(2012 SNS). 새 파편 3개 VERIFIED, 요약은 새 파편과 견줘 그대로 둠. 새 간선 없음 |
 | 01-02 13:51 | 149 | 추가 | 2 | 0 | 8045d49 | nose-picking(학술 2, SNS 1, 하위 nose-picking-while-driving), holding-in-farts-around-others(SNS 2, 매체 1, 간선 없음). 둘 다 보강 큐 p50. 탐색은 직접 함. 야호 외치기는 매체뿐이라 미룸. 파편 6개 VERIFIED |
 | 01-02 15:50 | 150 | 보수 | 3 | 0 | f8b2f15 | reading-cereal-boxes-at-breakfast(2015 SNS), nose-picking(2014 SNS), using-smartphone-on-the-toilet(2026 학술). 새 파편 3개 VERIFIED, 요약은 새 파편과 견줘 그대로 둠. 새 간선 없음 |
+| 01-02 17:50 | 151 | 추가 | 2 | 0 | 2abe376 | crossing-legs-when-sitting(매체 2, SNS 1), resting-chin-on-hand(문학 1, 매체 1). 둘 다 간선 없음, 보강 큐 p50. 탐색은 직접 함. 파편 5개 VERIFIED |
