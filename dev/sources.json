@@ -52094,5 +52094,41 @@
     "last": "2027-01-02",
     "result": "VERIFIED",
     "lastVerified": "2027-01-02"
+  },
+  "https://news.ycombinator.com/item?id=5414650": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://news.ycombinator.com/item?id=15697540": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://v.daum.net/v/20261029101503406": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://news.ycombinator.com/item?id=29852743": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://v.daum.net/v/20260510160909684": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://v.daum.net/v/20261006110113778": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
   }
 }

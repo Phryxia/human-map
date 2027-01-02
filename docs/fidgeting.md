@@ -42,6 +42,8 @@
 - [무심코 얼굴 만지기](touching-own-face.md)
 - [식탁에서 빵 부스러뜨리기](crumbling-bread-at-table.md)
 - [손가락으로 탁자나 창유리 두드리기](drumming-fingers.md)
+- [다리 떨기](leg-shaking.md)
+- [볼펜 딸깍거리기](pen-clicking.md)
 
 ## 원인
 

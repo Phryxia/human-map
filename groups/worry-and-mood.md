@@ -53,8 +53,10 @@
   - [인공지능을 두고 느끼는 불안](../docs/ai-anxiety.md)
   - [컴퓨터 불안](../docs/computer-anxiety.md)
 - [꼼지락거리기](../docs/fidgeting.md) 사람이 다리를 떨거나 손가락으로 무언가를 두드리며 몸을 가만히 두지 못한다.
+  - [다리 떨기](../docs/leg-shaking.md)
   - [머리카락 배배 꼬기](../docs/hair-twirling.md)
   - [무심코 얼굴 만지기](../docs/touching-own-face.md)
+  - [볼펜 딸깍거리기](../docs/pen-clicking.md)
   - [뽁뽁이 터뜨리기](../docs/popping-bubble-wrap.md)
   - [손가락 마디 꺾기](../docs/knuckle-cracking.md)
   - [손가락으로 탁자나 창유리 두드리기](../docs/drumming-fingers.md)
