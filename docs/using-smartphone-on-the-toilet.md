@@ -16,6 +16,8 @@
 
 2025년 논문[^4]은 설문에 답한 사람의 66%가 변기에서 스마트폰을 썼다고 보고했다.
 
+2026년 논문[^5]에서는 참가자 가운데 340명(38.7%)이 화장실에서 스마트폰을 자주 쓴다고 답했다.
+
 # 관계
 
 ## 상위
@@ -44,3 +46,4 @@
 [^2]: [매체] "그중에서도 스마트폰을 필수로 챙겨가는 곳이 있다. 바로 화장실이다." — 「화장실에 스마트폰 들고가면 안 되는 이유」, 스포츠조선, 2024-06-07, https://v.daum.net/v/20240607081145042, 2027-01-02 접속
 [^3]: [SNS] "I fight every morning to not take my phone into the bathroom for my morning ritual and waste 15-20 minutes of dooms scrolling." (나는 아침 일과 때 화장실에 전화기를 들고 가서 15\~20분을 둠스크롤링으로 낭비하지 않으려고 아침마다 싸운다.) — Hacker News 댓글, 2025-01-22, https://news.ycombinator.com/item?id=42794391, 2027-01-02 접속
 [^4]: [학술] "Of all respondents, 66% used smartphones while on the toilet." (전체 응답자 가운데 66%가 변기에 있는 동안 스마트폰을 썼다.) — Ramprasad C, Wu C, Chang J, Rangan V, Iturrino J, Ballou S, Singh P, Lembo A, Nee J, Pasricha T, "Smartphone use on the toilet and the risk of hemorrhoids", PLoS One 20(9), 2025-09, https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40901789&rettype=abstract&retmode=text, 2027-01-02 접속
+[^5]: [학술] "Prolonged defecation time and frequent toilet smartphone use were reported by 565 (64.3%) and 340 (38.7%) participants." (길어진 배변 시간과 잦은 화장실 스마트폰 사용을 보고한 참가자는 각각 565명(64.3%)과 340명(38.7%)이었다.) — Karpuzcu HC, Yıldırım HK, Erdoğan Ç, "Toilet smartphone use, prolonged defecation time, and bowel preparation quality in adults undergoing colonoscopy: a prospective cross-sectional study", BMC Gastroenterology 26(1), 2026-09-15, https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43133203&rettype=abstract&retmode=text, 2027-01-02 접속

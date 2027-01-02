@@ -51917,21 +51917,21 @@
   },
   "https://boards.straightdope.com/t/147943/7": {
     "first": "2027-01-01",
-    "last": "2027-01-01",
+    "last": "2027-01-02",
     "result": "VERIFIED",
-    "lastVerified": "2027-01-01"
+    "lastVerified": "2027-01-02"
   },
   "https://www.tribtoday.com/life/2018/02/blame-the-oatmeal-for-eroding-reading-skills/": {
     "first": "2027-01-01",
-    "last": "2027-01-01",
+    "last": "2027-01-02",
     "result": "VERIFIED",
-    "lastVerified": "2027-01-01"
+    "lastVerified": "2027-01-02"
   },
   "https://boards.straightdope.com/t/998064/12": {
     "first": "2027-01-01",
-    "last": "2027-01-01",
+    "last": "2027-01-02",
     "result": "VERIFIED",
-    "lastVerified": "2027-01-01"
+    "lastVerified": "2027-01-02"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=17205205&rettype=abstract&retmode=text": {
     "first": "2027-01-01",
@@ -51953,9 +51953,9 @@
   },
   "https://jborden.com/2019/06/15/guilty-pleasure-brings-back-childhood-memory": {
     "first": "2027-01-01",
-    "last": "2027-01-01",
+    "last": "2027-01-02",
     "result": "VERIFIED",
-    "lastVerified": "2027-01-01"
+    "lastVerified": "2027-01-02"
   },
   "https://boards.straightdope.com/t/80036/41": {
     "first": "2027-01-02",
@@ -52042,6 +52042,24 @@
     "lastVerified": "2027-01-02"
   },
   "https://boards.straightdope.com/t/1026216/25": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://news.ycombinator.com/item?id=9367465": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43133203&rettype=abstract&retmode=text": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://news.ycombinator.com/item?id=6997994": {
     "first": "2027-01-02",
     "last": "2027-01-02",
     "result": "VERIFIED",
