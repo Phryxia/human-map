@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2027-01-02T10:51:31.537Z",
-  "nextSeq": 9023,
-  "stops": 640,
+  "savedAt": "2027-01-02T12:51:22.495Z",
+  "nextSeq": 9027,
+  "stops": 641,
   "items": [
     {
       "id": "707d7d4e",
@@ -515,6 +515,22 @@
       "note": "칸 151. 문학 1857(Gutenberg 963, 이제 셋), 매체 2026 둘뿐. SNS, 학술 없음. 예비 매체 v.daum.net 20260905114411017(같은 매체 파이낸셜뉴스)",
       "createdAt": "2027-01-02T08:50:21.956Z",
       "seq": 9020
+    },
+    {
+      "id": "f814fe15",
+      "title": "leg-shaking 보강",
+      "priority": 50,
+      "note": "칸 153. SNS 둘(2013, 2017), 매체 하나(2026). 학술, 문학 없음. eutils 'leg fidgeting sitting' 13건(41495134 등)을 읽지 않았다. leg-shaking-luck-belief 와 간선 없음",
+      "createdAt": "2027-01-02T12:51:07.029Z",
+      "seq": 9025
+    },
+    {
+      "id": "5e448e7b",
+      "title": "pen-clicking 보강",
+      "priority": 50,
+      "note": "칸 153. SNS 하나(2022, 인용의 it 이 가리키는 것이 인용 밖), 매체 둘(2026). 글쓴이 자신이 딸깍거린다고 말하는 파편과 다른 시기 파편이 필요",
+      "createdAt": "2027-01-02T12:51:07.097Z",
+      "seq": 9026
     },
     {
       "id": "bffda60d",
