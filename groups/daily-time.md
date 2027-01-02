@@ -129,4 +129,6 @@
 - [한겨울에도 찬 음료 마시기](../docs/cold-drinks-in-winter.md) 사람이 겨울에도 얼음을 넣은 음료나 차가운 음료를 마신다.
 - [할 일 목록 적기](../docs/writing-to-do-lists.md) 해야 할 일이 있는 사람이 그 일들을 목록으로 적어 두고 하나씩 해 나간다.
 - [해가 바뀔 때 Auld Lang Syne 함께 부르기](../docs/singing-auld-lang-syne-at-new-year.md) 사람들이 해가 바뀌는 자정에 모여 Auld Lang Syne 을 함께 부른다.
+- [화장실에서 스마트폰 쓰기](../docs/using-smartphone-on-the-toilet.md) 사람이 화장실에 전화기를 들고 가거나 변기에서 스마트폰을 쓴다.
 - [화장실에서 읽기](../docs/reading-on-the-toilet.md) 사람이 화장실에서 무언가를 읽는다.
+  - [화장실에서 샴푸 통 읽기](../docs/reading-shampoo-bottles-in-the-bathroom.md)

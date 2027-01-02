@@ -1567,6 +1567,8 @@
 - [화상에 집안 물건 바르기](docs/applying-household-remedies-to-burns.md) ([건강과 위험](groups/health-and-safety.md))
 - [화장실 갈까 봐 물 덜 마시기](docs/drinking-less-to-avoid-toilet.md) ([건강과 위험](groups/health-and-safety.md))
 - [화장실 뒤 손 안 씻기](docs/skipping-handwashing.md) ([건강과 위험](groups/health-and-safety.md))
+- [화장실에서 샴푸 통 읽기](docs/reading-shampoo-bottles-in-the-bathroom.md) ([시간과 하루 습관](groups/daily-time.md))
+- [화장실에서 스마트폰 쓰기](docs/using-smartphone-on-the-toilet.md) ([시간과 하루 습관](groups/daily-time.md))
 - [화장실에서 읽기](docs/reading-on-the-toilet.md) ([시간과 하루 습관](groups/daily-time.md))
 - [화재감지기 꺼 두기](docs/disabling-smoke-alarms.md) ([건강과 위험](groups/health-and-safety.md))
 - [화재경보를 오작동으로 여기기](docs/dismissing-fire-alarms.md) ([건강과 위험](groups/health-and-safety.md))

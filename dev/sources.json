@@ -51956,5 +51956,41 @@
     "last": "2027-01-01",
     "result": "VERIFIED",
     "lastVerified": "2027-01-01"
+  },
+  "https://boards.straightdope.com/t/80036/41": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://thenextweb.com/news/remember-reading-shampoo-bottles-on-the-toilet-this-is-your-dream-site-for-finding-pointless-packaging": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://news.ycombinator.com/item?id=28523671": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://news.ycombinator.com/item?id=20254474": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://news.ycombinator.com/item?id=42794391": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40901789&rettype=abstract&retmode=text": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
   }
 }
