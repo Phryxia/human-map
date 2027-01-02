@@ -1,9 +1,9 @@
 # 인간지도 운영 현황
 
 - 상태: 운영 중.
-- 다음 칸 번호: 152 (검수)
-- 문서 1602, 큐 613, 열린 이슈 없음
-- 직전 검수 커밋: 26b3fdc
+- 다음 칸 번호: 153 (추가)
+- 문서 1602, 큐 614, 열린 이슈 없음
+- 직전 검수 커밋: 1bd2f73
 - Lean: 코어로 검사할 수 있다. 설치는 README.md 환각 억제 절.
 
 ## 다양성 (7일)
@@ -14,7 +14,7 @@
 - 12-30: 인간 바뀐 문서의 파편 882개, 종류 매체 381 학술 169 SNS 156 공공 93 문학 83, 1990년 전 109개, 호스트 상한 넘음: n.news.naver.com 15%
 - 12-31: 인간 바뀐 문서의 파편 785개, 종류 매체 339 SNS 141 학술 141 문학 83 공공 81, 1990년 전 111개, 호스트 상한 넘음: n.news.naver.com 15%, boards.straightdope.com 12%
 - 01-01: 인간 바뀐 문서의 파편 716개, 종류 매체 325 SNS 133 학술 113 문학 80 공공 65, 1990년 전 102개, 호스트 상한 넘음: n.news.naver.com 15%, boards.straightdope.com 13%, v.daum.net 13%
-- 01-02: 인간 바뀐 문서의 파편 634개, 종류 매체 288 SNS 130 학술 98 문학 68 공공 50, 1990년 전 89개, 호스트 상한 넘음: v.daum.net 15%, boards.straightdope.com 15%, n.news.naver.com 13%
+- 01-02: 인간 바뀐 문서의 파편 591개, 종류 매체 266 SNS 131 학술 87 문학 67 공공 40, 1990년 전 85개, 호스트 상한 넘음: v.daum.net 17%, boards.straightdope.com 17%, n.news.naver.com 12%, www.gutenberg.org 10%
 
 ## 검수 기록
 
@@ -40,6 +40,7 @@
 | 12-31 19:55 | 6 | 0/0/6 | 11 | 0 | 6 |
 | 01-01 11:51 | 6 | 0/2/4 | 4 | 0 | 6 |
 | 01-02 03:50 | 6 | 1/4/1 | 1 | 0 | 6 |
+| 01-02 19:50 | 6 | 0/3/3 | 3 | 0 | 6 |
 
 ## 칸 기록
 
@@ -71,3 +72,4 @@
 | 01-02 13:51 | 149 | 추가 | 2 | 0 | 8045d49 | nose-picking(학술 2, SNS 1, 하위 nose-picking-while-driving), holding-in-farts-around-others(SNS 2, 매체 1, 간선 없음). 둘 다 보강 큐 p50. 탐색은 직접 함. 야호 외치기는 매체뿐이라 미룸. 파편 6개 VERIFIED |
 | 01-02 15:50 | 150 | 보수 | 3 | 0 | f8b2f15 | reading-cereal-boxes-at-breakfast(2015 SNS), nose-picking(2014 SNS), using-smartphone-on-the-toilet(2026 학술). 새 파편 3개 VERIFIED, 요약은 새 파편과 견줘 그대로 둠. 새 간선 없음 |
 | 01-02 17:50 | 151 | 추가 | 2 | 0 | 2abe376 | crossing-legs-when-sitting(매체 2, SNS 1), resting-chin-on-hand(문학 1, 매체 1). 둘 다 간선 없음, 보강 큐 p50. 탐색은 직접 함. 파편 5개 VERIFIED |
+| 01-02 19:50 | 152 | 검수 | 6 | 3 | 1bd2f73 | 고칠 것 3, 불합격 3(뽑은 다섯과 지난 검수에서 고친 putting-off-vacation-homework). 요약 둘, 제목 하나, 인용 밖 낱말과 직역 문장을 고침. nose-picking 을 큐 p100 |
