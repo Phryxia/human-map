@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2027-01-02T02:49:43.489Z",
-  "nextSeq": 9013,
-  "stops": 636,
+  "savedAt": "2027-01-02T04:52:06.477Z",
+  "nextSeq": 9017,
+  "stops": 637,
   "items": [
     {
       "id": "12445d9f",
@@ -483,6 +483,22 @@
       "note": "칸 145. SNS 둘, 매체 하나. 학술이나 문학 없음. 요약에서 아침을 뺐다. 아침을 말하는 파편을 더 얻으면 되살린다. New Statesman 2014 글은 403",
       "createdAt": "2027-01-01T20:53:53.783Z",
       "seq": 9005
+    },
+    {
+      "id": "aefefab0",
+      "title": "nose-picking 보강",
+      "priority": 50,
+      "note": "칸 149. 학술 둘(1995, 2001), SNS 하나. 매체, 문학 없음. 묶음이 걱정과 기분이라 하위 nose-picking-while-driving 도 도로 묶음에서 옮겨졌다",
+      "createdAt": "2027-01-02T04:51:49.324Z",
+      "seq": 9015
+    },
+    {
+      "id": "faabe1fc",
+      "title": "holding-in-farts-around-others 보강",
+      "priority": 50,
+      "note": "칸 149. SNS 둘, 매체 하나(2023). 예비 매체 v.daum.net 20240223110901714(오마이뉴스, 방귀를 참기 시작했다), 20260226181125580 은 제목에 실명이라 못 씀. 학술 없음",
+      "createdAt": "2027-01-02T04:51:49.400Z",
+      "seq": 9016
     },
     {
       "id": "bffda60d",
