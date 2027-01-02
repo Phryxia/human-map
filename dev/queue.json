@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2027-01-02T04:52:06.477Z",
+  "savedAt": "2027-01-02T06:50:54.131Z",
   "nextSeq": 9017,
-  "stops": 637,
+  "stops": 638,
   "items": [
     {
       "id": "12445d9f",
@@ -475,14 +475,6 @@
       "note": "파편 2(문학 1910 Howards End 2891, SNS 2006), 간선 없음. 예비 Of Human Bondage 351 'There was a sudden hush of the conversation, and Philip limped in.' 는 까닭이 인용에 없음. 매체·학술 필요. 묶음 others-gaze 와의 이어짐이 약하다",
       "createdAt": "2027-01-01T16:52:41.052Z",
       "seq": 8998
-    },
-    {
-      "id": "5a0bdc96",
-      "title": "reading-cereal-boxes-at-breakfast 보강",
-      "priority": 50,
-      "note": "칸 145. SNS 둘, 매체 하나. 학술이나 문학 없음. 요약에서 아침을 뺐다. 아침을 말하는 파편을 더 얻으면 되살린다. New Statesman 2014 글은 403",
-      "createdAt": "2027-01-01T20:53:53.783Z",
-      "seq": 9005
     },
     {
       "id": "aefefab0",
