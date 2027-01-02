@@ -235,7 +235,7 @@
 - [남 따라 하기](docs/following-others.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [남 앞에서 기침 참기](docs/holding-back-coughs.md) ([낯선 사람과 공공장소](groups/strangers-and-public-places.md))
 - [남 앞에서 눈물 감추기](docs/hiding-tears.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
-- [남 앞에서 방귀 참기](docs/holding-in-farts-around-others.md) ([남의 시선과 창피함](groups/others-gaze.md))
+- [남 앞에서 방귀 뀌지 않기](docs/holding-in-farts-around-others.md) ([남의 시선과 창피함](groups/others-gaze.md))
 - [남 이야기하기](docs/gossip.md) ([가까운 사이의 감정과 말](groups/close-relationships.md))
 - [남 탓의 전염](docs/blame-contagion.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
 - [남 탓하기](docs/blaming-others.md) ([판단과 어림의 치우침](groups/judgment-biases.md))
