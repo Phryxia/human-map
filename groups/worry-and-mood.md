@@ -176,6 +176,8 @@
   - [행운의 물건 지니기](../docs/carrying-lucky-charms.md)
 - [천둥 번개 무서움](../docs/fear-of-thunderstorms.md) 천둥이 치고 번개가 번쩍이면 사람이 겁에 질려 몸을 떨거나 울거나 잠을 이루지 못한다.
 - [초인종 소리에 겁먹기](../docs/startled-by-doorbell.md) 예고 없이 초인종이나 노크 소리가 울리면 집에 있던 사람이 깜짝 놀라거나 겁을 먹는다.
+- [코 파기](../docs/nose-picking.md) 사람이 코를 판다.
+  - [운전하며 코 파기](../docs/nose-picking-while-driving.md)
 - [쾌락 적응](../docs/hedonic-adaptation.md) 새 물건을 얻거나 좋은 일을 겪은 사람이 처음엔 기뻐하다가 시간이 지나며 그것에 익숙해져 기쁨이 줄어든다.
 - [큰일을 치른 뒤의 허탈감](../docs/post-event-blues.md) 오래 준비하거나 기다린 행사나 일이 끝난 뒤 사람이 맥이 빠지고 울적해한다.
   - [결혼식 뒤 허탈감](../docs/post-wedding-blues.md)

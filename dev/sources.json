@@ -52010,5 +52010,41 @@
     "last": "2027-01-02",
     "result": "VERIFIED",
     "lastVerified": "2027-01-02"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=7852253&rettype=abstract&retmode=text": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11465519&rettype=abstract&retmode=text": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://boards.straightdope.com/t/90899/29": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://boards.straightdope.com/t/620363/12": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://v.daum.net/v/20230817104321562": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://boards.straightdope.com/t/1026216/25": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
   }
 }

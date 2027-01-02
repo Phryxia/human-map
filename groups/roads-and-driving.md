@@ -29,7 +29,6 @@
 - [운전자 사이 신호 오해](../docs/driver-signal-misreading.md) 운전자가 상향등이나 비상등으로 보낸 신호를 다른 운전자가 보낸 사람의 뜻과 다르게 읽는다.
 - [운전자의 신호 대기 조급함](../docs/driver-impatience-at-red-light.md) 교차로에서 빨간불을 오래 기다려야 하는 운전자가 기다림을 피하려고 신호를 서둘러 넘거나 빨간불에 지나간다.
 - [운전하며 소리 내어 노래하기](../docs/singing-while-driving.md) 차를 모는 사람이 운전하는 동안 틀어 둔 음악에 맞춰 소리 내어 노래한다.
-- [운전하며 코 파기](../docs/nose-picking-while-driving.md) 차를 모는 사람이 운전하는 동안 손가락으로 코를 판다.
 - [위험 운전](../docs/risky-driving.md) 운전자가 과속, 주의분산, 피로한 채 운전하기처럼 사고 위험을 높이는 행동을 여럿 겹쳐 한다.
   - [과속 운전](../docs/speeding.md)
     - [눈길과 빙판길에서 속도 줄이지 않기](../docs/not-slowing-on-icy-roads.md)

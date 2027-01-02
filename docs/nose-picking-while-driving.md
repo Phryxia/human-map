@@ -4,7 +4,7 @@
 
 차를 모는 사람이 운전하는 동안 손가락으로 코를 판다.
 
-묶음: [길과 운전](../groups/roads-and-driving.md)
+묶음: [걱정과 기분](../groups/worry-and-mood.md)
 
 # 서술
 
@@ -20,7 +20,7 @@
 
 ## 상위
 
-없음.
+- [코 파기](nose-picking.md)
 
 ## 하위
 
