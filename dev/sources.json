@@ -51901,9 +51901,9 @@
   },
   "https://boards.straightdope.com/t/93019/5": {
     "first": "2027-01-01",
-    "last": "2027-01-01",
+    "last": "2027-01-02",
     "result": "VERIFIED",
-    "lastVerified": "2027-01-01"
+    "lastVerified": "2027-01-02"
   },
   "https://pubmed.ncbi.nlm.nih.gov/17205205/": {
     "first": "2027-01-01",
@@ -51935,21 +51935,21 @@
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=17205205&rettype=abstract&retmode=text": {
     "first": "2027-01-01",
-    "last": "2027-01-01",
+    "last": "2027-01-02",
     "result": "VERIFIED",
-    "lastVerified": "2027-01-01"
+    "lastVerified": "2027-01-02"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=19019015&rettype=abstract&retmode=text": {
     "first": "2027-01-01",
-    "last": "2027-01-01",
+    "last": "2027-01-02",
     "result": "VERIFIED",
-    "lastVerified": "2027-01-01"
+    "lastVerified": "2027-01-02"
   },
   "https://www.gutenberg.org/cache/epub/3361/pg3361.txt": {
     "first": "2027-01-01",
-    "last": "2027-01-01",
+    "last": "2027-01-02",
     "result": "VERIFIED",
-    "lastVerified": "2027-01-01"
+    "lastVerified": "2027-01-02"
   },
   "https://jborden.com/2019/06/15/guilty-pleasure-brings-back-childhood-memory": {
     "first": "2027-01-01",
@@ -51988,6 +51988,24 @@
     "lastVerified": "2027-01-02"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40901789&rettype=abstract&retmode=text": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://boards.straightdope.com/t/608493/16": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://v.daum.net/v/20240607081145042": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://v.daum.net/v/20141008094507889": {
     "first": "2027-01-02",
     "last": "2027-01-02",
     "result": "VERIFIED",
