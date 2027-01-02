@@ -1,17 +1,9 @@
 {
   "version": 1,
-  "savedAt": "2027-01-02T12:51:22.495Z",
+  "savedAt": "2027-01-02T14:49:46.403Z",
   "nextSeq": 9027,
-  "stops": 641,
+  "stops": 642,
   "items": [
-    {
-      "id": "707d7d4e",
-      "title": "nose-picking 재검",
-      "priority": 100,
-      "note": "칸 152 검수에서 같은 커밋 8045d49 의 holding-in-farts-around-others 가 불합격(요약의 참는다를 받치는 파편이 하나). 요약과 제목의 낱말을 파편마다 견준다",
-      "createdAt": "2027-01-02T10:51:02.392Z",
-      "seq": 9022
-    },
     {
       "id": "12445d9f",
       "title": "handing-over-whole-pay 보강",
@@ -515,14 +507,6 @@
       "note": "칸 151. 문학 1857(Gutenberg 963, 이제 셋), 매체 2026 둘뿐. SNS, 학술 없음. 예비 매체 v.daum.net 20260905114411017(같은 매체 파이낸셜뉴스)",
       "createdAt": "2027-01-02T08:50:21.956Z",
       "seq": 9020
-    },
-    {
-      "id": "f814fe15",
-      "title": "leg-shaking 보강",
-      "priority": 50,
-      "note": "칸 153. SNS 둘(2013, 2017), 매체 하나(2026). 학술, 문학 없음. eutils 'leg fidgeting sitting' 13건(41495134 등)을 읽지 않았다. leg-shaking-luck-belief 와 간선 없음",
-      "createdAt": "2027-01-02T12:51:07.029Z",
-      "seq": 9025
     },
     {
       "id": "5e448e7b",
