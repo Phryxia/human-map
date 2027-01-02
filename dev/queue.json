@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2027-01-02T00:50:47.063Z",
+  "savedAt": "2027-01-02T02:49:43.489Z",
   "nextSeq": 9013,
-  "stops": 635,
+  "stops": 636,
   "items": [
     {
       "id": "12445d9f",
@@ -477,36 +477,12 @@
       "seq": 8998
     },
     {
-      "id": "691e1456",
-      "title": "reading-on-the-toilet 보강",
-      "priority": 50,
-      "note": "칸 145. 학술 둘(2007, 2009), SNS 하나뿐. 매체나 문학, 1990년 전 파편이 없다. 간선 없음",
-      "createdAt": "2027-01-01T20:53:53.724Z",
-      "seq": 9004
-    },
-    {
       "id": "5a0bdc96",
       "title": "reading-cereal-boxes-at-breakfast 보강",
       "priority": 50,
       "note": "칸 145. SNS 둘, 매체 하나. 학술이나 문학 없음. 요약에서 아침을 뺐다. 아침을 말하는 파편을 더 얻으면 되살린다. New Statesman 2014 글은 403",
       "createdAt": "2027-01-01T20:53:53.783Z",
       "seq": 9005
-    },
-    {
-      "id": "88afbe04",
-      "title": "using-smartphone-on-the-toilet 보강",
-      "priority": 50,
-      "note": "칸 147. SNS 둘(HN 2019, 2025), 학술 하나(PLoS One 2025). 매체 없음. 예비 학술 eutils 41340992(Front Surg 2025-11, 배변 중 스마트폰 사용 26.1% 대 37.4%), 43133203(BMC Gastroenterol 2026-09, 38.7%)",
-      "createdAt": "2027-01-02T00:50:29.545Z",
-      "seq": 9010
-    },
-    {
-      "id": "ddf909e8",
-      "title": "reading-shampoo-bottles-in-the-bathroom 보강",
-      "priority": 50,
-      "note": "칸 147. SNS 둘, 매체 하나. 예비 SNS straightdope 608493/16, 70854/3",
-      "createdAt": "2027-01-02T00:50:29.619Z",
-      "seq": 9011
     },
     {
       "id": "bffda60d",
