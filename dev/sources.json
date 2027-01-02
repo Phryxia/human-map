@@ -52064,5 +52064,35 @@
     "last": "2027-01-02",
     "result": "VERIFIED",
     "lastVerified": "2027-01-02"
+  },
+  "https://v.daum.net/v/20080507072011458": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://boards.straightdope.com/t/614023/2": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://v.daum.net/v/20260412090744661": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://www.gutenberg.org/cache/epub/963/pg963.txt": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
+  },
+  "https://v.daum.net/v/20261118114714558": {
+    "first": "2027-01-02",
+    "last": "2027-01-02",
+    "result": "VERIFIED",
+    "lastVerified": "2027-01-02"
   }
 }

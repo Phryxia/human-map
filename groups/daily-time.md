@@ -28,6 +28,7 @@
 - [늦잠에 대한 불안](../docs/oversleeping-anxiety.md) 아침에 제때 일어나야 하는 사람이 늦잠을 잘까 봐 불안해한다.
 - [다른 일을 하며 먹기](../docs/secondary-eating.md) 사람이 TV 를 보거나 일하거나 운전하는 동안 그 일을 하며 음식을 먹는다.
   - [밥 먹으며 책 읽기](../docs/reading-while-eating.md)
+- [다리 꼬고 앉기](../docs/crossing-legs-when-sitting.md) 사람이 앉을 때 다리를 꼰다.
 - [다이어트 중 폭식](../docs/diet-breaking-binge.md) 먹는 것을 참던 사람이 한 번 다이어트가 깨지면 그동안 참던 음식을 한꺼번에 많이 먹는다.
 - [돋보기로 햇빛 모아 종이 그을리며 놀기](../docs/burning-paper-with-a-magnifying-glass.md) 돋보기로 햇빛을 모아 종이를 그을리는 사람이 연기가 나고 불이 붙기까지 기다리는 동안 조바심과 재미를 함께 느낀다.
 - [돌멩이 주워 오기](../docs/pocketing-pebbles.md) 바닷가나 물가, 길을 걷는 사람이 눈에 띄는 돌멩이를 골라 주머니에 넣어 집에 가져온다.
@@ -119,6 +120,7 @@
 - [추울 때 손에 입김 불기](../docs/blowing-on-cold-hands.md) 사람이 추울 때 손에 입김을 분다.
 - [출국 직전 여권 만료 알아채기](../docs/late-passport-expiry-check.md) 해외여행을 앞둔 사람이 여권 유효기간을 미리 확인하지 않다가 출발이 가까워서야 또는 출국 공항에서 여권이 만료됐거나 기간이 모자란 것을 알아챈다.
 - [크리스마스트리 꾸미기](../docs/decorating-the-christmas-tree.md) 사람이 크리스마스를 앞두고 집에 트리를 세워 장식을 달고 철이 지나면 걷는다.
+- [턱 괴기](../docs/resting-chin-on-hand.md) 사람이 손으로 턱을 괸다.
 - [텃밭 가꾸기](../docs/vegetable-gardening.md) 도시에 사는 사람이 작은 텃밭에 작물을 심어 가꾸며 자라는 것을 보고 뿌듯해한다.
 - [통근길 차 안에서 읽기](../docs/reading-on-the-commute.md) 전철이나 버스로 통근하는 사람이 차 안에서 신문이나 책, 휴대전화 화면을 읽으며 시간을 보낸다.
 - [펜 깨물기](../docs/pen-chewing.md) 글을 쓰거나 무엇에 골몰한 사람이 저도 모르게 펜이나 볼펜 뚜껑을 입에 물고 깨문다.
