@@ -48,7 +48,6 @@
 
 | 시각 (KST) | 칸 번호 | 칸 | 문서 수 | 내용 오류 | 커밋 | 한 줄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12-31 19:55 | 128 | 검수 | 6 | 6 | ec7a594 | 불합격 6(뽑은 다섯과 지난 검수에서 고친 spilling-salt-belief). 제목 넷, 요약 둘, 별칭 하나, 인용에 없는 꾸밈을 고치고 rubbing-hands-in-the-cold 의 [^1] 파편을 거둠. 칸 127 의 새 문서 둘을 큐 p100 |
 | 12-31 21:51 | 129 | 추가 | 2 | 0 | a6eafc3 | fighting-over-the-armrest(간선 없음), playing-santa-for-children(결과 belief-in-santa-claus). 둘 다 큐 p10 에서 꺼냄, 보강 큐 p50. 탐색 서브 에이전트 둘. 파편 6개 VERIFIED. 커밋 둘(a83f7ea, a6eafc3) |
 | 12-31 23:48 | 130 | 보수 | 4 | 2 | 783120c | 큐 p100 재검 둘과 제목 둘. putting-off-vacation-homework(요약에서 개학 무렵을 뺌), reluctance-to-wear-long-underwear(2008 매체, 요약을 외면과 창피로), leg-shaking-luck-belief 와 whistling-at-night-belief(제목의 믿음을 말로). 새 파편 1개 VERIFIED |
 | 01-01 01:52 | 131 | 추가 | 2 | 0 | 6d1de3c | tearing-up-and-rewriting-letters(간선 없음, 파편 2), telling-others-about-being-in-the-paper(간선 없음, 파편 2). 둘 다 큐 p10 에서 꺼냄, 보강 큐 p50. 탐색 서브 에이전트 둘. 파편 4개 VERIFIED. 커밋 둘(489815a, 6d1de3c) |
